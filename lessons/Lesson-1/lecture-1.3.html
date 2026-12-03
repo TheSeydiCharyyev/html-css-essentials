@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 1.3 — VS Code и первая HTML-страница</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="../../index.html">← Курс</a>
+    <span class="tb-title">Занятие 1 · Введение в веб-разработку</span>
+    <nav class="tb-lessons">
+        <a href="lecture-1.1.html">Урок 1.1</a>
+        <a href="lecture-1.2.html">Урок 1.2</a>
+        <a href="lecture-1.3.html" class="on">Урок 1.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <a href="student.html">📓 Конспект</a>
+    <a href="tasks.html">📋 Задания</a>
+    <button type="button" data-action="fullscreen" title="Полный экран (F)">⛶ Экран</button>
+</header>
+
+<main class="viewport">
+<div class="deck" data-label="Занятие 1 · Урок 1.3 — VS Code и первая HTML-страница">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">1.3</div>
+        <div class="cover-main">
+            <div class="kicker">Занятие 1 · Урок 3 из 3</div>
+            <h1>VS Code и первая HTML-страница</h1>
+            <p class="lead">Ставим редактор кода и своими руками делаем первую веб-страницу.</p>
+            <div class="goals">
+                <div class="goals-title">После урока вы сможете</div>
+                <ul>
+                    <li>установить VS Code и нужные расширения;</li>
+                    <li>пользоваться главными горячими клавишами;</li>
+                    <li>создать шаблон страницы за одну секунду;</li>
+                    <li>написать свою страницу и открыть её в браузере.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+        <div class="kicker">Инструменты</div>
+        <h2>VS Code — наш редактор кода</h2>
+        <div class="cols mid">
+            <div>
+                <p><b>Visual Studio Code</b> (VS Code) — бесплатный редактор кода от Microsoft. Это самый популярный редактор в мире: им пользуются миллионы разработчиков.</p>
+                <p class="mt">Есть и другие редакторы: Sublime Text, Notepad++, WebStorm. Но VS Code <b>бесплатный</b>, <b>быстрый</b>, и для него есть тысячи <b>расширений</b>.</p>
+            </div>
+            <div class="vsc">
+                <div class="vt">index.html — my-first-site — Visual Studio Code</div>
+                <div class="vb">
+                    <div class="va"><span>📄</span><span>🔍</span><span>🧩</span></div>
+                    <div class="vx">
+                        <div class="h">EXPLORER</div>
+                        <div>▾ MY-FIRST-SITE</div>
+                        <div class="on">&lt;&gt; index.html</div>
+                    </div>
+                    <pre data-lang="html">
+&lt;body&gt;
+  &lt;h1&gt;Привет!&lt;/h1&gt;
+  &lt;p&gt;Мой сайт&lt;/p&gt;
+&lt;/body&gt;</pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker">Инструменты</div>
+        <h2>Почему не обычный Блокнот?</h2>
+        <div class="cols">
+            <div>
+                <div class="lab bad">Блокнот</div>
+                <div class="np">
+                    <div class="npb">index.html — Блокнот</div>
+                    <pre class="sm">&lt;body&gt;
+    &lt;h1&gt;Привет, мир!&lt;/h1&gt;
+    &lt;p&gt;Это мой сайт.&lt;/p&gt;
+    &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
+&lt;/body&gt;</pre>
+                </div>
+            </div>
+            <div>
+                <div class="lab good">VS Code</div>
+                <div class="vsbox">
+                    <div class="vsb">index.html — Visual Studio Code</div>
+                    <pre data-lang="html" class="sm">
+&lt;body&gt;
+    &lt;h1&gt;Привет, мир!&lt;/h1&gt;
+    &lt;p&gt;Это мой сайт.&lt;/p&gt;
+    &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
+&lt;/body&gt;</pre>
+                </div>
+            </div>
+        </div>
+        <div class="cols">
+            <ul class="sum">
+                <li><b>Подсветка:</b> теги, атрибуты и значения разного цвета</li>
+                <li><b>Подсказки</b> при написании кода</li>
+            </ul>
+            <ul class="sum">
+                <li>Сам <b>закрывает теги</b></li>
+                <li><b>Выравнивает код</b> одним нажатием</li>
+            </ul>
+        </div>
+        <div class="box analogy">Писать код в Блокноте — как ехать на велосипеде, когда рядом стоит машина.</div>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker">Инструменты</div>
+        <h2>Установка VS Code</h2>
+        <div class="cols">
+            <ol class="chain">
+                <li><span>Откройте сайт <b>code.visualstudio.com</b>.</span></li>
+                <li><span>Нажмите <b>Download for Windows</b>.</span></li>
+                <li><span>Запустите скачанный файл.</span></li>
+                <li><span>На шаге <b>Select Additional Tasks</b> поставьте галочки, как на картинке.</span></li>
+                <li><span>Завершите установку и запустите VS Code.</span></li>
+            </ol>
+            <div class="stack">
+                <div class="installer">
+                    <div class="ib">Setup — Microsoft Visual Studio Code</div>
+                    <div class="ibody">
+                        <div class="ih">Select Additional Tasks</div>
+                        <div class="cb">Create a desktop icon</div>
+                        <div class="cb on">Add "Open with Code" action to Windows Explorer file context menu</div>
+                        <div class="cb on">Add "Open with Code" action to Windows Explorer directory context menu</div>
+                        <div class="cb on">Register Code as an editor for supported file types</div>
+                        <div class="cb on">Add to PATH (requires shell restart)</div>
+                    </div>
+                </div>
+                <p class="small muted">Галочки «Open with Code» добавят пункт в меню правого клика: папку можно будет сразу открыть в VS Code. Иконка на рабочем столе — по желанию.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker">Инструменты</div>
+        <h2>Расширения (Extensions)</h2>
+        <p><b>Расширения</b> — это плагины: они добавляют в VS Code новые возможности. Как установить: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> → ввести название в поиске → <b>Install</b>.</p>
+        <table>
+            <tr><th>Расширение</th><th>Зачем нужно</th></tr>
+            <tr><td><b>Live Server</b></td><td>Сам обновляет страницу в браузере, когда вы сохраняете файл</td></tr>
+            <tr><td><b>Prettier — Code formatter</b></td><td>Выравнивает код: делает его ровным и аккуратным</td></tr>
+            <tr><td><b>Auto Rename Tag</b></td><td>Переименовали открывающий тег — закрывающий поменяется сам</td></tr>
+            <tr><td><b>HTML CSS Support</b></td><td>Подсказывает имена классов и свойства CSS</td></tr>
+        </table>
+        <p class="small muted">Поставьте все четыре прямо сейчас — они понадобятся на каждом занятии.</p>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker">Инструменты</div>
+        <h2>Зачем нужен Live Server</h2>
+        <div>
+            <div class="lab bad">Без Live Server</div>
+            <div class="pchain">
+                <span>✏️ изменили код</span><i>→</i><span><kbd>Ctrl</kbd>+<kbd>S</kbd></span><i>→</i>
+                <span class="slow">переключились в браузер</span><i>→</i><span class="slow"><kbd>F5</kbd></span><i>→</i><span>посмотрели</span>
+            </div>
+        </div>
+        <div>
+            <div class="lab good">С Live Server</div>
+            <div class="pchain">
+                <span>✏️ изменили код</span><i>→</i><span><kbd>Ctrl</kbd>+<kbd>S</kbd></span><i>→</i><span class="ok">✅ браузер обновился сам</span>
+            </div>
+        </div>
+        <div class="box mistake"><b>«Я не установил Live Server».</b> Тогда после каждого изменения придётся обновлять страницу вручную. При сотне изменений в день это съедает кучу времени и нервов. Установка займёт 10 секунд, а сэкономит часы.</div>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide">
+        <div class="kicker">Инструменты</div>
+        <h2>Горячие клавиши</h2>
+        <table>
+            <tr><th>Клавиши</th><th>Что делают</th></tr>
+            <tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Сохранить файл</td></tr>
+            <tr><td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td><td>Отменить последнее действие</td></tr>
+            <tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd> / <kbd>Ctrl</kbd> + <kbd>V</kbd></td><td>Копировать / вставить</td></tr>
+            <tr><td><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>↓</kbd></td><td>Скопировать строку вниз</td></tr>
+            <tr><td><kbd>Ctrl</kbd> + <kbd>/</kbd></td><td>Закомментировать / раскомментировать строку</td></tr>
+            <tr><td><kbd>!</kbd> + <kbd>Tab</kbd></td><td>Создать шаблон HTML-страницы (Emmet)</td></tr>
+        </table>
+        <div class="box tip">Учите постепенно: начните с <kbd>Ctrl</kbd>+<kbd>S</kbd> и <kbd>Ctrl</kbd>+<kbd>Z</kbd>, потом добавляйте по одной комбинации в день. Через месяц будете работать почти без мыши.</div>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide section">
+        <div class="kicker">Практика</div>
+        <h2>Делаем первую страницу</h2>
+        <div class="road">
+            <span>1. Папка</span><i>→</i><span>2. Файл</span><i>→</i><span>3. Шаблон</span><i>→</i><span>4. Содержимое</span><i>→</i><span>5. Запуск</span>
+        </div>
+        <p>Делайте каждый шаг вместе со мной на своём компьютере.</p>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker">Шаг 1 из 5</div>
+        <h2>Создайте папку проекта</h2>
+        <div class="cols mid">
+            <div>
+                <ol class="chain">
+                    <li><span>На рабочем столе создайте папку <code>my-first-site</code>.</span></li>
+                    <li><span>Правый клик по папке → <b>Open with Code</b>.</span></li>
+                </ol>
+                <p class="small muted mt">Нет такого пункта? В Windows 11 он может прятаться в «Показать дополнительные параметры». Или откройте VS Code → <b>File → Open Folder…</b> и выберите папку.</p>
+            </div>
+            <div class="folder"><div class="ico-xl">📁</div><div class="mono">my-first-site</div></div>
+        </div>
+        <div class="box note">Имена папок и файлов пишите <b>латиницей, маленькими буквами и без пробелов</b>: <code>my-first-site</code>, а не «Мой сайт». Тогда сайт будет работать на любом сервере.</div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide">
+        <div class="kicker">Шаг 2 из 5</div>
+        <h2>Создайте файл index.html</h2>
+        <div class="cols mid">
+            <div>
+                <p>В VS Code: <b>File → New File…</b> и сохраните файл под именем <code>index.html</code>.</p>
+                <p class="mt">Или нажмите значок «New File» рядом с названием папки в панели Explorer.</p>
+            </div>
+            <div class="tree">
+                <div class="h">EXPLORER</div>
+                <div>▾ MY-FIRST-SITE</div>
+                <div class="on">&nbsp;&nbsp;<span class="ic">&lt;&gt;</span>index.html</div>
+            </div>
+        </div>
+        <div class="box important" data-title="❓ Почему именно index.html?">Это стандартное имя главной страницы сайта. Когда вы открываете сайт и не указываете конкретную страницу, сервер отдаёт именно файл <code>index.html</code>.</div>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker">Шаг 3 из 5</div>
+        <h2>Шаблон страницы: <kbd>!</kbd> + <kbd>Tab</kbd></h2>
+        <p class="small">Напишите в файле <code>!</code> и нажмите <kbd>Tab</kbd>. Это <b>Emmet</b>: он встроен в VS Code и превращает короткие команды в готовый HTML-код.</p>
+        <pre data-lang="html" class="sm">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p class="small muted">Шаблон не появился? Проверьте, что файл сохранён с расширением <code>.html</code>: Emmet работает только в HTML-файлах.</p>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker">Шаг 3 из 5</div>
+        <h2>Что означает каждая строка шаблона</h2>
+        <table>
+            <tr><th>Строка</th><th>Что означает</th></tr>
+            <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Говорит браузеру: это документ HTML5</td></tr>
+            <tr><td><code>&lt;html lang="en"&gt;</code></td><td>Начало документа; <code>lang</code> — язык страницы</td></tr>
+            <tr><td><code>&lt;head&gt;</code></td><td>«Голова»: информация для браузера, на странице не видна</td></tr>
+            <tr><td><code>&lt;meta charset="UTF-8"&gt;</code></td><td>Кодировка: чтобы буквы любого языка (ä, ň, ş, ж, щ…) показывались правильно</td></tr>
+            <tr><td><code>&lt;meta name="viewport" …&gt;</code></td><td>Чтобы страница правильно выглядела на телефоне</td></tr>
+            <tr><td><code>&lt;title&gt;</code></td><td>Текст на вкладке браузера</td></tr>
+            <tr><td><code>&lt;body&gt;</code></td><td>«Тело»: всё, что видно на странице</td></tr>
+        </table>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker">Шаг 3 из 5</div>
+        <h2>&lt;head&gt; и &lt;body&gt;: что видно, а что нет</h2>
+        <div class="cols mid">
+            <pre data-lang="html" data-marks="2-5:a,6-8:b">
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Мой первый сайт&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Привет, мир!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+            <div class="browser">
+                <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="tab mk">Мой первый сайт</span></div>
+                <div class="page mk"><h1>Привет, мир!</h1><p>&nbsp;</p><p>&nbsp;</p></div>
+            </div>
+        </div>
+        <div class="cols">
+            <div class="card amber"><h3>&lt;head&gt; — голова</h3>Информация для браузера: кодировка, название вкладки. На самой странице её не видно.</div>
+            <div class="card blue"><h3>&lt;body&gt; — тело</h3>Всё, что пользователь видит на странице: заголовки, текст, картинки, ссылки.</div>
+        </div>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide">
+        <div class="kicker">Шаг 4 из 5</div>
+        <h2>Поменяйте две строки в шаблоне</h2>
+        <div class="diff">
+            <div class="dh">Было</div><div></div><div class="dh">Стало</div>
+            <pre data-lang="html" class="old">&lt;html lang="en"&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;html lang="ru"&gt;</pre>
+            <pre data-lang="html" class="old">&lt;title&gt;Document&lt;/title&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;title&gt;Мой первый сайт&lt;/title&gt;</pre>
+        </div>
+        <ul class="sum">
+            <li><code>lang="ru"</code> — страница на русском. Если пишете по-туркменски — <code>lang="tk"</code>.</li>
+            <li>Текст внутри <code>&lt;title&gt;</code> появится на вкладке браузера.</li>
+        </ul>
+    </section>
+
+    <!-- 15 -->
+    <section class="slide">
+        <div class="kicker">Шаг 4 из 5</div>
+        <h2>Напишите содержимое внутри &lt;body&gt;</h2>
+        <div class="cols" style="grid-template-columns: auto 1fr;">
+            <pre data-lang="html" class="sm">
+&lt;body&gt;
+    &lt;h1&gt;Привет, мир!&lt;/h1&gt;
+    &lt;p&gt;Меня зовут [ваше имя]. Это мой первый сайт!&lt;/p&gt;
+
+    &lt;h2&gt;Обо мне&lt;/h2&gt;
+    &lt;p&gt;Я учусь создавать сайты с нуля.&lt;/p&gt;
+
+    &lt;h2&gt;Мои увлечения&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Программирование&lt;/li&gt;
+        &lt;li&gt;Музыка&lt;/li&gt;
+        &lt;li&gt;Спорт&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h2&gt;Контакты&lt;/h2&gt;
+    &lt;p&gt;Напишите мне: &lt;a href="mailto:me@mail.com"&gt;me@mail.com&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;</pre>
+            <ul class="taglist">
+                <li><code>&lt;h1&gt;</code> — главный заголовок</li>
+                <li><code>&lt;p&gt;</code> — абзац</li>
+                <li><code>&lt;h2&gt;</code> — подзаголовок</li>
+                <li><code>&lt;ul&gt;</code> — список,<br><code>&lt;li&gt;</code> — его пункт</li>
+                <li><code>&lt;a&gt;</code> — ссылка;<br><code>mailto:</code> откроет почту</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 16 -->
+    <section class="slide">
+        <div class="kicker">Шаг 5 из 5</div>
+        <h2>Откройте страницу в браузере</h2>
+        <ol class="chain">
+            <li><span>Сохраните файл: <kbd>Ctrl</kbd>+<kbd>S</kbd>.</span></li>
+            <li><span>Правый клик по <code>index.html</code> → <b>Open with Live Server</b> (или кнопка <b>Go Live</b> внизу справа).</span></li>
+            <li><span>Страница откроется в браузере по адресу <code>127.0.0.1:5500/index.html</code>.</span></li>
+            <li><span>Поменяйте текст в VS Code и сохраните — страница обновится сама.</span></li>
+        </ol>
+        <div class="box fact"><code>127.0.0.1</code> — это адрес «этот компьютер». Live Server делает ваш компьютер маленьким <b>сервером</b>, а браузер — <b>клиентом</b>. Помните урок 1.1? Всё работает так же, как у Google.</div>
+    </section>
+
+    <!-- 17 -->
+    <section class="slide">
+        <div class="kicker">Результат</div>
+        <h2>Вот что должно получиться</h2>
+        <div class="cols wide-left">
+            <div class="browser">
+                <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/index.html</span></div>
+                <div class="page" style="font-size:17px;">
+                    <h1 style="font-size:30px;margin-bottom:6px;">Привет, мир!</h1>
+                    <p>Меня зовут [ваше имя]. Это мой первый сайт!</p>
+                    <h2 style="font-size:23px;margin-top:8px;">Обо мне</h2>
+                    <p>Я учусь создавать сайты с нуля.</p>
+                    <h2 style="font-size:23px;margin-top:8px;">Мои увлечения</h2>
+                    <ul><li>Программирование</li><li>Музыка</li><li>Спорт</li></ul>
+                    <h2 style="font-size:23px;margin-top:8px;">Контакты</h2>
+                    <p style="margin:0;">Напишите мне: <a>me@mail.com</a></p>
+                </div>
+            </div>
+            <div class="stack">
+                <div class="box note">Это чистый HTML без CSS. Выглядит просто, но <b>вся структура на месте</b>.</div>
+                <p class="small muted">Чёрный текст, синие подчёркнутые ссылки, точки у списка — это оформление браузера по умолчанию. На следующих занятиях заменим его своим с помощью CSS.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 18 -->
+    <section class="slide">
+        <div class="kicker">Найди ошибку</div>
+        <h2>🐞 В этом коде две ошибки. Где они?</h2>
+        <div class="cols">
+            <div class="stack">
+                <pre data-lang="html" class="numbered">
+&lt;h1&gt;Мои увлечения&lt;h1&gt;
+&lt;ul&gt;
+    &lt;li&gt;Музыка&lt;/li&gt;
+    &lt;li&gt;Спорт
+&lt;/ul&gt;</pre>
+                <div class="browser step">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">так браузер покажет этот код</span></div>
+                    <div class="page big-list" style="padding-top:10px;padding-bottom:6px;"><h1 style="margin-bottom:4px;">Мои увлечения</h1><ul style="margin:0;"><li>Музыка</li><li>Спорт</li></ul></div>
+                </div>
+            </div>
+            <div class="stack">
+                <div class="box mistake step" data-title="Ошибка 1 · строка 1">Нет косой черты: <code>&lt;h1&gt;</code> вместо <code>&lt;/h1&gt;</code>. Браузер решит, что начался новый заголовок, и список ниже станет огромным и жирным.</div>
+                <div class="box mistake step" data-title="Ошибка 2 · строка 4">Не закрыт <code>&lt;li&gt;</code>. Здесь браузер догадается сам, но так бывает не всегда. Закрывайте теги всегда!</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 19 -->
+    <section class="slide">
+        <div class="kicker">Практика</div>
+        <h2>Сделайте страницу своей</h2>
+        <div class="box try">
+            <ul>
+                <li>Напишите своё настоящее имя.</li>
+                <li>Добавьте в список свои увлечения.</li>
+                <li>Добавьте ещё один раздел: заголовок <code>&lt;h2&gt;</code> и абзац <code>&lt;p&gt;</code>.</li>
+                <li>Добавьте ссылку <code>&lt;a&gt;</code> на свой любимый сайт.</li>
+                <li>Сделайте нумерованный список <code>&lt;ol&gt;</code> — ТОП-3 любимых фильмов.</li>
+            </ul>
+        </div>
+        <p class="small muted">После каждого изменения — <kbd>Ctrl</kbd>+<kbd>S</kbd> и смотрите в браузер.</p>
+    </section>
+
+    <!-- 20 -->
+    <section class="slide">
+        <div class="kicker">Что дальше</div>
+        <h2>Вы только что стали веб-разработчиком!</h2>
+        <div class="cols mid">
+            <div>
+                <div class="lab bad" style="background:#f1f5f9;color:#475569;">Сейчас · занятие 1</div>
+                <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page"><h1 style="font-size:28px;">Привет, мир!</h1><p>Простой текст без стилей</p></div>
+                </div>
+            </div>
+            <div>
+                <div class="lab good">К концу курса</div>
+                <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page" style="background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;text-align:center;font-family:'Segoe UI',sans-serif;padding:22px;">
+                        <h1 style="color:#fff;font-family:'Segoe UI',sans-serif;font-size:30px;">Привет, мир!</h1><p>Красивый адаптивный сайт</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="box real">Ваша страница простая, но принцип тот же, что у Google и YouTube: HTML-файл → браузер → страница на экране. Разница только в количестве кода и стилей.</div>
+    </section>
+
+    <!-- 21 -->
+    <section class="slide">
+        <div class="kicker">Итоги занятия 1</div>
+        <h2>📋 Что мы сегодня узнали</h2>
+        <div class="cols">
+            <ul class="sum">
+                <li>Интернет — с 1969 года, веб — с 1989-го (Тим Бернерс-Ли).</li>
+                <li>Интернет работает по принципу «клиент — сервер».</li>
+                <li>Страница = <b>HTML</b> (структура) + <b>CSS</b> (вид) + <b>JS</b> (поведение).</li>
+                <li>Браузер рендерит страницу; <kbd>F12</kbd> открывает DevTools.</li>
+            </ul>
+            <ul class="sum">
+                <li>Веб-разработчики: frontend, backend, fullstack.</li>
+                <li>VS Code — наш редактор; <kbd>!</kbd> + <kbd>Tab</kbd> — шаблон страницы.</li>
+                <li>Live Server сам обновляет страницу после сохранения.</li>
+                <li>В <code>&lt;body&gt;</code> — всё видимое, в <code>&lt;head&gt;</code> — информация для браузера.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 22 -->
+    <section class="slide">
+        <div class="kicker">Проверь себя</div>
+        <h2>✅ Десять вопросов по занятию 1</h2>
+        <ol class="quiz two">
+            <li><div class="q">В каком году Тим Бернерс-Ли придумал веб?</div><div class="ans step">В 1989-м.</div></li>
+            <li><div class="q">Что такое клиент и сервер?</div><div class="ans step">Клиент просит, сервер хранит сайт и отвечает.</div></li>
+            <li><div class="q">Из каких трёх технологий состоит страница?</div><div class="ans step">HTML, CSS, JavaScript.</div></li>
+            <li><div class="q">Что делает HTML? А CSS? А JS?</div><div class="ans step">Структура, внешний вид, поведение.</div></li>
+            <li><div class="q">Чем HTTPS отличается от HTTP?</div><div class="ans step">HTTPS шифрует данные.</div></li>
+            <li><div class="q">Как открыть DevTools?</div><div class="ans step"><kbd>F12</kbd> или правый клик → «Просмотреть код».</div></li>
+            <li><div class="q">Чем занят frontend-разработчик?</div><div class="ans step">Видимой частью сайта.</div></li>
+            <li><div class="q">Что делают <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>?</div><div class="ans step">Заголовок, абзац, ссылка.</div></li>
+            <li><div class="q">Где видимое содержимое: в head или в body?</div><div class="ans step">В <code>&lt;body&gt;</code>.</div></li>
+            <li><div class="q">Как быстро создать шаблон HTML?</div><div class="ans step"><kbd>!</kbd> + <kbd>Tab</kbd> в VS Code.</div></li>
+        </ol>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 1.2 — HTML, CSS и JavaScript</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="../../index.html">← Курс</a>
+    <span class="tb-title">Занятие 1 · Введение в веб-разработку</span>
+    <nav class="tb-lessons">
+        <a href="lecture-1.1.html">Урок 1.1</a>
+        <a href="lecture-1.2.html" class="on">Урок 1.2</a>
+        <a href="lecture-1.3.html">Урок 1.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <a href="student.html">📓 Конспект</a>
+    <a href="tasks.html">📋 Задания</a>
+    <button type="button" data-action="fullscreen" title="Полный экран (F)">⛶ Экран</button>
+</header>
+
+<main class="viewport">
+<div class="deck" data-label="Занятие 1 · Урок 1.2 — HTML, CSS и JavaScript">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">1.2</div>
+        <div class="cover-main">
+            <div class="kicker">Занятие 1 · Урок 2 из 3</div>
+            <h1>HTML, CSS и JavaScript</h1>
+            <p class="lead">Из чего сделана любая веб-страница и какая технология за что отвечает.</p>
+            <div class="goals">
+                <div class="goals-title">После урока вы сможете</div>
+                <ul>
+                    <li>объяснить роль HTML, CSS и JavaScript;</li>
+                    <li>читать простой HTML-код: теги и атрибуты;</li>
+                    <li>показать, как CSS меняет внешний вид страницы;</li>
+                    <li>рассказать, чем заняты frontend- и backend-разработчики.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+        <div class="kicker">Вспомним урок 1.1</div>
+        <h2>🤔 Три быстрых вопроса</h2>
+        <ol class="quiz">
+            <li><div class="q">Браузер — это клиент или сервер?</div><div class="ans step">Клиент: он отправляет запросы.</div></li>
+            <li><div class="q">Что делает DNS?</div><div class="ans step">Переводит имя сайта в IP-адрес.</div></li>
+            <li><div class="q">Что сервер отправляет браузеру в ответ?</div><div class="ans step">Файлы сайта: HTML, CSS и JavaScript. О них сегодня и поговорим.</div></li>
+        </ol>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker">Из чего состоит страница</div>
+        <h2>Три технологии любой веб-страницы</h2>
+        <div class="cols-3">
+            <div class="card blue center">
+                <div class="ico">📄</div>
+                <h3>HTML</h3>
+                <b>Что</b> на странице: заголовок, текст, картинка, кнопка.
+            </div>
+            <div class="card purple center">
+                <div class="ico">🎨</div>
+                <h3>CSS</h3>
+                <b>Как</b> это выглядит: цвета, шрифты, отступы, тени.
+            </div>
+            <div class="card amber center">
+                <div class="ico">⚡</div>
+                <h3>JavaScript</h3>
+                <b>Что происходит</b>: клики, анимации, загрузка данных.
+            </div>
+        </div>
+        <p>Любой сайт — Google, YouTube, TikTok — построен на этих трёх технологиях. Даже самый красивый и сложный.</p>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker">Из чего состоит страница</div>
+        <h2>Аналогия: веб-страница — это человек</h2>
+        <div class="cols-3">
+            <div class="card blue center">
+                <div class="ico">🦴</div>
+                <h3>HTML</h3>
+                Скелет и органы — структура тела.
+            </div>
+            <div class="card purple center">
+                <div class="ico">👕</div>
+                <h3>CSS</h3>
+                Одежда и причёска — внешний вид.
+            </div>
+            <div class="card amber center">
+                <div class="ico">💪</div>
+                <h3>JavaScript</h3>
+                Мышцы и нервы — движения и реакции.
+            </div>
+        </div>
+        <div class="box note">Без скелета нет тела. Без одежды некрасиво. Без мышц тело не двигается. Поэтому начинаем с HTML — со структуры.</div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker">HTML</div>
+        <h2>HTML — структура страницы</h2>
+        <p><b>HTML</b> — HyperText Markup Language, язык гипертекстовой разметки. <b>Гипертекст</b> — это текст со ссылками: по ним можно перейти на другие страницы.</p>
+        <div class="box important"><b>HTML — не язык программирования!</b> Это язык <b>разметки</b>. Он не умеет складывать числа и принимать решения. HTML просто говорит браузеру: «Вот заголовок, вот абзац, вот картинка, вот ссылка».</div>
+        <div class="box analogy">Строительство дома: HTML — это чертёж. Он говорит: здесь стена, здесь дверь, здесь окно. А какого цвета стены и какие обои — это уже работа CSS.</div>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker">HTML</div>
+        <h2>Теги — слова в угловых скобках</h2>
+        <p>HTML-код состоит из <b>тегов</b>. Большинство тегов работают в паре: открывающий и закрывающий. Всё, что между ними, — <b>содержимое</b> тега.</p>
+        <div class="anatomy">
+            <div class="tk o">&lt;h1&gt;</div>
+            <div class="tk x">Это заголовок</div>
+            <div class="tk c">&lt;/h1&gt;</div>
+            <div class="lb">открывающий тег</div>
+            <div class="lb">содержимое</div>
+            <div class="lb">закрывающий тег —<br>с косой чертой <b>/</b></div>
+        </div>
+        <pre data-lang="html">
+&lt;h1&gt;Это заголовок&lt;/h1&gt;
+&lt;p&gt;Это абзац текста.&lt;/p&gt;</pre>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide">
+        <div class="kicker">HTML</div>
+        <h2>Простая HTML-страница и что видит браузер</h2>
+        <div class="cols wide-left">
+            <pre data-lang="html" class="sm">
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Мой первый сайт&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Привет, мир!&lt;/h1&gt;
+    &lt;p&gt;Это мой первый сайт.&lt;/p&gt;
+    &lt;img src="photo.jpg" alt="Фото"&gt;
+    &lt;a href="https://google.com"&gt;Перейти в Google&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+            <div class="stack">
+                <div class="browser">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="tab">Мой первый сайт</span></div>
+                    <div class="page">
+                        <h1>Привет, мир!</h1>
+                        <p>Это мой первый сайт.</p>
+                        <div class="broken">🖼️ Фото</div>
+                        <div><a>Перейти в Google</a></div>
+                    </div>
+                </div>
+                <p class="small muted">Файла <code>photo.jpg</code> рядом нет, поэтому вместо картинки браузер показал текст из <code>alt</code>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide">
+        <div class="kicker">HTML</div>
+        <h2>Три правила, которые видны в этом коде</h2>
+        <div class="cols-3">
+            <div class="card">
+                <div class="ico">🪆</div>
+                <h3>Вложенность</h3>
+                Теги вкладываются друг в друга, как матрёшки: <code>&lt;h1&gt;</code> лежит внутри <code>&lt;body&gt;</code>.
+            </div>
+            <div class="card">
+                <div class="ico">🧩</div>
+                <h3>Одиночные теги</h3>
+                У некоторых тегов нет закрывающей пары: <code>&lt;img&gt;</code> (картинка), <code>&lt;br&gt;</code> (перенос строки).
+            </div>
+            <div class="card">
+                <div class="ico">🏷️</div>
+                <h3>Атрибуты</h3>
+                Дополнительная информация внутри открывающего тега: <code>src="photo.jpg"</code>, <code>href="…"</code>.
+            </div>
+        </div>
+        <pre data-lang="html" class="sm">
+&lt;body&gt;
+    &lt;img src="photo.jpg" alt="Фото"&gt;   &lt;!-- img вложен в body, атрибуты src и alt --&gt;
+&lt;/body&gt;</pre>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker">HTML</div>
+        <h2>Основные HTML-теги</h2>
+        <table>
+            <tr><th>Тег</th><th>Что делает</th><th>Где встречается</th></tr>
+            <tr><td><code>&lt;h1&gt;</code> … <code>&lt;h6&gt;</code></td><td>Заголовки: от главного до самого мелкого</td><td>Название страницы, разделов</td></tr>
+            <tr><td><code>&lt;p&gt;</code></td><td>Абзац (параграф) текста</td><td>Обычный текст</td></tr>
+            <tr><td><code>&lt;a&gt;</code></td><td>Ссылка</td><td>Переход на другую страницу</td></tr>
+            <tr><td><code>&lt;img&gt;</code></td><td>Картинка</td><td>Фото, иконка, логотип</td></tr>
+            <tr><td><code>&lt;ul&gt;</code> <code>&lt;ol&gt;</code> <code>&lt;li&gt;</code></td><td>Списки и их пункты</td><td>Меню, перечисления</td></tr>
+            <tr><td><code>&lt;button&gt;</code></td><td>Кнопка</td><td>«Отправить», «Купить»</td></tr>
+            <tr><td><code>&lt;div&gt;</code></td><td>Блок-контейнер</td><td>Группировка элементов</td></tr>
+        </table>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide">
+        <div class="kicker">HTML</div>
+        <h2>Почему начинаем именно с HTML</h2>
+        <div class="box mistake"><b>«Буду учить только CSS, HTML скучный».</b> CSS без HTML — как одежда без тела: нельзя оформить то, чего нет. Сначала создаём структуру (HTML), потом её украшаем (CSS). Если учить CSS без понимания HTML, начнётся путаница.</div>
+        <div class="box real">Каждый красивый сайт внутри — это обычные теги: <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;div&gt;</code>. Откройте DevTools на любом сайте — и вы узнаете многие из них уже сегодня.</div>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker">Проверь себя</div>
+        <h2>✅ Ответьте устно</h2>
+        <ol class="quiz">
+            <li><div class="q">HTML — это язык программирования?</div><div class="ans step">Нет! Это язык разметки.</div></li>
+            <li><div class="q">Какой тег создаёт самый важный заголовок?</div><div class="ans step"><code>&lt;h1&gt;</code></div></li>
+            <li><div class="q">Какой тег создаёт ссылку?</div><div class="ans step"><code>&lt;a href="…"&gt;</code></div></li>
+            <li><div class="q">Что будет, если не закрыть тег <code>&lt;p&gt;</code>?</div><div class="ans step">Браузер попробует угадать, но может показать неправильно. Закрывайте теги всегда!</div></li>
+            <li><div class="q">Чем <code>&lt;h1&gt;</code> отличается от <code>&lt;h6&gt;</code>?</div><div class="ans step">h1 — главный (самый крупный) заголовок, h6 — самый мелкий.</div></li>
+        </ol>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker">CSS</div>
+        <h2>CSS — внешний вид</h2>
+        <p><b>CSS</b> — Cascading Style Sheets, каскадные таблицы стилей. CSS отвечает за то, <b>как</b> выглядит страница.</p>
+        <div class="cols">
+            <ul class="icolist">
+                <li>🎨 <b>Цвета</b> — фон, текст, рамки, кнопки</li>
+                <li>🔤 <b>Шрифты</b> — размер, жирность, начертание</li>
+                <li>📏 <b>Размеры</b> — ширина, высота, отступы</li>
+                <li>📍 <b>Расположение</b> — где что стоит</li>
+                <li>✨ <b>Анимации</b> — плавные переходы, эффекты</li>
+            </ul>
+            <div>
+                <div class="small muted">Так выглядит правило CSS:</div>
+                <div class="rule"><span class="r-sel">h1</span> { <span class="r-prop">color</span>: <span class="r-val">red</span>; }</div>
+                <ul class="rule-legend">
+                    <li><span class="mono r-sel">h1</span> — селектор: <b>кого</b> оформляем</li>
+                    <li><span class="mono r-prop">color</span> — свойство: <b>что</b> меняем</li>
+                    <li><span class="mono r-val">red</span> — значение: <b>на что</b> меняем</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker">CSS</div>
+        <h2>Один HTML — два совершенно разных вида</h2>
+        <pre data-lang="html" class="sm">
+&lt;h1&gt;Привет, мир!&lt;/h1&gt;
+&lt;p&gt;Это мой первый сайт.&lt;/p&gt;
+&lt;button&gt;Нажми меня&lt;/button&gt;</pre>
+        <div class="cols">
+            <div>
+                <div class="lab bad">Без CSS</div>
+                <div class="browser">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page">
+                        <h1>Привет, мир!</h1>
+                        <p>Это мой первый сайт.</p>
+                        <span class="fakebtn">Нажми меня</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="lab good">С CSS</div>
+                <div class="browser">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page dark">
+                        <h1>Привет, мир!</h1>
+                        <p>Это мой первый сайт.</p>
+                        <span class="pillbtn">Нажми меня</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="small muted center">HTML одинаковый — изменился только CSS.</p>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide">
+        <div class="kicker">CSS</div>
+        <h2>Вот CSS, который это сделал</h2>
+        <p class="small">Текст между <code>/*</code> и <code>*/</code> — это комментарии. Браузер их пропускает: они написаны для людей.</p>
+        <div class="cols">
+            <pre data-lang="css" class="sm">
+body {
+    background-color: #1a1a2e; /* тёмный фон */
+    color: white;          /* белый текст */
+    font-family: Arial;    /* шрифт */
+    text-align: center;    /* по центру */
+    padding: 50px;         /* отступы */
+}
+
+h1 {
+    color: #e94560;     /* красный цвет */
+    font-size: 48px;    /* крупный шрифт */
+}</pre>
+            <pre data-lang="css" class="sm">
+button {
+    background: #e94560;  /* красная кнопка */
+    color: white;         /* белый текст */
+    border: none;         /* без рамки */
+    padding: 15px 40px;   /* отступы внутри */
+    font-size: 18px;      /* размер текста */
+    border-radius: 25px;  /* круглые углы */
+    cursor: pointer;      /* курсор-рука */
+}</pre>
+        </div>
+    </section>
+
+    <!-- 15 -->
+    <section class="slide">
+        <div class="kicker">CSS</div>
+        <h2>Ещё пример: карточка товара</h2>
+        <div class="cols mid">
+            <div>
+                <div class="lab bad">Без CSS — просто текст</div>
+                <div class="prod-raw">
+                    <b>Наушники Pro</b><br>
+                    Цена: 350 манат<br>
+                    <a>Купить</a>
+                </div>
+            </div>
+            <div>
+                <div class="lab good">С CSS — красивая карточка</div>
+                <div class="prod">
+                    <div class="pn">Наушники Pro</div>
+                    <div class="pp">350 манат</div>
+                    <span class="pb">Купить</span>
+                </div>
+            </div>
+        </div>
+        <div class="box fact">До CSS (1996 год) весь дизайн писали прямо в HTML: цвета, шрифты, расположение — всё в одном файле. Такой код прозвали «спагетти». CSS навёл порядок: содержимое (HTML) отдельно, оформление (CSS) отдельно.</div>
+    </section>
+
+    <!-- 16 -->
+    <section class="slide">
+        <div class="kicker">Эксперимент</div>
+        <h2>Выключаем CSS на настоящем сайте</h2>
+        <ol class="chain">
+            <li><span>Откройте красивый сайт, например <b>apple.com</b>.</span></li>
+            <li><span>Нажмите <kbd>F12</kbd> и откройте вкладку <b>Console</b> (Консоль).</span></li>
+            <li><span>Вставьте команду и нажмите <kbd>Enter</kbd>:</span></li>
+        </ol>
+        <pre data-lang="js">document.querySelectorAll('style, link[rel="stylesheet"]').forEach(el => el.remove())</pre>
+        <div class="cols">
+            <div class="box note">Сайт станет простым текстом, как в 90-х. Вся красота была в CSS, а осталось содержимое — HTML. Вернуть всё: <kbd>F5</kbd>.</div>
+            <div class="box important" data-title="⚠️ Если Chrome не даёт вставить">Chrome покажет предупреждение и подскажет, какую фразу ввести (в английской версии — <code>allow pasting</code>). Введите её и вставьте команду ещё раз.</div>
+        </div>
+    </section>
+
+    <!-- 17 -->
+    <section class="slide">
+        <div class="kicker">JavaScript</div>
+        <h2>JavaScript — поведение страницы</h2>
+        <p><b>JavaScript</b> (JS) — настоящий язык программирования. HTML и CSS — это <b>статика</b>, неподвижная картинка. JavaScript добавляет <b>динамику</b>: страница начинает «оживать».</p>
+        <div class="acts">
+            <div><span class="do">Нажали «Нравится»</span><span class="ar">→</span><span class="res">счётчик лайков вырос</span></div>
+            <div><span class="do">Печатаете в поиске Google</span><span class="ar">→</span><span class="res">появляются подсказки</span></div>
+            <div><span class="do">Листаете ленту Instagram</span><span class="ar">→</span><span class="res">загружаются новые посты</span></div>
+            <div><span class="do">Ошиблись, заполняя форму</span><span class="ar">→</span><span class="res">появилось сообщение об ошибке</span></div>
+            <div><span class="do">Нажали ▶ на YouTube</span><span class="ar">→</span><span class="res">видео запустилось</span></div>
+        </div>
+    </section>
+
+    <!-- 18 -->
+    <section class="slide">
+        <div class="kicker">JavaScript</div>
+        <h2>Попробуем JavaScript прямо сейчас</h2>
+        <p class="small">Откройте любой сайт → <kbd>F12</kbd> → вкладка <b>Console</b> и введите по одной строке. Изменения видны только вам и пропадут после обновления.</p>
+        <pre data-lang="js" class="sm">
+// Показать всплывающее окно
+alert('Привет! Я JavaScript!');
+
+// Изменить цвет фона страницы
+document.body.style.backgroundColor = 'lightblue';
+
+// Изменить текст заголовка
+document.querySelector('h1').textContent = 'Я изменил заголовок!';</pre>
+        <div class="box course">Мы изучаем <b>HTML и CSS</b> — этого хватает, чтобы делать красивые адаптивные сайты. JavaScript — следующий этап, но знать о нём полезно уже сейчас.</div>
+    </section>
+
+    <!-- 19 -->
+    <section class="slide">
+        <div class="kicker">Примеры сайтов</div>
+        <h2>HTML, CSS и JS на настоящих сайтах</h2>
+        <table>
+            <tr><th>Сайт</th><th>📄 HTML — что на странице</th><th>🎨 CSS — как выглядит</th><th>⚡ JS — что происходит</th></tr>
+            <tr><td><b>Google</b></td><td>Логотип, поле поиска, кнопки</td><td>Всё по центру, цвета, шрифты</td><td>Подсказки при вводе, голосовой поиск</td></tr>
+            <tr><td><b>YouTube</b></td><td>Видео, названия, описания</td><td>Сетка из видео, тёмная тема</td><td>Плеер, бесконечная лента</td></tr>
+            <tr><td><b>Instagram</b></td><td>Фото, комментарии, имена</td><td>Карточки постов, кружки stories</td><td>Лайки, комментарии, подгрузка ленты</td></tr>
+        </table>
+        <div class="box try">Откройте один из этих сайтов дома и найдите на нём по одному примеру HTML, CSS и JavaScript.</div>
+    </section>
+
+    <!-- 20 -->
+    <section class="slide">
+        <div class="kicker">Игра</div>
+        <h2>HTML, CSS или JavaScript?</h2>
+        <div class="game">
+            <div class="gi"><span>1. Текст «Добро пожаловать» на странице</span><span class="badge html step">HTML</span></div>
+            <div class="gi"><span>2. Красный цвет кнопки</span><span class="badge css step">CSS</span></div>
+            <div class="gi"><span>3. По нажатию кнопки появляется окно</span><span class="badge js step">JavaScript</span></div>
+            <div class="gi"><span>4. Картинка логотипа</span><span class="badge html step">HTML</span></div>
+            <div class="gi"><span>5. Скруглённые углы у карточки</span><span class="badge css step">CSS</span></div>
+            <div class="gi"><span>6. Подсказки при вводе в поиск</span><span class="badge js step">JavaScript</span></div>
+            <div class="gi"><span>7. Меню «Главная, О нас, Контакты»</span><span class="badge html step">HTML</span></div>
+            <div class="gi"><span>8. Шрифт Arial размером 18px</span><span class="badge css step">CSS</span></div>
+        </div>
+    </section>
+
+    <!-- 21 -->
+    <section class="slide">
+        <div class="kicker">Профессии</div>
+        <h2>Кто делает сайты</h2>
+        <div class="cols-3">
+            <div class="card blue">
+                <div class="ico">🖥️</div>
+                <h3>Frontend</h3>
+                <b>Видимая часть</b> сайта: кнопки, меню, формы, анимации — всё, что видит пользователь.
+                <div class="tech">HTML, CSS, JavaScript, React</div>
+            </div>
+            <div class="card green">
+                <div class="ico">⚙️</div>
+                <h3>Backend</h3>
+                <b>Невидимая часть</b> «за кулисами»: данные, вход в аккаунт, оплата.
+                <div class="tech">Python, Node.js, PHP, Java, базы данных</div>
+            </div>
+            <div class="card purple">
+                <div class="ico">🧩</div>
+                <h3>Fullstack</h3>
+                Умеет <b>и то, и другое</b> — работает и с фронтендом, и с бэкендом.
+                <div class="tech">всё вместе</div>
+            </div>
+        </div>
+        <div class="box analogy">Строительство здания: frontend — архитектор и дизайнер интерьеров (то, что видят жильцы). Backend — инженеры, которые прокладывают трубы и провода внутри стен. Fullstack — мастер, который умеет и то, и другое.</div>
+    </section>
+
+    <!-- 22 -->
+    <section class="slide">
+        <div class="kicker">Профессии</div>
+        <h2>Ещё профессии в вебе — и где здесь мы</h2>
+        <div class="cols">
+            <table>
+                <tr><th>Роль</th><th>Что делает</th></tr>
+                <tr><td><b>Веб-дизайнер</b></td><td>Рисует макеты сайтов в Figma</td></tr>
+                <tr><td><b>UX/UI-дизайнер</b></td><td>Делает интерфейс удобным</td></tr>
+                <tr><td><b>Верстальщик</b></td><td>Превращает макет в HTML и CSS</td></tr>
+                <tr><td><b>DevOps</b></td><td>Настраивает серверы и выкладку сайтов</td></tr>
+            </table>
+            <div class="box course">Наш курс — <b>фундамент фронтенда</b>. После него вы сможете:
+                <ul>
+                    <li>делать красивые адаптивные сайты;</li>
+                    <li>верстать по макетам из Figma;</li>
+                    <li>работать с Bootstrap и Tailwind;</li>
+                    <li>перейти к JavaScript и React.</li>
+                </ul>
+            </div>
+        </div>
+        <p class="small muted">Сайт нужен каждой компании, работать можно удалённо, а результат виден сразу: люди пользуются тем, что вы сделали.</p>
+    </section>
+
+    <!-- 23 -->
+    <section class="slide">
+        <div class="kicker">Итоги урока 1.2</div>
+        <h2>📋 Что мы узнали</h2>
+        <table>
+            <tr><th>Технология</th><th>Расшифровка</th><th>Роль</th><th>Аналогия</th></tr>
+            <tr><td><b>HTML</b></td><td>HyperText Markup Language</td><td>Структура и содержимое</td><td>Скелет</td></tr>
+            <tr><td><b>CSS</b></td><td>Cascading Style Sheets</td><td>Внешний вид</td><td>Одежда</td></tr>
+            <tr><td><b>JavaScript</b></td><td>—</td><td>Поведение, интерактивность</td><td>Мышцы</td></tr>
+        </table>
+        <ul class="sum">
+            <li>Теги обычно парные: <code>&lt;h1&gt;…&lt;/h1&gt;</code>; атрибуты пишутся внутри открывающего тега: <code>src="…"</code>.</li>
+            <li>Правило CSS: <code>селектор { свойство: значение; }</code></li>
+        </ul>
+        <div class="next-up">Дальше, урок 1.3 → ставим VS Code и делаем <b>первую страницу своими руками</b></div>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

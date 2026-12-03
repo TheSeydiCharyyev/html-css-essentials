@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 1.1 — Как работает интернет и веб</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="../../index.html">← Курс</a>
+    <span class="tb-title">Занятие 1 · Введение в веб-разработку</span>
+    <nav class="tb-lessons">
+        <a href="lecture-1.1.html" class="on">Урок 1.1</a>
+        <a href="lecture-1.2.html">Урок 1.2</a>
+        <a href="lecture-1.3.html">Урок 1.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <a href="student.html">📓 Конспект</a>
+    <a href="tasks.html">📋 Задания</a>
+    <button type="button" data-action="fullscreen" title="Полный экран (F)">⛶ Экран</button>
+</header>
+
+<main class="viewport">
+<div class="deck" data-label="Занятие 1 · Урок 1.1 — Как работает интернет и веб">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">1.1</div>
+        <div class="cover-main">
+            <div class="kicker">Занятие 1 · Урок 1 из 3</div>
+            <h1>Как работает интернет и веб</h1>
+            <p class="lead">Откуда взялся интернет, что происходит, когда вы открываете сайт, и чем мы будем пользоваться весь курс.</p>
+            <div class="goals">
+                <div class="goals-title">После урока вы сможете</div>
+                <ul>
+                    <li>рассказать, как появились интернет и веб;</li>
+                    <li>объяснить, что такое клиент, сервер, URL, DNS и HTTPS;</li>
+                    <li>отличить интернет от веба;</li>
+                    <li>открыть DevTools и заглянуть «под капот» сайта.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+        <div class="kicker">Знакомство с курсом</div>
+        <h2>Наш маршрут: от первой страницы до своего сайта</h2>
+        <div class="route">
+            <div class="mod now"><b>1</b>Введение и инструменты</div>
+            <div class="mod"><b>2</b>Основы HTML</div>
+            <div class="mod"><b>3</b>Основы CSS</div>
+            <div class="mod"><b>4</b>Таблицы, формы, мультимедиа</div>
+            <div class="mod"><b>5</b>Flexbox</div>
+            <div class="mod"><b>6</b>CSS Grid</div>
+            <div class="mod"><b>7</b>Адаптивный дизайн</div>
+            <div class="mod"><b>8</b>Анимации и переходы</div>
+            <div class="mod"><b>9</b>Bootstrap</div>
+            <div class="mod"><b>10</b>Tailwind CSS</div>
+            <div class="mod"><b>11</b>Вёрстка по макетам Figma</div>
+            <div class="mod final"><b>12</b>Финальный проект</div>
+        </div>
+        <p class="muted small">Мы здесь — модуль 1. В конце курса каждый сделает свой собственный сайт.</p>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker">Знакомство с курсом</div>
+        <h2>Как устроено каждое занятие</h2>
+        <div class="cols-3">
+            <div class="card purple">
+                <div class="ico">👨‍🏫</div>
+                <h3>Лекция</h3>
+                Смотрим слайды, обсуждаем и пробуем вместе на экране.
+            </div>
+            <div class="card blue">
+                <div class="ico">📓</div>
+                <h3>Конспект</h3>
+                Главное из лекции коротко — чтобы повторить дома.
+            </div>
+            <div class="card green">
+                <div class="ico">📋</div>
+                <h3>Задания</h3>
+                Делаем сами на компьютере. Код учат только руками.
+            </div>
+        </div>
+        <div class="box tip">Смотреть, как пишет код учитель, мало. Каждый пример из лекции повторяйте у себя — так он запомнится намного лучше.</div>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker">Разминка</div>
+        <h2>🤔 Как вы думаете?</h2>
+        <div class="qlist">
+            <div>
+                <div class="q">1. Сколько компьютеров было в самой первой компьютерной сети в 1969 году?</div>
+                <div class="a step">Всего <b>4</b>: они стояли в университетах и научных центрах США.</div>
+            </div>
+            <div>
+                <div class="q">2. Сколько сайтов в интернете сегодня?</div>
+                <div class="a step">Больше <b>миллиарда</b>.</div>
+            </div>
+            <div>
+                <div class="q">3. Сколько лет вебу — сайтам, которые открываются в браузере?</div>
+                <div class="a step">Около <b>35 лет</b>: первый сайт появился в 1991 году.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker">История · часть 1</div>
+        <h2>От военной сети до веба</h2>
+        <div class="timeline">
+            <div class="tl"><span class="yr">1969 · ARPANET</span>Министерство обороны США соединило в сеть 4 компьютера. Идея: в сети нет одного главного компьютера — если один сломается, остальные продолжат работать. Это первая компьютерная сеть.</div>
+            <div class="tl"><span class="yr">1983 · Интернет</span>Появился <b>TCP/IP</b> — единый «язык», на котором разные сети могут общаться друг с другом. Этот год считают днём рождения интернета. Сайтов ещё нет: только текст в терминале.</div>
+            <div class="tl"><span class="yr">1989 · Веб</span>Учёный <b>Тим Бернерс-Ли</b> из CERN придумал три вещи: <b>HTML</b> (язык страниц), <b>URL</b> (адреса страниц) и <b>HTTP</b> (правила передачи страниц).</div>
+            <div class="tl"><span class="yr">1991 · Первый сайт</span>Простая текстовая страница со ссылками: без картинок, цветов и анимаций. Но с неё началась эпоха, в которой мы живём.</div>
+        </div>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker">История · часть 2</div>
+        <h2>Веб становится таким, как сейчас</h2>
+        <div class="timeline">
+            <div class="tl"><span class="yr">1993 · Mosaic</span>Первый популярный браузер, который показывал картинки прямо рядом с текстом. Веб стал понятен обычным людям, а не только учёным.</div>
+            <div class="tl"><span class="yr">1996 · CSS</span>Появился язык оформления страниц. До него весь дизайн писали прямо внутри HTML. CSS отделил содержимое от внешнего вида.</div>
+            <div class="tl"><span class="yr">Конец 90-х · Бум</span>Появились Amazon, eBay, Google. Каждой компании нужен сайт — веб-разработчики стали очень нужны.</div>
+            <div class="tl"><span class="yr">2004–2010 · Web 2.0</span>Facebook, YouTube, Twitter, Instagram. Пользователи сами создают контент, а JavaScript становится важнейшей технологией.</div>
+            <div class="tl"><span class="yr">Сегодня</span>Больше миллиарда сайтов. А основа всё та же: <b>HTML, CSS и JavaScript</b>.</div>
+        </div>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide">
+        <div class="kicker">История</div>
+        <h2>Человек, который придумал веб</h2>
+        <div class="person">
+            <div class="avatar">👨‍🔬</div>
+            <div>
+                <h3>Сэр Тим Бернерс-Ли</h3>
+                <div class="role">Британский учёный, изобретатель World Wide Web</div>
+                <p>В 1989 году, работая в CERN, он придумал <b>HTML, URL и HTTP</b> — три основы, на которых стоит весь веб. Он мог брать деньги за своё изобретение, но сделал его <b>бесплатным для всех</b>. Поэтому веб открыт каждому человеку на планете. В 2004 году его посвятили в рыцари.</p>
+            </div>
+        </div>
+        <div class="box fact">Первый в мире сайт работает до сих пор: <b>info.cern.ch</b>. Это простая страница из текста и ссылок. Откроем его и сравним с любым современным сайтом.</div>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide section">
+        <div class="kicker">Как работает интернет</div>
+        <h2>Что происходит, когда вы вводите<br>адрес и нажимаете Enter?</h2>
+        <div class="addrbar">google.com <kbd>Enter ⏎</kbd></div>
+        <p>За долю секунды запускается целая цепочка событий. Разберём её по частям.</p>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker">Как работает интернет</div>
+        <h2>Клиент и сервер</h2>
+        <p>Интернет работает по принципу <b>«клиент — сервер»</b>: один компьютер просит, другой отвечает.</p>
+        <div class="flow">
+            <div class="node blue"><div class="ico">💻</div><div class="nm">Клиент</div><div class="sub">ваш браузер</div></div>
+            <div class="arrows">
+                <div class="arr r">1. Запрос: «Покажи сайт!» ⟶</div>
+                <div class="arr l">⟵ 2. Ответ: файлы HTML, CSS, JS</div>
+            </div>
+            <div class="node green"><div class="ico">🗄️</div><div class="nm">Сервер</div><div class="sub">хранит файлы сайта</div></div>
+        </div>
+        <div class="cols">
+            <div class="card blue"><h3>Клиент</h3>Ваш компьютер и браузер (Chrome, Edge, Firefox). Он отправляет запрос: «Покажи мне этот сайт!»</div>
+            <div class="card green"><h3>Сервер</h3>Мощный компьютер, на котором хранятся файлы сайта. Он получает запрос и отправляет нужные файлы обратно.</div>
+        </div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide">
+        <div class="kicker">Как работает интернет</div>
+        <h2>Аналогия: интернет — это ресторан</h2>
+        <div class="map">
+            <div><span class="e">🙋</span><span>Вы — посетитель</span><span class="eq">=</span><b>клиент</b></div>
+            <div><span class="e">📝</span><span>Ваш заказ</span><span class="eq">=</span><b>запрос</b></div>
+            <div><span class="e">🤵</span><span>Официант несёт заказ на кухню</span><span class="eq">=</span><b>интернет</b></div>
+            <div><span class="e">👨‍🍳</span><span>Кухня готовит блюдо</span><span class="eq">=</span><b>сервер</b></div>
+            <div><span class="e">🍲</span><span>Блюдо у вас на столе</span><span class="eq">=</span><b>ответ: файлы сайта</b></div>
+        </div>
+        <p class="muted small">Вы не идёте на кухню сами: делаете заказ и получаете готовое блюдо. Так и браузер — просит сайт и получает готовые файлы.</p>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker">Как работает интернет</div>
+        <h2>URL — адрес сайта</h2>
+        <p>У каждой страницы в интернете свой уникальный адрес — <b>URL</b> (Uniform Resource Locator). Разберём его по частям:</p>
+        <div class="url"><span class="u1">https://</span><span class="u2">www.</span><span class="u3">google.com</span><span class="u4">/search</span><span class="u5">?q=html</span></div>
+        <div class="legend">
+            <code class="u1">https://</code><span><b>протокол</b> — правила общения; буква s значит «безопасно»</span>
+            <code class="u2">www.</code><span><b>поддомен</b> — необязательная часть</span>
+            <code class="u3">google.com</code><span><b>доменное имя</b> — имя сайта</span>
+            <code class="u4">/search</code><span><b>путь</b> — конкретная страница сайта</span>
+            <code class="u5">?q=html</code><span><b>параметры</b> — данные запроса (здесь: ищем «html»)</span>
+        </div>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker">Как работает интернет</div>
+        <h2>DNS — телефонная книга интернета</h2>
+        <p>Компьютеры находят друг друга не по именам, а по числам — <b>IP-адресам</b>. Нам удобнее запомнить <code>google.com</code>, чем <code>142.250.74.206</code>. Система <b>DNS</b> (Domain Name System) переводит доменное имя в IP-адрес.</p>
+        <div class="flow">
+            <div class="node"><div class="nm mono">google.com</div><div class="sub">имя — для людей</div></div>
+            <div class="arr plain">⟶</div>
+            <div class="node purple"><div class="ico">📖</div><div class="nm">DNS</div></div>
+            <div class="arr plain">⟶</div>
+            <div class="node"><div class="nm mono">142.250.74.206</div><div class="sub">IP-адрес — для компьютеров</div></div>
+        </div>
+        <div class="box analogy">Как телефонная книга: вы знаете имя человека, а книга даёт его номер. Или как библиотека: вы называете книгу, а библиотекарь сам знает, на какой полке она стоит.</div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker">Как работает интернет</div>
+        <h2>HTTP и HTTPS</h2>
+        <p><b>HTTP</b> (HyperText Transfer Protocol) — протокол, то есть набор правил, по которым общаются клиент и сервер. <b>HTTPS</b> — то же самое, но с <b>шифрованием</b>. Буква S — от слова Secure, «безопасный».</p>
+        <div class="cols">
+            <div class="card red center"><div class="ico">📮</div><h3>HTTP — открытка</h3>Текст открытки может прочитать любой почтальон по дороге.</div>
+            <div class="card green center"><div class="ico">✉️</div><h3>HTTPS — запечатанный конверт</h3>Письмо прочитает только тот, кому оно адресовано.</div>
+        </div>
+        <div class="box note">Смотрите на адрес: <code>https://</code> — соединение защищено. Если браузер пишет «Не защищено», пароли на таком сайте не вводите.</div>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide">
+        <div class="kicker">Как работает интернет</div>
+        <h2>Интернет и веб — не одно и то же</h2>
+        <div class="cols mid">
+            <div class="net">
+                <div class="net-title">🌍 Интернет — сеть компьютеров</div>
+                <div class="net-items">
+                    <span class="hit">🌐 Веб (сайты)</span>
+                    <span>📧 Почта</span>
+                    <span>💬 Мессенджеры</span>
+                    <span>🎮 Онлайн-игры</span>
+                </div>
+            </div>
+            <div class="box mistake"><b>«Интернет и веб — это одно и то же».</b> Нет! <b>Интернет</b> — глобальная сеть компьютеров, как дороги. <b>Веб</b> (World Wide Web) — одна из служб, которые работают поверх интернета: это сайты, которые открываются в браузере. Почта, мессенджеры и игры тоже используют интернет, но это не веб.</div>
+        </div>
+    </section>
+
+    <!-- 15 -->
+    <section class="slide">
+        <div class="kicker">Как работает интернет</div>
+        <h2>Вся цепочка: от Enter до страницы</h2>
+        <ol class="chain">
+            <li class="step"><span><b>Вы</b> вводите <code>google.com</code> и нажимаете Enter.</span></li>
+            <li class="step"><span><b>Браузер</b> спрашивает DNS: «Какой IP-адрес у google.com?»</span></li>
+            <li class="step"><span><b>DNS</b> отвечает: <code>142.250.74.206</code>.</span></li>
+            <li class="step"><span><b>Браузер</b> отправляет запрос серверу по этому адресу (по HTTPS).</span></li>
+            <li class="step"><span><b>Сервер</b> находит файлы сайта и отправляет их: HTML, CSS, JS.</span></li>
+            <li class="step"><span><b>Браузер</b> рисует из файлов страницу. И всё это — меньше чем за секунду!</span></li>
+        </ol>
+    </section>
+
+    <!-- 16 -->
+    <section class="slide">
+        <div class="kicker">Проверь себя</div>
+        <h2>✅ Ответьте устно</h2>
+        <ol class="quiz">
+            <li><div class="q">Ваш браузер — это клиент или сервер?</div><div class="ans step">Клиент: он отправляет запросы.</div></li>
+            <li><div class="q">Что делает DNS?</div><div class="ans step">Переводит доменное имя в IP-адрес — как телефонная книга.</div></li>
+            <li><div class="q">Чем HTTP отличается от HTTPS?</div><div class="ans step">HTTPS шифрует данные — по дороге их никто не прочитает.</div></li>
+            <li><div class="q">Интернет и веб — это одно и то же?</div><div class="ans step">Нет: веб — одна из служб интернета, это сайты в браузере.</div></li>
+        </ol>
+    </section>
+
+    <!-- 17 -->
+    <section class="slide">
+        <div class="kicker">Браузеры</div>
+        <h2>Что делает браузер</h2>
+        <p><b>Браузер</b> — программа, которая читает файлы HTML, CSS и JavaScript и рисует из них страницу на экране. Этот процесс называется <b>рендеринг</b>.</p>
+        <div class="flow">
+            <div class="files">
+                <span class="f html">index.html</span>
+                <span class="f css">style.css</span>
+                <span class="f js">script.js</span>
+            </div>
+            <div class="arr plain">⟶</div>
+            <div class="node"><div class="ico">🌐</div><div class="nm">Браузер</div><div class="sub">рендеринг</div></div>
+            <div class="arr plain">⟶</div>
+            <div class="mini">
+                <div class="mb"></div>
+                <div class="mc"><div class="h"></div><div class="img"></div><div class="l"></div><div class="l s"></div><div class="btn"></div></div>
+            </div>
+        </div>
+        <p class="muted small center">Файлы — это просто текст. Красивой страницей их делает браузер.</p>
+    </section>
+
+    <!-- 18 -->
+    <section class="slide">
+        <div class="kicker">Браузеры</div>
+        <h2>Популярные браузеры</h2>
+        <div class="cols-4">
+            <div class="card center"><div class="ico">🌐</div><h3>Chrome</h3><div class="small muted">Google<br>движок Blink</div></div>
+            <div class="card center"><div class="ico">🧭</div><h3>Safari</h3><div class="small muted">Apple<br>движок WebKit</div></div>
+            <div class="card center"><div class="ico">📘</div><h3>Edge</h3><div class="small muted">Microsoft<br>движок Blink</div></div>
+            <div class="card center"><div class="ico">🦊</div><h3>Firefox</h3><div class="small muted">Mozilla<br>движок Gecko</div></div>
+        </div>
+        <p><b>Движок</b> — часть браузера, которая рисует страницу. Разные движки иногда показывают один и тот же сайт немного по-разному. Поэтому профессионалы проверяют сайт в нескольких браузерах.</p>
+        <div class="box course">Мы работаем в <b>Google Chrome</b>: им пользуются примерно двое из трёх человек в мире, и у него удобные инструменты разработчика.</div>
+    </section>
+
+    <!-- 19 -->
+    <section class="slide">
+        <div class="kicker">Браузеры</div>
+        <h2>DevTools — инструменты разработчика</h2>
+        <div class="cols mid">
+            <div>
+                <p>В каждый браузер встроены <b>DevTools</b> (Developer Tools). Они позволяют заглянуть «под капот» любого сайта.</p>
+                <p class="mt"><b>Как открыть:</b> <kbd>F12</kbd> или правый клик по странице → <b>«Просмотреть код»</b>.</p>
+                <ul class="mt">
+                    <li><b>Elements</b> (Элементы) — HTML-код страницы</li>
+                    <li><b>Styles</b> (Стили) — CSS выбранного элемента</li>
+                    <li><b>Console</b> (Консоль) — выполнить JavaScript</li>
+                </ul>
+            </div>
+            <div class="devtools">
+                <div class="tabs"><span class="on">Elements</span><span>Console</span><span>Sources</span><span>Network</span></div>
+                <div class="src">
+                    <div>&lt;<span class="dt-t">body</span>&gt;</div>
+                    <div class="in sel">&lt;<span class="dt-t">h1</span>&gt;Привет, мир!&lt;/<span class="dt-t">h1</span>&gt;</div>
+                    <div class="in">&lt;<span class="dt-t">p</span>&gt;Это мой сайт.&lt;/<span class="dt-t">p</span>&gt;</div>
+                    <div>&lt;/<span class="dt-t">body</span>&gt;</div>
+                </div>
+                <div class="styles">
+                    <div class="st-h">Styles</div>
+                    <div><span class="dt-t">h1</span> {</div>
+                    <div class="in"><span class="dt-p">color</span>: <span class="dt-v">purple</span>;</div>
+                    <div class="in"><span class="dt-p">font-size</span>: <span class="dt-v">32px</span>;</div>
+                    <div>}</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 20 -->
+    <section class="slide">
+        <div class="kicker">Браузеры</div>
+        <h2>Попробуем: меняем чужой сайт</h2>
+        <div class="cols">
+            <div class="box try">
+                <ol>
+                    <li>Откройте любимый сайт и нажмите <kbd>F12</kbd>.</li>
+                    <li>Нажмите <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> — включится выбор элемента.</li>
+                    <li>Кликните по заголовку на странице — он подсветится.</li>
+                    <li>Дважды кликните по тексту в Elements и напишите свой.</li>
+                    <li>Нажмите <kbd>F5</kbd> — всё вернулось.</li>
+                </ol>
+            </div>
+            <div class="stack">
+                <div class="box important">Все изменения в DevTools — <b>временные</b>. Их видите только вы, и они пропадают после обновления страницы. Сломать сайт нельзя — экспериментируйте смело!</div>
+                <div class="box tip">Видите красивый элемент на чужом сайте? Правый клик → «Просмотреть код». Так и учатся: смотрим, как делают профессионалы, и повторяем.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 21 -->
+    <section class="slide">
+        <div class="kicker">Итоги урока 1.1</div>
+        <h2>📋 Что мы узнали</h2>
+        <div class="cols">
+            <ul class="sum">
+                <li>Интернет появился в <b>1969</b> (ARPANET), веб — в <b>1989</b> (Тим Бернерс-Ли).</li>
+                <li><b>Клиент</b> (браузер) просит, <b>сервер</b> хранит сайт и отвечает.</li>
+                <li><b>URL</b> — адрес страницы. <b>DNS</b> переводит имя сайта в IP-адрес.</li>
+                <li><b>HTTPS</b> — соединение с шифрованием.</li>
+            </ul>
+            <ul class="sum">
+                <li>Интернет ≠ веб: веб — это сайты в браузере.</li>
+                <li><b>Браузер</b> рендерит страницу из HTML, CSS и JS.</li>
+                <li><b>DevTools</b> (<kbd>F12</kbd>) — код любого сайта; изменения там временные.</li>
+            </ul>
+        </div>
+        <div class="next-up">Дальше, урок 1.2 → из чего сделана любая страница: <b>HTML, CSS и JavaScript</b></div>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>
