@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ключ к заданиям — Занятие 1 (для учителя)</title>
+    <link rel="stylesheet" href="../../css/notes.css">
+</head>
+<body class="l-ru" data-lang-fixed="ru">
+
+<header class="topbar">
+    <a href="../../index.html">← Курс</a>
+    <span class="tb-title">Занятие 1 · Ключ к заданиям</span>
+    <span class="tb-label">Лекция:</span>
+    <nav class="tb-lessons">
+        <a href="lecture-1.1.html">1.1</a>
+        <a href="lecture-1.2.html">1.2</a>
+        <a href="lecture-1.3.html">1.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <a href="student.html">📓 Конспект</a>
+    <a href="tasks.html">📋 Задания</a>
+    <button type="button" onclick="window.print()">🖨 Печать</button>
+</header>
+
+<main class="sheet">
+
+    <div class="doc-head">
+        <div class="kicker">🔑 Ключ к заданиям · Занятие 1</div>
+        <h1>Введение в веб-разработку</h1>
+        <div class="key-warn">Только для учителя. Ученикам не раздаётся; со страниц учеников ссылки сюда нет.</div>
+    </div>
+
+    <!-- 1 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">1</div><div><h2>Найди элементы на сайте</h2><div class="sub">Урок 1.1 · лёгкое · 5 мин</div></div></div>
+        <p><b>Принимать:</b> любые 5 <b>разных</b> элементов, у каждого отмечено «повторяется / нет», указан самый частый.</p>
+        <table class="ans-table">
+            <tr><th>Пример (YouTube)</th><th>Повторяется?</th></tr>
+            <tr><td>Карточка видео с превью</td><td>да</td></tr>
+            <tr><td>Логотип YouTube</td><td>нет</td></tr>
+            <tr><td>Поле поиска</td><td>нет</td></tr>
+            <tr><td>Пункты меню слева</td><td>да</td></tr>
+            <tr><td>Кнопки «Нравится», «Поделиться»</td><td>да</td></tr>
+        </table>
+        <p>Чаще всех: <b>карточка видео</b>.</p>
+        <div class="box mistake">Пять раз одно и то же разными словами («текст», «надпись», «буквы») — это один вид элемента. Попросите назвать разные: заголовок, картинку, кнопку, меню, карточку.</div>
+    </section>
+
+    <!-- 2 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">2</div><div><h2>DevTools: поменяй заголовок</h2><div class="sub">Урок 1.1 · лёгкое · 5 мин</div></div></div>
+        <p><b>Проверять глазами:</b> на экране ученика заголовок сайта с его текстом; после <kbd>F5</kbd> — снова прежний.</p>
+        <ul>
+            <li><b>Бонус:</b> если у заголовка в Styles нет свойства <code>color</code>, его добавляют в блок <code>element.style { }</code> в самом верху панели: клик внутри скобок → <code>color</code> → <kbd>Tab</kbd> → <code>red</code>. Так же <code>font-size: 48px</code>.</li>
+            <li>Если в Elements выделился <code>&lt;div&gt;</code> или <code>&lt;span&gt;</code>, а не <code>&lt;h1&gt;</code>, — ничего страшного: двойной клик по тексту внутри всё равно меняет текст. Засчитывать.</li>
+        </ul>
+    </section>
+
+    <!-- 3 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">3</div><div><h2>HTML, CSS или JavaScript?</h2><div class="sub">Урок 1.2 · лёгкое · 5 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Элемент на google.com</th><th>Почему</th><th>Ответ</th></tr>
+            <tr><td>1</td><td>Логотип Google</td><td>картинка стоит на странице тегом <code>&lt;img&gt;</code></td><td>HTML</td></tr>
+            <tr><td>2</td><td>Поле для поиска</td><td>тег <code>&lt;textarea&gt;</code> / <code>&lt;input&gt;</code></td><td>HTML</td></tr>
+            <tr><td>3</td><td>Цвет кнопки «Поиск в Google»</td><td>свойство <code>background-color</code></td><td>CSS</td></tr>
+            <tr><td>4</td><td>Подсказки при вводе</td><td>появляются, пока печатаешь</td><td>JS</td></tr>
+            <tr><td>5</td><td>Текст кнопки «Мне повезёт!»</td><td>текст записан в самом теге кнопки</td><td>HTML</td></tr>
+            <tr><td>6</td><td>Скруглённые углы поля поиска</td><td>свойство <code>border-radius</code></td><td>CSS</td></tr>
+            <tr><td>7</td><td>Окно после нажатия на микрофон</td><td>реакция на клик</td><td>JS</td></tr>
+        </table>
+        <p><b>Принимать:</b> 5 правильных из 7.</p>
+        <div class="box mistake">Логотип — «CSS», «потому что он цветной». Цвета нарисованы в самой картинке, а ставит картинку на страницу HTML.</div>
+    </section>
+
+    <!-- 4 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">4</div><div><h2>Выключи CSS</h2><div class="sub">Урок 1.2 · среднее · 5 мин</div></div></div>
+        <p><b>Что должно получиться.</b> Пропадает: цвета, фон, шрифты, колонки и расположение, оформление кнопок. Остаётся: весь текст, картинки, ссылки (синие и подчёркнутые), списки с точками — то есть HTML.</p>
+        <ul>
+            <li>Если часть оформления осталась — это стили, записанные прямо в тегах (<code>style="…"</code>). Команда убирает только <code>&lt;style&gt;</code> и подключённые CSS-файлы. Это нормально, засчитывать.</li>
+            <li>Если не изменилось ничего — команда не выполнилась: проверьте, что её вставили во вкладку <b>Console</b>, а не в адресную строку, и нажали <kbd>Enter</kbd>.</li>
+        </ul>
+    </section>
+
+    <!-- 5 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">5</div><div><h2>Установи VS Code и расширения</h2><div class="sub">Урок 1.3 · лёгкое · 10 мин</div></div></div>
+        <table>
+            <tr><th>Расширение</th><th>Идентификатор (виден на странице расширения)</th></tr>
+            <tr><td><b>Live Server</b></td><td><code>ritwickdey.LiveServer</code></td></tr>
+            <tr><td><b>Prettier — Code formatter</b></td><td><code>esbenp.prettier-vscode</code></td></tr>
+            <tr><td><b>Auto Rename Tag</b></td><td><code>formulahendry.auto-rename-tag</code></td></tr>
+            <tr><td><b>HTML CSS Support</b></td><td><code>ecmel.vscode-html-css</code></td></tr>
+        </table>
+        <p><b>Быстрая проверка:</b> внизу справа в VS Code есть кнопка <b>Go Live</b> — значит, Live Server стоит.</p>
+        <div class="box mistake">Вместо Live Server поставили <b>Live Preview</b> (от Microsoft): страница открывается внутри VS Code, а не в браузере, и кнопки Go Live нет.</div>
+    </section>
+
+    <!-- 6 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">6</div><div><h2>Моя первая страница «Обо мне»</h2><div class="sub">Урок 1.3 · среднее · 15 мин</div></div></div>
+        <p><b>Образец</b> (русская версия; у других языков — свой <code>lang</code> и свой текст):</p>
+        <pre data-lang="html" id="model6">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Страница Амана&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Привет! Я Аман&lt;/h1&gt;
+    &lt;p&gt;Добро пожаловать на мою первую страницу.&lt;/p&gt;
+
+    &lt;h2&gt;Обо мне&lt;/h2&gt;
+    &lt;p&gt;Мне 15 лет, я учусь в 9 классе и хочу делать сайты.&lt;/p&gt;
+
+    &lt;h2&gt;Мои увлечения&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Футбол&lt;/li&gt;
+        &lt;li&gt;Музыка&lt;/li&gt;
+        &lt;li&gt;Программирование&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p><b>Принимать</b> по списку «Проверьте себя» из листка: <code>index.html</code>, <code>&lt;!DOCTYPE html&gt;</code> и свой <code>&lt;title&gt;</code>, <code>&lt;h1&gt;</code> с именем, два <code>&lt;h2&gt;</code>, два <code>&lt;p&gt;</code>, <code>&lt;ul&gt;</code> из 3+ <code>&lt;li&gt;</code>, теги закрыты, открыто через Live Server.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>Всё ниже заголовка стало огромным и жирным</td><td>Нет <b>/</b> в закрывающем теге: <code>&lt;h1&gt;…&lt;h1&gt;</code> вместо <code>&lt;/h1&gt;</code></td></tr>
+            <tr><td>Пункт списка без точки, прижат к левому краю, как обычный текст</td><td><code>&lt;li&gt;</code> написан без <code>&lt;ul&gt;</code> вокруг</td></tr>
+            <tr><td>Исправил код, а в браузере старая версия; на вкладке файла в VS Code белая точка ● вместо крестика</td><td>Файл не сохранён — <kbd>Ctrl</kbd>+<kbd>S</kbd></td></tr>
+            <tr><td>Код весь одного цвета, <code>!</code> + <kbd>Tab</kbd> не создаёт шаблон</td><td>Файл не HTML: называется <code>index.html.txt</code> или вообще без расширения</td></tr>
+            <tr><td>В адресе <code>file:///…</code>, страница не обновляется после сохранения</td><td>Открыто двойным кликом, а не через Live Server</td></tr>
+        </table>
+    </section>
+
+    <!-- 7 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">7</div><div><h2>★ ТОП-3, ссылка и два новых тега</h2><div class="sub">Урок 1.3 · бонус · 10 мин</div></div></div>
+        <p><b>Образец</b> (добавляется внутрь <code>&lt;body&gt;</code>):</p>
+        <pre data-lang="html" id="model7">
+&lt;h2&gt;Мой ТОП-3 игр&lt;/h2&gt;
+&lt;ol&gt;
+    &lt;li&gt;Minecraft&lt;/li&gt;
+    &lt;li&gt;FIFA&lt;/li&gt;
+    &lt;li&gt;Roblox&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;Мой любимый сайт: &lt;a href="https://youtube.com"&gt;YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Я &lt;strong&gt;очень&lt;/strong&gt; люблю &lt;em&gt;программирование&lt;/em&gt;.&lt;/p&gt;</pre>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>Ссылка чёрная, не подчёркнута и не нажимается</td><td>У <code>&lt;a&gt;</code> нет <code>href</code></td></tr>
+            <tr><td>По клику открывается не сайт, а ошибка с адресом <code>127.0.0.1:5500/youtube.com</code></td><td>В <code>href</code> нет <code>https://</code>: <code>href="youtube.com"</code></td></tr>
+            <tr><td>В ТОП-3 точки вместо цифр</td><td><code>&lt;ul&gt;</code> вместо <code>&lt;ol&gt;</code></td></tr>
+        </table>
+    </section>
+
+    <!-- ДЗ -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">🏠</div><div><h2>Домашнее задание</h2><div class="sub">Две части · около 30 минут</div></div></div>
+        <ul>
+            <li><b>Часть 1.</b> На странице три новых раздела, у каждого <code>&lt;h2&gt;</code> и под ним абзац, список или ссылка. Проверять по тем же симптомам, что в задании 6.</li>
+            <li><b>Часть 2.</b> Заполнена таблица по трём сайтам. «Нет» у <code>&lt;h1&gt;</code> — тоже правильный ответ: на главных страницах некоторых сайтов <code>&lt;h1&gt;</code> нет. Попросите показать поиск <kbd>Ctrl</kbd>+<kbd>F</kbd> во вкладке Elements.</li>
+        </ul>
+    </section>
+
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

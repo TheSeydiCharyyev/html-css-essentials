@@ -93,6 +93,8 @@
     /* ---------- языки ---------- */
     var lang = 'ru';
     var langListeners = [];
+    // <body data-lang-fixed="ru"> — страница на одном языке (ключ для учителя): выбор не меняем и не сохраняем
+    var fixedLang = document.body.getAttribute('data-lang-fixed');
 
     function setLang(l) {
         if (LANGS.indexOf(l) < 0) l = 'ru';
@@ -108,7 +110,9 @@
             el.setAttribute('data-title', el.getAttribute('data-title-' + l));
         });
         if (body.getAttribute('data-title-' + l)) document.title = body.getAttribute('data-title-' + l);
-        try { localStorage.setItem(STORE, l); } catch (e) { /* файл открыт без хранилища — не страшно */ }
+        if (!fixedLang) {
+            try { localStorage.setItem(STORE, l); } catch (e) { /* файл открыт без хранилища — не страшно */ }
+        }
         langListeners.forEach(function (f) { f(l); });
     }
 
@@ -118,6 +122,7 @@
 
     var saved = 'ru';
     try { saved = localStorage.getItem(STORE) || 'ru'; } catch (e) { /* нет хранилища */ }
+    if (fixedLang) saved = fixedLang;
 
     /* ---------- слайды ---------- */
     var deck = document.querySelector('.deck');

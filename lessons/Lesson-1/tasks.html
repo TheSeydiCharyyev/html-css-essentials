@@ -3,527 +3,319 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Занятие 1 — Практические задания</title>
-    <style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; color: #1e293b; background: #fff; padding: 40px 20px; }
-.container { max-width: 800px; margin: 0 auto; }
-h1 { font-size: 1.8rem; color: #0f172a; border-bottom: 3px solid #a855f7; padding-bottom: 10px; margin-bottom: 6px; }
-h2 { font-size: 1.4rem; color: #7e22ce; margin: 36px 0 14px; padding: 8px 14px; background: #faf5ff; border-left: 4px solid #a855f7; border-radius: 0 6px 6px 0; }
-h3 { font-size: 1.15rem; color: #1e3a5f; margin: 20px 0 10px; }
-.subtitle { color: #64748b; margin-bottom: 24px; }
-.task { background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 12px; padding: 24px; margin: 20px 0; }
-.task-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-.task-title { font-size: 1.15rem; font-weight: 700; color: #0f172a; }
-.task-meta { display: flex; gap: 10px; flex-wrap: wrap; }
-.badge { padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
-.badge-easy { background: #dcfce7; color: #15803d; }
-.badge-medium { background: #fef9c3; color: #a16207; }
-.badge-hard { background: #fce7f3; color: #9d174d; }
-.badge-time { background: #e0e7ff; color: #3730a3; }
-.task-goal { background: #faf5ff; border-left: 3px solid #a855f7; padding: 10px 14px; margin: 10px 0; border-radius: 0 6px 6px 0; font-size: 0.95rem; }
-.task-goal::before { content: '🎯 Цель: '; font-weight: 700; color: #7e22ce; }
-pre { background: #1e293b; color: #e2e8f0; padding: 14px 18px; border-radius: 8px; overflow-x: auto; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6; margin: 12px 0; }
-code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-family: 'Consolas', monospace; font-size: 0.9rem; }
-pre code { background: none; padding: 0; }
-table { width: 100%; border-collapse: collapse; margin: 14px 0; }
-th, td { padding: 8px 12px; border: 1px solid #e2e8f0; text-align: left; }
-th { background: #f1f5f9; font-weight: 600; }
-ul, ol { margin: 8px 0 8px 24px; }
-li { margin: 4px 0; }
-hr { border: none; border-top: 2px solid #e2e8f0; margin: 30px 0; }
-.criteria { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
-.criteria::before { content: '✅ Критерии оценки:'; display: block; font-weight: 700; color: #15803d; margin-bottom: 6px; }
-.hint { background: #fdf4ff; border: 1px solid #e9d5ff; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
-.hint::before { content: '💡 Подсказка:'; display: block; font-weight: 700; color: #7e22ce; margin-bottom: 4px; }
-.write-box { background: #fff; border: 2px dashed #94a3b8; border-radius: 8px; padding: 16px; margin: 14px 0; min-height: 80px; }
-.write-box::before { content: '✏️ Запиши:'; display: block; font-weight: 700; color: #475569; margin-bottom: 8px; }
-.example { background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
-.example::before { content: '📋 Пример:'; display: block; font-weight: 700; color: #a16207; margin-bottom: 4px; }
-    </style>
+    <title>Задания — Занятие 1. Введение в веб-разработку</title>
+    <link rel="stylesheet" href="../../css/notes.css">
 </head>
-<body>
+<body class="l-ru"
+      data-title-ru="Задания — Занятие 1. Введение в веб-разработку"
+      data-title-tm="Tabşyryklar — Sapak 1. Web-işläp taýýarlamaga giriş"
+      data-title-tr="Görevler — Ders 1. Web geliştirmeye giriş"
+      data-title-en="Tasks — Lesson 1. Introduction to web development">
 
-<div id="lesson-nav" style="position:sticky;top:0;z-index:999;background:#fff;border-bottom:1px solid #e2e8f0;padding:10px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:Inter,Segoe UI,sans-serif;font-size:0.85rem;"><a href="../../index.html" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#a855f7;font-weight:600;padding:6px 12px;border-radius:8px;background:#faf5ff;">&#8592; Главная</a><span style="color:#cbd5e1;">|</span><span style="color:#64748b;font-weight:500;">Занятие 1: Введение в веб-разработку</span><span style="color:#cbd5e1;">|</span><a href="lecture-1.1.html" style="padding:6px 12px;border-radius:8px;text-decoration:none;color:#475569;font-weight:500;background:#f1f5f9;">&#128104;&#8205;&#127979; Лекция</a><a href="student.html" style="padding:6px 12px;border-radius:8px;text-decoration:none;color:#475569;font-weight:500;background:#f1f5f9;">&#128104;&#8205;&#127891; Конспект</a><span style="padding:6px 12px;border-radius:8px;background:#1e293b;color:#fff;font-weight:600;">&#128203; Задания</span></div>
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 1 · Введение в веб-разработку</span><span data-l="tm">Sapak 1 · Web-işläp taýýarlamaga giriş</span><span data-l="tr">Ders 1 · Web geliştirmeye giriş</span><span data-l="en">Lesson 1 · Introduction to web development</span></span>
+    <span class="tb-label"><span data-l="ru">Лекция:</span><span data-l="tm">Leksiýa:</span><span data-l="tr">Anlatım:</span><span data-l="en">Lecture:</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-1.1.html">1.1</a>
+        <a href="lecture-1.2.html">1.2</a>
+        <a href="lecture-1.3.html">1.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html" class="on">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="hints" title="Показать / спрятать подсказки — и на экране, и при печати">💡 <span data-l="ru">Подсказки</span><span data-l="tm">Maslahatlar</span><span data-l="tr">İpuçları</span><span data-l="en">Hints</span></button>
+    <button type="button" onclick="window.print()">🖨 <span data-l="ru">Печать</span><span data-l="tm">Çap etmek</span><span data-l="tr">Yazdır</span><span data-l="en">Print</span></button>
+</header>
 
-<div class="container">
+<main class="sheet">
 
-    <h1>📝 ПРАКТИЧЕСКИЕ ЗАДАНИЯ</h1>
-    <p class="subtitle">Занятие 1: Введение в веб-разработку</p>
-
-    <hr>
-
-    <!-- ==================== УРОК 1.1 ==================== -->
-    <h2>🎯 УРОК 1.1: ЗАДАНИЯ</h2>
-
-    <!-- ЗАДАНИЕ 1.1 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 1.1: Найди компоненты на сайте</span>
-            <div class="task-meta">
-                <span class="badge badge-easy">Лёгкое</span>
-                <span class="badge badge-time">5 минут</span>
-            </div>
-        </div>
-
-        <div class="task-goal">Научиться видеть структуру реальных веб-страниц</div>
-
-        <h3>Условие:</h3>
-        <ol>
-            <li>Откройте любой известный сайт (YouTube, Instagram, Wikipedia и т.д.)</li>
-            <li>Внимательно изучите страницу</li>
-            <li>Найдите минимум <strong>5 элементов</strong>, из которых состоит страница</li>
-            <li>Определите, какие элементы <strong>повторяются</strong></li>
-        </ol>
-
-        <h3>Что искать:</h3>
-        <ul>
-            <li>Заголовки (названия разделов)</li>
-            <li>Параграфы текста</li>
-            <li>Картинки и иконки</li>
-            <li>Ссылки и кнопки</li>
-            <li>Списки и меню</li>
-            <li>Карточки (товаров, видео, постов)</li>
-            <li>Формы (поиск, вход)</li>
-        </ul>
-
-        <div class="write-box">
-            Сайт: ________________________________<br><br>
-            Найденные элементы:<br>
-            1. _________________________ (повторяется / не повторяется)<br>
-            2. _________________________ (повторяется / не повторяется)<br>
-            3. _________________________ (повторяется / не повторяется)<br>
-            4. _________________________ (повторяется / не повторяется)<br>
-            5. _________________________ (повторяется / не повторяется)<br><br>
-            Самый часто повторяющийся элемент: _________________________
-        </div>
-
-        <div class="example">
-            <p><strong>Сайт:</strong> YouTube</p>
-            <ol>
-                <li>Карточка видео с превью (повторяется — много раз на главной)</li>
-                <li>Логотип YouTube (не повторяется — один на странице)</li>
-                <li>Поле поиска (не повторяется — одно наверху)</li>
-                <li>Кнопки навигации слева (повторяются — много пунктов меню)</li>
-                <li>Иконки (повторяются — лайк, дизлайк, поделиться)</li>
-            </ol>
-            <p>Самый частый: карточка видео</p>
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>Найдено минимум 5 элементов</li>
-                <li>Отмечено, какие повторяются</li>
-                <li>Указан самый частый элемент</li>
-            </ul>
-        </div>
+    <div class="doc-head">
+        <div class="kicker"><span data-l="ru">📋 Задания · Занятие 1</span><span data-l="tm">📋 Tabşyryklar · Sapak 1</span><span data-l="tr">📋 Görevler · Ders 1</span><span data-l="en">📋 Tasks · Lesson 1</span></div>
+        <h1><span data-l="ru">Введение в веб-разработку</span><span data-l="tm">Web-işläp taýýarlamaga giriş</span><span data-l="tr">Web geliştirmeye giriş</span><span data-l="en">Introduction to web development</span></h1>
+        <div class="fill"><span data-l="ru">Имя:</span><span data-l="tm">Ady:</span><span data-l="tr">Ad:</span><span data-l="en">Name:</span><span class="line"></span><span data-l="ru">Дата:</span><span data-l="tm">Senesi:</span><span data-l="tr">Tarih:</span><span data-l="en">Date:</span><span class="line"></span></div>
     </div>
+    <nav class="toc">
+        <span class="muted"><span data-l="ru">Перейти:</span><span data-l="tm">Geçmek:</span><span data-l="tr">Git:</span><span data-l="en">Go to:</span></span>
+        <a href="#u1">1.1 · <span data-l="ru">Интернет и веб</span><span data-l="tm">Internet we web</span><span data-l="tr">İnternet ve web</span><span data-l="en">Internet and web</span></a>
+        <a href="#u2">1.2 · HTML, CSS, JS</a>
+        <a href="#u3">1.3 · <span data-l="ru">Первая страница</span><span data-l="tm">Ilkinji sahypa</span><span data-l="tr">İlk sayfa</span><span data-l="en">First page</span></a>
+        <a href="#hw">🏠 <span data-l="ru">Домашнее задание</span><span data-l="tm">Öý işi</span><span data-l="tr">Ev ödevi</span><span data-l="en">Homework</span></a>
+    </nav>
 
-    <!-- ЗАДАНИЕ 1.2 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 1.2: DevTools — измени сайт</span>
-            <div class="task-meta">
-                <span class="badge badge-easy">Лёгкое</span>
-                <span class="badge badge-time">5 минут</span>
+    <!-- ============ УРОК 1.1 ============ -->
+    <section class="lesson" id="u1">
+        <div class="lesson-head">
+            <div class="lesson-num">1.1</div>
+            <div><h2><span data-l="ru">Задания к уроку 1.1</span><span data-l="tm">1.1-nji bölümiň tabşyryklary</span><span data-l="tr">Bölüm 1.1 görevleri</span><span data-l="en">Tasks for part 1.1</span></h2><div class="sub"><span data-l="ru">Как работает интернет и веб</span><span data-l="tm">Internet we web nähili işleýär</span><span data-l="tr">İnternet ve web nasıl çalışır</span><span data-l="en">How the internet and the web work</span></div></div>
+        </div>
+
+        <!-- 1 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 1</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 5 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Найди элементы на сайте</span><span data-l="tm">Saýtda elementleri tap</span><span data-l="tr">Sitede öğeleri bul</span><span data-l="en">Find the elements on a website</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Откройте любой известный сайт (YouTube, Instagram, Wikipedia…). Найдите на странице 5 разных элементов: заголовок, картинку, кнопку, меню, карточку и т. п. Для каждого отметьте, повторяется он на странице или встречается один раз. Запишите, какой элемент повторяется чаще всех.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Islendik meşhur saýty açyň (YouTube, Instagram, Wikipedia…). Sahypada 5 sany dürli element tapyň: sözbaşy, surat, düwme, menýu, kartoçka we ş.m. Her biri üçin onuň sahypada gaýtalanýandygyny ýa-da bir gezek duş gelýändigini belläň. Haýsy elementiň iň köp gaýtalanýandygyny ýazyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Bilinen herhangi bir site açın (YouTube, Instagram, Wikipedia…). Sayfada 5 farklı öğe bulun: başlık, resim, düğme, menü, kart vb. Her biri için sayfada tekrar edip etmediğini işaretleyin. En çok tekrar eden öğeyi yazın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Open any well-known website (YouTube, Instagram, Wikipedia…). Find 5 different elements on the page: a heading, an image, a button, a menu, a card and so on. For each one, mark whether it repeats on the page or appears only once. Write down which element repeats the most.</p></div>
+            <div class="result">
+                <div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <p><span data-l="ru">Сайт:</span><span data-l="tm">Saýt:</span><span data-l="tr">Site:</span><span data-l="en">Website:</span><span class="blank"></span></p>
+                <table class="write">
+                    <tr><th>№</th><th><span data-l="ru">Элемент</span><span data-l="tm">Element</span><span data-l="tr">Öğe</span><span data-l="en">Element</span></th><th><span data-l="ru">Повторяется? (да / нет)</span><span data-l="tm">Gaýtalanýarmy? (hawa / ýok)</span><span data-l="tr">Tekrar ediyor mu? (evet / hayır)</span><span data-l="en">Repeats? (yes / no)</span></th></tr>
+                    <tr><td class="n">1</td><td></td><td></td></tr>
+                    <tr><td class="n">2</td><td></td><td></td></tr>
+                    <tr><td class="n">3</td><td></td><td></td></tr>
+                    <tr><td class="n">4</td><td></td><td></td></tr>
+                    <tr><td class="n">5</td><td></td><td></td></tr>
+                </table>
+                <p><span data-l="ru">Чаще всех повторяется:</span><span data-l="tm">Iň köp gaýtalanýany:</span><span data-l="tr">En çok tekrar eden:</span><span data-l="en">Repeats the most:</span><span class="blank"></span></p>
             </div>
-        </div>
-
-        <div class="task-goal">Научиться открывать и использовать DevTools</div>
-
-        <h3>Условие:</h3>
-        <ol>
-            <li>Откройте любой сайт</li>
-            <li>Нажмите <strong>F12</strong> — откроются DevTools</li>
-            <li>Нажмите на иконку 🔍 (Select element) в левом верхнем углу DevTools</li>
-            <li>Наведите мышку на заголовок страницы — он подсветится</li>
-            <li>Кликните по нему</li>
-            <li>В DevTools найдите текст заголовка и <strong>измените его</strong> (двойной клик по тексту)</li>
-            <li>Покажите результат преподавателю</li>
-        </ol>
-
-        <div class="hint">
-            Не бойтесь — изменения видны только вам и исчезнут при обновлении страницы (F5). Вы ничего не сломаете!
-        </div>
-
-        <h3>Бонус — измени CSS:</h3>
-        <ol>
-            <li>Выберите элемент в DevTools (как выше)</li>
-            <li>Справа найдите панель <strong>Styles</strong></li>
-            <li>Найдите свойство <code>color</code> и кликните на значение</li>
-            <li>Измените его на <code>red</code> — текст станет красным!</li>
-            <li>Попробуйте также изменить <code>font-size</code> на <code>48px</code></li>
-        </ol>
-
-        <div class="write-box">
-            Какой сайт я изменил: ________________________________<br><br>
-            Что я изменил (текст): ________________________________<br>
-            Что я изменил (CSS): ________________________________<br><br>
-            Мои впечатления: ________________________________
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>DevTools открыт</li>
-                <li>Найден и выбран элемент на странице</li>
-                <li>Текст элемента успешно изменён</li>
-                <li>Бонус: изменён цвет или размер через Styles</li>
-            </ul>
-        </div>
-    </div>
-
-    <hr>
-
-    <!-- ==================== УРОК 1.2 ==================== -->
-    <h2>🎯 УРОК 1.2: ЗАДАНИЯ</h2>
-
-    <!-- ЗАДАНИЕ 1.3 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 1.3: Определи HTML, CSS, JS</span>
-            <div class="task-meta">
-                <span class="badge badge-easy">Лёгкое</span>
-                <span class="badge badge-time">5 минут</span>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Прокрутите страницу вниз: то, что повторяется, обычно выглядит одинаково — карточки видео, посты, пункты меню.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Sahypany aşak süýşüriň: gaýtalanýan zatlar adatça birmeňzeş görünýär — wideo kartoçkalary, postlar, menýu bentleri.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Sayfayı aşağı kaydırın: tekrar eden şeyler genelde aynı görünür — video kartları, gönderiler, menü öğeleri.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Scroll down the page: things that repeat usually look the same — video cards, posts, menu items.</p></div>
             </div>
-        </div>
+        </article>
 
-        <div class="task-goal">Научиться различать роли HTML, CSS и JavaScript на реальных сайтах</div>
-
-        <h3>Условие:</h3>
-        <p>Откройте сайт <strong>google.com</strong> и заполните таблицу:</p>
-
-        <div class="write-box">
-            <table>
-                <tr>
-                    <th>Элемент сайта</th>
-                    <th>Это HTML, CSS или JS?</th>
-                </tr>
-                <tr><td>Логотип Google</td><td></td></tr>
-                <tr><td>Поле для ввода текста</td><td></td></tr>
-                <tr><td>Цвет кнопки «Поиск»</td><td></td></tr>
-                <tr><td>Подсказки при вводе текста</td><td></td></tr>
-                <tr><td>Текст «Мне повезёт!»</td><td></td></tr>
-                <tr><td>Скругление углов кнопки</td><td></td></tr>
-                <tr><td>Смена языка</td><td></td></tr>
-            </table>
-        </div>
-
-        <div class="example">
-            <table>
-                <tr><th>Элемент</th><th>Ответ</th></tr>
-                <tr><td>Логотип Google</td><td><strong>HTML</strong> (тег <code>&lt;img&gt;</code>)</td></tr>
-                <tr><td>Поле для ввода</td><td><strong>HTML</strong> (тег <code>&lt;input&gt;</code>)</td></tr>
-                <tr><td>Цвет кнопки</td><td><strong>CSS</strong> (свойство <code>background-color</code>)</td></tr>
-                <tr><td>Подсказки при вводе</td><td><strong>JavaScript</strong> (динамическое появление)</td></tr>
-                <tr><td>Текст «Мне повезёт!»</td><td><strong>HTML</strong> (текст внутри тега)</td></tr>
-                <tr><td>Скругление углов</td><td><strong>CSS</strong> (свойство <code>border-radius</code>)</td></tr>
-                <tr><td>Смена языка</td><td><strong>JavaScript</strong> (интерактивное действие)</td></tr>
-            </table>
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>Заполнены все строки</li>
-                <li>Минимум 5 из 7 ответов правильные</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- ЗАДАНИЕ 1.4 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 1.4: Отключи CSS на сайте</span>
-            <div class="task-meta">
-                <span class="badge badge-medium">Среднее</span>
-                <span class="badge badge-time">5 минут</span>
+        <!-- 2 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 2</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 5 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">DevTools: поменяй заголовок чужого сайта</span><span data-l="tm">DevTools: başga saýtyň sözbaşysyny üýtget</span><span data-l="tr">DevTools: başka bir sitenin başlığını değiştir</span><span data-l="en">DevTools: change the heading of someone else's website</span></div>
+            <div class="lang"><span class="lchip">RU</span><div><p>Откройте любой сайт и с помощью DevTools поменяйте текст его главного заголовка на свой. Покажите результат учителю, затем обновите страницу (<kbd>F5</kbd>) и убедитесь, что всё вернулось.</p><p>★ Бонус: в панели <b>Styles</b> поменяйте у заголовка <code>color</code> на <code>red</code> и <code>font-size</code> на <code>48px</code>.</p></div></div>
+            <div class="lang"><span class="lchip">TM</span><div><p>Islendik saýty açyň we DevTools arkaly onuň esasy sözbaşysynyň tekstini özüňiziňkä üýtgediň. Netijäni mugallyma görkeziň, soňra sahypany täzeläň (<kbd>F5</kbd>) we hemme zadyň öňki ýagdaýyna gaýdyp gelendigine göz ýetiriň.</p><p>★ Bonus: <b>Styles</b> panelinde sözbaşynyň <code>color</code>-yny <code>red</code>, <code>font-size</code>-yny <code>48px</code> edip üýtgediň.</p></div></div>
+            <div class="lang"><span class="lchip">TR</span><div><p>Herhangi bir site açın ve DevTools ile ana başlığının metnini kendi metninizle değiştirin. Sonucu öğretmene gösterin, sonra sayfayı yenileyin (<kbd>F5</kbd>) ve her şeyin geri geldiğini görün.</p><p>★ Bonus: <b>Styles</b> panelinde başlığın <code>color</code> değerini <code>red</code>, <code>font-size</code> değerini <code>48px</code> yapın.</p></div></div>
+            <div class="lang"><span class="lchip">EN</span><div><p>Open any website and use DevTools to change the text of its main heading to your own. Show the result to the teacher, then reload the page (<kbd>F5</kbd>) and check that everything is back.</p><p>★ Bonus: in the <b>Styles</b> panel, change the heading's <code>color</code> to <code>red</code> and <code>font-size</code> to <code>48px</code>.</p></div></div>
+            <div class="result">
+                <div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <p><span data-l="ru">Сайт:</span><span data-l="tm">Saýt:</span><span data-l="tr">Site:</span><span data-l="en">Website:</span><span class="blank"></span></p>
+                <p><span data-l="ru">Был заголовок:</span><span data-l="tm">Öňki sözbaşy:</span><span data-l="tr">Eski başlık:</span><span data-l="en">Heading before:</span><span class="blank"></span> <span data-l="ru">Стал:</span><span data-l="tm">Täzesi:</span><span data-l="tr">Yeni:</span><span data-l="en">After:</span><span class="blank"></span></p>
             </div>
-        </div>
-
-        <div class="task-goal">Увидеть разницу между HTML (содержимое) и CSS (стили)</div>
-
-        <h3>Условие:</h3>
-        <ol>
-            <li>Откройте любой красивый сайт</li>
-            <li>Откройте DevTools (F12)</li>
-            <li>Перейдите на вкладку <strong>Console</strong></li>
-            <li>Скопируйте и вставьте эту команду:</li>
-        </ol>
-
-<pre><code>document.querySelectorAll('style, link[rel="stylesheet"]').forEach(el => el.remove())</code></pre>
-
-        <ol start="5">
-            <li>Нажмите Enter</li>
-            <li>Посмотрите, как изменился сайт!</li>
-        </ol>
-
-        <div class="write-box">
-            Сайт: ________________________________<br><br>
-            Как выглядит БЕЗ CSS: ________________________________<br>
-            ________________________________<br><br>
-            Что пропало: ________________________________<br>
-            Что осталось: ________________________________
-        </div>
-
-        <div class="hint">
-            Чтобы вернуть CSS — просто обновите страницу (F5). Попробуйте на 2-3 разных сайтах!
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>Команда выполнена успешно</li>
-                <li>Записаны наблюдения: что пропало (стили) и что осталось (содержимое)</li>
-            </ul>
-        </div>
-    </div>
-
-    <hr>
-
-    <!-- ==================== УРОК 1.3 ==================== -->
-    <h2>🎯 УРОК 1.3: ЗАДАНИЯ</h2>
-
-    <!-- ЗАДАНИЕ 1.5 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 1.5: Установка VS Code и расширений</span>
-            <div class="task-meta">
-                <span class="badge badge-easy">Лёгкое</span>
-                <span class="badge badge-time">10 минут</span>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> и клик по заголовку сразу покажут его в Elements. Текст меняется двойным кликом.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> we sözbaşa basmak ony derrew Elements-de görkezer. Tekst iki gezek basyp üýtgedilýär.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> ve başlığa tıklamak onu hemen Elements'te gösterir. Metin çift tıklayarak değiştirilir.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> and a click on the heading show it in Elements right away. You change the text with a double-click.</p></div>
             </div>
+        </article>
+    </section>
+
+    <!-- ============ УРОК 1.2 ============ -->
+    <section class="lesson" id="u2">
+        <div class="lesson-head">
+            <div class="lesson-num">1.2</div>
+            <div><h2><span data-l="ru">Задания к уроку 1.2</span><span data-l="tm">1.2-nji bölümiň tabşyryklary</span><span data-l="tr">Bölüm 1.2 görevleri</span><span data-l="en">Tasks for part 1.2</span></h2><div class="sub">HTML, CSS <span data-l="ru">и</span><span data-l="tm">we</span><span data-l="tr">ve</span><span data-l="en">and</span> JavaScript</div></div>
         </div>
 
-        <div class="task-goal">Подготовить рабочее окружение для разработки</div>
+        <!-- 3 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 3</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 5 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">HTML, CSS или JavaScript?</span><span data-l="tm">HTML, CSS ýa-da JavaScript?</span><span data-l="tr">HTML, CSS mi JavaScript mi?</span><span data-l="en">HTML, CSS or JavaScript?</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Откройте <b>google.com</b> и определите для каждого элемента из таблицы, что за него отвечает: HTML, CSS или JavaScript. Впишите ответ в правую колонку.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p><b>google.com</b> saýtyny açyň we tablisadaky her element üçin onuň näme bilen ýasalandygyny kesgitläň: HTML, CSS ýa-da JavaScript. Jogaby sag sütüne ýazyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p><b>google.com</b>'u açın ve tablodaki her öğe için neyin sorumlu olduğunu belirleyin: HTML, CSS veya JavaScript. Cevabı sağ sütuna yazın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Open <b>google.com</b> and decide for each element in the table what is responsible for it: HTML, CSS or JavaScript. Write the answer in the right column.</p></div>
+            <div class="result">
+                <table class="write">
+                    <tr><th>№</th><th><span data-l="ru">Элемент на google.com</span><span data-l="tm">google.com-daky element</span><span data-l="tr">google.com'daki öğe</span><span data-l="en">Element on google.com</span></th><th style="width:8rem;">HTML / CSS / JS</th></tr>
+                    <tr><td class="n">1</td><td>Логотип Google <span class="muted">· Google-yň logotipi · Google logosu · The Google logo</span></td><td></td></tr>
+                    <tr><td class="n">2</td><td>Поле для поиска <span class="muted">· Gözleg meýdançasy · Arama kutusu · The search box</span></td><td></td></tr>
+                    <tr><td class="n">3</td><td>Цвет кнопки «Поиск в Google» <span class="muted">· «Google Search» düwmesiniň reňki · «Google'da Ara» düğmesinin rengi · The colour of the «Google Search» button</span></td><td></td></tr>
+                    <tr><td class="n">4</td><td>Подсказки при вводе <span class="muted">· Ýazanyňda çykýan maslahatlar · Yazarken çıkan öneriler · Suggestions as you type</span></td><td></td></tr>
+                    <tr><td class="n">5</td><td>Текст кнопки «Мне повезёт!» <span class="muted">· «I'm Feeling Lucky» düwmesiniň teksti · «Kendimi Şanslı Hissediyorum» düğmesinin metni · The text of the «I'm Feeling Lucky» button</span></td><td></td></tr>
+                    <tr><td class="n">6</td><td>Скруглённые углы поля поиска <span class="muted">· Gözleg meýdançasynyň tegelek burçlary · Arama kutusunun yuvarlak köşeleri · The rounded corners of the search box</span></td><td></td></tr>
+                    <tr><td class="n">7</td><td>Окно, которое открывается по нажатию на микрофон <span class="muted">· Mikrofona basanyňda açylýan penjire · Mikrofona basınca açılan pencere · The window that opens when you click the microphone</span></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Спросите себя: это содержимое (что на странице), оформление (как выглядит) или действие (что происходит)?</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Özüňizden soraň: bu mazmunmy (sahypada näme bar), bezegmi (nähili görünýär) ýa-da hereketmi (näme bolýar)?</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Kendinize sorun: bu içerik mi (sayfada ne var), tasarım mı (nasıl görünür), yoksa bir eylem mi (ne olur)?</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Ask yourself: is it content (what is on the page), styling (how it looks) or an action (what happens)?</p></div>
+            </div>
+        </article>
 
-        <h3>Условие:</h3>
-        <ol>
-            <li>Установите VS Code (если ещё не установлен)</li>
-            <li>Установите 4 расширения:
-                <ul>
-                    <li><strong>Live Server</strong></li>
-                    <li><strong>Prettier</strong></li>
-                    <li><strong>Auto Rename Tag</strong></li>
-                    <li><strong>HTML CSS Support</strong></li>
+        <!-- 4 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 4</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 5 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Выключи CSS на настоящем сайте</span><span data-l="tm">Hakyky saýtda CSS-i öçür</span><span data-l="tr">Gerçek bir sitede CSS'i kapat</span><span data-l="en">Turn off CSS on a real website</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Откройте любой красивый сайт, откройте <b>Console</b> в DevTools и выполните команду ниже. Запишите, что пропало со страницы и что осталось. Верните всё клавишей <kbd>F5</kbd>. Повторите ещё на одном сайте.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Islendik owadan saýty açyň, DevTools-da <b>Console</b>-y açyň we aşakdaky buýrugy ýerine ýetiriň. Sahypadan nämäniň ýitendigini we nämäniň galandygyny ýazyň. Hemmesini <kbd>F5</kbd> bilen yzyna getiriň. Ýene bir saýtda gaýtalaň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Güzel bir site açın, DevTools'ta <b>Console</b>'u açın ve aşağıdaki komutu çalıştırın. Sayfadan neyin kaybolduğunu ve neyin kaldığını yazın. Her şeyi <kbd>F5</kbd> ile geri getirin. Bir sitede daha tekrarlayın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Open any beautiful website, open <b>Console</b> in DevTools and run the command below. Write down what disappeared from the page and what stayed. Bring everything back with <kbd>F5</kbd>. Repeat on one more website.</p></div>
+            <pre data-lang="js">document.querySelectorAll('style, link[rel="stylesheet"]').forEach(el => el.remove())</pre>
+            <div class="result">
+                <table class="write">
+                    <tr><th><span data-l="ru">Сайт</span><span data-l="tm">Saýt</span><span data-l="tr">Site</span><span data-l="en">Website</span></th><th><span data-l="ru">Что пропало</span><span data-l="tm">Näme ýitdi</span><span data-l="tr">Ne kayboldu</span><span data-l="en">What disappeared</span></th><th><span data-l="ru">Что осталось</span><span data-l="tm">Näme galdy</span><span data-l="tr">Ne kaldı</span><span data-l="en">What stayed</span></th></tr>
+                    <tr><td></td><td></td><td></td></tr>
+                    <tr><td></td><td></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Если Chrome не даёт вставить команду, он сам подскажет фразу, которую нужно ввести (в английской версии — <code>allow pasting</code>).</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Chrome buýrugy goýmaga rugsat bermese, ýazmaly sözi özi görkezer (iňlis dilindäki wersiýasynda — <code>allow pasting</code>).</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Chrome komutu yapıştırmaya izin vermezse yazmanız gereken ifadeyi kendisi söyler (İngilizce sürümde <code>allow pasting</code>).</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>If Chrome won't let you paste, it will tell you which phrase to type (in the English version: <code>allow pasting</code>).</p></div>
+            </div>
+        </article>
+    </section>
+
+    <!-- ============ УРОК 1.3 ============ -->
+    <section class="lesson" id="u3">
+        <div class="lesson-head">
+            <div class="lesson-num">1.3</div>
+            <div><h2><span data-l="ru">Задания к уроку 1.3</span><span data-l="tm">1.3-nji bölümiň tabşyryklary</span><span data-l="tr">Bölüm 1.3 görevleri</span><span data-l="en">Tasks for part 1.3</span></h2><div class="sub"><span data-l="ru">VS Code и первая HTML-страница</span><span data-l="tm">VS Code we ilkinji HTML sahypa</span><span data-l="tr">VS Code ve ilk HTML sayfası</span><span data-l="en">VS Code and your first HTML page</span></div></div>
+        </div>
+
+        <!-- 5 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 5</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 10 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Установи VS Code и расширения</span><span data-l="tm">VS Code-y we giňeltmeleri gurna</span><span data-l="tr">VS Code'u ve eklentileri kur</span><span data-l="en">Install VS Code and the extensions</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Установите VS Code (если его ещё нет) и четыре расширения: Live Server, Prettier — Code formatter, Auto Rename Tag, HTML CSS Support. Отметьте галочкой то, что готово.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>VS Code-y gurnaň (eger entek ýok bolsa) we dört giňeltmäni: Live Server, Prettier — Code formatter, Auto Rename Tag, HTML CSS Support. Taýýar bolanlaryny bellik bilen belläň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>VS Code'u kurun (henüz yoksa) ve dört eklentiyi: Live Server, Prettier — Code formatter, Auto Rename Tag, HTML CSS Support. Hazır olanları işaretleyin.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Install VS Code (if you don't have it yet) and four extensions: Live Server, Prettier — Code formatter, Auto Rename Tag, HTML CSS Support. Tick what is done.</p></div>
+            <div class="result">
+                <ul class="check">
+                    <li>VS Code</li>
+                    <li>Live Server</li>
+                    <li>Prettier — Code formatter</li>
+                    <li>Auto Rename Tag</li>
+                    <li>HTML CSS Support</li>
                 </ul>
-            </li>
-            <li>Проверьте, что всё работает</li>
-        </ol>
-
-        <div class="write-box">
-            VS Code установлен: Да / Нет<br><br>
-            Расширения:<br>
-            ☐ Live Server<br>
-            ☐ Prettier<br>
-            ☐ Auto Rename Tag<br>
-            ☐ HTML CSS Support<br>
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>VS Code запускается</li>
-                <li>Все 4 расширения установлены</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- ЗАДАНИЕ 1.6 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 1.6: Моя первая HTML-страница</span>
-            <div class="task-meta">
-                <span class="badge badge-medium">Среднее</span>
-                <span class="badge badge-time">15 минут</span>
             </div>
-        </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Окно расширений открывается клавишами <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>. Если в поиске несколько похожих, ставьте то, у которого больше всего скачиваний.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Giňeltmeler penjiresi <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> bilen açylýar. Gözlegde birnäçe meňzeş giňeltme bar bolsa, iň köp ýüklenenini gurnaň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Eklentiler penceresi <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> ile açılır. Aramada birkaç benzer eklenti varsa en çok indirileni kurun.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>The Extensions panel opens with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>. If search shows several similar ones, install the one with the most downloads.</p></div>
+            </div>
+        </article>
 
-        <div class="task-goal">Создать свою первую HTML-страницу и запустить её в браузере</div>
-
-        <h3>Условие:</h3>
-        <ol>
-            <li>Создайте папку <code>my-first-site</code> на рабочем столе</li>
-            <li>Откройте её в VS Code</li>
-            <li>Создайте файл <code>index.html</code></li>
-            <li>Напишите <code>!</code> + <code>Tab</code> для шаблона</li>
-            <li>Измените <code>lang="en"</code> на <code>lang="ru"</code></li>
-            <li>Измените <code>&lt;title&gt;</code> на своё название</li>
-            <li>Внутри <code>&lt;body&gt;</code> добавьте:
-                <ul>
-                    <li>Заголовок <code>&lt;h1&gt;</code> со своим именем</li>
-                    <li>Параграф <code>&lt;p&gt;</code> с приветствием</li>
-                    <li>Подзаголовок <code>&lt;h2&gt;</code> «Обо мне»</li>
-                    <li>Параграф с рассказом о себе</li>
-                    <li>Подзаголовок <code>&lt;h2&gt;</code> «Мои увлечения»</li>
-                    <li>Список <code>&lt;ul&gt;</code> с 3+ увлечениями</li>
+        <!-- 6 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 6</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 15 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Моя первая страница «Обо мне»</span><span data-l="tm">Meniň ilkinji sahypam «Men barada»</span><span data-l="tr">İlk sayfam «Hakkımda»</span><span data-l="en">My first page «About me»</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Создайте папку <code>my-first-site</code>, в ней файл <code>index.html</code>, и сделайте страницу о себе. На странице должны быть: главный заголовок с вашим именем, абзац-приветствие, подзаголовок «Обо мне» с абзацем о себе и подзаголовок «Мои увлечения» со списком минимум из трёх пунктов. Откройте страницу через Live Server.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p><code>my-first-site</code> bukjasyny, onuň içinde <code>index.html</code> faýlyny dörediň we özüňiz barada sahypa ýasaň. Sahypada şular bolmaly: adyňyz bilen esasy sözbaşy, salamlaşma abzasy, «Men barada» kiçi sözbaşy we özüňiz barada abzas, «Gyzyklanmalarym» kiçi sözbaşy we azyndan üç bentli sanaw. Sahypany Live Server arkaly açyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p><code>my-first-site</code> klasörünü, içinde <code>index.html</code> dosyasını oluşturun ve kendiniz hakkında bir sayfa yapın. Sayfada şunlar olmalı: adınızla bir ana başlık, bir selamlama paragrafı, «Hakkımda» alt başlığı ve kendiniz hakkında bir paragraf, «İlgi alanlarım» alt başlığı ve en az üç maddelik bir liste. Sayfayı Live Server ile açın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Create a folder <code>my-first-site</code> with a file <code>index.html</code> inside, and make a page about yourself. The page must have: a main heading with your name, a greeting paragraph, an «About me» subheading with a paragraph about you, and a «My hobbies» subheading with a list of at least three items. Open the page with Live Server.</p></div>
+            <div class="result">
+                <div class="result-title"><span data-l="ru">Что должно получиться (пример)</span><span data-l="tm">Şeýle bolmaly (mysal)</span><span data-l="tr">Sonuç böyle olmalı (örnek)</span><span data-l="en">What you should get (example)</span></div>
+                <div class="browser">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/index.html</span></div>
+                    <div class="page" data-l="ru"><h1>Привет! Я Аман</h1><p>Добро пожаловать на мою первую страницу.</p><h2>Обо мне</h2><p>Мне 15 лет, я учусь в 9 классе и хочу делать сайты.</p><h2>Мои увлечения</h2><ul><li>Футбол</li><li>Музыка</li><li>Программирование</li></ul></div>
+                    <div class="page" data-l="tm"><h1>Salam! Men Aman</h1><p>Ilkinji sahypama hoş geldiňiz.</p><h2>Men barada</h2><p>Men 15 ýaşymda, 9-njy synpda okaýaryn we saýt ýasamak isleýärin.</p><h2>Gyzyklanmalarym</h2><ul><li>Futbol</li><li>Saz</li><li>Programmirleme</li></ul></div>
+                    <div class="page" data-l="tr"><h1>Merhaba! Ben Aman</h1><p>İlk sayfama hoş geldiniz.</p><h2>Hakkımda</h2><p>15 yaşındayım, 9. sınıftayım ve site yapmak istiyorum.</p><h2>İlgi alanlarım</h2><ul><li>Futbol</li><li>Müzik</li><li>Programlama</li></ul></div>
+                    <div class="page" data-l="en"><h1>Hi! I'm Aman</h1><p>Welcome to my first page.</p><h2>About me</h2><p>I'm 15, I'm in 9th grade and I want to build websites.</p><h2>My hobbies</h2><ul><li>Football</li><li>Music</li><li>Programming</li></ul></div>
+                </div>
+                <div class="result-title" style="margin-top:.6rem;"><span data-l="ru">Проверьте себя</span><span data-l="tm">Özüňizi barlaň</span><span data-l="tr">Kendinizi kontrol edin</span><span data-l="en">Check yourself</span></div>
+                <ul class="check">
+                    <li><span data-l="ru">файл называется <code>index.html</code></span><span data-l="tm">faýlyň ady <code>index.html</code></span><span data-l="tr">dosyanın adı <code>index.html</code></span><span data-l="en">the file is called <code>index.html</code></span></li>
+                    <li><span data-l="ru">есть <code>&lt;!DOCTYPE html&gt;</code> и свой <code>&lt;title&gt;</code></span><span data-l="tm"><code>&lt;!DOCTYPE html&gt;</code> we öz <code>&lt;title&gt;</code>-yňyz bar</span><span data-l="tr"><code>&lt;!DOCTYPE html&gt;</code> ve kendi <code>&lt;title&gt;</code>'ınız var</span><span data-l="en">there is <code>&lt;!DOCTYPE html&gt;</code> and your own <code>&lt;title&gt;</code></span></li>
+                    <li><span data-l="ru"><code>&lt;h1&gt;</code> с вашим именем</span><span data-l="tm">adyňyz bilen <code>&lt;h1&gt;</code></span><span data-l="tr">adınızla <code>&lt;h1&gt;</code></span><span data-l="en"><code>&lt;h1&gt;</code> with your name</span></li>
+                    <li><span data-l="ru">два подзаголовка <code>&lt;h2&gt;</code></span><span data-l="tm">iki sany <code>&lt;h2&gt;</code> kiçi sözbaşy</span><span data-l="tr">iki <code>&lt;h2&gt;</code> alt başlık</span><span data-l="en">two <code>&lt;h2&gt;</code> subheadings</span></li>
+                    <li><span data-l="ru">минимум два абзаца <code>&lt;p&gt;</code></span><span data-l="tm">azyndan iki <code>&lt;p&gt;</code> abzas</span><span data-l="tr">en az iki <code>&lt;p&gt;</code> paragraf</span><span data-l="en">at least two <code>&lt;p&gt;</code> paragraphs</span></li>
+                    <li><span data-l="ru">список <code>&lt;ul&gt;</code> из 3+ пунктов <code>&lt;li&gt;</code></span><span data-l="tm">3+ <code>&lt;li&gt;</code> bentli <code>&lt;ul&gt;</code> sanaw</span><span data-l="tr">3+ <code>&lt;li&gt;</code> maddeli <code>&lt;ul&gt;</code> listesi</span><span data-l="en">a <code>&lt;ul&gt;</code> list with 3+ <code>&lt;li&gt;</code> items</span></li>
+                    <li><span data-l="ru">все теги закрыты</span><span data-l="tm">ähli tegler ýapylan</span><span data-l="tr">tüm etiketler kapalı</span><span data-l="en">all tags are closed</span></li>
+                    <li><span data-l="ru">открыто через Live Server</span><span data-l="tm">Live Server arkaly açylan</span><span data-l="tr">Live Server ile açıldı</span><span data-l="en">opened with Live Server</span></li>
                 </ul>
-            </li>
-            <li>Запустите через Live Server</li>
-        </ol>
-
-        <div class="example">
-<pre><code>&lt;!DOCTYPE html&gt;
-&lt;html lang="ru"&gt;
-&lt;head&gt;
-    &lt;meta charset="UTF-8"&gt;
-    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
-    &lt;title&gt;Страница Алексея&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;h1&gt;Привет! Я Алексей&lt;/h1&gt;
-    &lt;p&gt;Добро пожаловать на мой первый сайт!&lt;/p&gt;
-
-    &lt;h2&gt;Обо мне&lt;/h2&gt;
-    &lt;p&gt;Мне 16 лет. Я учусь в школе и мечтаю стать веб-разработчиком.&lt;/p&gt;
-
-    &lt;h2&gt;Мои увлечения&lt;/h2&gt;
-    &lt;ul&gt;
-        &lt;li&gt;Компьютерные игры&lt;/li&gt;
-        &lt;li&gt;Футбол&lt;/li&gt;
-        &lt;li&gt;Музыка&lt;/li&gt;
-    &lt;/ul&gt;
-
-    &lt;h2&gt;Мои цели&lt;/h2&gt;
-    &lt;p&gt;Научиться создавать красивые сайты и найти работу в IT.&lt;/p&gt;
-&lt;/body&gt;
-&lt;/html&gt;</code></pre>
-        </div>
-
-        <div class="hint">
-            <strong>Шпаргалка — частые ошибки новичков:</strong>
-            <ul>
-                <li>Забыли <code>&lt;!DOCTYPE html&gt;</code> в самом начале</li>
-                <li>Написали <code>lang="en"</code> вместо <code>lang="ru"</code></li>
-                <li>Забыли закрыть тег: написали <code>&lt;h1&gt;</code>, но не написали <code>&lt;/h1&gt;</code></li>
-                <li>Не сохранили файл перед просмотром (<code>Ctrl+S</code>!)</li>
-                <li>Назвали файл не <code>index.html</code>, а <code>Index.HTML</code> (регистр важен!)</li>
-            </ul>
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>Файл назван <code>index.html</code></li>
-                <li>Есть <code>&lt;!DOCTYPE html&gt;</code> и правильная структура</li>
-                <li>Есть заголовок <code>&lt;h1&gt;</code> с именем</li>
-                <li>Есть минимум 2 подзаголовка <code>&lt;h2&gt;</code></li>
-                <li>Есть минимум 2 параграфа <code>&lt;p&gt;</code></li>
-                <li>Есть список <code>&lt;ul&gt;</code> с минимум 3 пунктами</li>
-                <li>Страница открывается в браузере через Live Server</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- ЗАДАНИЕ 1.7 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 1.7: Добавь ещё контент (бонусное)</span>
-            <div class="task-meta">
-                <span class="badge badge-medium">Среднее</span>
-                <span class="badge badge-time">5 минут</span>
             </div>
-        </div>
-
-        <div class="task-goal">Закрепить работу с основными HTML-тегами</div>
-
-        <h3>Условие:</h3>
-        <p>Добавьте на свою страницу:</p>
-        <ol>
-            <li>Нумерованный список <code>&lt;ol&gt;</code> с вашим ТОП-3 (фильмы, игры, песни...)</li>
-            <li>Ссылку <code>&lt;a&gt;</code> на ваш любимый сайт</li>
-            <li>Горизонтальную линию <code>&lt;hr&gt;</code> для разделения секций</li>
-            <li>Жирный текст <code>&lt;strong&gt;</code> и курсив <code>&lt;em&gt;</code></li>
-        </ol>
-
-        <div class="hint">
-<pre><code>&lt;h2&gt;Мой ТОП-3 фильмов&lt;/h2&gt;
-&lt;ol&gt;
-    &lt;li&gt;Интерстеллар&lt;/li&gt;
-    &lt;li&gt;Начало&lt;/li&gt;
-    &lt;li&gt;Матрица&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;hr&gt;
-
-&lt;p&gt;Мой любимый сайт: &lt;a href="https://youtube.com"&gt;YouTube&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Важно:&lt;/strong&gt; я &lt;em&gt;очень&lt;/em&gt; люблю программирование!&lt;/p&gt;</code></pre>
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>Добавлен нумерованный список</li>
-                <li>Добавлена рабочая ссылка</li>
-                <li>Использованы теги <code>&lt;hr&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code></li>
-            </ul>
-        </div>
-    </div>
-
-    <hr>
-
-    <!-- ==================== ДОМАШНЕЕ ЗАДАНИЕ ==================== -->
-    <h2>📚 ДОМАШНЕЕ ЗАДАНИЕ</h2>
-
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">ДЗ 1: Расширь свою страницу</span>
-            <div class="task-meta">
-                <span class="badge badge-medium">Среднее</span>
-                <span class="badge badge-time">20 минут</span>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Начните с <code>!</code> + <kbd>Tab</kbd>, а потом пишите только внутри <code>&lt;body&gt;</code>. Каждый новый тег сразу закрывайте.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p><code>!</code> + <kbd>Tab</kbd> bilen başlaň, soň diňe <code>&lt;body&gt;</code>-niň içinde ýazyň. Her täze tegi derrew ýapyň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p><code>!</code> + <kbd>Tab</kbd> ile başlayın, sonra sadece <code>&lt;body&gt;</code>'nin içine yazın. Her yeni etiketi hemen kapatın.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Start with <code>!</code> + <kbd>Tab</kbd>, then write only inside <code>&lt;body&gt;</code>. Close every new tag right away.</p></div>
             </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 7</span><span class="chip bonus">★ <span data-l="ru">бонус</span><span data-l="tm">bonus</span><span data-l="tr">bonus</span><span data-l="en">bonus</span></span><span class="chip">⏱ 10 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">ТОП-3, ссылка и два новых тега</span><span data-l="tm">TOP-3, baglanyşyk we iki täze teg</span><span data-l="tr">İlk 3, bağlantı ve iki yeni etiket</span><span data-l="en">Top 3, a link and two new tags</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Добавьте на свою страницу раздел «Мой ТОП-3» с нумерованным списком <code>&lt;ol&gt;</code> (фильмы, игры или песни) и абзац со ссылкой <code>&lt;a&gt;</code> на ваш любимый сайт. Новые теги: <code>&lt;strong&gt;</code> делает текст жирным, <code>&lt;em&gt;</code> — курсивом. Выделите ими по одному слову.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Sahypaňyza belgili sanaw <code>&lt;ol&gt;</code> bilen «Meniň TOP-3-üm» bölümini (filmler, oýunlar ýa-da aýdymlar) we halaýan saýtyňyza <code>&lt;a&gt;</code> baglanyşykly abzas goşuň. Täze tegler: <code>&lt;strong&gt;</code> teksti galyň edýär, <code>&lt;em&gt;</code> — ýapgyt. Olaryň her biri bilen bir sözi belläň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Sayfanıza numaralı liste <code>&lt;ol&gt;</code> ile «İlk 3'üm» bölümünü (filmler, oyunlar veya şarkılar) ve sevdiğiniz siteye <code>&lt;a&gt;</code> bağlantısı olan bir paragraf ekleyin. Yeni etiketler: <code>&lt;strong&gt;</code> metni kalın yapar, <code>&lt;em&gt;</code> italik. Her biriyle bir kelimeyi vurgulayın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Add a «My top 3» section to your page with a numbered list <code>&lt;ol&gt;</code> (films, games or songs) and a paragraph with a link <code>&lt;a&gt;</code> to your favourite website. New tags: <code>&lt;strong&gt;</code> makes text bold, <code>&lt;em&gt;</code> makes it italic. Use each of them on one word.</p></div>
+            <div class="result">
+                <div class="result-title"><span data-l="ru">Что должно получиться (пример)</span><span data-l="tm">Şeýle bolmaly (mysal)</span><span data-l="tr">Sonuç böyle olmalı (örnek)</span><span data-l="en">What you should get (example)</span></div>
+                <div class="browser">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/index.html</span></div>
+                    <div class="page" data-l="ru"><h2>Мой ТОП-3 игр</h2><ol><li>Minecraft</li><li>FIFA</li><li>Roblox</li></ol><p>Мой любимый сайт: <a>YouTube</a></p><p>Я <strong>очень</strong> люблю <em>программирование</em>.</p></div>
+                    <div class="page" data-l="tm"><h2>Iň halaýan 3 oýnum</h2><ol><li>Minecraft</li><li>FIFA</li><li>Roblox</li></ol><p>Halaýan saýtym: <a>YouTube</a></p><p>Men <em>programmirlemäni</em> <strong>örän</strong> gowy görýärin.</p></div>
+                    <div class="page" data-l="tr"><h2>En sevdiğim 3 oyun</h2><ol><li>Minecraft</li><li>FIFA</li><li>Roblox</li></ol><p>En sevdiğim site: <a>YouTube</a></p><p><em>Programlamayı</em> <strong>çok</strong> seviyorum.</p></div>
+                    <div class="page" data-l="en"><h2>My top 3 games</h2><ol><li>Minecraft</li><li>FIFA</li><li>Roblox</li></ol><p>My favourite website: <a>YouTube</a></p><p>I <strong>really</strong> love <em>programming</em>.</p></div>
+                </div>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p><code>&lt;ol&gt;</code> устроен как <code>&lt;ul&gt;</code>, только пункты нумеруются сами. У <code>&lt;a&gt;</code> адрес пишется в <code>href</code> (вместе с <code>https://</code>), а текст ссылки — между тегами.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p><code>&lt;ol&gt;</code> <code>&lt;ul&gt;</code> ýaly gurlupdyr, diňe bentler özi belgilenýär. <code>&lt;a&gt;</code>-da salga <code>href</code>-de ýazylýar (<code>https://</code> bilen bilelikde), baglanyşygyň teksti bolsa tegleriň arasynda.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p><code>&lt;ol&gt;</code>, <code>&lt;ul&gt;</code> gibidir, sadece maddeler kendiliğinden numaralanır. <code>&lt;a&gt;</code>'da adres <code>href</code>'e yazılır (<code>https://</code> ile birlikte), bağlantı metni ise etiketlerin arasına.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p><code>&lt;ol&gt;</code> works like <code>&lt;ul&gt;</code>, but the items are numbered automatically. In <code>&lt;a&gt;</code>, the address goes in <code>href</code> (together with <code>https://</code>) and the link text goes between the tags.</p></div>
+            </div>
+        </article>
+    </section>
+
+    <!-- ============ ДОМАШНЕЕ ЗАДАНИЕ ============ -->
+    <section class="lesson" id="hw">
+        <div class="lesson-head">
+            <div class="lesson-num">🏠</div>
+            <div><h2><span data-l="ru">Домашнее задание</span><span data-l="tm">Öý işi</span><span data-l="tr">Ev ödevi</span><span data-l="en">Homework</span></h2><div class="sub"><span data-l="ru">Две части · около 30 минут</span><span data-l="tm">Iki bölek · takmynan 30 minut</span><span data-l="tr">İki bölüm · yaklaşık 30 dakika</span><span data-l="en">Two parts · about 30 minutes</span></div></div>
         </div>
 
-        <div class="task-goal">Закрепить все знания первого занятия</div>
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Часть</span><span data-l="tm">Bölek</span><span data-l="tr">Kısım</span><span data-l="en">Part</span> 1</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span></div>
+            <div class="task-title"><span data-l="ru">Дополни свою страницу</span><span data-l="tm">Sahypaňy doldur</span><span data-l="tr">Sayfanı geliştir</span><span data-l="en">Expand your page</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Добавьте на свою страницу ещё три раздела. Каждый раздел — подзаголовок <code>&lt;h2&gt;</code> и под ним абзац, список или ссылка. Идеи: «Мои любимые предметы», «Чему я хочу научиться», «Мой день», «Любимая музыка».</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Sahypaňyza ýene üç bölüm goşuň. Her bölüm — <code>&lt;h2&gt;</code> kiçi sözbaşy we onuň aşagynda abzas, sanaw ýa-da baglanyşyk. Pikirler: «Iň halaýan derslerim», «Nämäni öwrenmek isleýärin», «Meniň günüm», «Halaýan sazym».</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Sayfanıza üç bölüm daha ekleyin. Her bölüm bir <code>&lt;h2&gt;</code> alt başlık ve altında bir paragraf, liste veya bağlantıdır. Fikirler: «En sevdiğim dersler», «Ne öğrenmek istiyorum», «Günüm», «Sevdiğim müzik».</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Add three more sections to your page. Each section is an <code>&lt;h2&gt;</code> subheading with a paragraph, a list or a link under it. Ideas: «My favourite subjects», «What I want to learn», «My day», «Music I like».</p></div>
+        </article>
 
-        <h3>Часть 1: Дополни страницу</h3>
-        <p>Добавь на свою страницу <code>index.html</code> ещё минимум <strong>3 раздела</strong>. Идеи:</p>
-        <ul>
-            <li>«Мои любимые предметы в школе/вузе»</li>
-            <li>«Что я хочу научиться делать»</li>
-            <li>«Мои друзья»</li>
-            <li>«Любимая музыка / фильмы / игры»</li>
-            <li>«Мой распорядок дня»</li>
-        </ul>
-        <p>Используйте теги: <code>&lt;h2&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;ul&gt;</code> или <code>&lt;ol&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code></p>
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Часть</span><span data-l="tm">Bölek</span><span data-l="tr">Kısım</span><span data-l="en">Part</span> 2</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span></div>
+            <div class="task-title"><span data-l="ru">Исследуй три сайта в DevTools</span><span data-l="tm">Üç saýty DevTools-da öwren</span><span data-l="tr">Üç siteyi DevTools'ta incele</span><span data-l="en">Explore three websites in DevTools</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Откройте три любимых сайта и с помощью DevTools найдите на каждом теги <code>&lt;h1&gt;</code>, <code>&lt;img&gt;</code> и <code>&lt;a&gt;</code>. Заполните таблицу: «да» — тег нашёлся, «нет» — не нашёлся.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Üç halaýan saýtyňyzy açyň we DevTools arkaly her birinde <code>&lt;h1&gt;</code>, <code>&lt;img&gt;</code> we <code>&lt;a&gt;</code> teglerini tapyň. Tablisany dolduryň: «hawa» — teg tapyldy, «ýok» — tapylmady.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>En sevdiğiniz üç siteyi açın ve DevTools ile her birinde <code>&lt;h1&gt;</code>, <code>&lt;img&gt;</code> ve <code>&lt;a&gt;</code> etiketlerini bulun. Tabloyu doldurun: «evet» — etiket bulundu, «hayır» — bulunmadı.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Open three favourite websites and use DevTools to find the <code>&lt;h1&gt;</code>, <code>&lt;img&gt;</code> and <code>&lt;a&gt;</code> tags on each. Fill in the table: «yes» — the tag was found, «no» — it wasn't.</p></div>
+            <div class="result">
+                <table class="write">
+                    <tr><th>№</th><th><span data-l="ru">Сайт</span><span data-l="tm">Saýt</span><span data-l="tr">Site</span><span data-l="en">Website</span></th><th>&lt;h1&gt;</th><th>&lt;img&gt;</th><th>&lt;a&gt;</th></tr>
+                    <tr><td class="n">1</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td class="n">2</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td class="n">3</td><td></td><td></td><td></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Во вкладке Elements нажмите <kbd>Ctrl</kbd>+<kbd>F</kbd>, введите <code>&lt;h1</code> и нажмите <kbd>Enter</kbd>. Если <code>&lt;h1&gt;</code> нет — так бывает, запишите «нет».</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Elements goýmasynda <kbd>Ctrl</kbd>+<kbd>F</kbd> basyň, <code>&lt;h1</code> ýazyň we <kbd>Enter</kbd> basyň. <code>&lt;h1&gt;</code> ýok bolsa — şeýle hem bolýar, «ýok» diýip ýazyň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Elements sekmesinde <kbd>Ctrl</kbd>+<kbd>F</kbd>'ye basın, <code>&lt;h1</code> yazın ve <kbd>Enter</kbd>'a basın. <code>&lt;h1&gt;</code> yoksa — bu olabilir, «hayır» yazın.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>In the Elements tab press <kbd>Ctrl</kbd>+<kbd>F</kbd>, type <code>&lt;h1</code> and press <kbd>Enter</kbd>. If there is no <code>&lt;h1&gt;</code> — that happens, write «no».</p></div>
+            </div>
+        </article>
+    </section>
 
-        <div class="example">
-            <p><strong>Пример нового раздела:</strong></p>
-<pre><code>&lt;hr&gt;
-&lt;h2&gt;Мой ТОП-3 фильмов&lt;/h2&gt;
-&lt;p&gt;Вот мои &lt;strong&gt;самые любимые&lt;/strong&gt; фильмы:&lt;/p&gt;
-&lt;ol&gt;
-    &lt;li&gt;Интерстеллар — &lt;em&gt;лучший фильм о космосе&lt;/em&gt;&lt;/li&gt;
-    &lt;li&gt;Начало — &lt;em&gt;невероятный сюжет&lt;/em&gt;&lt;/li&gt;
-    &lt;li&gt;Матрица — &lt;em&gt;классика&lt;/em&gt;&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Подробнее о фильмах: &lt;a href="https://imdb.com"&gt;IMDb&lt;/a&gt;&lt;/p&gt;</code></pre>
-        </div>
+</main>
 
-        <h3>Часть 2: Исследуй сайты</h3>
-        <ol>
-            <li>Откройте DevTools (F12) на <strong>3 любимых сайтах</strong></li>
-            <li>Найдите на каждом сайте:
-                <ul>
-                    <li>Тег <code>&lt;h1&gt;</code> — главный заголовок</li>
-                    <li>Тег <code>&lt;img&gt;</code> — картинку</li>
-                    <li>Тег <code>&lt;a&gt;</code> — ссылку</li>
-                </ul>
-            </li>
-            <li>Попробуйте изменить текст и цвет через DevTools</li>
-        </ol>
-
-        <div class="write-box">
-            Сайт 1: ________________________<br>
-            h1 найден: Да / Нет. Текст: ________________________<br><br>
-            Сайт 2: ________________________<br>
-            h1 найден: Да / Нет. Текст: ________________________<br><br>
-            Сайт 3: ________________________<br>
-            h1 найден: Да / Нет. Текст: ________________________
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>Страница содержит минимум 5 разделов (2 с урока + 3 новых)</li>
-                <li>Использованы разные теги (h2, p, ul/ol, a, strong/em)</li>
-                <li>Заполнена таблица исследования 3 сайтов</li>
-            </ul>
-        </div>
-    </div>
-
-</div>
+<script src="../../js/slides.js"></script>
+<script>
+    // 💡 Подсказки: спрятать / показать (влияет и на печать)
+    document.querySelector('[data-action="hints"]').addEventListener('click', function () {
+        var off = document.body.classList.toggle('no-hints');
+        this.classList.toggle('off', off);
+        this.blur();
+    });
+</script>
 </body>
 </html>
