@@ -52,7 +52,7 @@ body {
 .kicker { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
 .doc-head h1 { font-size: 1.9rem; line-height: 1.15; color: var(--ink); font-weight: 700; margin-top: .15rem; }
 .fill { display: none; margin-top: .5rem; font-size: .95rem; color: #334155; }
-.fill span { display: inline-block; width: 14em; border-bottom: 1px solid #475569; margin: 0 2.2em 0 .4em; }
+.fill .line { display: inline-block; width: 14em; border-bottom: 1px solid #475569; margin: 0 2.2em 0 .4em; }
 
 .toc { display: flex; gap: .45rem; flex-wrap: wrap; align-items: center; font-size: .85rem; }
 .toc a { padding: .3rem .8rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent-dark); text-decoration: none; font-weight: 600; }
@@ -69,8 +69,8 @@ body {
 .lesson-head h2 { font-size: 1.5rem; line-height: 1.2; color: var(--ink); font-weight: 700; }
 .lesson-head .sub { font-size: .85rem; color: var(--muted); }
 
-h3 { font-size: 1.08rem; line-height: 1.3; color: var(--accent-dark); margin: 1.2rem 0 .35rem; display: flex; align-items: center; gap: .55rem; }
-h3::before { content: ""; flex: 0 0 .32rem; height: 1.1em; border-radius: 3px; background: var(--accent); }
+h3 { font-size: 1.08rem; line-height: 1.3; color: var(--accent-dark); margin: 1.2rem 0 .35rem; }
+h3::before { content: ""; display: inline-block; width: .32rem; height: 1.1em; vertical-align: -.2em; margin-right: .55rem; border-radius: 3px; background: var(--accent); }
 p { margin: .3rem 0; }
 ul, ol { margin: .3rem 0 .3rem 1.4rem; }
 li { margin: .15rem 0; }
@@ -205,3 +205,34 @@ tr:nth-child(even) td { background: #fafafa; }
     .r-sel { color: #a3125a; } .r-prop { color: #0b5c8a; } .r-val { color: #0f6b2f; }
     a { color: inherit; text-decoration: none; }
 }
+
+/* ==========================================================
+   Языки: RU · TM · TR · EN (js/slides.js ставит на <body> класс l-ru / l-tm / l-tr / l-en).
+   Печатается только выбранный язык.
+   ========================================================== */
+body:not(.l-ru) [data-l="ru"], body:not(.l-tm) [data-l="tm"],
+body:not(.l-tr) [data-l="tr"], body:not(.l-en) [data-l="en"] { display: none !important; }
+
+.tb-langs { display: flex; gap: 2px; background: #16141f; padding: 3px; border-radius: 10px; }
+.topbar .tb-langs button { padding: 5px 10px; font-weight: 700; font-size: 13px; letter-spacing: .03em; }
+.topbar .tb-langs button.on { background: #f1f5f9; color: #16141f; }
+
+body.l-tm .box.analogy::before { content: "🎨 Meňzetme"; }
+body.l-tr .box.analogy::before { content: "🎨 Benzetme"; }
+body.l-en .box.analogy::before { content: "🎨 Analogy"; }
+body.l-tm .box.important::before { content: "❗ Möhüm"; }
+body.l-tr .box.important::before { content: "❗ Önemli"; }
+body.l-en .box.important::before { content: "❗ Important"; }
+body.l-tm .box.mistake::before { content: "🚫 Ýygy ýalňyşlyk"; }
+body.l-tr .box.mistake::before { content: "🚫 Sık yapılan hata"; }
+body.l-en .box.mistake::before { content: "🚫 Common mistake"; }
+body.l-tm .box.tip::before { content: "🏆 Maslahat"; }
+body.l-tr .box.tip::before { content: "🏆 İpucu"; }
+body.l-en .box.tip::before { content: "🏆 Tip"; }
+body.l-tm .box.home::before { content: "🏠 Öýde"; }
+body.l-tr .box.home::before { content: "🏠 Evde"; }
+body.l-en .box.home::before { content: "🏠 At home"; }
+body.l-tm .notebook::before { content: "✍️ Depderiňe ýaz"; }
+body.l-tr .notebook::before { content: "✍️ Defterine yaz"; }
+body.l-en .notebook::before { content: "✍️ Write it in your notebook"; }
+.box[data-title]::before { content: attr(data-title) !important; }
