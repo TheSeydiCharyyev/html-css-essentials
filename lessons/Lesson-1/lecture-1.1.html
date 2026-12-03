@@ -6,39 +6,51 @@
     <title>Урок 1.1 — Как работает интернет и веб</title>
     <link rel="stylesheet" href="../../css/slides.css">
 </head>
-<body>
+<body class="l-ru"
+      data-title-ru="Урок 1.1 — Как работает интернет и веб"
+      data-title-tm="Bölüm 1.1 — Internet we web nähili işleýär"
+      data-title-tr="Bölüm 1.1 — İnternet ve web nasıl çalışır"
+      data-title-en="Part 1.1 — How the internet and the web work">
 
 <header class="topbar">
-    <a href="../../index.html">← Курс</a>
-    <span class="tb-title">Занятие 1 · Введение в веб-разработку</span>
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 1 · Введение в веб-разработку</span><span data-l="tm">Sapak 1 · Web-işläp taýýarlamaga giriş</span><span data-l="tr">Ders 1 · Web geliştirmeye giriş</span><span data-l="en">Lesson 1 · Introduction to web development</span></span>
     <nav class="tb-lessons">
-        <a href="lecture-1.1.html" class="on">Урок 1.1</a>
-        <a href="lecture-1.2.html">Урок 1.2</a>
-        <a href="lecture-1.3.html">Урок 1.3</a>
+        <a href="lecture-1.1.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1.1</a>
+        <a href="lecture-1.2.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1.2</a>
+        <a href="lecture-1.3.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1.3</a>
     </nav>
     <span class="tb-gap"></span>
-    <a href="student.html">📓 Конспект</a>
-    <a href="tasks.html">📋 Задания</a>
-    <button type="button" data-action="fullscreen" title="Полный экран (F)">⛶ Экран</button>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
 </header>
 
 <main class="viewport">
-<div class="deck" data-label="Занятие 1 · Урок 1.1 — Как работает интернет и веб">
+<div class="deck"
+     data-label-ru="Занятие 1 · Урок 1.1 — Как работает интернет и веб"
+     data-label-tm="Sapak 1 · Bölüm 1.1 — Internet we web nähili işleýär"
+     data-label-tr="Ders 1 · Bölüm 1.1 — İnternet ve web nasıl çalışır"
+     data-label-en="Lesson 1 · Part 1.1 — How the internet and the web work">
 
     <!-- 1 -->
     <section class="slide cover">
         <div class="cover-num">1.1</div>
         <div class="cover-main">
-            <div class="kicker">Занятие 1 · Урок 1 из 3</div>
-            <h1>Как работает интернет и веб</h1>
-            <p class="lead">Откуда взялся интернет, что происходит, когда вы открываете сайт, и чем мы будем пользоваться весь курс.</p>
+            <div class="kicker"><span data-l="ru">Занятие 1 · Урок 1 из 3</span><span data-l="tm">Sapak 1 · 3 bölümiň 1-njisi</span><span data-l="tr">Ders 1 · Bölüm 1 / 3</span><span data-l="en">Lesson 1 · Part 1 of 3</span></div>
+            <h1><span data-l="ru">Как работает интернет и веб</span><span data-l="tm">Internet we web nähili işleýär</span><span data-l="tr">İnternet ve web nasıl çalışır</span><span data-l="en">How the internet and the web work</span></h1>
+            <p class="lead" data-l="ru">Откуда взялся интернет, что происходит, когда вы открываете сайт, и чем мы будем пользоваться весь курс.</p>
+            <p class="lead" data-l="tm">Internet nähili döräpdir, saýt açylanda näme bolýar we kursuň dowamynda haýsy gurallary ulanarys.</p>
+            <p class="lead" data-l="tr">İnternet nereden çıktı, bir siteyi açtığınızda ne oluyor ve kurs boyunca neleri kullanacağız.</p>
+            <p class="lead" data-l="en">Where the internet came from, what happens when you open a website, and the tools we will use throughout the course.</p>
             <div class="goals">
-                <div class="goals-title">После урока вы сможете</div>
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
                 <ul>
-                    <li>рассказать, как появились интернет и веб;</li>
-                    <li>объяснить, что такое клиент, сервер, URL, DNS и HTTPS;</li>
-                    <li>отличить интернет от веба;</li>
-                    <li>открыть DevTools и заглянуть «под капот» сайта.</li>
+                    <li><span data-l="ru">рассказать, как появились интернет и веб;</span><span data-l="tm">internetiň we webiň nähili döränini gürrüň bermek;</span><span data-l="tr">internetin ve webin nasıl ortaya çıktığını anlatmak;</span><span data-l="en">tell how the internet and the web appeared;</span></li>
+                    <li><span data-l="ru">объяснить, что такое клиент, сервер, URL, DNS и HTTPS;</span><span data-l="tm">klient, serwer, URL, DNS we HTTPS näme diýmekdigini düşündirmek;</span><span data-l="tr">istemci, sunucu, URL, DNS ve HTTPS'in ne olduğunu açıklamak;</span><span data-l="en">explain what a client, a server, URL, DNS and HTTPS are;</span></li>
+                    <li><span data-l="ru">отличить интернет от веба;</span><span data-l="tm">interneti webden tapawutlandyrmak;</span><span data-l="tr">interneti webden ayırt etmek;</span><span data-l="en">tell the internet and the web apart;</span></li>
+                    <li><span data-l="ru">открыть DevTools и заглянуть «под капот» сайта.</span><span data-l="tm">DevTools-y açyp, saýtyň «içine» seretmek.</span><span data-l="tr">DevTools'u açıp bir sitenin «kaputunun altına» bakmak.</span><span data-l="en">open DevTools and look «under the hood» of a website.</span></li>
                 </ul>
             </div>
         </div>
@@ -46,241 +58,268 @@
 
     <!-- 2 -->
     <section class="slide">
-        <div class="kicker">Знакомство с курсом</div>
-        <h2>Наш маршрут: от первой страницы до своего сайта</h2>
+        <div class="kicker"><span data-l="ru">Знакомство с курсом</span><span data-l="tm">Kurs bilen tanyşlyk</span><span data-l="tr">Kursla tanışma</span><span data-l="en">Meet the course</span></div>
+        <h2><span data-l="ru">Наш маршрут: от первой страницы до своего сайта</span><span data-l="tm">Ýolumyz: ilkinji sahypadan öz saýtyňa çenli</span><span data-l="tr">Yolumuz: ilk sayfadan kendi sitene</span><span data-l="en">Our route: from the first page to your own website</span></h2>
         <div class="route">
-            <div class="mod now"><b>1</b>Введение и инструменты</div>
-            <div class="mod"><b>2</b>Основы HTML</div>
-            <div class="mod"><b>3</b>Основы CSS</div>
-            <div class="mod"><b>4</b>Таблицы, формы, мультимедиа</div>
+            <div class="mod now"><b>1</b><span data-l="ru">Введение и инструменты</span><span data-l="tm">Giriş we gurallar</span><span data-l="tr">Giriş ve araçlar</span><span data-l="en">Introduction and tools</span></div>
+            <div class="mod"><b>2</b><span data-l="ru">Основы HTML</span><span data-l="tm">HTML-iň esaslary</span><span data-l="tr">HTML temelleri</span><span data-l="en">HTML basics</span></div>
+            <div class="mod"><b>3</b><span data-l="ru">Основы CSS</span><span data-l="tm">CSS-iň esaslary</span><span data-l="tr">CSS temelleri</span><span data-l="en">CSS basics</span></div>
+            <div class="mod"><b>4</b><span data-l="ru">Таблицы, формы, мультимедиа</span><span data-l="tm">Tablisalar, formalar, multimedia</span><span data-l="tr">Tablolar, formlar, multimedya</span><span data-l="en">Tables, forms, multimedia</span></div>
             <div class="mod"><b>5</b>Flexbox</div>
             <div class="mod"><b>6</b>CSS Grid</div>
-            <div class="mod"><b>7</b>Адаптивный дизайн</div>
-            <div class="mod"><b>8</b>Анимации и переходы</div>
+            <div class="mod"><b>7</b><span data-l="ru">Адаптивный дизайн</span><span data-l="tm">Adaptiw dizaýn</span><span data-l="tr">Duyarlı tasarım</span><span data-l="en">Responsive design</span></div>
+            <div class="mod"><b>8</b><span data-l="ru">Анимации и переходы</span><span data-l="tm">Animasiýalar we geçişler</span><span data-l="tr">Animasyonlar ve geçişler</span><span data-l="en">Animations and transitions</span></div>
             <div class="mod"><b>9</b>Bootstrap</div>
             <div class="mod"><b>10</b>Tailwind CSS</div>
-            <div class="mod"><b>11</b>Вёрстка по макетам Figma</div>
-            <div class="mod final"><b>12</b>Финальный проект</div>
+            <div class="mod"><b>11</b><span data-l="ru">Вёрстка по макетам Figma</span><span data-l="tm">Figma maketleri boýunça sahypa ýasamak</span><span data-l="tr">Figma tasarımlarından sayfa kodlama</span><span data-l="en">Building pages from Figma designs</span></div>
+            <div class="mod final"><b>12</b><span data-l="ru">Финальный проект</span><span data-l="tm">Jemleýji taslama</span><span data-l="tr">Final projesi</span><span data-l="en">Final project</span></div>
         </div>
-        <p class="muted small">Мы здесь — модуль 1. В конце курса каждый сделает свой собственный сайт.</p>
+        <p class="muted small" data-l="ru">Мы здесь — модуль 1. В конце курса каждый сделает свой собственный сайт.</p>
+        <p class="muted small" data-l="tm">Biz şu wagt 1-nji modulda. Kursuň ahyrynda her biriňiz öz saýtyňyzy ýasarsyňyz.</p>
+        <p class="muted small" data-l="tr">Şu an 1. modüldeyiz. Kursun sonunda herkes kendi sitesini yapacak.</p>
+        <p class="muted small" data-l="en">We are in module 1. By the end of the course everyone will build their own website.</p>
     </section>
 
     <!-- 3 -->
     <section class="slide">
-        <div class="kicker">Знакомство с курсом</div>
-        <h2>Как устроено каждое занятие</h2>
+        <div class="kicker"><span data-l="ru">Знакомство с курсом</span><span data-l="tm">Kurs bilen tanyşlyk</span><span data-l="tr">Kursla tanışma</span><span data-l="en">Meet the course</span></div>
+        <h2><span data-l="ru">Как устроено каждое занятие</span><span data-l="tm">Her sapak nähili gurnalan</span><span data-l="tr">Her ders nasıl işler</span><span data-l="en">How every lesson works</span></h2>
         <div class="cols-3">
             <div class="card purple">
                 <div class="ico">👨‍🏫</div>
-                <h3>Лекция</h3>
-                Смотрим слайды, обсуждаем и пробуем вместе на экране.
+                <h3><span data-l="ru">Лекция</span><span data-l="tm">Leksiýa</span><span data-l="tr">Anlatım</span><span data-l="en">Lecture</span></h3>
+                <span data-l="ru">Смотрим слайды, обсуждаем и пробуем вместе на экране.</span><span data-l="tm">Slaýdlara seredýäris, maslahatlaşýarys we ekranda bilelikde synap görýäris.</span><span data-l="tr">Slaytlara bakıyor, tartışıyor ve ekranda birlikte deniyoruz.</span><span data-l="en">We watch the slides, discuss and try things together on the screen.</span>
             </div>
             <div class="card blue">
                 <div class="ico">📓</div>
-                <h3>Конспект</h3>
-                Главное из лекции коротко — чтобы повторить дома.
+                <h3><span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></h3>
+                <span data-l="ru">Главное из лекции коротко — чтобы повторить дома.</span><span data-l="tm">Leksiýanyň esasy zatlary gysgaça — öýde gaýtalamak üçin.</span><span data-l="tr">Anlatımın özü kısaca — evde tekrar etmek için.</span><span data-l="en">The key points of the lecture in short — to review at home.</span>
             </div>
             <div class="card green">
                 <div class="ico">📋</div>
-                <h3>Задания</h3>
-                Делаем сами на компьютере. Код учат только руками.
+                <h3><span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></h3>
+                <span data-l="ru">Делаем сами на компьютере. Код учат только руками.</span><span data-l="tm">Kompýuterde özümiz edýäris. Kody diňe öz eliň bilen ýazyp öwrenip bolýar.</span><span data-l="tr">Bilgisayarda kendimiz yapıyoruz. Kod ancak elle yazarak öğrenilir.</span><span data-l="en">We do them ourselves on the computer. You only learn code by writing it.</span>
             </div>
         </div>
-        <div class="box tip">Смотреть, как пишет код учитель, мало. Каждый пример из лекции повторяйте у себя — так он запомнится намного лучше.</div>
+        <div class="box tip"><span data-l="ru">Смотреть, как пишет код учитель, мало. Каждый пример из лекции повторяйте у себя — так он запомнится намного лучше.</span><span data-l="tm">Mugallymyň kod ýazyşyna seretmek ýeterlik däl. Leksiýadaky her mysaly öz kompýuteriňizde gaýtalaň — şeýdip ol has gowy ýatda galar.</span><span data-l="tr">Öğretmenin kod yazmasını izlemek yetmez. Anlatımdaki her örneği kendi bilgisayarınızda tekrarlayın — böylece çok daha iyi akılda kalır.</span><span data-l="en">Watching the teacher write code is not enough. Repeat every example from the lecture on your own computer — that way you will remember it much better.</span></div>
     </section>
 
     <!-- 4 -->
     <section class="slide">
-        <div class="kicker">Разминка</div>
-        <h2>🤔 Как вы думаете?</h2>
+        <div class="kicker"><span data-l="ru">Разминка</span><span data-l="tm">Gyzdyrma</span><span data-l="tr">Isınma</span><span data-l="en">Warm-up</span></div>
+        <h2><span data-l="ru">🤔 Как вы думаете?</span><span data-l="tm">🤔 Siz nähili pikir edýärsiňiz?</span><span data-l="tr">🤔 Sizce?</span><span data-l="en">🤔 What do you think?</span></h2>
         <div class="qlist">
             <div>
-                <div class="q">1. Сколько компьютеров было в самой первой компьютерной сети в 1969 году?</div>
-                <div class="a step">Всего <b>4</b>: они стояли в университетах и научных центрах США.</div>
+                <div class="q"><span data-l="ru">1. Сколько компьютеров было в самой первой компьютерной сети в 1969 году?</span><span data-l="tm">1. 1969-njy ýyldaky iň ilkinji kompýuter ulgamynda näçe kompýuter bardy?</span><span data-l="tr">1. 1969'daki ilk bilgisayar ağında kaç bilgisayar vardı?</span><span data-l="en">1. How many computers were in the very first computer network in 1969?</span></div>
+                <div class="a step"><span data-l="ru">Всего <b>4</b>: они стояли в университетах и научных центрах США.</span><span data-l="tm">Bary-ýogy <b>4</b>: olar ABŞ-nyň uniwersitetlerinde we ylmy merkezlerinde durdy.</span><span data-l="tr">Sadece <b>4</b>: ABD'deki üniversitelerde ve araştırma merkezlerindeydiler.</span><span data-l="en">Only <b>4</b>: they were in universities and research centres in the USA.</span></div>
             </div>
             <div>
-                <div class="q">2. Сколько сайтов в интернете сегодня?</div>
-                <div class="a step">Больше <b>миллиарда</b>.</div>
+                <div class="q"><span data-l="ru">2. Сколько сайтов в интернете сегодня?</span><span data-l="tm">2. Häzir internetde näçe saýt bar?</span><span data-l="tr">2. Bugün internette kaç site var?</span><span data-l="en">2. How many websites are on the internet today?</span></div>
+                <div class="a step"><span data-l="ru">Больше <b>миллиарда</b>.</span><span data-l="tm"><b>Bir milliarddan</b> gowrak.</span><span data-l="tr"><b>Bir milyardan</b> fazla.</span><span data-l="en">More than <b>a billion</b>.</span></div>
             </div>
             <div>
-                <div class="q">3. Сколько лет вебу — сайтам, которые открываются в браузере?</div>
-                <div class="a step">Около <b>35 лет</b>: первый сайт появился в 1991 году.</div>
+                <div class="q"><span data-l="ru">3. Сколько лет вебу — сайтам, которые открываются в браузере?</span><span data-l="tm">3. Web näçe ýaşynda — ýagny brauzerde açylýan saýtlar?</span><span data-l="tr">3. Web kaç yaşında — yani tarayıcıda açılan siteler?</span><span data-l="en">3. How old is the web — the websites you open in a browser?</span></div>
+                <div class="a step"><span data-l="ru">Около <b>35 лет</b>: первый сайт появился в 1991 году.</span><span data-l="tm">Takmynan <b>35 ýyl</b>: ilkinji saýt 1991-nji ýylda peýda boldy.</span><span data-l="tr">Yaklaşık <b>35 yıl</b>: ilk site 1991'de ortaya çıktı.</span><span data-l="en">About <b>35 years</b>: the first website appeared in 1991.</span></div>
             </div>
         </div>
     </section>
 
     <!-- 5 -->
     <section class="slide">
-        <div class="kicker">История · часть 1</div>
-        <h2>От военной сети до веба</h2>
+        <div class="kicker"><span data-l="ru">История · часть 1</span><span data-l="tm">Taryh · 1-nji bölek</span><span data-l="tr">Tarih · 1. kısım</span><span data-l="en">History · part 1</span></div>
+        <h2><span data-l="ru">От военной сети до веба</span><span data-l="tm">Harby ulgamdan webe çenli</span><span data-l="tr">Askerî ağdan webe</span><span data-l="en">From a military network to the web</span></h2>
         <div class="timeline">
-            <div class="tl"><span class="yr">1969 · ARPANET</span>Министерство обороны США соединило в сеть 4 компьютера. Идея: в сети нет одного главного компьютера — если один сломается, остальные продолжат работать. Это первая компьютерная сеть.</div>
-            <div class="tl"><span class="yr">1983 · Интернет</span>Появился <b>TCP/IP</b> — единый «язык», на котором разные сети могут общаться друг с другом. Этот год считают днём рождения интернета. Сайтов ещё нет: только текст в терминале.</div>
-            <div class="tl"><span class="yr">1989 · Веб</span>Учёный <b>Тим Бернерс-Ли</b> из CERN придумал три вещи: <b>HTML</b> (язык страниц), <b>URL</b> (адреса страниц) и <b>HTTP</b> (правила передачи страниц).</div>
-            <div class="tl"><span class="yr">1991 · Первый сайт</span>Простая текстовая страница со ссылками: без картинок, цветов и анимаций. Но с неё началась эпоха, в которой мы живём.</div>
+            <div class="tl"><span class="yr">1969 · ARPANET</span><span data-l="ru">Министерство обороны США соединило в сеть 4 компьютера. Идея: в сети нет одного главного компьютера — если один сломается, остальные продолжат работать. Это первая компьютерная сеть.</span><span data-l="tm">ABŞ-nyň Goranmak ministrligi 4 kompýuteri bir ulgama birikdirdi. Pikir şeýle: ulgamda ýekeje baş kompýuter ýok — biri bozulsa, beýlekiler işlemegini dowam etdirýär. Bu ilkinji kompýuter ulgamy.</span><span data-l="tr">ABD Savunma Bakanlığı 4 bilgisayarı bir ağa bağladı. Fikir şuydu: ağda tek bir ana bilgisayar yok — biri bozulursa diğerleri çalışmaya devam eder. Bu ilk bilgisayar ağıydı.</span><span data-l="en">The US Department of Defense connected 4 computers into a network. The idea: there is no single main computer — if one breaks, the others keep working. This was the first computer network.</span></div>
+            <div class="tl"><span class="yr">1983 · <span data-l="ru">Интернет</span><span data-l="tm">Internet</span><span data-l="tr">İnternet</span><span data-l="en">The internet</span></span><span data-l="ru">Появился <b>TCP/IP</b> — единый «язык», на котором разные сети могут общаться друг с другом. Этот год считают днём рождения интернета. Сайтов ещё нет: только текст в терминале.</span><span data-l="tm"><b>TCP/IP</b> peýda boldy — dürli ulgamlaryň biri-biri bilen gepleşip bilýän umumy «dili». Bu ýyl internetiň doglan güni hasaplanýar. Entek saýt ýok: terminalda diňe tekst.</span><span data-l="tr"><b>TCP/IP</b> ortaya çıktı — farklı ağların birbiriyle konuşabildiği ortak bir «dil». Bu yıl internetin doğum günü sayılır. Henüz site yok: terminalde sadece metin.</span><span data-l="en"><b>TCP/IP</b> appeared — a common «language» that lets different networks talk to each other. This year is counted as the birthday of the internet. No websites yet: only text in a terminal.</span></div>
+            <div class="tl"><span class="yr">1989 · <span data-l="ru">Веб</span><span data-l="tm">Web</span><span data-l="tr">Web</span><span data-l="en">The web</span></span><span data-l="ru">Учёный <b>Тим Бернерс-Ли</b> из CERN придумал три вещи: <b>HTML</b> (язык страниц), <b>URL</b> (адреса страниц) и <b>HTTP</b> (правила передачи страниц).</span><span data-l="tm">CERN-den alym <b>Tim Berners-Li</b> üç zady oýlap tapdy: <b>HTML</b> (sahypalaryň dili), <b>URL</b> (sahypalaryň salgysy) we <b>HTTP</b> (sahypalary geçirmegiň düzgünleri).</span><span data-l="tr">CERN'den bilim insanı <b>Tim Berners-Lee</b> üç şey icat etti: <b>HTML</b> (sayfaların dili), <b>URL</b> (sayfa adresleri) ve <b>HTTP</b> (sayfa aktarım kuralları).</span><span data-l="en">Scientist <b>Tim Berners-Lee</b> at CERN invented three things: <b>HTML</b> (the language of pages), <b>URL</b> (page addresses) and <b>HTTP</b> (the rules for sending pages).</span></div>
+            <div class="tl"><span class="yr">1991 · <span data-l="ru">Первый сайт</span><span data-l="tm">Ilkinji saýt</span><span data-l="tr">İlk site</span><span data-l="en">The first website</span></span><span data-l="ru">Простая текстовая страница со ссылками: без картинок, цветов и анимаций. Но с неё началась эпоха, в которой мы живём.</span><span data-l="tm">Baglanyşykly ýönekeý tekst sahypasy: surat, reňk we animasiýa ýok. Emma biziň ýaşaýan döwrümiz şondan başlandy.</span><span data-l="tr">Bağlantılı basit bir metin sayfası: resim, renk ve animasyon yok. Ama içinde yaşadığımız çağ onunla başladı.</span><span data-l="en">A simple text page with links: no pictures, colours or animations. But the era we live in started with it.</span></div>
         </div>
     </section>
 
     <!-- 6 -->
     <section class="slide">
-        <div class="kicker">История · часть 2</div>
-        <h2>Веб становится таким, как сейчас</h2>
+        <div class="kicker"><span data-l="ru">История · часть 2</span><span data-l="tm">Taryh · 2-nji bölek</span><span data-l="tr">Tarih · 2. kısım</span><span data-l="en">History · part 2</span></div>
+        <h2><span data-l="ru">Веб становится таким, как сейчас</span><span data-l="tm">Web häzirki görnüşine gelýär</span><span data-l="tr">Web bugünkü hâline geliyor</span><span data-l="en">The web becomes what it is today</span></h2>
         <div class="timeline">
-            <div class="tl"><span class="yr">1993 · Mosaic</span>Первый популярный браузер, который показывал картинки прямо рядом с текстом. Веб стал понятен обычным людям, а не только учёным.</div>
-            <div class="tl"><span class="yr">1996 · CSS</span>Появился язык оформления страниц. До него весь дизайн писали прямо внутри HTML. CSS отделил содержимое от внешнего вида.</div>
-            <div class="tl"><span class="yr">Конец 90-х · Бум</span>Появились Amazon, eBay, Google. Каждой компании нужен сайт — веб-разработчики стали очень нужны.</div>
-            <div class="tl"><span class="yr">2004–2010 · Web 2.0</span>Facebook, YouTube, Twitter, Instagram. Пользователи сами создают контент, а JavaScript становится важнейшей технологией.</div>
-            <div class="tl"><span class="yr">Сегодня</span>Больше миллиарда сайтов. А основа всё та же: <b>HTML, CSS и JavaScript</b>.</div>
+            <div class="tl"><span class="yr">1993 · Mosaic</span><span data-l="ru">Первый популярный браузер, который показывал картинки прямо рядом с текстом. Веб стал понятен обычным людям, а не только учёным.</span><span data-l="tm">Suratlary gös-göni tekstiň ýanynda görkezýän ilkinji meşhur brauzer. Web diňe alymlara däl, adaty adamlara-da düşnükli boldy.</span><span data-l="tr">Resimleri doğrudan metnin yanında gösteren ilk popüler tarayıcı. Web sadece bilim insanları için değil, sıradan insanlar için de anlaşılır oldu.</span><span data-l="en">The first popular browser that showed pictures right next to the text. The web became clear to ordinary people, not only to scientists.</span></div>
+            <div class="tl"><span class="yr">1996 · CSS</span><span data-l="ru">Появился язык оформления страниц. До него весь дизайн писали прямо внутри HTML. CSS отделил содержимое от внешнего вида.</span><span data-l="tm">Sahypalary bezemegiň dili peýda boldy. Ondan öň ähli dizaýny gös-göni HTML-iň içinde ýazýardylar. CSS mazmuny daşky görnüşden aýyrdy.</span><span data-l="tr">Sayfa tasarım dili ortaya çıktı. Ondan önce tüm tasarım doğrudan HTML'in içine yazılırdı. CSS içeriği görünümden ayırdı.</span><span data-l="en">A language for styling pages appeared. Before it, all design was written right inside the HTML. CSS separated content from appearance.</span></div>
+            <div class="tl"><span class="yr"><span data-l="ru">Конец 90-х · Бум</span><span data-l="tm">90-njy ýyllaryň ahyry · Galkynyş</span><span data-l="tr">90'ların sonu · Patlama</span><span data-l="en">Late 90s · The boom</span></span><span data-l="ru">Появились Amazon, eBay, Google. Каждой компании нужен сайт — веб-разработчики стали очень нужны.</span><span data-l="tm">Amazon, eBay, Google peýda boldy. Her kompaniýa saýt gerek bolup başlady — web-programmistler örän gerekli boldy.</span><span data-l="tr">Amazon, eBay, Google ortaya çıktı. Her şirketin bir siteye ihtiyacı oldu — web geliştiriciler çok aranır oldu.</span><span data-l="en">Amazon, eBay and Google appeared. Every company needed a website — web developers were suddenly in great demand.</span></div>
+            <div class="tl"><span class="yr">2004–2010 · Web 2.0</span><span data-l="ru">Facebook, YouTube, Twitter, Instagram. Пользователи сами создают контент, а JavaScript становится важнейшей технологией.</span><span data-l="tm">Facebook, YouTube, Twitter, Instagram. Ulanyjylar mazmuny özleri döredýär, JavaScript bolsa iň möhüm tehnologiýa öwrülýär.</span><span data-l="tr">Facebook, YouTube, Twitter, Instagram. Kullanıcılar içeriği kendileri üretiyor, JavaScript en önemli teknolojilerden biri oluyor.</span><span data-l="en">Facebook, YouTube, Twitter, Instagram. Users create content themselves, and JavaScript becomes a key technology.</span></div>
+            <div class="tl"><span class="yr"><span data-l="ru">Сегодня</span><span data-l="tm">Häzir</span><span data-l="tr">Bugün</span><span data-l="en">Today</span></span><span data-l="ru">Больше миллиарда сайтов. А основа всё та же: <b>HTML, CSS и JavaScript</b>.</span><span data-l="tm">Bir milliarddan gowrak saýt. Esasy bolsa öňküsi ýaly: <b>HTML, CSS we JavaScript</b>.</span><span data-l="tr">Bir milyardan fazla site. Temel ise hâlâ aynı: <b>HTML, CSS ve JavaScript</b>.</span><span data-l="en">More than a billion websites. And the basis is still the same: <b>HTML, CSS and JavaScript</b>.</span></div>
         </div>
     </section>
 
     <!-- 7 -->
     <section class="slide">
-        <div class="kicker">История</div>
-        <h2>Человек, который придумал веб</h2>
+        <div class="kicker"><span data-l="ru">История</span><span data-l="tm">Taryh</span><span data-l="tr">Tarih</span><span data-l="en">History</span></div>
+        <h2><span data-l="ru">Человек, который придумал веб</span><span data-l="tm">Webi oýlap tapan adam</span><span data-l="tr">Webi icat eden adam</span><span data-l="en">The man who invented the web</span></h2>
         <div class="person">
             <div class="avatar">👨‍🔬</div>
             <div>
-                <h3>Сэр Тим Бернерс-Ли</h3>
-                <div class="role">Британский учёный, изобретатель World Wide Web</div>
-                <p>В 1989 году, работая в CERN, он придумал <b>HTML, URL и HTTP</b> — три основы, на которых стоит весь веб. Он мог брать деньги за своё изобретение, но сделал его <b>бесплатным для всех</b>. Поэтому веб открыт каждому человеку на планете. В 2004 году его посвятили в рыцари.</p>
+                <h3><span data-l="ru">Сэр Тим Бернерс-Ли</span><span data-l="tm">Ser Tim Berners-Li</span><span data-l="tr">Sir Tim Berners-Lee</span><span data-l="en">Sir Tim Berners-Lee</span></h3>
+                <div class="role"><span data-l="ru">Британский учёный, изобретатель World Wide Web</span><span data-l="tm">Britaniýaly alym, World Wide Web-iň oýlap tapyjysy</span><span data-l="tr">İngiliz bilim insanı, World Wide Web'in mucidi</span><span data-l="en">British scientist, inventor of the World Wide Web</span></div>
+                <p data-l="ru">В 1989 году, работая в CERN, он придумал <b>HTML, URL и HTTP</b> — три основы, на которых стоит весь веб. Он мог брать деньги за своё изобретение, но сделал его <b>бесплатным для всех</b>. Поэтому веб открыт каждому человеку на планете. В 2004 году его посвятили в рыцари.</p>
+                <p data-l="tm">1989-njy ýylda CERN-de işläp ýörkä, ol <b>HTML, URL we HTTP</b>-ni oýlap tapdy — tutuş webiň daýanýan üç esasy. Ol öz oýlap tapyşy üçin pul alyp bilerdi, emma ony <b>hemmeler üçin mugt</b> etdi. Şonuň üçin web dünýäniň her bir adamyna açyk. 2004-nji ýylda oňa rysar derejesi berildi.</p>
+                <p data-l="tr">1989'da CERN'de çalışırken <b>HTML, URL ve HTTP</b>'yi icat etti — tüm webin üzerinde durduğu üç temel. İcadı için para alabilirdi ama onu <b>herkes için ücretsiz</b> yaptı. Bu yüzden web dünyadaki herkese açık. 2004'te kendisine şövalyelik unvanı verildi.</p>
+                <p data-l="en">In 1989, while working at CERN, he invented <b>HTML, URL and HTTP</b> — the three foundations the whole web stands on. He could have charged money for his invention, but he made it <b>free for everyone</b>. That is why the web is open to every person on the planet. In 2004 he was knighted.</p>
             </div>
         </div>
-        <div class="box fact">Первый в мире сайт работает до сих пор: <b>info.cern.ch</b>. Это простая страница из текста и ссылок. Откроем его и сравним с любым современным сайтом.</div>
+        <div class="box fact"><span data-l="ru">Первый в мире сайт работает до сих пор: <b>info.cern.ch</b>. Это простая страница из текста и ссылок. Откроем его и сравним с любым современным сайтом.</span><span data-l="tm">Dünýäde ilkinji saýt şu güne çenli işleýär: <b>info.cern.ch</b>. Bu tekstden we baglanyşyklardan ybarat ýönekeý sahypa. Ony açyp, islendik häzirki zaman saýty bilen deňeşdireliň.</span><span data-l="tr">Dünyanın ilk sitesi hâlâ çalışıyor: <b>info.cern.ch</b>. Metin ve bağlantılardan oluşan basit bir sayfa. Açalım ve herhangi bir modern siteyle karşılaştıralım.</span><span data-l="en">The world's first website still works: <b>info.cern.ch</b>. It is a simple page of text and links. Let's open it and compare it with any modern website.</span></div>
     </section>
 
     <!-- 8 -->
     <section class="slide section">
-        <div class="kicker">Как работает интернет</div>
-        <h2>Что происходит, когда вы вводите<br>адрес и нажимаете Enter?</h2>
+        <div class="kicker"><span data-l="ru">Как работает интернет</span><span data-l="tm">Internet nähili işleýär</span><span data-l="tr">İnternet nasıl çalışır</span><span data-l="en">How the internet works</span></div>
+        <h2><span data-l="ru">Что происходит, когда вы вводите<br>адрес и нажимаете Enter?</span><span data-l="tm">Salgyny ýazyp, Enter basanyňyzda<br>näme bolýar?</span><span data-l="tr">Adresi yazıp Enter'a bastığınızda<br>ne olur?</span><span data-l="en">What happens when you type<br>an address and press Enter?</span></h2>
         <div class="addrbar">google.com <kbd>Enter ⏎</kbd></div>
-        <p>За долю секунды запускается целая цепочка событий. Разберём её по частям.</p>
+        <p data-l="ru">За долю секунды запускается целая цепочка событий. Разберём её по частям.</p>
+        <p data-l="tm">Sekundyň bir böleginde tutuş wakalar zynjyry başlaýar. Ony bölek-bölek seljereliň.</p>
+        <p data-l="tr">Saniyenin bir kısmında koca bir olaylar zinciri başlar. Onu parça parça inceleyelim.</p>
+        <p data-l="en">In a fraction of a second a whole chain of events starts. Let's take it apart step by step.</p>
     </section>
 
     <!-- 9 -->
     <section class="slide">
-        <div class="kicker">Как работает интернет</div>
-        <h2>Клиент и сервер</h2>
-        <p>Интернет работает по принципу <b>«клиент — сервер»</b>: один компьютер просит, другой отвечает.</p>
+        <div class="kicker"><span data-l="ru">Как работает интернет</span><span data-l="tm">Internet nähili işleýär</span><span data-l="tr">İnternet nasıl çalışır</span><span data-l="en">How the internet works</span></div>
+        <h2><span data-l="ru">Клиент и сервер</span><span data-l="tm">Klient we serwer</span><span data-l="tr">İstemci ve sunucu</span><span data-l="en">Client and server</span></h2>
+        <p data-l="ru">Интернет работает по принципу <b>«клиент — сервер»</b>: один компьютер просит, другой отвечает.</p>
+        <p data-l="tm">Internet <b>«klient — serwer»</b> ýörelgesi boýunça işleýär: bir kompýuter soraýar, beýlekisi jogap berýär.</p>
+        <p data-l="tr">İnternet <b>«istemci — sunucu»</b> ilkesiyle çalışır: bir bilgisayar ister, diğeri yanıt verir.</p>
+        <p data-l="en">The internet works on the <b>«client — server»</b> principle: one computer asks, another answers.</p>
         <div class="flow">
-            <div class="node blue"><div class="ico">💻</div><div class="nm">Клиент</div><div class="sub">ваш браузер</div></div>
+            <div class="node blue"><div class="ico">💻</div><div class="nm"><span data-l="ru">Клиент</span><span data-l="tm">Klient</span><span data-l="tr">İstemci</span><span data-l="en">Client</span></div><div class="sub"><span data-l="ru">ваш браузер</span><span data-l="tm">siziň brauzeriňiz</span><span data-l="tr">tarayıcınız</span><span data-l="en">your browser</span></div></div>
             <div class="arrows">
-                <div class="arr r">1. Запрос: «Покажи сайт!» ⟶</div>
-                <div class="arr l">⟵ 2. Ответ: файлы HTML, CSS, JS</div>
+                <div class="arr r"><span data-l="ru">1. Запрос: «Покажи сайт!»</span><span data-l="tm">1. Sorag: «Saýty görkez!»</span><span data-l="tr">1. İstek: «Siteyi göster!»</span><span data-l="en">1. Request: «Show me the site!»</span> ⟶</div>
+                <div class="arr l">⟵ <span data-l="ru">2. Ответ: файлы HTML, CSS, JS</span><span data-l="tm">2. Jogap: HTML, CSS, JS faýllary</span><span data-l="tr">2. Yanıt: HTML, CSS, JS dosyaları</span><span data-l="en">2. Response: HTML, CSS, JS files</span></div>
             </div>
-            <div class="node green"><div class="ico">🗄️</div><div class="nm">Сервер</div><div class="sub">хранит файлы сайта</div></div>
+            <div class="node green"><div class="ico">🗄️</div><div class="nm"><span data-l="ru">Сервер</span><span data-l="tm">Serwer</span><span data-l="tr">Sunucu</span><span data-l="en">Server</span></div><div class="sub"><span data-l="ru">хранит файлы сайта</span><span data-l="tm">saýtyň faýllaryny saklaýar</span><span data-l="tr">sitenin dosyalarını saklar</span><span data-l="en">stores the website's files</span></div></div>
         </div>
         <div class="cols">
-            <div class="card blue"><h3>Клиент</h3>Ваш компьютер и браузер (Chrome, Edge, Firefox). Он отправляет запрос: «Покажи мне этот сайт!»</div>
-            <div class="card green"><h3>Сервер</h3>Мощный компьютер, на котором хранятся файлы сайта. Он получает запрос и отправляет нужные файлы обратно.</div>
+            <div class="card blue"><h3><span data-l="ru">Клиент</span><span data-l="tm">Klient</span><span data-l="tr">İstemci</span><span data-l="en">Client</span></h3><span data-l="ru">Ваш компьютер и браузер (Chrome, Edge, Firefox). Он отправляет запрос: «Покажи мне этот сайт!»</span><span data-l="tm">Siziň kompýuteriňiz we brauzeriňiz (Chrome, Edge, Firefox). Ol sorag iberýär: «Maňa şu saýty görkez!»</span><span data-l="tr">Bilgisayarınız ve tarayıcınız (Chrome, Edge, Firefox). İstek gönderir: «Bana bu siteyi göster!»</span><span data-l="en">Your computer and browser (Chrome, Edge, Firefox). It sends a request: «Show me this website!»</span></div>
+            <div class="card green"><h3><span data-l="ru">Сервер</span><span data-l="tm">Serwer</span><span data-l="tr">Sunucu</span><span data-l="en">Server</span></h3><span data-l="ru">Мощный компьютер, на котором хранятся файлы сайта. Он получает запрос и отправляет нужные файлы обратно.</span><span data-l="tm">Saýtyň faýllary saklanýan güýçli kompýuter. Ol soragy kabul edýär we gerekli faýllary yzyna iberýär.</span><span data-l="tr">Sitenin dosyalarının saklandığı güçlü bir bilgisayar. İsteği alır ve gereken dosyaları geri gönderir.</span><span data-l="en">A powerful computer that stores the website's files. It receives the request and sends the needed files back.</span></div>
         </div>
     </section>
 
     <!-- 10 -->
     <section class="slide">
-        <div class="kicker">Как работает интернет</div>
-        <h2>Аналогия: интернет — это ресторан</h2>
+        <div class="kicker"><span data-l="ru">Как работает интернет</span><span data-l="tm">Internet nähili işleýär</span><span data-l="tr">İnternet nasıl çalışır</span><span data-l="en">How the internet works</span></div>
+        <h2><span data-l="ru">Аналогия: интернет — это ресторан</span><span data-l="tm">Meňzetme: internet — bu restoran</span><span data-l="tr">Benzetme: internet bir restorandır</span><span data-l="en">Analogy: the internet is a restaurant</span></h2>
         <div class="map">
-            <div><span class="e">🙋</span><span>Вы — посетитель</span><span class="eq">=</span><b>клиент</b></div>
-            <div><span class="e">📝</span><span>Ваш заказ</span><span class="eq">=</span><b>запрос</b></div>
-            <div><span class="e">🤵</span><span>Официант несёт заказ на кухню</span><span class="eq">=</span><b>интернет</b></div>
-            <div><span class="e">👨‍🍳</span><span>Кухня готовит блюдо</span><span class="eq">=</span><b>сервер</b></div>
-            <div><span class="e">🍲</span><span>Блюдо у вас на столе</span><span class="eq">=</span><b>ответ: файлы сайта</b></div>
+            <div><span class="e">🙋</span><span><span data-l="ru">Вы — посетитель</span><span data-l="tm">Siz — myhman</span><span data-l="tr">Siz — müşteri</span><span data-l="en">You are the customer</span></span><span class="eq">=</span><b><span data-l="ru">клиент</span><span data-l="tm">klient</span><span data-l="tr">istemci</span><span data-l="en">client</span></b></div>
+            <div><span class="e">📝</span><span><span data-l="ru">Ваш заказ</span><span data-l="tm">Siziň sargydyňyz</span><span data-l="tr">Siparişiniz</span><span data-l="en">Your order</span></span><span class="eq">=</span><b><span data-l="ru">запрос</span><span data-l="tm">sorag</span><span data-l="tr">istek</span><span data-l="en">request</span></b></div>
+            <div><span class="e">🤵</span><span><span data-l="ru">Официант несёт заказ на кухню</span><span data-l="tm">Ofisiant sargydy aşhana eltýär</span><span data-l="tr">Garson siparişi mutfağa götürür</span><span data-l="en">The waiter takes the order to the kitchen</span></span><span class="eq">=</span><b><span data-l="ru">интернет</span><span data-l="tm">internet</span><span data-l="tr">internet</span><span data-l="en">the internet</span></b></div>
+            <div><span class="e">👨‍🍳</span><span><span data-l="ru">Кухня готовит блюдо</span><span data-l="tm">Aşhana nahar taýýarlaýar</span><span data-l="tr">Mutfak yemeği hazırlar</span><span data-l="en">The kitchen cooks the dish</span></span><span class="eq">=</span><b><span data-l="ru">сервер</span><span data-l="tm">serwer</span><span data-l="tr">sunucu</span><span data-l="en">server</span></b></div>
+            <div><span class="e">🍲</span><span><span data-l="ru">Блюдо у вас на столе</span><span data-l="tm">Nahar siziň stoluňyzda</span><span data-l="tr">Yemek masanızda</span><span data-l="en">The dish on your table</span></span><span class="eq">=</span><b><span data-l="ru">ответ: файлы сайта</span><span data-l="tm">jogap: saýtyň faýllary</span><span data-l="tr">yanıt: sitenin dosyaları</span><span data-l="en">response: the website's files</span></b></div>
         </div>
-        <p class="muted small">Вы не идёте на кухню сами: делаете заказ и получаете готовое блюдо. Так и браузер — просит сайт и получает готовые файлы.</p>
+        <p class="muted small" data-l="ru">Вы не идёте на кухню сами: делаете заказ и получаете готовое блюдо. Так и браузер — просит сайт и получает готовые файлы.</p>
+        <p class="muted small" data-l="tm">Siz aşhana özüňiz gitmeýärsiňiz: sargyt edýärsiňiz we taýýar nahary alýarsyňyz. Brauzer hem şeýle — saýty soraýar we taýýar faýllary alýar.</p>
+        <p class="muted small" data-l="tr">Mutfağa kendiniz gitmezsiniz: sipariş verir ve hazır yemeği alırsınız. Tarayıcı da öyle — siteyi ister ve hazır dosyaları alır.</p>
+        <p class="muted small" data-l="en">You don't go into the kitchen yourself: you order and get a ready dish. The browser does the same — it asks for a website and gets ready files.</p>
     </section>
 
     <!-- 11 -->
     <section class="slide">
-        <div class="kicker">Как работает интернет</div>
-        <h2>URL — адрес сайта</h2>
-        <p>У каждой страницы в интернете свой уникальный адрес — <b>URL</b> (Uniform Resource Locator). Разберём его по частям:</p>
+        <div class="kicker"><span data-l="ru">Как работает интернет</span><span data-l="tm">Internet nähili işleýär</span><span data-l="tr">İnternet nasıl çalışır</span><span data-l="en">How the internet works</span></div>
+        <h2><span data-l="ru">URL — адрес сайта</span><span data-l="tm">URL — saýtyň salgysy</span><span data-l="tr">URL — sitenin adresi</span><span data-l="en">URL — the website's address</span></h2>
+        <p data-l="ru">У каждой страницы в интернете свой уникальный адрес — <b>URL</b> (Uniform Resource Locator). Разберём его по частям:</p>
+        <p data-l="tm">Internetdäki her sahypanyň özüne mahsus salgysy bar — <b>URL</b> (Uniform Resource Locator). Ony bölek-bölek seljereliň:</p>
+        <p data-l="tr">İnternetteki her sayfanın kendine özgü bir adresi vardır — <b>URL</b> (Uniform Resource Locator). Onu parçalarına ayıralım:</p>
+        <p data-l="en">Every page on the internet has its own unique address — a <b>URL</b> (Uniform Resource Locator). Let's take it apart:</p>
         <div class="url"><span class="u1">https://</span><span class="u2">www.</span><span class="u3">google.com</span><span class="u4">/search</span><span class="u5">?q=html</span></div>
         <div class="legend">
-            <code class="u1">https://</code><span><b>протокол</b> — правила общения; буква s значит «безопасно»</span>
-            <code class="u2">www.</code><span><b>поддомен</b> — необязательная часть</span>
-            <code class="u3">google.com</code><span><b>доменное имя</b> — имя сайта</span>
-            <code class="u4">/search</code><span><b>путь</b> — конкретная страница сайта</span>
-            <code class="u5">?q=html</code><span><b>параметры</b> — данные запроса (здесь: ищем «html»)</span>
+            <code class="u1">https://</code><span><span data-l="ru"><b>протокол</b> — правила общения; буква s значит «безопасно»</span><span data-l="tm"><b>protokol</b> — aragatnaşyk düzgünleri; s harpy «howpsuz» diýmegi aňladýar</span><span data-l="tr"><b>protokol</b> — iletişim kuralları; s harfi «güvenli» demek</span><span data-l="en"><b>protocol</b> — the rules of communication; the letter s means «secure»</span></span>
+            <code class="u2">www.</code><span><span data-l="ru"><b>поддомен</b> — необязательная часть</span><span data-l="tm"><b>subdomen</b> — hökmany däl bölek</span><span data-l="tr"><b>alt alan adı</b> — zorunlu olmayan kısım</span><span data-l="en"><b>subdomain</b> — an optional part</span></span>
+            <code class="u3">google.com</code><span><span data-l="ru"><b>доменное имя</b> — имя сайта</span><span data-l="tm"><b>domen ady</b> — saýtyň ady</span><span data-l="tr"><b>alan adı</b> — sitenin adı</span><span data-l="en"><b>domain name</b> — the website's name</span></span>
+            <code class="u4">/search</code><span><span data-l="ru"><b>путь</b> — конкретная страница сайта</span><span data-l="tm"><b>ýol</b> — saýtyň belli bir sahypasy</span><span data-l="tr"><b>yol</b> — sitenin belirli bir sayfası</span><span data-l="en"><b>path</b> — a specific page of the site</span></span>
+            <code class="u5">?q=html</code><span><span data-l="ru"><b>параметры</b> — данные запроса (здесь: ищем «html»)</span><span data-l="tm"><b>parametrler</b> — soragyň maglumatlary (bu ýerde «html» gözleýäris)</span><span data-l="tr"><b>parametreler</b> — isteğin verileri (burada «html» arıyoruz)</span><span data-l="en"><b>parameters</b> — data for the request (here: we search for «html»)</span></span>
         </div>
     </section>
 
     <!-- 12 -->
     <section class="slide">
-        <div class="kicker">Как работает интернет</div>
-        <h2>DNS — телефонная книга интернета</h2>
-        <p>Компьютеры находят друг друга не по именам, а по числам — <b>IP-адресам</b>. Нам удобнее запомнить <code>google.com</code>, чем <code>142.250.74.206</code>. Система <b>DNS</b> (Domain Name System) переводит доменное имя в IP-адрес.</p>
+        <div class="kicker"><span data-l="ru">Как работает интернет</span><span data-l="tm">Internet nähili işleýär</span><span data-l="tr">İnternet nasıl çalışır</span><span data-l="en">How the internet works</span></div>
+        <h2><span data-l="ru">DNS — телефонная книга интернета</span><span data-l="tm">DNS — internetiň telefon kitaby</span><span data-l="tr">DNS — internetin telefon rehberi</span><span data-l="en">DNS — the phone book of the internet</span></h2>
+        <p data-l="ru">Компьютеры находят друг друга не по именам, а по числам — <b>IP-адресам</b>. Нам удобнее запомнить <code>google.com</code>, чем <code>142.250.74.206</code>. Система <b>DNS</b> (Domain Name System) переводит доменное имя в IP-адрес.</p>
+        <p data-l="tm">Kompýuterler biri-birini atlary boýunça däl-de, sanlar — <b>IP-salgylar</b> boýunça tapýarlar. Bize <code>142.250.74.206</code> däl-de, <code>google.com</code> ýatda saklamak aňsat. <b>DNS</b> (Domain Name System) ulgamy domen adyny IP-salga öwürýär.</p>
+        <p data-l="tr">Bilgisayarlar birbirini isimlerle değil, sayılarla — <b>IP adresleriyle</b> bulur. Bize <code>google.com</code>'u hatırlamak <code>142.250.74.206</code>'dan daha kolay. <b>DNS</b> (Domain Name System) alan adını IP adresine çevirir.</p>
+        <p data-l="en">Computers find each other not by names but by numbers — <b>IP addresses</b>. It is easier for us to remember <code>google.com</code> than <code>142.250.74.206</code>. The <b>DNS</b> (Domain Name System) turns a domain name into an IP address.</p>
         <div class="flow">
-            <div class="node"><div class="nm mono">google.com</div><div class="sub">имя — для людей</div></div>
+            <div class="node"><div class="nm mono">google.com</div><div class="sub"><span data-l="ru">имя — для людей</span><span data-l="tm">at — adamlar üçin</span><span data-l="tr">isim — insanlar için</span><span data-l="en">name — for people</span></div></div>
             <div class="arr plain">⟶</div>
             <div class="node purple"><div class="ico">📖</div><div class="nm">DNS</div></div>
             <div class="arr plain">⟶</div>
-            <div class="node"><div class="nm mono">142.250.74.206</div><div class="sub">IP-адрес — для компьютеров</div></div>
+            <div class="node"><div class="nm mono">142.250.74.206</div><div class="sub"><span data-l="ru">IP-адрес — для компьютеров</span><span data-l="tm">IP-salgy — kompýuterler üçin</span><span data-l="tr">IP adresi — bilgisayarlar için</span><span data-l="en">IP address — for computers</span></div></div>
         </div>
-        <div class="box analogy">Как телефонная книга: вы знаете имя человека, а книга даёт его номер. Или как библиотека: вы называете книгу, а библиотекарь сам знает, на какой полке она стоит.</div>
+        <div class="box analogy"><span data-l="ru">Как телефонная книга: вы знаете имя человека, а книга даёт его номер. Или как библиотека: вы называете книгу, а библиотекарь сам знает, на какой полке она стоит.</span><span data-l="tm">Telefon kitaby ýaly: siz adamyň adyny bilýärsiňiz, kitap bolsa onuň belgisini berýär. Ýa-da kitaphana ýaly: siz kitabyň adyny aýdýarsyňyz, kitaphanaçy bolsa onuň haýsy tekjede durandygyny özi bilýär.</span><span data-l="tr">Telefon rehberi gibi: siz kişinin adını bilirsiniz, rehber numarasını verir. Ya da kütüphane gibi: kitabın adını söylersiniz, kütüphaneci onun hangi rafta olduğunu bilir.</span><span data-l="en">Like a phone book: you know a person's name, and the book gives you the number. Or like a library: you say the name of a book, and the librarian knows which shelf it is on.</span></div>
     </section>
 
     <!-- 13 -->
     <section class="slide">
-        <div class="kicker">Как работает интернет</div>
-        <h2>HTTP и HTTPS</h2>
-        <p><b>HTTP</b> (HyperText Transfer Protocol) — протокол, то есть набор правил, по которым общаются клиент и сервер. <b>HTTPS</b> — то же самое, но с <b>шифрованием</b>. Буква S — от слова Secure, «безопасный».</p>
+        <div class="kicker"><span data-l="ru">Как работает интернет</span><span data-l="tm">Internet nähili işleýär</span><span data-l="tr">İnternet nasıl çalışır</span><span data-l="en">How the internet works</span></div>
+        <h2>HTTP <span data-l="ru">и</span><span data-l="tm">we</span><span data-l="tr">ve</span><span data-l="en">and</span> HTTPS</h2>
+        <p data-l="ru"><b>HTTP</b> (HyperText Transfer Protocol) — протокол, то есть набор правил, по которым общаются клиент и сервер. <b>HTTPS</b> — то же самое, но с <b>шифрованием</b>. Буква S — от слова Secure, «безопасный».</p>
+        <p data-l="tm"><b>HTTP</b> (HyperText Transfer Protocol) — protokol, ýagny klient bilen serweriň gepleşýän düzgünleri. <b>HTTPS</b> — şol bir zat, ýöne <b>şifrlemek</b> bilen. S harpy Secure — «howpsuz» sözünden.</p>
+        <p data-l="tr"><b>HTTP</b> (HyperText Transfer Protocol) bir protokoldür, yani istemci ile sunucunun konuşma kuralları. <b>HTTPS</b> aynısıdır ama <b>şifreleme</b> ile. S harfi Secure, yani «güvenli» kelimesinden gelir.</p>
+        <p data-l="en"><b>HTTP</b> (HyperText Transfer Protocol) is a protocol, that is, a set of rules the client and the server use to talk. <b>HTTPS</b> is the same, but with <b>encryption</b>. The letter S stands for Secure.</p>
         <div class="cols">
-            <div class="card red center"><div class="ico">📮</div><h3>HTTP — открытка</h3>Текст открытки может прочитать любой почтальон по дороге.</div>
-            <div class="card green center"><div class="ico">✉️</div><h3>HTTPS — запечатанный конверт</h3>Письмо прочитает только тот, кому оно адресовано.</div>
+            <div class="card red center"><div class="ico">📮</div><h3><span data-l="ru">HTTP — открытка</span><span data-l="tm">HTTP — açyk hat</span><span data-l="tr">HTTP — kartpostal</span><span data-l="en">HTTP — a postcard</span></h3><span data-l="ru">Текст открытки может прочитать любой почтальон по дороге.</span><span data-l="tm">Açyk hatyň tekstini ýolda islendik poçtalýon okap biler.</span><span data-l="tr">Kartpostalın yazısını yolda herhangi bir postacı okuyabilir.</span><span data-l="en">Any postman on the way can read a postcard.</span></div>
+            <div class="card green center"><div class="ico">✉️</div><h3><span data-l="ru">HTTPS — запечатанный конверт</span><span data-l="tm">HTTPS — ýapyk konwert</span><span data-l="tr">HTTPS — kapalı zarf</span><span data-l="en">HTTPS — a sealed envelope</span></h3><span data-l="ru">Письмо прочитает только тот, кому оно адресовано.</span><span data-l="tm">Haty diňe kime iberilen bolsa, şol okar.</span><span data-l="tr">Mektubu yalnızca alıcısı okuyabilir.</span><span data-l="en">Only the person it is addressed to can read the letter.</span></div>
         </div>
-        <div class="box note">Смотрите на адрес: <code>https://</code> — соединение защищено. Если браузер пишет «Не защищено», пароли на таком сайте не вводите.</div>
+        <div class="box note"><span data-l="ru">Смотрите на адрес: <code>https://</code> — соединение защищено. Если браузер пишет «Не защищено», пароли на таком сайте не вводите.</span><span data-l="tm">Salga serediň: <code>https://</code> — birikme goragly. Eger brauzer «Не защищено» ýa-da «Not secure» diýip ýazsa, şeýle saýtda parol girizmäň.</span><span data-l="tr">Adrese bakın: <code>https://</code> — bağlantı güvenli. Tarayıcı «Güvenli değil» yazıyorsa o sitede şifre girmeyin.</span><span data-l="en">Look at the address: <code>https://</code> means the connection is protected. If the browser says «Not secure», don't type passwords on that site.</span></div>
     </section>
 
     <!-- 14 -->
     <section class="slide">
-        <div class="kicker">Как работает интернет</div>
-        <h2>Интернет и веб — не одно и то же</h2>
+        <div class="kicker"><span data-l="ru">Как работает интернет</span><span data-l="tm">Internet nähili işleýär</span><span data-l="tr">İnternet nasıl çalışır</span><span data-l="en">How the internet works</span></div>
+        <h2><span data-l="ru">Интернет и веб — не одно и то же</span><span data-l="tm">Internet we web — bir zat däl</span><span data-l="tr">İnternet ve web aynı şey değil</span><span data-l="en">The internet and the web are not the same</span></h2>
         <div class="cols mid">
             <div class="net">
-                <div class="net-title">🌍 Интернет — сеть компьютеров</div>
+                <div class="net-title"><span data-l="ru">🌍 Интернет — сеть компьютеров</span><span data-l="tm">🌍 Internet — kompýuterleriň ulgamy</span><span data-l="tr">🌍 İnternet — bilgisayar ağı</span><span data-l="en">🌍 The internet — a network of computers</span></div>
                 <div class="net-items">
-                    <span class="hit">🌐 Веб (сайты)</span>
-                    <span>📧 Почта</span>
-                    <span>💬 Мессенджеры</span>
-                    <span>🎮 Онлайн-игры</span>
+                    <span class="hit"><span data-l="ru">🌐 Веб (сайты)</span><span data-l="tm">🌐 Web (saýtlar)</span><span data-l="tr">🌐 Web (siteler)</span><span data-l="en">🌐 The web (websites)</span></span>
+                    <span><span data-l="ru">📧 Почта</span><span data-l="tm">📧 Poçta</span><span data-l="tr">📧 E-posta</span><span data-l="en">📧 Email</span></span>
+                    <span><span data-l="ru">💬 Мессенджеры</span><span data-l="tm">💬 Messenjerler</span><span data-l="tr">💬 Mesajlaşma</span><span data-l="en">💬 Messengers</span></span>
+                    <span><span data-l="ru">🎮 Онлайн-игры</span><span data-l="tm">🎮 Onlaýn oýunlar</span><span data-l="tr">🎮 Çevrim içi oyunlar</span><span data-l="en">🎮 Online games</span></span>
                 </div>
             </div>
-            <div class="box mistake"><b>«Интернет и веб — это одно и то же».</b> Нет! <b>Интернет</b> — глобальная сеть компьютеров, как дороги. <b>Веб</b> (World Wide Web) — одна из служб, которые работают поверх интернета: это сайты, которые открываются в браузере. Почта, мессенджеры и игры тоже используют интернет, но это не веб.</div>
+            <div class="box mistake"><span data-l="ru"><b>«Интернет и веб — это одно и то же».</b> Нет! <b>Интернет</b> — глобальная сеть компьютеров, как дороги. <b>Веб</b> (World Wide Web) — одна из служб, которые работают поверх интернета: это сайты, которые открываются в браузере. Почта, мессенджеры и игры тоже используют интернет, но это не веб.</span><span data-l="tm"><b>«Internet we web — bir zat».</b> Ýok! <b>Internet</b> — kompýuterleriň dünýä ulgamy, ýollar ýaly. <b>Web</b> (World Wide Web) — internetiň üstünde işleýän hyzmatlaryň biri: brauzerde açylýan saýtlar. Poçta, messenjerler we oýunlar hem internet arkaly işleýär, ýöne olar web däl.</span><span data-l="tr"><b>«İnternet ve web aynı şeydir».</b> Hayır! <b>İnternet</b> dünya çapında bir bilgisayar ağıdır, yollar gibi. <b>Web</b> (World Wide Web) internetin üzerinde çalışan hizmetlerden biridir: tarayıcıda açılan siteler. E-posta, mesajlaşma ve oyunlar da interneti kullanır ama web değildir.</span><span data-l="en"><b>«The internet and the web are the same thing».</b> No! The <b>internet</b> is a worldwide network of computers, like roads. The <b>web</b> (World Wide Web) is one of the services that run on top of the internet: websites you open in a browser. Email, messengers and games also use the internet, but they are not the web.</span></div>
         </div>
     </section>
 
     <!-- 15 -->
     <section class="slide">
-        <div class="kicker">Как работает интернет</div>
-        <h2>Вся цепочка: от Enter до страницы</h2>
+        <div class="kicker"><span data-l="ru">Как работает интернет</span><span data-l="tm">Internet nähili işleýär</span><span data-l="tr">İnternet nasıl çalışır</span><span data-l="en">How the internet works</span></div>
+        <h2><span data-l="ru">Вся цепочка: от Enter до страницы</span><span data-l="tm">Tutuş zynjyr: Enter-den sahypa çenli</span><span data-l="tr">Tüm zincir: Enter'dan sayfaya</span><span data-l="en">The whole chain: from Enter to the page</span></h2>
         <ol class="chain">
-            <li class="step"><span><b>Вы</b> вводите <code>google.com</code> и нажимаете Enter.</span></li>
-            <li class="step"><span><b>Браузер</b> спрашивает DNS: «Какой IP-адрес у google.com?»</span></li>
-            <li class="step"><span><b>DNS</b> отвечает: <code>142.250.74.206</code>.</span></li>
-            <li class="step"><span><b>Браузер</b> отправляет запрос серверу по этому адресу (по HTTPS).</span></li>
-            <li class="step"><span><b>Сервер</b> находит файлы сайта и отправляет их: HTML, CSS, JS.</span></li>
-            <li class="step"><span><b>Браузер</b> рисует из файлов страницу. И всё это — меньше чем за секунду!</span></li>
+            <li class="step"><span><span data-l="ru"><b>Вы</b> вводите <code>google.com</code> и нажимаете Enter.</span><span data-l="tm"><b>Siz</b> <code>google.com</code> ýazýarsyňyz we Enter basýarsyňyz.</span><span data-l="tr"><b>Siz</b> <code>google.com</code> yazıp Enter'a basarsınız.</span><span data-l="en"><b>You</b> type <code>google.com</code> and press Enter.</span></span></li>
+            <li class="step"><span><span data-l="ru"><b>Браузер</b> спрашивает DNS: «Какой IP-адрес у google.com?»</span><span data-l="tm"><b>Brauzer</b> DNS-den soraýar: «google.com-yň IP-salgysy näme?»</span><span data-l="tr"><b>Tarayıcı</b> DNS'e sorar: «google.com'un IP adresi ne?»</span><span data-l="en"><b>The browser</b> asks DNS: «What is the IP address of google.com?»</span></span></li>
+            <li class="step"><span><span data-l="ru"><b>DNS</b> отвечает: <code>142.250.74.206</code>.</span><span data-l="tm"><b>DNS</b> jogap berýär: <code>142.250.74.206</code>.</span><span data-l="tr"><b>DNS</b> yanıt verir: <code>142.250.74.206</code>.</span><span data-l="en"><b>DNS</b> answers: <code>142.250.74.206</code>.</span></span></li>
+            <li class="step"><span><span data-l="ru"><b>Браузер</b> отправляет запрос серверу по этому адресу (по HTTPS).</span><span data-l="tm"><b>Brauzer</b> şu salga boýunça serwere sorag iberýär (HTTPS arkaly).</span><span data-l="tr"><b>Tarayıcı</b> bu adresteki sunucuya istek gönderir (HTTPS ile).</span><span data-l="en"><b>The browser</b> sends a request to the server at that address (over HTTPS).</span></span></li>
+            <li class="step"><span><span data-l="ru"><b>Сервер</b> находит файлы сайта и отправляет их: HTML, CSS, JS.</span><span data-l="tm"><b>Serwer</b> saýtyň faýllaryny tapýar we iberýär: HTML, CSS, JS.</span><span data-l="tr"><b>Sunucu</b> sitenin dosyalarını bulur ve gönderir: HTML, CSS, JS.</span><span data-l="en"><b>The server</b> finds the website's files and sends them: HTML, CSS, JS.</span></span></li>
+            <li class="step"><span><span data-l="ru"><b>Браузер</b> рисует из файлов страницу. И всё это — меньше чем за секунду!</span><span data-l="tm"><b>Brauzer</b> faýllardan sahypany çekýär. Bularyň hemmesi bir sekuntdan az wagtda!</span><span data-l="tr"><b>Tarayıcı</b> dosyalardan sayfayı çizer. Hepsi bir saniyeden kısa sürede!</span><span data-l="en"><b>The browser</b> draws the page from the files. And all of this takes less than a second!</span></span></li>
         </ol>
     </section>
 
     <!-- 16 -->
     <section class="slide">
-        <div class="kicker">Проверь себя</div>
-        <h2>✅ Ответьте устно</h2>
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Ответьте устно</span><span data-l="tm">✅ Dilden jogap beriň</span><span data-l="tr">✅ Sözlü cevaplayın</span><span data-l="en">✅ Answer out loud</span></h2>
         <ol class="quiz">
-            <li><div class="q">Ваш браузер — это клиент или сервер?</div><div class="ans step">Клиент: он отправляет запросы.</div></li>
-            <li><div class="q">Что делает DNS?</div><div class="ans step">Переводит доменное имя в IP-адрес — как телефонная книга.</div></li>
-            <li><div class="q">Чем HTTP отличается от HTTPS?</div><div class="ans step">HTTPS шифрует данные — по дороге их никто не прочитает.</div></li>
-            <li><div class="q">Интернет и веб — это одно и то же?</div><div class="ans step">Нет: веб — одна из служб интернета, это сайты в браузере.</div></li>
+            <li><div class="q"><span data-l="ru">Ваш браузер — это клиент или сервер?</span><span data-l="tm">Siziň brauzeriňiz klientmi ýa-da serwer?</span><span data-l="tr">Tarayıcınız istemci mi, sunucu mu?</span><span data-l="en">Is your browser a client or a server?</span></div><div class="ans step"><span data-l="ru">Клиент: он отправляет запросы.</span><span data-l="tm">Klient: ol sorag iberýär.</span><span data-l="tr">İstemci: istek gönderir.</span><span data-l="en">A client: it sends requests.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что делает DNS?</span><span data-l="tm">DNS näme edýär?</span><span data-l="tr">DNS ne yapar?</span><span data-l="en">What does DNS do?</span></div><div class="ans step"><span data-l="ru">Переводит доменное имя в IP-адрес — как телефонная книга.</span><span data-l="tm">Domen adyny IP-salga öwürýär — telefon kitaby ýaly.</span><span data-l="tr">Alan adını IP adresine çevirir — telefon rehberi gibi.</span><span data-l="en">Turns a domain name into an IP address — like a phone book.</span></div></li>
+            <li><div class="q"><span data-l="ru">Чем HTTP отличается от HTTPS?</span><span data-l="tm">HTTP-niň HTTPS-den tapawudy näme?</span><span data-l="tr">HTTP'nin HTTPS'ten farkı ne?</span><span data-l="en">How is HTTP different from HTTPS?</span></div><div class="ans step"><span data-l="ru">HTTPS шифрует данные — по дороге их никто не прочитает.</span><span data-l="tm">HTTPS maglumatlary şifrleýär — ýolda olary hiç kim okap bilmez.</span><span data-l="tr">HTTPS verileri şifreler — yolda kimse okuyamaz.</span><span data-l="en">HTTPS encrypts the data — nobody can read it on the way.</span></div></li>
+            <li><div class="q"><span data-l="ru">Интернет и веб — это одно и то же?</span><span data-l="tm">Internet we web — bir zatmy?</span><span data-l="tr">İnternet ve web aynı şey mi?</span><span data-l="en">Are the internet and the web the same thing?</span></div><div class="ans step"><span data-l="ru">Нет: веб — одна из служб интернета, это сайты в браузере.</span><span data-l="tm">Ýok: web — internetiň hyzmatlarynyň biri, ýagny brauzerdäki saýtlar.</span><span data-l="tr">Hayır: web internetin hizmetlerinden biridir, tarayıcıdaki sitelerdir.</span><span data-l="en">No: the web is one of the internet's services — websites in a browser.</span></div></li>
         </ol>
     </section>
 
     <!-- 17 -->
     <section class="slide">
-        <div class="kicker">Браузеры</div>
-        <h2>Что делает браузер</h2>
-        <p><b>Браузер</b> — программа, которая читает файлы HTML, CSS и JavaScript и рисует из них страницу на экране. Этот процесс называется <b>рендеринг</b>.</p>
+        <div class="kicker"><span data-l="ru">Браузеры</span><span data-l="tm">Brauzerler</span><span data-l="tr">Tarayıcılar</span><span data-l="en">Browsers</span></div>
+        <h2><span data-l="ru">Что делает браузер</span><span data-l="tm">Brauzer näme edýär</span><span data-l="tr">Tarayıcı ne yapar</span><span data-l="en">What a browser does</span></h2>
+        <p data-l="ru"><b>Браузер</b> — программа, которая читает файлы HTML, CSS и JavaScript и рисует из них страницу на экране. Этот процесс называется <b>рендеринг</b>.</p>
+        <p data-l="tm"><b>Brauzer</b> — HTML, CSS we JavaScript faýllaryny okap, olardan ekranda sahypa çekýän programma. Bu iş <b>rendering</b> diýlip atlandyrylýar.</p>
+        <p data-l="tr"><b>Tarayıcı</b>, HTML, CSS ve JavaScript dosyalarını okuyup onlardan ekranda sayfa çizen bir programdır. Bu işe <b>render etme</b> (rendering) denir.</p>
+        <p data-l="en">A <b>browser</b> is a program that reads HTML, CSS and JavaScript files and draws a page on the screen from them. This is called <b>rendering</b>.</p>
         <div class="flow">
             <div class="files">
                 <span class="f html">index.html</span>
@@ -288,50 +327,62 @@
                 <span class="f js">script.js</span>
             </div>
             <div class="arr plain">⟶</div>
-            <div class="node"><div class="ico">🌐</div><div class="nm">Браузер</div><div class="sub">рендеринг</div></div>
+            <div class="node"><div class="ico">🌐</div><div class="nm"><span data-l="ru">Браузер</span><span data-l="tm">Brauzer</span><span data-l="tr">Tarayıcı</span><span data-l="en">Browser</span></div><div class="sub"><span data-l="ru">рендеринг</span><span data-l="tm">rendering</span><span data-l="tr">render etme</span><span data-l="en">rendering</span></div></div>
             <div class="arr plain">⟶</div>
             <div class="mini">
                 <div class="mb"></div>
                 <div class="mc"><div class="h"></div><div class="img"></div><div class="l"></div><div class="l s"></div><div class="btn"></div></div>
             </div>
         </div>
-        <p class="muted small center">Файлы — это просто текст. Красивой страницей их делает браузер.</p>
+        <p class="muted small center" data-l="ru">Файлы — это просто текст. Красивой страницей их делает браузер.</p>
+        <p class="muted small center" data-l="tm">Faýllar — bu ýönekeý tekst. Olary owadan sahypa öwürýän — brauzer.</p>
+        <p class="muted small center" data-l="tr">Dosyalar sadece metindir. Onları güzel bir sayfaya tarayıcı dönüştürür.</p>
+        <p class="muted small center" data-l="en">Files are just text. The browser turns them into a beautiful page.</p>
     </section>
 
     <!-- 18 -->
     <section class="slide">
-        <div class="kicker">Браузеры</div>
-        <h2>Популярные браузеры</h2>
+        <div class="kicker"><span data-l="ru">Браузеры</span><span data-l="tm">Brauzerler</span><span data-l="tr">Tarayıcılar</span><span data-l="en">Browsers</span></div>
+        <h2><span data-l="ru">Популярные браузеры</span><span data-l="tm">Meşhur brauzerler</span><span data-l="tr">Popüler tarayıcılar</span><span data-l="en">Popular browsers</span></h2>
         <div class="cols-4">
-            <div class="card center"><div class="ico">🌐</div><h3>Chrome</h3><div class="small muted">Google<br>движок Blink</div></div>
-            <div class="card center"><div class="ico">🧭</div><h3>Safari</h3><div class="small muted">Apple<br>движок WebKit</div></div>
-            <div class="card center"><div class="ico">📘</div><h3>Edge</h3><div class="small muted">Microsoft<br>движок Blink</div></div>
-            <div class="card center"><div class="ico">🦊</div><h3>Firefox</h3><div class="small muted">Mozilla<br>движок Gecko</div></div>
+            <div class="card center"><div class="ico">🌐</div><h3>Chrome</h3><div class="small muted">Google<br><span data-l="ru">движок</span><span data-l="tm">hereketlendiriji</span><span data-l="tr">motor</span><span data-l="en">engine</span>: Blink</div></div>
+            <div class="card center"><div class="ico">🧭</div><h3>Safari</h3><div class="small muted">Apple<br><span data-l="ru">движок</span><span data-l="tm">hereketlendiriji</span><span data-l="tr">motor</span><span data-l="en">engine</span>: WebKit</div></div>
+            <div class="card center"><div class="ico">📘</div><h3>Edge</h3><div class="small muted">Microsoft<br><span data-l="ru">движок</span><span data-l="tm">hereketlendiriji</span><span data-l="tr">motor</span><span data-l="en">engine</span>: Blink</div></div>
+            <div class="card center"><div class="ico">🦊</div><h3>Firefox</h3><div class="small muted">Mozilla<br><span data-l="ru">движок</span><span data-l="tm">hereketlendiriji</span><span data-l="tr">motor</span><span data-l="en">engine</span>: Gecko</div></div>
         </div>
-        <p><b>Движок</b> — часть браузера, которая рисует страницу. Разные движки иногда показывают один и тот же сайт немного по-разному. Поэтому профессионалы проверяют сайт в нескольких браузерах.</p>
-        <div class="box course">Мы работаем в <b>Google Chrome</b>: им пользуются примерно двое из трёх человек в мире, и у него удобные инструменты разработчика.</div>
+        <p data-l="ru"><b>Движок</b> — часть браузера, которая рисует страницу. Разные движки иногда показывают один и тот же сайт немного по-разному. Поэтому профессионалы проверяют сайт в нескольких браузерах.</p>
+        <p data-l="tm"><b>Hereketlendiriji</b> — brauzeriň sahypany çekýän bölegi. Dürli hereketlendirijiler käte şol bir saýty azajyk başgaça görkezýär. Şonuň üçin hünärmenler saýty birnäçe brauzerde barlaýarlar.</p>
+        <p data-l="tr"><b>Motor</b>, tarayıcının sayfayı çizen parçasıdır. Farklı motorlar bazen aynı siteyi biraz farklı gösterir. Bu yüzden profesyoneller siteyi birkaç tarayıcıda kontrol eder.</p>
+        <p data-l="en">An <b>engine</b> is the part of the browser that draws the page. Different engines sometimes show the same website a little differently. That is why professionals check a website in several browsers.</p>
+        <div class="box course"><span data-l="ru">Мы работаем в <b>Google Chrome</b>: им пользуются примерно двое из трёх человек в мире, и у него удобные инструменты разработчика.</span><span data-l="tm">Biz <b>Google Chrome</b>-da işleýäris: dünýäde takmynan her üç adamdan ikisi ony ulanýar, onuň programmist gurallary hem amatly.</span><span data-l="tr"><b>Google Chrome</b> ile çalışıyoruz: dünyada yaklaşık her üç kişiden ikisi onu kullanıyor ve geliştirici araçları kullanışlı.</span><span data-l="en">We work in <b>Google Chrome</b>: about two out of three people in the world use it, and it has handy developer tools.</span></div>
     </section>
 
     <!-- 19 -->
     <section class="slide">
-        <div class="kicker">Браузеры</div>
-        <h2>DevTools — инструменты разработчика</h2>
+        <div class="kicker"><span data-l="ru">Браузеры</span><span data-l="tm">Brauzerler</span><span data-l="tr">Tarayıcılar</span><span data-l="en">Browsers</span></div>
+        <h2><span data-l="ru">DevTools — инструменты разработчика</span><span data-l="tm">DevTools — programmistiň gurallary</span><span data-l="tr">DevTools — geliştirici araçları</span><span data-l="en">DevTools — developer tools</span></h2>
         <div class="cols mid">
             <div>
-                <p>В каждый браузер встроены <b>DevTools</b> (Developer Tools). Они позволяют заглянуть «под капот» любого сайта.</p>
-                <p class="mt"><b>Как открыть:</b> <kbd>F12</kbd> или правый клик по странице → <b>«Просмотреть код»</b>.</p>
+                <p data-l="ru">В каждый браузер встроены <b>DevTools</b> (Developer Tools). Они позволяют заглянуть «под капот» любого сайта.</p>
+                <p data-l="tm">Her brauzere <b>DevTools</b> (Developer Tools) gurnalan. Olar islendik saýtyň «içine» seretmäge mümkinçilik berýär.</p>
+                <p data-l="tr">Her tarayıcıda <b>DevTools</b> (Developer Tools) bulunur. Herhangi bir sitenin «kaputunun altına» bakmanızı sağlar.</p>
+                <p data-l="en">Every browser has built-in <b>DevTools</b> (Developer Tools). They let you look «under the hood» of any website.</p>
+                <p class="mt" data-l="ru"><b>Как открыть:</b> <kbd>F12</kbd> или правый клик по странице → <b>«Просмотреть код»</b>.</p>
+                <p class="mt" data-l="tm"><b>Nädip açmaly:</b> <kbd>F12</kbd> ýa-da sahypada sag düwme → <b>«Просмотреть код»</b> (Inspect).</p>
+                <p class="mt" data-l="tr"><b>Nasıl açılır:</b> <kbd>F12</kbd> veya sayfada sağ tık → <b>«İncele»</b>.</p>
+                <p class="mt" data-l="en"><b>How to open:</b> <kbd>F12</kbd> or right-click the page → <b>«Inspect»</b>.</p>
                 <ul class="mt">
-                    <li><b>Elements</b> (Элементы) — HTML-код страницы</li>
-                    <li><b>Styles</b> (Стили) — CSS выбранного элемента</li>
-                    <li><b>Console</b> (Консоль) — выполнить JavaScript</li>
+                    <li><b>Elements</b> <span data-l="ru">(Элементы) — HTML-код страницы</span><span data-l="tm">— sahypanyň HTML kody</span><span data-l="tr">(Öğeler) — sayfanın HTML kodu</span><span data-l="en">— the page's HTML code</span></li>
+                    <li><b>Styles</b> <span data-l="ru">(Стили) — CSS выбранного элемента</span><span data-l="tm">— saýlanan elementiň CSS-i</span><span data-l="tr">(Stiller) — seçilen öğenin CSS'i</span><span data-l="en">— CSS of the selected element</span></li>
+                    <li><b>Console</b> <span data-l="ru">(Консоль) — выполнить JavaScript</span><span data-l="tm">— JavaScript ýerine ýetirmek</span><span data-l="tr">(Konsol) — JavaScript çalıştırmak</span><span data-l="en">— run JavaScript</span></li>
                 </ul>
             </div>
             <div class="devtools">
                 <div class="tabs"><span class="on">Elements</span><span>Console</span><span>Sources</span><span>Network</span></div>
                 <div class="src">
                     <div>&lt;<span class="dt-t">body</span>&gt;</div>
-                    <div class="in sel">&lt;<span class="dt-t">h1</span>&gt;Привет, мир!&lt;/<span class="dt-t">h1</span>&gt;</div>
-                    <div class="in">&lt;<span class="dt-t">p</span>&gt;Это мой сайт.&lt;/<span class="dt-t">p</span>&gt;</div>
+                    <div class="in sel">&lt;<span class="dt-t">h1</span>&gt;<span data-l="ru">Привет, мир!</span><span data-l="tm">Salam, dünýä!</span><span data-l="tr">Merhaba dünya!</span><span data-l="en">Hello, world!</span>&lt;/<span class="dt-t">h1</span>&gt;</div>
+                    <div class="in">&lt;<span class="dt-t">p</span>&gt;<span data-l="ru">Это мой сайт.</span><span data-l="tm">Bu meniň saýtym.</span><span data-l="tr">Bu benim sitem.</span><span data-l="en">This is my site.</span>&lt;/<span class="dt-t">p</span>&gt;</div>
                     <div>&lt;/<span class="dt-t">body</span>&gt;</div>
                 </div>
                 <div class="styles">
@@ -347,43 +398,43 @@
 
     <!-- 20 -->
     <section class="slide">
-        <div class="kicker">Браузеры</div>
-        <h2>Попробуем: меняем чужой сайт</h2>
+        <div class="kicker"><span data-l="ru">Браузеры</span><span data-l="tm">Brauzerler</span><span data-l="tr">Tarayıcılar</span><span data-l="en">Browsers</span></div>
+        <h2><span data-l="ru">Попробуем: меняем чужой сайт</span><span data-l="tm">Synap göreliň: başga saýty üýtgedýäris</span><span data-l="tr">Deneyelim: başkasının sitesini değiştiriyoruz</span><span data-l="en">Let's try: changing someone else's website</span></h2>
         <div class="cols">
             <div class="box try">
                 <ol>
-                    <li>Откройте любимый сайт и нажмите <kbd>F12</kbd>.</li>
-                    <li>Нажмите <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> — включится выбор элемента.</li>
-                    <li>Кликните по заголовку на странице — он подсветится.</li>
-                    <li>Дважды кликните по тексту в Elements и напишите свой.</li>
-                    <li>Нажмите <kbd>F5</kbd> — всё вернулось.</li>
+                    <li><span data-l="ru">Откройте любимый сайт и нажмите <kbd>F12</kbd>.</span><span data-l="tm">Halaýan saýtyňyzy açyň we <kbd>F12</kbd> basyň.</span><span data-l="tr">Sevdiğiniz bir siteyi açın ve <kbd>F12</kbd>'ye basın.</span><span data-l="en">Open your favourite website and press <kbd>F12</kbd>.</span></li>
+                    <li><span data-l="ru">Нажмите <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> — включится выбор элемента.</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> basyň — element saýlamak açylar.</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>'ye basın — öğe seçme açılır.</span><span data-l="en">Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> — element picking turns on.</span></li>
+                    <li><span data-l="ru">Кликните по заголовку на странице — он подсветится.</span><span data-l="tm">Sahypadaky sözbaşa basyň — ol ýagtylanar.</span><span data-l="tr">Sayfadaki başlığa tıklayın — vurgulanır.</span><span data-l="en">Click a heading on the page — it gets highlighted.</span></li>
+                    <li><span data-l="ru">Дважды кликните по тексту в Elements и напишите свой.</span><span data-l="tm">Elements-däki tekste iki gezek basyň we öz tekstiňizi ýazyň.</span><span data-l="tr">Elements'teki metne çift tıklayın ve kendi metninizi yazın.</span><span data-l="en">Double-click the text in Elements and type your own.</span></li>
+                    <li><span data-l="ru">Нажмите <kbd>F5</kbd> — всё вернулось.</span><span data-l="tm"><kbd>F5</kbd> basyň — hemme zat öňki ýagdaýyna geldi.</span><span data-l="tr"><kbd>F5</kbd>'e basın — her şey geri geldi.</span><span data-l="en">Press <kbd>F5</kbd> — everything is back.</span></li>
                 </ol>
             </div>
             <div class="stack">
-                <div class="box important">Все изменения в DevTools — <b>временные</b>. Их видите только вы, и они пропадают после обновления страницы. Сломать сайт нельзя — экспериментируйте смело!</div>
-                <div class="box tip">Видите красивый элемент на чужом сайте? Правый клик → «Просмотреть код». Так и учатся: смотрим, как делают профессионалы, и повторяем.</div>
+                <div class="box important"><span data-l="ru">Все изменения в DevTools — <b>временные</b>. Их видите только вы, и они пропадают после обновления страницы. Сломать сайт нельзя — экспериментируйте смело!</span><span data-l="tm">DevTools-daky ähli üýtgeşmeler <b>wagtlaýyn</b>. Olary diňe siz görýärsiňiz, sahypa täzelenende bolsa ýitýär. Saýty döwüp bolmaýar — gorkman synanyşyň!</span><span data-l="tr">DevTools'taki tüm değişiklikler <b>geçicidir</b>. Onları yalnızca siz görürsünüz ve sayfa yenilenince kaybolur. Siteyi bozamazsınız — korkmadan deneyin!</span><span data-l="en">All changes in DevTools are <b>temporary</b>. Only you see them, and they disappear when the page is reloaded. You can't break the website — experiment freely!</span></div>
+                <div class="box tip"><span data-l="ru">Видите красивый элемент на чужом сайте? Правый клик → «Просмотреть код». Так и учатся: смотрим, как делают профессионалы, и повторяем.</span><span data-l="tm">Başga saýtda owadan element gördüňizmi? Sag düwme → «Просмотреть код» (Inspect). Şeýdip öwrenýärler: hünärmenleriň nähili edýändigine seredýäris we gaýtalaýarys.</span><span data-l="tr">Başka bir sitede güzel bir öğe mi gördünüz? Sağ tık → «İncele». Böyle öğrenilir: profesyonellerin nasıl yaptığına bakar ve tekrarlarız.</span><span data-l="en">See a nice element on another website? Right-click → «Inspect». That's how people learn: we look at how professionals do it and repeat.</span></div>
             </div>
         </div>
     </section>
 
     <!-- 21 -->
     <section class="slide">
-        <div class="kicker">Итоги урока 1.1</div>
-        <h2>📋 Что мы узнали</h2>
+        <div class="kicker"><span data-l="ru">Итоги урока 1.1</span><span data-l="tm">1.1-nji bölümiň jemi</span><span data-l="tr">Bölüm 1.1 özeti</span><span data-l="en">Summary of part 1.1</span></div>
+        <h2><span data-l="ru">📋 Что мы узнали</span><span data-l="tm">📋 Nämeleri öwrendik</span><span data-l="tr">📋 Neler öğrendik</span><span data-l="en">📋 What we learned</span></h2>
         <div class="cols">
             <ul class="sum">
-                <li>Интернет появился в <b>1969</b> (ARPANET), веб — в <b>1989</b> (Тим Бернерс-Ли).</li>
-                <li><b>Клиент</b> (браузер) просит, <b>сервер</b> хранит сайт и отвечает.</li>
-                <li><b>URL</b> — адрес страницы. <b>DNS</b> переводит имя сайта в IP-адрес.</li>
-                <li><b>HTTPS</b> — соединение с шифрованием.</li>
+                <li><span data-l="ru">Интернет появился в <b>1969</b> (ARPANET), веб — в <b>1989</b> (Тим Бернерс-Ли).</span><span data-l="tm">Internet <b>1969</b>-njy ýylda (ARPANET), web <b>1989</b>-njy ýylda (Tim Berners-Li) peýda boldy.</span><span data-l="tr">İnternet <b>1969</b>'da (ARPANET), web <b>1989</b>'da (Tim Berners-Lee) ortaya çıktı.</span><span data-l="en">The internet appeared in <b>1969</b> (ARPANET), the web in <b>1989</b> (Tim Berners-Lee).</span></li>
+                <li><span data-l="ru"><b>Клиент</b> (браузер) просит, <b>сервер</b> хранит сайт и отвечает.</span><span data-l="tm"><b>Klient</b> (brauzer) soraýar, <b>serwer</b> saýty saklaýar we jogap berýär.</span><span data-l="tr"><b>İstemci</b> (tarayıcı) ister, <b>sunucu</b> siteyi saklar ve yanıt verir.</span><span data-l="en">The <b>client</b> (browser) asks, the <b>server</b> stores the website and answers.</span></li>
+                <li><span data-l="ru"><b>URL</b> — адрес страницы. <b>DNS</b> переводит имя сайта в IP-адрес.</span><span data-l="tm"><b>URL</b> — sahypanyň salgysy. <b>DNS</b> saýtyň adyny IP-salga öwürýär.</span><span data-l="tr"><b>URL</b> sayfanın adresidir. <b>DNS</b> site adını IP adresine çevirir.</span><span data-l="en">A <b>URL</b> is a page's address. <b>DNS</b> turns a site name into an IP address.</span></li>
+                <li><span data-l="ru"><b>HTTPS</b> — соединение с шифрованием.</span><span data-l="tm"><b>HTTPS</b> — şifrlenen birikme.</span><span data-l="tr"><b>HTTPS</b> şifreli bağlantıdır.</span><span data-l="en"><b>HTTPS</b> is an encrypted connection.</span></li>
             </ul>
             <ul class="sum">
-                <li>Интернет ≠ веб: веб — это сайты в браузере.</li>
-                <li><b>Браузер</b> рендерит страницу из HTML, CSS и JS.</li>
-                <li><b>DevTools</b> (<kbd>F12</kbd>) — код любого сайта; изменения там временные.</li>
+                <li><span data-l="ru">Интернет ≠ веб: веб — это сайты в браузере.</span><span data-l="tm">Internet ≠ web: web — bu brauzerdäki saýtlar.</span><span data-l="tr">İnternet ≠ web: web, tarayıcıdaki sitelerdir.</span><span data-l="en">Internet ≠ web: the web is websites in a browser.</span></li>
+                <li><span data-l="ru"><b>Браузер</b> рендерит страницу из HTML, CSS и JS.</span><span data-l="tm"><b>Brauzer</b> sahypany HTML, CSS we JS-den çekýär.</span><span data-l="tr"><b>Tarayıcı</b> sayfayı HTML, CSS ve JS'ten çizer.</span><span data-l="en">The <b>browser</b> renders the page from HTML, CSS and JS.</span></li>
+                <li><span data-l="ru"><b>DevTools</b> (<kbd>F12</kbd>) — код любого сайта; изменения там временные.</span><span data-l="tm"><b>DevTools</b> (<kbd>F12</kbd>) — islendik saýtyň kody; üýtgeşmeler wagtlaýyn.</span><span data-l="tr"><b>DevTools</b> (<kbd>F12</kbd>) — her sitenin kodu; değişiklikler geçicidir.</span><span data-l="en"><b>DevTools</b> (<kbd>F12</kbd>) — the code of any website; changes there are temporary.</span></li>
             </ul>
         </div>
-        <div class="next-up">Дальше, урок 1.2 → из чего сделана любая страница: <b>HTML, CSS и JavaScript</b></div>
+        <div class="next-up"><span data-l="ru">Дальше, урок 1.2 → из чего сделана любая страница: <b>HTML, CSS и JavaScript</b></span><span data-l="tm">Indiki, 1.2-nji bölüm → islendik sahypa nämeden ýasalýar: <b>HTML, CSS we JavaScript</b></span><span data-l="tr">Sırada Bölüm 1.2 → her sayfa neyden yapılır: <b>HTML, CSS ve JavaScript</b></span><span data-l="en">Next, part 1.2 → what every page is made of: <b>HTML, CSS and JavaScript</b></span></div>
     </section>
 
 </div>

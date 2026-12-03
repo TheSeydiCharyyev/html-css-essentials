@@ -6,39 +6,51 @@
     <title>Урок 1.3 — VS Code и первая HTML-страница</title>
     <link rel="stylesheet" href="../../css/slides.css">
 </head>
-<body>
+<body class="l-ru"
+      data-title-ru="Урок 1.3 — VS Code и первая HTML-страница"
+      data-title-tm="Bölüm 1.3 — VS Code we ilkinji HTML sahypa"
+      data-title-tr="Bölüm 1.3 — VS Code ve ilk HTML sayfası"
+      data-title-en="Part 1.3 — VS Code and your first HTML page">
 
 <header class="topbar">
-    <a href="../../index.html">← Курс</a>
-    <span class="tb-title">Занятие 1 · Введение в веб-разработку</span>
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 1 · Введение в веб-разработку</span><span data-l="tm">Sapak 1 · Web-işläp taýýarlamaga giriş</span><span data-l="tr">Ders 1 · Web geliştirmeye giriş</span><span data-l="en">Lesson 1 · Introduction to web development</span></span>
     <nav class="tb-lessons">
-        <a href="lecture-1.1.html">Урок 1.1</a>
-        <a href="lecture-1.2.html">Урок 1.2</a>
-        <a href="lecture-1.3.html" class="on">Урок 1.3</a>
+        <a href="lecture-1.1.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1.1</a>
+        <a href="lecture-1.2.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1.2</a>
+        <a href="lecture-1.3.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1.3</a>
     </nav>
     <span class="tb-gap"></span>
-    <a href="student.html">📓 Конспект</a>
-    <a href="tasks.html">📋 Задания</a>
-    <button type="button" data-action="fullscreen" title="Полный экран (F)">⛶ Экран</button>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
 </header>
 
 <main class="viewport">
-<div class="deck" data-label="Занятие 1 · Урок 1.3 — VS Code и первая HTML-страница">
+<div class="deck"
+     data-label-ru="Занятие 1 · Урок 1.3 — VS Code и первая HTML-страница"
+     data-label-tm="Sapak 1 · Bölüm 1.3 — VS Code we ilkinji HTML sahypa"
+     data-label-tr="Ders 1 · Bölüm 1.3 — VS Code ve ilk HTML sayfası"
+     data-label-en="Lesson 1 · Part 1.3 — VS Code and your first HTML page">
 
     <!-- 1 -->
     <section class="slide cover">
         <div class="cover-num">1.3</div>
         <div class="cover-main">
-            <div class="kicker">Занятие 1 · Урок 3 из 3</div>
-            <h1>VS Code и первая HTML-страница</h1>
-            <p class="lead">Ставим редактор кода и своими руками делаем первую веб-страницу.</p>
+            <div class="kicker"><span data-l="ru">Занятие 1 · Урок 3 из 3</span><span data-l="tm">Sapak 1 · 3 bölümiň 3-njisi</span><span data-l="tr">Ders 1 · Bölüm 3 / 3</span><span data-l="en">Lesson 1 · Part 3 of 3</span></div>
+            <h1><span data-l="ru">VS Code и первая HTML-страница</span><span data-l="tm">VS Code we ilkinji HTML sahypa</span><span data-l="tr">VS Code ve ilk HTML sayfası</span><span data-l="en">VS Code and your first HTML page</span></h1>
+            <p class="lead" data-l="ru">Ставим редактор кода и своими руками делаем первую веб-страницу.</p>
+            <p class="lead" data-l="tm">Kod redaktoryny gurnaýarys we ilkinji web-sahypany öz elimiz bilen ýasaýarys.</p>
+            <p class="lead" data-l="tr">Kod editörünü kuruyor ve ilk web sayfamızı kendi elimizle yapıyoruz.</p>
+            <p class="lead" data-l="en">We install a code editor and build our first web page by hand.</p>
             <div class="goals">
-                <div class="goals-title">После урока вы сможете</div>
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
                 <ul>
-                    <li>установить VS Code и нужные расширения;</li>
-                    <li>пользоваться главными горячими клавишами;</li>
-                    <li>создать шаблон страницы за одну секунду;</li>
-                    <li>написать свою страницу и открыть её в браузере.</li>
+                    <li><span data-l="ru">установить VS Code и нужные расширения;</span><span data-l="tm">VS Code-y we gerekli giňeltmeleri gurnamak;</span><span data-l="tr">VS Code'u ve gerekli eklentileri kurmak;</span><span data-l="en">install VS Code and the extensions we need;</span></li>
+                    <li><span data-l="ru">пользоваться главными горячими клавишами;</span><span data-l="tm">esasy çalt düwmeleri ulanmak;</span><span data-l="tr">temel klavye kısayollarını kullanmak;</span><span data-l="en">use the main keyboard shortcuts;</span></li>
+                    <li><span data-l="ru">создать шаблон страницы за одну секунду;</span><span data-l="tm">sahypanyň şablonyny bir sekuntda döretmek;</span><span data-l="tr">bir saniyede sayfa şablonu oluşturmak;</span><span data-l="en">create a page template in one second;</span></li>
+                    <li><span data-l="ru">написать свою страницу и открыть её в браузере.</span><span data-l="tm">öz sahypaňy ýazyp, ony brauzerde açmak.</span><span data-l="tr">kendi sayfanızı yazıp tarayıcıda açmak.</span><span data-l="en">write your own page and open it in a browser.</span></li>
                 </ul>
             </div>
         </div>
@@ -46,12 +58,18 @@
 
     <!-- 2 -->
     <section class="slide">
-        <div class="kicker">Инструменты</div>
-        <h2>VS Code — наш редактор кода</h2>
+        <div class="kicker"><span data-l="ru">Инструменты</span><span data-l="tm">Gurallar</span><span data-l="tr">Araçlar</span><span data-l="en">Tools</span></div>
+        <h2><span data-l="ru">VS Code — наш редактор кода</span><span data-l="tm">VS Code — biziň kod redaktorymyz</span><span data-l="tr">VS Code — kod editörümüz</span><span data-l="en">VS Code — our code editor</span></h2>
         <div class="cols mid">
             <div>
-                <p><b>Visual Studio Code</b> (VS Code) — бесплатный редактор кода от Microsoft. Это самый популярный редактор в мире: им пользуются миллионы разработчиков.</p>
-                <p class="mt">Есть и другие редакторы: Sublime Text, Notepad++, WebStorm. Но VS Code <b>бесплатный</b>, <b>быстрый</b>, и для него есть тысячи <b>расширений</b>.</p>
+                <p data-l="ru"><b>Visual Studio Code</b> (VS Code) — бесплатный редактор кода от Microsoft. Это самый популярный редактор в мире: им пользуются миллионы разработчиков.</p>
+                <p data-l="tm"><b>Visual Studio Code</b> (VS Code) — Microsoft-dan mugt kod redaktory. Bu dünýäde iň meşhur redaktor: ony millionlarça programmist ulanýar.</p>
+                <p data-l="tr"><b>Visual Studio Code</b> (VS Code), Microsoft'un ücretsiz kod editörüdür. Dünyanın en popüler editörüdür: milyonlarca geliştirici onu kullanır.</p>
+                <p data-l="en"><b>Visual Studio Code</b> (VS Code) is a free code editor from Microsoft. It's the most popular editor in the world: millions of developers use it.</p>
+                <p class="mt" data-l="ru">Есть и другие редакторы: Sublime Text, Notepad++, WebStorm. Но VS Code <b>бесплатный</b>, <b>быстрый</b>, и для него есть тысячи <b>расширений</b>.</p>
+                <p class="mt" data-l="tm">Başga redaktorlar hem bar: Sublime Text, Notepad++, WebStorm. Emma VS Code <b>mugt</b>, <b>çalt</b> we onuň üçin müňlerçe <b>giňeltme</b> bar.</p>
+                <p class="mt" data-l="tr">Başka editörler de var: Sublime Text, Notepad++, WebStorm. Ama VS Code <b>ücretsiz</b>, <b>hızlı</b> ve binlerce <b>eklentisi</b> var.</p>
+                <p class="mt" data-l="en">There are other editors: Sublime Text, Notepad++, WebStorm. But VS Code is <b>free</b>, <b>fast</b>, and there are thousands of <b>extensions</b> for it.</p>
             </div>
             <div class="vsc">
                 <div class="vt">index.html — my-first-site — Visual Studio Code</div>
@@ -62,10 +80,25 @@
                         <div>▾ MY-FIRST-SITE</div>
                         <div class="on">&lt;&gt; index.html</div>
                     </div>
-                    <pre data-lang="html">
+                    <pre data-lang="html" data-l="ru">
 &lt;body&gt;
   &lt;h1&gt;Привет!&lt;/h1&gt;
   &lt;p&gt;Мой сайт&lt;/p&gt;
+&lt;/body&gt;</pre>
+                    <pre data-lang="html" data-l="tm">
+&lt;body&gt;
+  &lt;h1&gt;Salam!&lt;/h1&gt;
+  &lt;p&gt;Meniň saýtym&lt;/p&gt;
+&lt;/body&gt;</pre>
+                    <pre data-lang="html" data-l="tr">
+&lt;body&gt;
+  &lt;h1&gt;Merhaba!&lt;/h1&gt;
+  &lt;p&gt;Benim sitem&lt;/p&gt;
+&lt;/body&gt;</pre>
+                    <pre data-lang="html" data-l="en">
+&lt;body&gt;
+  &lt;h1&gt;Hello!&lt;/h1&gt;
+  &lt;p&gt;My website&lt;/p&gt;
 &lt;/body&gt;</pre>
                 </div>
             </div>
@@ -74,16 +107,31 @@
 
     <!-- 3 -->
     <section class="slide">
-        <div class="kicker">Инструменты</div>
-        <h2>Почему не обычный Блокнот?</h2>
+        <div class="kicker"><span data-l="ru">Инструменты</span><span data-l="tm">Gurallar</span><span data-l="tr">Araçlar</span><span data-l="en">Tools</span></div>
+        <h2><span data-l="ru">Почему не обычный Блокнот?</span><span data-l="tm">Näme üçin adaty Bloknot däl?</span><span data-l="tr">Neden sıradan Not Defteri değil?</span><span data-l="en">Why not plain Notepad?</span></h2>
         <div class="cols">
             <div>
-                <div class="lab bad">Блокнот</div>
+                <div class="lab bad"><span data-l="ru">Блокнот</span><span data-l="tm">Bloknot</span><span data-l="tr">Not Defteri</span><span data-l="en">Notepad</span></div>
                 <div class="np">
-                    <div class="npb">index.html — Блокнот</div>
-                    <pre class="sm">&lt;body&gt;
+                    <div class="npb">index.html — <span data-l="ru">Блокнот</span><span data-l="tm">Bloknot</span><span data-l="tr">Not Defteri</span><span data-l="en">Notepad</span></div>
+                    <pre class="sm" data-l="ru">&lt;body&gt;
     &lt;h1&gt;Привет, мир!&lt;/h1&gt;
     &lt;p&gt;Это мой сайт.&lt;/p&gt;
+    &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
+&lt;/body&gt;</pre>
+                    <pre class="sm" data-l="tm">&lt;body&gt;
+    &lt;h1&gt;Salam, dünýä!&lt;/h1&gt;
+    &lt;p&gt;Bu meniň saýtym.&lt;/p&gt;
+    &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
+&lt;/body&gt;</pre>
+                    <pre class="sm" data-l="tr">&lt;body&gt;
+    &lt;h1&gt;Merhaba dünya!&lt;/h1&gt;
+    &lt;p&gt;Bu benim sitem.&lt;/p&gt;
+    &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
+&lt;/body&gt;</pre>
+                    <pre class="sm" data-l="en">&lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+    &lt;p&gt;This is my website.&lt;/p&gt;
     &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
 &lt;/body&gt;</pre>
                 </div>
@@ -92,10 +140,28 @@
                 <div class="lab good">VS Code</div>
                 <div class="vsbox">
                     <div class="vsb">index.html — Visual Studio Code</div>
-                    <pre data-lang="html" class="sm">
+                    <pre data-lang="html" class="sm" data-l="ru">
 &lt;body&gt;
     &lt;h1&gt;Привет, мир!&lt;/h1&gt;
     &lt;p&gt;Это мой сайт.&lt;/p&gt;
+    &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
+&lt;/body&gt;</pre>
+                    <pre data-lang="html" class="sm" data-l="tm">
+&lt;body&gt;
+    &lt;h1&gt;Salam, dünýä!&lt;/h1&gt;
+    &lt;p&gt;Bu meniň saýtym.&lt;/p&gt;
+    &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
+&lt;/body&gt;</pre>
+                    <pre data-lang="html" class="sm" data-l="tr">
+&lt;body&gt;
+    &lt;h1&gt;Merhaba dünya!&lt;/h1&gt;
+    &lt;p&gt;Bu benim sitem.&lt;/p&gt;
+    &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
+&lt;/body&gt;</pre>
+                    <pre data-lang="html" class="sm" data-l="en">
+&lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+    &lt;p&gt;This is my website.&lt;/p&gt;
     &lt;a href="https://google.com"&gt;Google&lt;/a&gt;
 &lt;/body&gt;</pre>
                 </div>
@@ -103,28 +169,28 @@
         </div>
         <div class="cols">
             <ul class="sum">
-                <li><b>Подсветка:</b> теги, атрибуты и значения разного цвета</li>
-                <li><b>Подсказки</b> при написании кода</li>
+                <li><span data-l="ru"><b>Подсветка:</b> теги, атрибуты и значения разного цвета</span><span data-l="tm"><b>Reňklemek:</b> tegler, atributlar we bahalar dürli reňkde</span><span data-l="tr"><b>Renklendirme:</b> etiketler, öznitelikler ve değerler farklı renkte</span><span data-l="en"><b>Highlighting:</b> tags, attributes and values in different colours</span></li>
+                <li><span data-l="ru"><b>Подсказки</b> при написании кода</span><span data-l="tm">Kod ýazanyňda <b>maslahatlar</b></span><span data-l="tr">Kod yazarken <b>öneriler</b></span><span data-l="en"><b>Suggestions</b> while you type</span></li>
             </ul>
             <ul class="sum">
-                <li>Сам <b>закрывает теги</b></li>
-                <li><b>Выравнивает код</b> одним нажатием</li>
+                <li><span data-l="ru">Сам <b>закрывает теги</b></span><span data-l="tm"><b>Tegleri</b> özi <b>ýapýar</b></span><span data-l="tr"><b>Etiketleri</b> kendisi <b>kapatır</b></span><span data-l="en"><b>Closes tags</b> by itself</span></li>
+                <li><span data-l="ru"><b>Выравнивает код</b> одним нажатием</span><span data-l="tm"><b>Kody</b> bir basyşda <b>tertipleýär</b></span><span data-l="tr"><b>Kodu</b> tek tuşla <b>düzenler</b></span><span data-l="en"><b>Tidies up code</b> with one keypress</span></li>
             </ul>
         </div>
-        <div class="box analogy">Писать код в Блокноте — как ехать на велосипеде, когда рядом стоит машина.</div>
+        <div class="box analogy"><span data-l="ru">Писать код в Блокноте — как ехать на велосипеде, когда рядом стоит машина.</span><span data-l="tm">Kody Bloknotda ýazmak — ýanyňda maşyn durka welosiped sürmek ýaly.</span><span data-l="tr">Not Defteri'nde kod yazmak, yanında araba dururken bisiklete binmek gibidir.</span><span data-l="en">Writing code in Notepad is like riding a bicycle when there's a car right next to you.</span></div>
     </section>
 
     <!-- 4 -->
     <section class="slide">
-        <div class="kicker">Инструменты</div>
-        <h2>Установка VS Code</h2>
+        <div class="kicker"><span data-l="ru">Инструменты</span><span data-l="tm">Gurallar</span><span data-l="tr">Araçlar</span><span data-l="en">Tools</span></div>
+        <h2><span data-l="ru">Установка VS Code</span><span data-l="tm">VS Code-y gurnamak</span><span data-l="tr">VS Code kurulumu</span><span data-l="en">Installing VS Code</span></h2>
         <div class="cols">
             <ol class="chain">
-                <li><span>Откройте сайт <b>code.visualstudio.com</b>.</span></li>
-                <li><span>Нажмите <b>Download for Windows</b>.</span></li>
-                <li><span>Запустите скачанный файл.</span></li>
-                <li><span>На шаге <b>Select Additional Tasks</b> поставьте галочки, как на картинке.</span></li>
-                <li><span>Завершите установку и запустите VS Code.</span></li>
+                <li><span><span data-l="ru">Откройте сайт <b>code.visualstudio.com</b>.</span><span data-l="tm"><b>code.visualstudio.com</b> saýtyny açyň.</span><span data-l="tr"><b>code.visualstudio.com</b> sitesini açın.</span><span data-l="en">Open <b>code.visualstudio.com</b>.</span></span></li>
+                <li><span><span data-l="ru">Нажмите <b>Download for Windows</b>.</span><span data-l="tm"><b>Download for Windows</b> basyň.</span><span data-l="tr"><b>Download for Windows</b>'a tıklayın.</span><span data-l="en">Click <b>Download for Windows</b>.</span></span></li>
+                <li><span><span data-l="ru">Запустите скачанный файл.</span><span data-l="tm">Ýüklenen faýly işlediň.</span><span data-l="tr">İndirilen dosyayı çalıştırın.</span><span data-l="en">Run the downloaded file.</span></span></li>
+                <li><span><span data-l="ru">На шаге <b>Select Additional Tasks</b> поставьте галочки, как на картинке.</span><span data-l="tm"><b>Select Additional Tasks</b> ädiminde suratdaky ýaly bellik goýuň.</span><span data-l="tr"><b>Select Additional Tasks</b> adımında resimdeki gibi işaretleyin.</span><span data-l="en">At the <b>Select Additional Tasks</b> step, tick the boxes as in the picture.</span></span></li>
+                <li><span><span data-l="ru">Завершите установку и запустите VS Code.</span><span data-l="tm">Gurnamagy tamamlaň we VS Code-y açyň.</span><span data-l="tr">Kurulumu bitirin ve VS Code'u açın.</span><span data-l="en">Finish the installation and launch VS Code.</span></span></li>
             </ol>
             <div class="stack">
                 <div class="installer">
@@ -138,97 +204,119 @@
                         <div class="cb on">Add to PATH (requires shell restart)</div>
                     </div>
                 </div>
-                <p class="small muted">Галочки «Open with Code» добавят пункт в меню правого клика: папку можно будет сразу открыть в VS Code. Иконка на рабочем столе — по желанию.</p>
+                <p class="small muted" data-l="ru">Галочки «Open with Code» добавят пункт в меню правого клика: папку можно будет сразу открыть в VS Code. Иконка на рабочем столе — по желанию.</p>
+                <p class="small muted" data-l="tm">«Open with Code» bellikleri sag düwme menýusyna punkt goşar: bukjany derrew VS Code-da açyp bolar. Iş stolundaky nyşan — islegiňize görä.</p>
+                <p class="small muted" data-l="tr">«Open with Code» işaretleri sağ tık menüsüne bir seçenek ekler: klasörü hemen VS Code'da açabilirsiniz. Masaüstü simgesi isteğe bağlıdır.</p>
+                <p class="small muted" data-l="en">The «Open with Code» boxes add an item to the right-click menu, so you can open a folder in VS Code right away. The desktop icon is optional.</p>
             </div>
         </div>
     </section>
 
     <!-- 5 -->
     <section class="slide">
-        <div class="kicker">Инструменты</div>
-        <h2>Расширения (Extensions)</h2>
-        <p><b>Расширения</b> — это плагины: они добавляют в VS Code новые возможности. Как установить: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> → ввести название в поиске → <b>Install</b>.</p>
+        <div class="kicker"><span data-l="ru">Инструменты</span><span data-l="tm">Gurallar</span><span data-l="tr">Araçlar</span><span data-l="en">Tools</span></div>
+        <h2><span data-l="ru">Расширения (Extensions)</span><span data-l="tm">Giňeltmeler (Extensions)</span><span data-l="tr">Eklentiler (Extensions)</span><span data-l="en">Extensions</span></h2>
+        <p data-l="ru"><b>Расширения</b> — это плагины: они добавляют в VS Code новые возможности. Как установить: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> → ввести название в поиске → <b>Install</b>.</p>
+        <p data-l="tm"><b>Giňeltmeler</b> — bu pluginler: olar VS Code-a täze mümkinçilikler goşýar. Nädip gurnamaly: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> → gözlegde adyny ýazyň → <b>Install</b>.</p>
+        <p data-l="tr"><b>Eklentiler</b> (plugin) VS Code'a yeni özellikler ekler. Nasıl kurulur: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> → aramaya adını yazın → <b>Install</b>.</p>
+        <p data-l="en"><b>Extensions</b> are plugins: they add new features to VS Code. To install one: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> → type the name in search → <b>Install</b>.</p>
         <table>
-            <tr><th>Расширение</th><th>Зачем нужно</th></tr>
-            <tr><td><b>Live Server</b></td><td>Сам обновляет страницу в браузере, когда вы сохраняете файл</td></tr>
-            <tr><td><b>Prettier — Code formatter</b></td><td>Выравнивает код: делает его ровным и аккуратным</td></tr>
-            <tr><td><b>Auto Rename Tag</b></td><td>Переименовали открывающий тег — закрывающий поменяется сам</td></tr>
-            <tr><td><b>HTML CSS Support</b></td><td>Подсказывает имена классов и свойства CSS</td></tr>
+            <tr><th><span data-l="ru">Расширение</span><span data-l="tm">Giňeltme</span><span data-l="tr">Eklenti</span><span data-l="en">Extension</span></th><th><span data-l="ru">Зачем нужно</span><span data-l="tm">Näme üçin gerek</span><span data-l="tr">Ne işe yarar</span><span data-l="en">What it's for</span></th></tr>
+            <tr><td><b>Live Server</b></td><td><span data-l="ru">Сам обновляет страницу в браузере, когда вы сохраняете файл</span><span data-l="tm">Faýly ýatda saklanyňyzda brauzerdäki sahypany özi täzeleýär</span><span data-l="tr">Dosyayı kaydettiğinizde tarayıcıdaki sayfayı kendisi yeniler</span><span data-l="en">Refreshes the page in the browser by itself when you save the file</span></td></tr>
+            <tr><td><b>Prettier — Code formatter</b></td><td><span data-l="ru">Выравнивает код: делает его ровным и аккуратным</span><span data-l="tm">Kody tertipleýär: ony deň we arassa edýär</span><span data-l="tr">Kodu düzenler: düzgün ve temiz yapar</span><span data-l="en">Formats your code: makes it neat and tidy</span></td></tr>
+            <tr><td><b>Auto Rename Tag</b></td><td><span data-l="ru">Переименовали открывающий тег — закрывающий поменяется сам</span><span data-l="tm">Açyjy tegiň adyny üýtgetseňiz, ýapyjysy özi üýtgeýär</span><span data-l="tr">Açılış etiketini değiştirirseniz kapanış etiketi kendiliğinden değişir</span><span data-l="en">Rename the opening tag — the closing one changes by itself</span></td></tr>
+            <tr><td><b>HTML CSS Support</b></td><td><span data-l="ru">Подсказывает имена классов и свойства CSS</span><span data-l="tm">Klas atlaryny we CSS häsiýetlerini maslahat berýär</span><span data-l="tr">Sınıf adlarını ve CSS özelliklerini önerir</span><span data-l="en">Suggests class names and CSS properties</span></td></tr>
         </table>
-        <p class="small muted">Поставьте все четыре прямо сейчас — они понадобятся на каждом занятии.</p>
+        <p class="small muted"><span data-l="ru">Поставьте все четыре прямо сейчас — они понадобятся на каждом занятии.</span><span data-l="tm">Dördüsini hem häzir gurnaň — olar her sapakda gerek bolar.</span><span data-l="tr">Dördünü de şimdi kurun — her derste lazım olacak.</span><span data-l="en">Install all four right now — you'll need them in every lesson.</span></p>
     </section>
 
     <!-- 6 -->
     <section class="slide">
-        <div class="kicker">Инструменты</div>
-        <h2>Зачем нужен Live Server</h2>
+        <div class="kicker"><span data-l="ru">Инструменты</span><span data-l="tm">Gurallar</span><span data-l="tr">Araçlar</span><span data-l="en">Tools</span></div>
+        <h2><span data-l="ru">Зачем нужен Live Server</span><span data-l="tm">Live Server näme üçin gerek</span><span data-l="tr">Live Server ne işe yarar</span><span data-l="en">Why you need Live Server</span></h2>
         <div>
-            <div class="lab bad">Без Live Server</div>
+            <div class="lab bad"><span data-l="ru">Без Live Server</span><span data-l="tm">Live Server-siz</span><span data-l="tr">Live Server olmadan</span><span data-l="en">Without Live Server</span></div>
             <div class="pchain">
-                <span>✏️ изменили код</span><i>→</i><span><kbd>Ctrl</kbd>+<kbd>S</kbd></span><i>→</i>
-                <span class="slow">переключились в браузер</span><i>→</i><span class="slow"><kbd>F5</kbd></span><i>→</i><span>посмотрели</span>
+                <span>✏️ <span data-l="ru">изменили код</span><span data-l="tm">kody üýtgetdiňiz</span><span data-l="tr">kodu değiştirdiniz</span><span data-l="en">you changed the code</span></span><i>→</i><span><kbd>Ctrl</kbd>+<kbd>S</kbd></span><i>→</i>
+                <span class="slow"><span data-l="ru">переключились в браузер</span><span data-l="tm">brauzere geçdiňiz</span><span data-l="tr">tarayıcıya geçtiniz</span><span data-l="en">switched to the browser</span></span><i>→</i><span class="slow"><kbd>F5</kbd></span><i>→</i><span><span data-l="ru">посмотрели</span><span data-l="tm">seretdiňiz</span><span data-l="tr">baktınız</span><span data-l="en">looked</span></span>
             </div>
         </div>
         <div>
-            <div class="lab good">С Live Server</div>
+            <div class="lab good"><span data-l="ru">С Live Server</span><span data-l="tm">Live Server bilen</span><span data-l="tr">Live Server ile</span><span data-l="en">With Live Server</span></div>
             <div class="pchain">
-                <span>✏️ изменили код</span><i>→</i><span><kbd>Ctrl</kbd>+<kbd>S</kbd></span><i>→</i><span class="ok">✅ браузер обновился сам</span>
+                <span>✏️ <span data-l="ru">изменили код</span><span data-l="tm">kody üýtgetdiňiz</span><span data-l="tr">kodu değiştirdiniz</span><span data-l="en">you changed the code</span></span><i>→</i><span><kbd>Ctrl</kbd>+<kbd>S</kbd></span><i>→</i><span class="ok">✅ <span data-l="ru">браузер обновился сам</span><span data-l="tm">brauzer özi täzelendi</span><span data-l="tr">tarayıcı kendisi yenilendi</span><span data-l="en">the browser refreshed by itself</span></span>
             </div>
         </div>
-        <div class="box mistake"><b>«Я не установил Live Server».</b> Тогда после каждого изменения придётся обновлять страницу вручную. При сотне изменений в день это съедает кучу времени и нервов. Установка займёт 10 секунд, а сэкономит часы.</div>
+        <div class="box mistake"><span data-l="ru"><b>«Я не установил Live Server».</b> Тогда после каждого изменения придётся обновлять страницу вручную. При сотне изменений в день это съедает кучу времени и нервов. Установка займёт 10 секунд, а сэкономит часы.</span><span data-l="tm"><b>«Men Live Server gurnamadym».</b> Onda her üýtgeşmeden soň sahypany el bilen täzelemeli bolar. Günde ýüz gezek üýtgetseň, bu köp wagt we nerw alýar. Gurnamak 10 sekunt alar, emma sagatlary tygşytlar.</span><span data-l="tr"><b>«Live Server kurmadım».</b> O zaman her değişiklikten sonra sayfayı elle yenilemeniz gerekir. Günde yüz değişiklikte bu çok zaman ve sabır yer. Kurulum 10 saniye sürer ama saatler kazandırır.</span><span data-l="en"><b>«I didn't install Live Server».</b> Then you'll have to refresh the page by hand after every change. With a hundred changes a day, that eats a lot of time and nerves. Installing takes 10 seconds and saves hours.</span></div>
     </section>
 
     <!-- 7 -->
     <section class="slide">
-        <div class="kicker">Инструменты</div>
-        <h2>Горячие клавиши</h2>
+        <div class="kicker"><span data-l="ru">Инструменты</span><span data-l="tm">Gurallar</span><span data-l="tr">Araçlar</span><span data-l="en">Tools</span></div>
+        <h2><span data-l="ru">Горячие клавиши</span><span data-l="tm">Çalt düwmeler</span><span data-l="tr">Klavye kısayolları</span><span data-l="en">Keyboard shortcuts</span></h2>
         <table>
-            <tr><th>Клавиши</th><th>Что делают</th></tr>
-            <tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Сохранить файл</td></tr>
-            <tr><td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td><td>Отменить последнее действие</td></tr>
-            <tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd> / <kbd>Ctrl</kbd> + <kbd>V</kbd></td><td>Копировать / вставить</td></tr>
-            <tr><td><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>↓</kbd></td><td>Скопировать строку вниз</td></tr>
-            <tr><td><kbd>Ctrl</kbd> + <kbd>/</kbd></td><td>Закомментировать / раскомментировать строку</td></tr>
-            <tr><td><kbd>!</kbd> + <kbd>Tab</kbd></td><td>Создать шаблон HTML-страницы (Emmet)</td></tr>
+            <tr><th><span data-l="ru">Клавиши</span><span data-l="tm">Düwmeler</span><span data-l="tr">Tuşlar</span><span data-l="en">Keys</span></th><th><span data-l="ru">Что делают</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What they do</span></th></tr>
+            <tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td><span data-l="ru">Сохранить файл</span><span data-l="tm">Faýly ýatda saklamak</span><span data-l="tr">Dosyayı kaydet</span><span data-l="en">Save the file</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td><td><span data-l="ru">Отменить последнее действие</span><span data-l="tm">Soňky hereketi ýatyrmak</span><span data-l="tr">Son işlemi geri al</span><span data-l="en">Undo the last action</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd> / <kbd>Ctrl</kbd> + <kbd>V</kbd></td><td><span data-l="ru">Копировать / вставить</span><span data-l="tm">Göçürmek / goýmak</span><span data-l="tr">Kopyala / yapıştır</span><span data-l="en">Copy / paste</span></td></tr>
+            <tr><td><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>↓</kbd></td><td><span data-l="ru">Скопировать строку вниз</span><span data-l="tm">Setiri aşak göçürmek</span><span data-l="tr">Satırı aşağı kopyala</span><span data-l="en">Copy the line down</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd> + <kbd>/</kbd></td><td><span data-l="ru">Закомментировать / раскомментировать строку</span><span data-l="tm">Setiri teswire öwürmek / yzyna gaýtarmak</span><span data-l="tr">Satırı yoruma al / yorumdan çıkar</span><span data-l="en">Comment / uncomment a line</span></td></tr>
+            <tr><td><kbd>!</kbd> + <kbd>Tab</kbd></td><td><span data-l="ru">Создать шаблон HTML-страницы (Emmet)</span><span data-l="tm">HTML sahypanyň şablonyny döretmek (Emmet)</span><span data-l="tr">HTML sayfa şablonu oluştur (Emmet)</span><span data-l="en">Create an HTML page template (Emmet)</span></td></tr>
         </table>
-        <div class="box tip">Учите постепенно: начните с <kbd>Ctrl</kbd>+<kbd>S</kbd> и <kbd>Ctrl</kbd>+<kbd>Z</kbd>, потом добавляйте по одной комбинации в день. Через месяц будете работать почти без мыши.</div>
+        <div class="box tip"><span data-l="ru">Учите постепенно: начните с <kbd>Ctrl</kbd>+<kbd>S</kbd> и <kbd>Ctrl</kbd>+<kbd>Z</kbd>, потом добавляйте по одной комбинации в день. Через месяц будете работать почти без мыши.</span><span data-l="tm">Kem-kemden öwreniň: <kbd>Ctrl</kbd>+<kbd>S</kbd> we <kbd>Ctrl</kbd>+<kbd>Z</kbd>-den başlaň, soň günde bir täze utgaşma goşuň. Bir aýdan siçansyz diýen ýaly işlärsiňiz.</span><span data-l="tr">Yavaş yavaş öğrenin: <kbd>Ctrl</kbd>+<kbd>S</kbd> ve <kbd>Ctrl</kbd>+<kbd>Z</kbd> ile başlayın, sonra her gün bir yeni kısayol ekleyin. Bir ay sonra neredeyse faresiz çalışacaksınız.</span><span data-l="en">Learn them gradually: start with <kbd>Ctrl</kbd>+<kbd>S</kbd> and <kbd>Ctrl</kbd>+<kbd>Z</kbd>, then add one new shortcut a day. In a month you'll work almost without the mouse.</span></div>
     </section>
 
     <!-- 8 -->
     <section class="slide section">
-        <div class="kicker">Практика</div>
-        <h2>Делаем первую страницу</h2>
+        <div class="kicker"><span data-l="ru">Практика</span><span data-l="tm">Amaly iş</span><span data-l="tr">Uygulama</span><span data-l="en">Practice</span></div>
+        <h2><span data-l="ru">Делаем первую страницу</span><span data-l="tm">Ilkinji sahypany ýasaýarys</span><span data-l="tr">İlk sayfamızı yapıyoruz</span><span data-l="en">Building our first page</span></h2>
         <div class="road">
-            <span>1. Папка</span><i>→</i><span>2. Файл</span><i>→</i><span>3. Шаблон</span><i>→</i><span>4. Содержимое</span><i>→</i><span>5. Запуск</span>
+            <span><span data-l="ru">1. Папка</span><span data-l="tm">1. Bukja</span><span data-l="tr">1. Klasör</span><span data-l="en">1. Folder</span></span><i>→</i>
+            <span><span data-l="ru">2. Файл</span><span data-l="tm">2. Faýl</span><span data-l="tr">2. Dosya</span><span data-l="en">2. File</span></span><i>→</i>
+            <span><span data-l="ru">3. Шаблон</span><span data-l="tm">3. Şablon</span><span data-l="tr">3. Şablon</span><span data-l="en">3. Template</span></span><i>→</i>
+            <span><span data-l="ru">4. Содержимое</span><span data-l="tm">4. Mazmun</span><span data-l="tr">4. İçerik</span><span data-l="en">4. Content</span></span><i>→</i>
+            <span><span data-l="ru">5. Запуск</span><span data-l="tm">5. Işletmek</span><span data-l="tr">5. Çalıştırma</span><span data-l="en">5. Launch</span></span>
         </div>
-        <p>Делайте каждый шаг вместе со мной на своём компьютере.</p>
+        <p data-l="ru">Делайте каждый шаг вместе со мной на своём компьютере.</p>
+        <p data-l="tm">Her ädimi meniň bilen bilelikde öz kompýuteriňizde ediň.</p>
+        <p data-l="tr">Her adımı benimle birlikte kendi bilgisayarınızda yapın.</p>
+        <p data-l="en">Do every step together with me on your own computer.</p>
     </section>
 
     <!-- 9 -->
     <section class="slide">
-        <div class="kicker">Шаг 1 из 5</div>
-        <h2>Создайте папку проекта</h2>
+        <div class="kicker"><span data-l="ru">Шаг 1 из 5</span><span data-l="tm">5 ädimiň 1-njisi</span><span data-l="tr">Adım 1 / 5</span><span data-l="en">Step 1 of 5</span></div>
+        <h2><span data-l="ru">Создайте папку проекта</span><span data-l="tm">Taslamanyň bukjasyny dörediň</span><span data-l="tr">Proje klasörünü oluşturun</span><span data-l="en">Create the project folder</span></h2>
         <div class="cols mid">
             <div>
                 <ol class="chain">
-                    <li><span>На рабочем столе создайте папку <code>my-first-site</code>.</span></li>
-                    <li><span>Правый клик по папке → <b>Open with Code</b>.</span></li>
+                    <li><span><span data-l="ru">На рабочем столе создайте папку <code>my-first-site</code>.</span><span data-l="tm">Iş stolunda <code>my-first-site</code> bukjasyny dörediň.</span><span data-l="tr">Masaüstünde <code>my-first-site</code> klasörünü oluşturun.</span><span data-l="en">Create a folder called <code>my-first-site</code> on the desktop.</span></span></li>
+                    <li><span><span data-l="ru">Правый клик по папке → <b>Open with Code</b>.</span><span data-l="tm">Bukjada sag düwme → <b>Open with Code</b>.</span><span data-l="tr">Klasöre sağ tık → <b>Open with Code</b>.</span><span data-l="en">Right-click the folder → <b>Open with Code</b>.</span></span></li>
                 </ol>
-                <p class="small muted mt">Нет такого пункта? В Windows 11 он может прятаться в «Показать дополнительные параметры». Или откройте VS Code → <b>File → Open Folder…</b> и выберите папку.</p>
+                <p class="small muted mt" data-l="ru">Нет такого пункта? В Windows 11 он может прятаться в «Показать дополнительные параметры». Или откройте VS Code → <b>File → Open Folder…</b> и выберите папку.</p>
+                <p class="small muted mt" data-l="tm">Şeýle punkt ýokmy? Windows 11-de ol «Показать дополнительные параметры» (Show more options) içinde gizlenip biler. Ýa-da VS Code-y açyň → <b>File → Open Folder…</b> we bukjany saýlaň.</p>
+                <p class="small muted mt" data-l="tr">Böyle bir seçenek yok mu? Windows 11'de «Diğer seçenekleri göster» altında olabilir. Ya da VS Code'u açın → <b>File → Open Folder…</b> ve klasörü seçin.</p>
+                <p class="small muted mt" data-l="en">No such item? In Windows 11 it may hide under «Show more options». Or open VS Code → <b>File → Open Folder…</b> and choose the folder.</p>
             </div>
             <div class="folder"><div class="ico-xl">📁</div><div class="mono">my-first-site</div></div>
         </div>
-        <div class="box note">Имена папок и файлов пишите <b>латиницей, маленькими буквами и без пробелов</b>: <code>my-first-site</code>, а не «Мой сайт». Тогда сайт будет работать на любом сервере.</div>
+        <div class="box note"><span data-l="ru">Имена папок и файлов пишите <b>латиницей, маленькими буквами и без пробелов</b>: <code>my-first-site</code>, а не «Мой сайт». Тогда сайт будет работать на любом сервере.</span><span data-l="tm">Bukjalaryň we faýllaryň atlaryny <b>iňlis harplary bilen (ä, ň, ş, ý-siz), kiçi harplar bilen we boşluksyz</b> ýazyň: «Meniň saýtym» däl-de, <code>my-first-site</code>. Şonda saýt islendik serwerde işlär.</span><span data-l="tr">Klasör ve dosya adlarını <b>İngilizce harflerle (ş, ğ, ı olmadan), küçük harfle ve boşluksuz</b> yazın: «Benim sitem» değil, <code>my-first-site</code>. O zaman site her sunucuda çalışır.</span><span data-l="en">Write folder and file names <b>in plain English letters, lowercase and without spaces</b>: <code>my-first-site</code>, not «My Site». Then the website will work on any server.</span></div>
     </section>
 
     <!-- 10 -->
     <section class="slide">
-        <div class="kicker">Шаг 2 из 5</div>
-        <h2>Создайте файл index.html</h2>
+        <div class="kicker"><span data-l="ru">Шаг 2 из 5</span><span data-l="tm">5 ädimiň 2-njisi</span><span data-l="tr">Adım 2 / 5</span><span data-l="en">Step 2 of 5</span></div>
+        <h2><span data-l="ru">Создайте файл index.html</span><span data-l="tm">index.html faýlyny dörediň</span><span data-l="tr">index.html dosyasını oluşturun</span><span data-l="en">Create the file index.html</span></h2>
         <div class="cols mid">
             <div>
-                <p>В VS Code: <b>File → New File…</b> и сохраните файл под именем <code>index.html</code>.</p>
-                <p class="mt">Или нажмите значок «New File» рядом с названием папки в панели Explorer.</p>
+                <p data-l="ru">В VS Code: <b>File → New File…</b> и сохраните файл под именем <code>index.html</code>.</p>
+                <p data-l="tm">VS Code-da: <b>File → New File…</b> we faýly <code>index.html</code> ady bilen ýatda saklaň.</p>
+                <p data-l="tr">VS Code'da: <b>File → New File…</b> ve dosyayı <code>index.html</code> adıyla kaydedin.</p>
+                <p data-l="en">In VS Code: <b>File → New File…</b> and save the file as <code>index.html</code>.</p>
+                <p class="mt" data-l="ru">Или нажмите значок «New File» рядом с названием папки в панели Explorer.</p>
+                <p class="mt" data-l="tm">Ýa-da Explorer panelinde bukjanyň adynyň ýanyndaky «New File» nyşanyna basyň.</p>
+                <p class="mt" data-l="tr">Ya da Explorer panelinde klasör adının yanındaki «New File» simgesine tıklayın.</p>
+                <p class="mt" data-l="en">Or click the «New File» icon next to the folder name in the Explorer panel.</p>
             </div>
             <div class="tree">
                 <div class="h">EXPLORER</div>
@@ -236,14 +324,14 @@
                 <div class="on">&nbsp;&nbsp;<span class="ic">&lt;&gt;</span>index.html</div>
             </div>
         </div>
-        <div class="box important" data-title="❓ Почему именно index.html?">Это стандартное имя главной страницы сайта. Когда вы открываете сайт и не указываете конкретную страницу, сервер отдаёт именно файл <code>index.html</code>.</div>
+        <div class="box important" data-title-ru="❓ Почему именно index.html?" data-title-tm="❓ Näme üçin hut index.html?" data-title-tr="❓ Neden index.html?" data-title-en="❓ Why index.html?" data-title="❓ Почему именно index.html?"><span data-l="ru">Это стандартное имя главной страницы сайта. Когда вы открываете сайт и не указываете конкретную страницу, сервер отдаёт именно файл <code>index.html</code>.</span><span data-l="tm">Bu saýtyň baş sahypasynyň adaty ady. Saýty açyp, belli bir sahypany görkezmeseňiz, serwer hut <code>index.html</code> faýlyny berýär.</span><span data-l="tr">Bu, sitenin ana sayfasının standart adıdır. Bir siteyi açıp belirli bir sayfa belirtmediğinizde sunucu tam olarak <code>index.html</code> dosyasını verir.</span><span data-l="en">It's the standard name for a website's main page. When you open a site without naming a specific page, the server gives you exactly the <code>index.html</code> file.</span></div>
     </section>
 
     <!-- 11 -->
     <section class="slide">
-        <div class="kicker">Шаг 3 из 5</div>
-        <h2>Шаблон страницы: <kbd>!</kbd> + <kbd>Tab</kbd></h2>
-        <p class="small">Напишите в файле <code>!</code> и нажмите <kbd>Tab</kbd>. Это <b>Emmet</b>: он встроен в VS Code и превращает короткие команды в готовый HTML-код.</p>
+        <div class="kicker"><span data-l="ru">Шаг 3 из 5</span><span data-l="tm">5 ädimiň 3-njisi</span><span data-l="tr">Adım 3 / 5</span><span data-l="en">Step 3 of 5</span></div>
+        <h2><span data-l="ru">Шаблон страницы:</span><span data-l="tm">Sahypanyň şablony:</span><span data-l="tr">Sayfa şablonu:</span><span data-l="en">Page template:</span> <kbd>!</kbd> + <kbd>Tab</kbd></h2>
+        <p class="small"><span data-l="ru">Напишите в файле <code>!</code> и нажмите <kbd>Tab</kbd>. Это <b>Emmet</b>: он встроен в VS Code и превращает короткие команды в готовый HTML-код.</span><span data-l="tm">Faýlda <code>!</code> ýazyň we <kbd>Tab</kbd> basyň. Bu <b>Emmet</b>: ol VS Code-a gurnalan we gysga buýruklary taýýar HTML koda öwürýär.</span><span data-l="tr">Dosyaya <code>!</code> yazın ve <kbd>Tab</kbd>'a basın. Bu <b>Emmet</b>'tir: VS Code'da yerleşiktir ve kısa komutları hazır HTML koduna çevirir.</span><span data-l="en">Type <code>!</code> in the file and press <kbd>Tab</kbd>. This is <b>Emmet</b>: it's built into VS Code and turns short commands into ready HTML code.</span></p>
         <pre data-lang="html" class="sm">
 &lt;!DOCTYPE html&gt;
 &lt;html lang="en"&gt;
@@ -256,31 +344,32 @@
 
 &lt;/body&gt;
 &lt;/html&gt;</pre>
-        <p class="small muted">Шаблон не появился? Проверьте, что файл сохранён с расширением <code>.html</code>: Emmet работает только в HTML-файлах.</p>
+        <p class="small muted"><span data-l="ru">Шаблон не появился? Проверьте, что файл сохранён с расширением <code>.html</code>: Emmet работает только в HTML-файлах.</span><span data-l="tm">Şablon peýda bolmadymy? Faýlyň <code>.html</code> giňeltmesi bilen ýatda saklanandygyny barlaň: Emmet diňe HTML faýllarynda işleýär.</span><span data-l="tr">Şablon çıkmadı mı? Dosyanın <code>.html</code> uzantısıyla kaydedildiğini kontrol edin: Emmet yalnızca HTML dosyalarında çalışır.</span><span data-l="en">No template? Check that the file is saved with the <code>.html</code> extension: Emmet only works in HTML files.</span></p>
     </section>
 
     <!-- 12 -->
     <section class="slide">
-        <div class="kicker">Шаг 3 из 5</div>
-        <h2>Что означает каждая строка шаблона</h2>
+        <div class="kicker"><span data-l="ru">Шаг 3 из 5</span><span data-l="tm">5 ädimiň 3-njisi</span><span data-l="tr">Adım 3 / 5</span><span data-l="en">Step 3 of 5</span></div>
+        <h2><span data-l="ru">Что означает каждая строка шаблона</span><span data-l="tm">Şablonyň her setiri näme aňladýar</span><span data-l="tr">Şablonun her satırı ne anlama gelir</span><span data-l="en">What each line of the template means</span></h2>
         <table>
-            <tr><th>Строка</th><th>Что означает</th></tr>
-            <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Говорит браузеру: это документ HTML5</td></tr>
-            <tr><td><code>&lt;html lang="en"&gt;</code></td><td>Начало документа; <code>lang</code> — язык страницы</td></tr>
-            <tr><td><code>&lt;head&gt;</code></td><td>«Голова»: информация для браузера, на странице не видна</td></tr>
-            <tr><td><code>&lt;meta charset="UTF-8"&gt;</code></td><td>Кодировка: чтобы буквы любого языка (ä, ň, ş, ж, щ…) показывались правильно</td></tr>
-            <tr><td><code>&lt;meta name="viewport" …&gt;</code></td><td>Чтобы страница правильно выглядела на телефоне</td></tr>
-            <tr><td><code>&lt;title&gt;</code></td><td>Текст на вкладке браузера</td></tr>
-            <tr><td><code>&lt;body&gt;</code></td><td>«Тело»: всё, что видно на странице</td></tr>
+            <tr><th><span data-l="ru">Строка</span><span data-l="tm">Setir</span><span data-l="tr">Satır</span><span data-l="en">Line</span></th><th><span data-l="ru">Что означает</span><span data-l="tm">Näme aňladýar</span><span data-l="tr">Anlamı</span><span data-l="en">Meaning</span></th></tr>
+            <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td><span data-l="ru">Говорит браузеру: это документ HTML5</span><span data-l="tm">Brauzere aýdýar: bu HTML5 resminamasy</span><span data-l="tr">Tarayıcıya söyler: bu bir HTML5 belgesidir</span><span data-l="en">Tells the browser: this is an HTML5 document</span></td></tr>
+            <tr><td><code>&lt;html lang="en"&gt;</code></td><td><span data-l="ru">Начало документа; <code>lang</code> — язык страницы</span><span data-l="tm">Resminamanyň başy; <code>lang</code> — sahypanyň dili</span><span data-l="tr">Belgenin başlangıcı; <code>lang</code> — sayfanın dili</span><span data-l="en">Start of the document; <code>lang</code> is the page's language</span></td></tr>
+            <tr><td><code>&lt;head&gt;</code></td><td><span data-l="ru">«Голова»: информация для браузера, на странице не видна</span><span data-l="tm">«Kelle»: brauzer üçin maglumat, sahypada görünmeýär</span><span data-l="tr">«Baş»: tarayıcı için bilgi, sayfada görünmez</span><span data-l="en">The «head»: information for the browser, not visible on the page</span></td></tr>
+            <tr><td><code>&lt;meta charset="UTF-8"&gt;</code></td><td><span data-l="ru">Кодировка: чтобы буквы любого языка (ä, ň, ş, ж, щ…) показывались правильно</span><span data-l="tm">Kodlama: islendik diliň harplary (ä, ň, ş, ж, щ…) dogry görüner ýaly</span><span data-l="tr">Kodlama: her dilin harfleri (ä, ň, ş, ж, щ…) doğru görünsün diye</span><span data-l="en">Encoding: so letters of any language (ä, ň, ş, ж, щ…) show correctly</span></td></tr>
+            <tr><td><code>&lt;meta name="viewport" …&gt;</code></td><td><span data-l="ru">Чтобы страница правильно выглядела на телефоне</span><span data-l="tm">Sahypa telefonda dogry görüner ýaly</span><span data-l="tr">Sayfa telefonda doğru görünsün diye</span><span data-l="en">So the page looks right on a phone</span></td></tr>
+            <tr><td><code>&lt;title&gt;</code></td><td><span data-l="ru">Текст на вкладке браузера</span><span data-l="tm">Brauzeriň goýmasyndaky tekst</span><span data-l="tr">Tarayıcı sekmesindeki metin</span><span data-l="en">The text on the browser tab</span></td></tr>
+            <tr><td><code>&lt;body&gt;</code></td><td><span data-l="ru">«Тело»: всё, что видно на странице</span><span data-l="tm">«Beden»: sahypada görünýän ähli zat</span><span data-l="tr">«Gövde»: sayfada görünen her şey</span><span data-l="en">The «body»: everything visible on the page</span></td></tr>
         </table>
     </section>
 
     <!-- 13 -->
     <section class="slide">
-        <div class="kicker">Шаг 3 из 5</div>
-        <h2>&lt;head&gt; и &lt;body&gt;: что видно, а что нет</h2>
+        <div class="kicker"><span data-l="ru">Шаг 3 из 5</span><span data-l="tm">5 ädimiň 3-njisi</span><span data-l="tr">Adım 3 / 5</span><span data-l="en">Step 3 of 5</span></div>
+        <h2>&lt;head&gt; <span data-l="ru">и</span><span data-l="tm">we</span><span data-l="tr">ve</span><span data-l="en">and</span> &lt;body&gt;: <span data-l="ru">что видно, а что нет</span><span data-l="tm">näme görünýär, näme görünmeýär</span><span data-l="tr">ne görünür, ne görünmez</span><span data-l="en">what's visible and what isn't</span></h2>
         <div class="cols mid">
-            <pre data-lang="html" data-marks="2-5:a,6-8:b">
+            <div>
+                <pre data-lang="html" data-marks="2-5:a,6-8:b" data-l="ru">
 &lt;html lang="ru"&gt;
 &lt;head&gt;
     &lt;meta charset="UTF-8"&gt;
@@ -290,38 +379,84 @@
     &lt;h1&gt;Привет, мир!&lt;/h1&gt;
 &lt;/body&gt;
 &lt;/html&gt;</pre>
+                <pre data-lang="html" data-marks="2-5:a,6-8:b" data-l="tm">
+&lt;html lang="tk"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Meniň ilkinji saýtym&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Salam, dünýä!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                <pre data-lang="html" data-marks="2-5:a,6-8:b" data-l="tr">
+&lt;html lang="tr"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;İlk sitem&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Merhaba dünya!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                <pre data-lang="html" data-marks="2-5:a,6-8:b" data-l="en">
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My first website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+            </div>
             <div class="browser">
-                <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="tab mk">Мой первый сайт</span></div>
-                <div class="page mk"><h1>Привет, мир!</h1><p>&nbsp;</p><p>&nbsp;</p></div>
+                <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="tab mk"><span data-l="ru">Мой первый сайт</span><span data-l="tm">Meniň ilkinji saýtym</span><span data-l="tr">İlk sitem</span><span data-l="en">My first website</span></span></div>
+                <div class="page mk"><h1><span data-l="ru">Привет, мир!</span><span data-l="tm">Salam, dünýä!</span><span data-l="tr">Merhaba dünya!</span><span data-l="en">Hello, world!</span></h1><p>&nbsp;</p><p>&nbsp;</p></div>
             </div>
         </div>
         <div class="cols">
-            <div class="card amber"><h3>&lt;head&gt; — голова</h3>Информация для браузера: кодировка, название вкладки. На самой странице её не видно.</div>
-            <div class="card blue"><h3>&lt;body&gt; — тело</h3>Всё, что пользователь видит на странице: заголовки, текст, картинки, ссылки.</div>
+            <div class="card amber"><h3>&lt;head&gt; — <span data-l="ru">голова</span><span data-l="tm">kelle</span><span data-l="tr">baş</span><span data-l="en">the head</span></h3><span data-l="ru">Информация для браузера: кодировка, название вкладки. На самой странице её не видно.</span><span data-l="tm">Brauzer üçin maglumat: kodlama, goýmanyň ady. Sahypanyň özünde ol görünmeýär.</span><span data-l="tr">Tarayıcı için bilgi: kodlama, sekme adı. Sayfanın kendisinde görünmez.</span><span data-l="en">Information for the browser: encoding, the tab title. You don't see it on the page itself.</span></div>
+            <div class="card blue"><h3>&lt;body&gt; — <span data-l="ru">тело</span><span data-l="tm">beden</span><span data-l="tr">gövde</span><span data-l="en">the body</span></h3><span data-l="ru">Всё, что пользователь видит на странице: заголовки, текст, картинки, ссылки.</span><span data-l="tm">Ulanyjynyň sahypada görýän ähli zady: sözbaşylar, tekst, suratlar, baglanyşyklar.</span><span data-l="tr">Kullanıcının sayfada gördüğü her şey: başlıklar, metin, resimler, bağlantılar.</span><span data-l="en">Everything the user sees on the page: headings, text, images, links.</span></div>
         </div>
     </section>
 
     <!-- 14 -->
     <section class="slide">
-        <div class="kicker">Шаг 4 из 5</div>
-        <h2>Поменяйте две строки в шаблоне</h2>
-        <div class="diff">
+        <div class="kicker"><span data-l="ru">Шаг 4 из 5</span><span data-l="tm">5 ädimiň 4-njisi</span><span data-l="tr">Adım 4 / 5</span><span data-l="en">Step 4 of 5</span></div>
+        <h2><span data-l="ru">Поменяйте две строки в шаблоне</span><span data-l="tm">Şablonda iki setiri üýtgediň</span><span data-l="tr">Şablonda iki satırı değiştirin</span><span data-l="en">Change the title in the template</span></h2>
+        <div class="diff" data-l="ru">
             <div class="dh">Было</div><div></div><div class="dh">Стало</div>
             <pre data-lang="html" class="old">&lt;html lang="en"&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;html lang="ru"&gt;</pre>
             <pre data-lang="html" class="old">&lt;title&gt;Document&lt;/title&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;title&gt;Мой первый сайт&lt;/title&gt;</pre>
         </div>
+        <div class="diff" data-l="tm">
+            <div class="dh">Öňki</div><div></div><div class="dh">Täze</div>
+            <pre data-lang="html" class="old">&lt;html lang="en"&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;html lang="tk"&gt;</pre>
+            <pre data-lang="html" class="old">&lt;title&gt;Document&lt;/title&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;title&gt;Meniň ilkinji saýtym&lt;/title&gt;</pre>
+        </div>
+        <div class="diff" data-l="tr">
+            <div class="dh">Önce</div><div></div><div class="dh">Sonra</div>
+            <pre data-lang="html" class="old">&lt;html lang="en"&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;html lang="tr"&gt;</pre>
+            <pre data-lang="html" class="old">&lt;title&gt;Document&lt;/title&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;title&gt;İlk sitem&lt;/title&gt;</pre>
+        </div>
+        <div class="diff" data-l="en">
+            <div class="dh">Before</div><div></div><div class="dh">After</div>
+            <pre data-lang="html" class="old">&lt;title&gt;Document&lt;/title&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;title&gt;My first website&lt;/title&gt;</pre>
+        </div>
         <ul class="sum">
-            <li><code>lang="ru"</code> — страница на русском. Если пишете по-туркменски — <code>lang="tk"</code>.</li>
-            <li>Текст внутри <code>&lt;title&gt;</code> появится на вкладке браузера.</li>
+            <li><span data-l="ru"><code>lang="ru"</code> — страница на русском. Если пишете по-туркменски — <code>lang="tk"</code>, по-турецки — <code>lang="tr"</code>.</span><span data-l="tm"><code>lang="tk"</code> — sahypa türkmen dilinde. Rus dilinde ýazsaňyz — <code>lang="ru"</code>, türk dilinde — <code>lang="tr"</code>.</span><span data-l="tr"><code>lang="tr"</code> — sayfa Türkçe. Rusça yazıyorsanız <code>lang="ru"</code>, Türkmence ise <code>lang="tk"</code>.</span><span data-l="en"><code>lang="en"</code> means the page is in English, so leave it. For Russian write <code>lang="ru"</code>, Turkmen <code>lang="tk"</code>, Turkish <code>lang="tr"</code>.</span></li>
+            <li><span data-l="ru">Текст внутри <code>&lt;title&gt;</code> появится на вкладке браузера.</span><span data-l="tm"><code>&lt;title&gt;</code> içindäki tekst brauzeriň goýmasynda görner.</span><span data-l="tr"><code>&lt;title&gt;</code> içindeki metin tarayıcı sekmesinde görünür.</span><span data-l="en">The text inside <code>&lt;title&gt;</code> shows on the browser tab.</span></li>
         </ul>
     </section>
 
     <!-- 15 -->
     <section class="slide">
-        <div class="kicker">Шаг 4 из 5</div>
-        <h2>Напишите содержимое внутри &lt;body&gt;</h2>
+        <div class="kicker"><span data-l="ru">Шаг 4 из 5</span><span data-l="tm">5 ädimiň 4-njisi</span><span data-l="tr">Adım 4 / 5</span><span data-l="en">Step 4 of 5</span></div>
+        <h2><span data-l="ru">Напишите содержимое внутри</span><span data-l="tm">Mazmuny şunuň içinde ýazyň:</span><span data-l="tr">İçeriği şunun içine yazın:</span><span data-l="en">Write the content inside</span> &lt;body&gt;</h2>
         <div class="cols" style="grid-template-columns: auto 1fr;">
-            <pre data-lang="html" class="sm">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
 &lt;body&gt;
     &lt;h1&gt;Привет, мир!&lt;/h1&gt;
     &lt;p&gt;Меня зовут [ваше имя]. Это мой первый сайт!&lt;/p&gt;
@@ -339,37 +474,92 @@
     &lt;h2&gt;Контакты&lt;/h2&gt;
     &lt;p&gt;Напишите мне: &lt;a href="mailto:me@mail.com"&gt;me@mail.com&lt;/a&gt;&lt;/p&gt;
 &lt;/body&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;body&gt;
+    &lt;h1&gt;Salam, dünýä!&lt;/h1&gt;
+    &lt;p&gt;Meniň adym [adyňyz]. Bu meniň ilkinji saýtym!&lt;/p&gt;
+
+    &lt;h2&gt;Men barada&lt;/h2&gt;
+    &lt;p&gt;Men noldan saýt ýasamagy öwrenýärin.&lt;/p&gt;
+
+    &lt;h2&gt;Gyzyklanmalarym&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Programmirleme&lt;/li&gt;
+        &lt;li&gt;Saz&lt;/li&gt;
+        &lt;li&gt;Sport&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h2&gt;Habarlaşmak üçin&lt;/h2&gt;
+    &lt;p&gt;Maňa ýazyň: &lt;a href="mailto:me@mail.com"&gt;me@mail.com&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;body&gt;
+    &lt;h1&gt;Merhaba dünya!&lt;/h1&gt;
+    &lt;p&gt;Benim adım [adınız]. Bu benim ilk sitem!&lt;/p&gt;
+
+    &lt;h2&gt;Hakkımda&lt;/h2&gt;
+    &lt;p&gt;Sıfırdan site yapmayı öğreniyorum.&lt;/p&gt;
+
+    &lt;h2&gt;İlgi alanlarım&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Programlama&lt;/li&gt;
+        &lt;li&gt;Müzik&lt;/li&gt;
+        &lt;li&gt;Spor&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h2&gt;İletişim&lt;/h2&gt;
+    &lt;p&gt;Bana yazın: &lt;a href="mailto:me@mail.com"&gt;me@mail.com&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+    &lt;p&gt;My name is [your name]. This is my first website!&lt;/p&gt;
+
+    &lt;h2&gt;About me&lt;/h2&gt;
+    &lt;p&gt;I am learning to build websites from scratch.&lt;/p&gt;
+
+    &lt;h2&gt;My hobbies&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Programming&lt;/li&gt;
+        &lt;li&gt;Music&lt;/li&gt;
+        &lt;li&gt;Sport&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h2&gt;Contact&lt;/h2&gt;
+    &lt;p&gt;Write to me: &lt;a href="mailto:me@mail.com"&gt;me@mail.com&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;</pre>
+            </div>
             <ul class="taglist">
-                <li><code>&lt;h1&gt;</code> — главный заголовок</li>
-                <li><code>&lt;p&gt;</code> — абзац</li>
-                <li><code>&lt;h2&gt;</code> — подзаголовок</li>
-                <li><code>&lt;ul&gt;</code> — список,<br><code>&lt;li&gt;</code> — его пункт</li>
-                <li><code>&lt;a&gt;</code> — ссылка;<br><code>mailto:</code> откроет почту</li>
+                <li><code>&lt;h1&gt;</code> — <span data-l="ru">главный заголовок</span><span data-l="tm">esasy sözbaşy</span><span data-l="tr">ana başlık</span><span data-l="en">main heading</span></li>
+                <li><code>&lt;p&gt;</code> — <span data-l="ru">абзац</span><span data-l="tm">abzas</span><span data-l="tr">paragraf</span><span data-l="en">paragraph</span></li>
+                <li><code>&lt;h2&gt;</code> — <span data-l="ru">подзаголовок</span><span data-l="tm">kiçi sözbaşy</span><span data-l="tr">alt başlık</span><span data-l="en">subheading</span></li>
+                <li><code>&lt;ul&gt;</code> — <span data-l="ru">список,</span><span data-l="tm">sanaw,</span><span data-l="tr">liste,</span><span data-l="en">list,</span><br><code>&lt;li&gt;</code> — <span data-l="ru">его пункт</span><span data-l="tm">onuň bendi</span><span data-l="tr">öğesi</span><span data-l="en">an item</span></li>
+                <li><code>&lt;a&gt;</code> — <span data-l="ru">ссылка;</span><span data-l="tm">baglanyşyk;</span><span data-l="tr">bağlantı;</span><span data-l="en">link;</span><br><code>mailto:</code> <span data-l="ru">откроет почту</span><span data-l="tm">poçtany açar</span><span data-l="tr">e-postayı açar</span><span data-l="en">opens email</span></li>
             </ul>
         </div>
     </section>
 
     <!-- 16 -->
     <section class="slide">
-        <div class="kicker">Шаг 5 из 5</div>
-        <h2>Откройте страницу в браузере</h2>
+        <div class="kicker"><span data-l="ru">Шаг 5 из 5</span><span data-l="tm">5 ädimiň 5-njisi</span><span data-l="tr">Adım 5 / 5</span><span data-l="en">Step 5 of 5</span></div>
+        <h2><span data-l="ru">Откройте страницу в браузере</span><span data-l="tm">Sahypany brauzerde açyň</span><span data-l="tr">Sayfayı tarayıcıda açın</span><span data-l="en">Open the page in the browser</span></h2>
         <ol class="chain">
-            <li><span>Сохраните файл: <kbd>Ctrl</kbd>+<kbd>S</kbd>.</span></li>
-            <li><span>Правый клик по <code>index.html</code> → <b>Open with Live Server</b> (или кнопка <b>Go Live</b> внизу справа).</span></li>
-            <li><span>Страница откроется в браузере по адресу <code>127.0.0.1:5500/index.html</code>.</span></li>
-            <li><span>Поменяйте текст в VS Code и сохраните — страница обновится сама.</span></li>
+            <li><span><span data-l="ru">Сохраните файл:</span><span data-l="tm">Faýly ýatda saklaň:</span><span data-l="tr">Dosyayı kaydedin:</span><span data-l="en">Save the file:</span> <kbd>Ctrl</kbd>+<kbd>S</kbd>.</span></li>
+            <li><span><span data-l="ru">Правый клик по <code>index.html</code> → <b>Open with Live Server</b> (или кнопка <b>Go Live</b> внизу справа).</span><span data-l="tm"><code>index.html</code>-de sag düwme → <b>Open with Live Server</b> (ýa-da aşakda sagda <b>Go Live</b> düwmesi).</span><span data-l="tr"><code>index.html</code>'e sağ tık → <b>Open with Live Server</b> (veya sağ alttaki <b>Go Live</b> düğmesi).</span><span data-l="en">Right-click <code>index.html</code> → <b>Open with Live Server</b> (or the <b>Go Live</b> button at the bottom right).</span></span></li>
+            <li><span><span data-l="ru">Страница откроется в браузере по адресу <code>127.0.0.1:5500/index.html</code>.</span><span data-l="tm">Sahypa brauzerde <code>127.0.0.1:5500/index.html</code> salgysynda açylar.</span><span data-l="tr">Sayfa tarayıcıda <code>127.0.0.1:5500/index.html</code> adresinde açılır.</span><span data-l="en">The page opens in the browser at <code>127.0.0.1:5500/index.html</code>.</span></span></li>
+            <li><span><span data-l="ru">Поменяйте текст в VS Code и сохраните — страница обновится сама.</span><span data-l="tm">VS Code-da teksti üýtgediň we ýatda saklaň — sahypa özi täzelener.</span><span data-l="tr">VS Code'da metni değiştirip kaydedin — sayfa kendiliğinden yenilenir.</span><span data-l="en">Change the text in VS Code and save — the page refreshes by itself.</span></span></li>
         </ol>
-        <div class="box fact"><code>127.0.0.1</code> — это адрес «этот компьютер». Live Server делает ваш компьютер маленьким <b>сервером</b>, а браузер — <b>клиентом</b>. Помните урок 1.1? Всё работает так же, как у Google.</div>
+        <div class="box fact"><span data-l="ru"><code>127.0.0.1</code> — это адрес «этот компьютер». Live Server делает ваш компьютер маленьким <b>сервером</b>, а браузер — <b>клиентом</b>. Помните урок 1.1? Всё работает так же, как у Google.</span><span data-l="tm"><code>127.0.0.1</code> — bu «şu kompýuter» diýen salgy. Live Server siziň kompýuteriňizi kiçijik <b>serwere</b>, brauzeri bolsa <b>kliente</b> öwürýär. 1.1-nji bölümi ýadyňyzdamy? Hemme zat Google-daky ýaly işleýär.</span><span data-l="tr"><code>127.0.0.1</code> «bu bilgisayar» demektir. Live Server bilgisayarınızı küçük bir <b>sunucuya</b>, tarayıcıyı da <b>istemciye</b> dönüştürür. Bölüm 1.1'i hatırlıyor musunuz? Her şey Google'daki gibi çalışır.</span><span data-l="en"><code>127.0.0.1</code> is the address for «this computer». Live Server turns your computer into a small <b>server</b>, and the browser is the <b>client</b>. Remember part 1.1? It all works just like Google.</span></div>
     </section>
 
     <!-- 17 -->
     <section class="slide">
-        <div class="kicker">Результат</div>
-        <h2>Вот что должно получиться</h2>
+        <div class="kicker"><span data-l="ru">Результат</span><span data-l="tm">Netije</span><span data-l="tr">Sonuç</span><span data-l="en">Result</span></div>
+        <h2><span data-l="ru">Вот что должно получиться</span><span data-l="tm">Ine şeýle bolmaly</span><span data-l="tr">Sonuç böyle olmalı</span><span data-l="en">This is what you should get</span></h2>
         <div class="cols wide-left">
             <div class="browser">
                 <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/index.html</span></div>
-                <div class="page" style="font-size:17px;">
+                <div class="page" style="font-size:17px;" data-l="ru">
                     <h1 style="font-size:30px;margin-bottom:6px;">Привет, мир!</h1>
                     <p>Меня зовут [ваше имя]. Это мой первый сайт!</p>
                     <h2 style="font-size:23px;margin-top:8px;">Обо мне</h2>
@@ -379,112 +569,160 @@
                     <h2 style="font-size:23px;margin-top:8px;">Контакты</h2>
                     <p style="margin:0;">Напишите мне: <a>me@mail.com</a></p>
                 </div>
+                <div class="page" style="font-size:17px;" data-l="tm">
+                    <h1 style="font-size:30px;margin-bottom:6px;">Salam, dünýä!</h1>
+                    <p>Meniň adym [adyňyz]. Bu meniň ilkinji saýtym!</p>
+                    <h2 style="font-size:23px;margin-top:8px;">Men barada</h2>
+                    <p>Men noldan saýt ýasamagy öwrenýärin.</p>
+                    <h2 style="font-size:23px;margin-top:8px;">Gyzyklanmalarym</h2>
+                    <ul><li>Programmirleme</li><li>Saz</li><li>Sport</li></ul>
+                    <h2 style="font-size:23px;margin-top:8px;">Habarlaşmak üçin</h2>
+                    <p style="margin:0;">Maňa ýazyň: <a>me@mail.com</a></p>
+                </div>
+                <div class="page" style="font-size:17px;" data-l="tr">
+                    <h1 style="font-size:30px;margin-bottom:6px;">Merhaba dünya!</h1>
+                    <p>Benim adım [adınız]. Bu benim ilk sitem!</p>
+                    <h2 style="font-size:23px;margin-top:8px;">Hakkımda</h2>
+                    <p>Sıfırdan site yapmayı öğreniyorum.</p>
+                    <h2 style="font-size:23px;margin-top:8px;">İlgi alanlarım</h2>
+                    <ul><li>Programlama</li><li>Müzik</li><li>Spor</li></ul>
+                    <h2 style="font-size:23px;margin-top:8px;">İletişim</h2>
+                    <p style="margin:0;">Bana yazın: <a>me@mail.com</a></p>
+                </div>
+                <div class="page" style="font-size:17px;" data-l="en">
+                    <h1 style="font-size:30px;margin-bottom:6px;">Hello, world!</h1>
+                    <p>My name is [your name]. This is my first website!</p>
+                    <h2 style="font-size:23px;margin-top:8px;">About me</h2>
+                    <p>I am learning to build websites from scratch.</p>
+                    <h2 style="font-size:23px;margin-top:8px;">My hobbies</h2>
+                    <ul><li>Programming</li><li>Music</li><li>Sport</li></ul>
+                    <h2 style="font-size:23px;margin-top:8px;">Contact</h2>
+                    <p style="margin:0;">Write to me: <a>me@mail.com</a></p>
+                </div>
             </div>
             <div class="stack">
-                <div class="box note">Это чистый HTML без CSS. Выглядит просто, но <b>вся структура на месте</b>.</div>
-                <p class="small muted">Чёрный текст, синие подчёркнутые ссылки, точки у списка — это оформление браузера по умолчанию. На следующих занятиях заменим его своим с помощью CSS.</p>
+                <div class="box note"><span data-l="ru">Это чистый HTML без CSS. Выглядит просто, но <b>вся структура на месте</b>.</span><span data-l="tm">Bu CSS-siz arassa HTML. Ýönekeý görünýär, ýöne <b>ähli gurluş öz ýerinde</b>.</span><span data-l="tr">Bu CSS'siz saf HTML. Basit görünüyor ama <b>tüm yapı yerinde</b>.</span><span data-l="en">This is pure HTML without CSS. It looks simple, but <b>the whole structure is in place</b>.</span></div>
+                <p class="small muted"><span data-l="ru">Чёрный текст, синие подчёркнутые ссылки, точки у списка — это оформление браузера по умолчанию. На следующих занятиях заменим его своим с помощью CSS.</span><span data-l="tm">Gara tekst, gök we aşagy çyzylan baglanyşyklar, sanawdaky nokatlar — bu brauzeriň öz bezegi. Indiki sapaklarda ony CSS bilen öz bezegimize çalşarys.</span><span data-l="tr">Siyah metin, mavi altı çizili bağlantılar, listedeki noktalar — bunlar tarayıcının varsayılan görünümü. Sonraki derslerde onu CSS ile kendi tasarımımızla değiştireceğiz.</span><span data-l="en">Black text, blue underlined links, dots in the list — that's the browser's default styling. In the next lessons we'll replace it with our own using CSS.</span></p>
             </div>
         </div>
     </section>
 
     <!-- 18 -->
     <section class="slide">
-        <div class="kicker">Найди ошибку</div>
-        <h2>🐞 В этом коде две ошибки. Где они?</h2>
+        <div class="kicker"><span data-l="ru">Найди ошибку</span><span data-l="tm">Ýalňyşy tap</span><span data-l="tr">Hatayı bul</span><span data-l="en">Find the bug</span></div>
+        <h2><span data-l="ru">🐞 В этом коде две ошибки. Где они?</span><span data-l="tm">🐞 Bu kodda iki ýalňyş bar. Olar nirede?</span><span data-l="tr">🐞 Bu kodda iki hata var. Neredeler?</span><span data-l="en">🐞 This code has two bugs. Where are they?</span></h2>
         <div class="cols">
             <div class="stack">
-                <pre data-lang="html" class="numbered">
+                <pre data-lang="html" class="numbered" data-l="ru">
 &lt;h1&gt;Мои увлечения&lt;h1&gt;
 &lt;ul&gt;
     &lt;li&gt;Музыка&lt;/li&gt;
     &lt;li&gt;Спорт
 &lt;/ul&gt;</pre>
+                <pre data-lang="html" class="numbered" data-l="tm">
+&lt;h1&gt;Gyzyklanmalarym&lt;h1&gt;
+&lt;ul&gt;
+    &lt;li&gt;Saz&lt;/li&gt;
+    &lt;li&gt;Sport
+&lt;/ul&gt;</pre>
+                <pre data-lang="html" class="numbered" data-l="tr">
+&lt;h1&gt;İlgi alanlarım&lt;h1&gt;
+&lt;ul&gt;
+    &lt;li&gt;Müzik&lt;/li&gt;
+    &lt;li&gt;Spor
+&lt;/ul&gt;</pre>
+                <pre data-lang="html" class="numbered" data-l="en">
+&lt;h1&gt;My hobbies&lt;h1&gt;
+&lt;ul&gt;
+    &lt;li&gt;Music&lt;/li&gt;
+    &lt;li&gt;Sport
+&lt;/ul&gt;</pre>
                 <div class="browser step">
-                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">так браузер покажет этот код</span></div>
-                    <div class="page big-list" style="padding-top:10px;padding-bottom:6px;"><h1 style="margin-bottom:4px;">Мои увлечения</h1><ul style="margin:0;"><li>Музыка</li><li>Спорт</li></ul></div>
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr"><span data-l="ru">так браузер покажет этот код</span><span data-l="tm">brauzer bu kody şeýle görkezer</span><span data-l="tr">tarayıcı bu kodu böyle gösterir</span><span data-l="en">this is how the browser shows this code</span></span></div>
+                    <div class="page big-list" style="padding-top:10px;padding-bottom:6px;"><h1 style="margin-bottom:4px;"><span data-l="ru">Мои увлечения</span><span data-l="tm">Gyzyklanmalarym</span><span data-l="tr">İlgi alanlarım</span><span data-l="en">My hobbies</span></h1><ul style="margin:0;"><li><span data-l="ru">Музыка</span><span data-l="tm">Saz</span><span data-l="tr">Müzik</span><span data-l="en">Music</span></li><li><span data-l="ru">Спорт</span><span data-l="tm">Sport</span><span data-l="tr">Spor</span><span data-l="en">Sport</span></li></ul></div>
                 </div>
             </div>
             <div class="stack">
-                <div class="box mistake step" data-title="Ошибка 1 · строка 1">Нет косой черты: <code>&lt;h1&gt;</code> вместо <code>&lt;/h1&gt;</code>. Браузер решит, что начался новый заголовок, и список ниже станет огромным и жирным.</div>
-                <div class="box mistake step" data-title="Ошибка 2 · строка 4">Не закрыт <code>&lt;li&gt;</code>. Здесь браузер догадается сам, но так бывает не всегда. Закрывайте теги всегда!</div>
+                <div class="box mistake step" data-title-ru="Ошибка 1 · строка 1" data-title-tm="1-nji ýalňyş · 1-nji setir" data-title-tr="Hata 1 · satır 1" data-title-en="Bug 1 · line 1" data-title="Ошибка 1 · строка 1"><span data-l="ru">Нет косой черты: <code>&lt;h1&gt;</code> вместо <code>&lt;/h1&gt;</code>. Браузер решит, что начался новый заголовок, и список ниже станет огромным и жирным.</span><span data-l="tm"><b>/</b> belgisi ýok: <code>&lt;/h1&gt;</code>-iň ýerine <code>&lt;h1&gt;</code> ýazylypdyr. Brauzer täze sözbaşy başlandy diýip pikir eder, aşakdaky sanaw bolsa ullakan we galyň bolar.</span><span data-l="tr">Eğik çizgi yok: <code>&lt;/h1&gt;</code> yerine <code>&lt;h1&gt;</code> yazılmış. Tarayıcı yeni bir başlık başladı sanır ve alttaki liste kocaman ve kalın olur.</span><span data-l="en">The slash is missing: <code>&lt;h1&gt;</code> instead of <code>&lt;/h1&gt;</code>. The browser thinks a new heading has started, and the list below becomes huge and bold.</span></div>
+                <div class="box mistake step" data-title-ru="Ошибка 2 · строка 4" data-title-tm="2-nji ýalňyş · 4-nji setir" data-title-tr="Hata 2 · satır 4" data-title-en="Bug 2 · line 4" data-title="Ошибка 2 · строка 4"><span data-l="ru">Не закрыт <code>&lt;li&gt;</code>. Здесь браузер догадается сам, но так бывает не всегда. Закрывайте теги всегда!</span><span data-l="tm"><code>&lt;li&gt;</code> ýapylmandyr. Bu ýerde brauzer özi çaklar, ýöne hemişe beýle bolmaýar. Tegleri hemişe ýapyň!</span><span data-l="tr"><code>&lt;li&gt;</code> kapatılmamış. Burada tarayıcı kendisi tahmin eder ama her zaman böyle olmaz. Etiketleri her zaman kapatın!</span><span data-l="en"><code>&lt;li&gt;</code> isn't closed. Here the browser guesses by itself, but that doesn't always happen. Always close your tags!</span></div>
             </div>
         </div>
     </section>
 
     <!-- 19 -->
     <section class="slide">
-        <div class="kicker">Практика</div>
-        <h2>Сделайте страницу своей</h2>
+        <div class="kicker"><span data-l="ru">Практика</span><span data-l="tm">Amaly iş</span><span data-l="tr">Uygulama</span><span data-l="en">Practice</span></div>
+        <h2><span data-l="ru">Сделайте страницу своей</span><span data-l="tm">Sahypany özüňki ediň</span><span data-l="tr">Sayfayı kendinize göre yapın</span><span data-l="en">Make the page your own</span></h2>
         <div class="box try">
             <ul>
-                <li>Напишите своё настоящее имя.</li>
-                <li>Добавьте в список свои увлечения.</li>
-                <li>Добавьте ещё один раздел: заголовок <code>&lt;h2&gt;</code> и абзац <code>&lt;p&gt;</code>.</li>
-                <li>Добавьте ссылку <code>&lt;a&gt;</code> на свой любимый сайт.</li>
-                <li>Сделайте нумерованный список <code>&lt;ol&gt;</code> — ТОП-3 любимых фильмов.</li>
+                <li><span data-l="ru">Напишите своё настоящее имя.</span><span data-l="tm">Hakyky adyňyzy ýazyň.</span><span data-l="tr">Gerçek adınızı yazın.</span><span data-l="en">Write your real name.</span></li>
+                <li><span data-l="ru">Добавьте в список свои увлечения.</span><span data-l="tm">Sanawa öz gyzyklanmalaryňyzy goşuň.</span><span data-l="tr">Listeye kendi ilgi alanlarınızı ekleyin.</span><span data-l="en">Add your own hobbies to the list.</span></li>
+                <li><span data-l="ru">Добавьте ещё один раздел: заголовок <code>&lt;h2&gt;</code> и абзац <code>&lt;p&gt;</code>.</span><span data-l="tm">Ýene bir bölüm goşuň: <code>&lt;h2&gt;</code> sözbaşy we <code>&lt;p&gt;</code> abzas.</span><span data-l="tr">Bir bölüm daha ekleyin: <code>&lt;h2&gt;</code> başlık ve <code>&lt;p&gt;</code> paragraf.</span><span data-l="en">Add one more section: an <code>&lt;h2&gt;</code> heading and a <code>&lt;p&gt;</code> paragraph.</span></li>
+                <li><span data-l="ru">Добавьте ссылку <code>&lt;a&gt;</code> на свой любимый сайт.</span><span data-l="tm">Halaýan saýtyňyza <code>&lt;a&gt;</code> baglanyşygyny goşuň.</span><span data-l="tr">Sevdiğiniz siteye <code>&lt;a&gt;</code> bağlantısı ekleyin.</span><span data-l="en">Add an <code>&lt;a&gt;</code> link to your favourite website.</span></li>
+                <li><span data-l="ru">Сделайте нумерованный список <code>&lt;ol&gt;</code> — ТОП-3 любимых фильмов.</span><span data-l="tm">Belgili sanaw <code>&lt;ol&gt;</code> ýasaň — iň halaýan 3 filmiňiz.</span><span data-l="tr">Numaralı liste <code>&lt;ol&gt;</code> yapın — en sevdiğiniz 3 film.</span><span data-l="en">Make a numbered list <code>&lt;ol&gt;</code> — your top 3 films.</span></li>
             </ul>
         </div>
-        <p class="small muted">После каждого изменения — <kbd>Ctrl</kbd>+<kbd>S</kbd> и смотрите в браузер.</p>
+        <p class="small muted"><span data-l="ru">После каждого изменения —</span><span data-l="tm">Her üýtgeşmeden soň —</span><span data-l="tr">Her değişiklikten sonra</span><span data-l="en">After every change —</span> <kbd>Ctrl</kbd>+<kbd>S</kbd> <span data-l="ru">и смотрите в браузер.</span><span data-l="tm">we brauzere serediň.</span><span data-l="tr">ve tarayıcıya bakın.</span><span data-l="en">and look at the browser.</span></p>
     </section>
 
     <!-- 20 -->
     <section class="slide">
-        <div class="kicker">Что дальше</div>
-        <h2>Вы только что стали веб-разработчиком!</h2>
+        <div class="kicker"><span data-l="ru">Что дальше</span><span data-l="tm">Indiki näme</span><span data-l="tr">Sırada ne var</span><span data-l="en">What's next</span></div>
+        <h2><span data-l="ru">Вы только что стали веб-разработчиком!</span><span data-l="tm">Siz ýaňy web-programmist bolduňyz!</span><span data-l="tr">Az önce web geliştirici oldunuz!</span><span data-l="en">You have just become a web developer!</span></h2>
         <div class="cols mid">
             <div>
-                <div class="lab bad" style="background:#f1f5f9;color:#475569;">Сейчас · занятие 1</div>
+                <div class="lab bad" style="background:#f1f5f9;color:#475569;"><span data-l="ru">Сейчас · занятие 1</span><span data-l="tm">Häzir · 1-nji sapak</span><span data-l="tr">Şimdi · Ders 1</span><span data-l="en">Now · lesson 1</span></div>
                 <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
-                    <div class="page"><h1 style="font-size:28px;">Привет, мир!</h1><p>Простой текст без стилей</p></div>
+                    <div class="page"><h1 style="font-size:28px;"><span data-l="ru">Привет, мир!</span><span data-l="tm">Salam, dünýä!</span><span data-l="tr">Merhaba dünya!</span><span data-l="en">Hello, world!</span></h1><p><span data-l="ru">Простой текст без стилей</span><span data-l="tm">Stilsiz ýönekeý tekst</span><span data-l="tr">Stilsiz düz metin</span><span data-l="en">Plain text with no styles</span></p></div>
                 </div>
             </div>
             <div>
-                <div class="lab good">К концу курса</div>
+                <div class="lab good"><span data-l="ru">К концу курса</span><span data-l="tm">Kursuň ahyrynda</span><span data-l="tr">Kursun sonunda</span><span data-l="en">By the end of the course</span></div>
                 <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
                     <div class="page" style="background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;text-align:center;font-family:'Segoe UI',sans-serif;padding:22px;">
-                        <h1 style="color:#fff;font-family:'Segoe UI',sans-serif;font-size:30px;">Привет, мир!</h1><p>Красивый адаптивный сайт</p>
+                        <h1 style="color:#fff;font-family:'Segoe UI',sans-serif;font-size:30px;"><span data-l="ru">Привет, мир!</span><span data-l="tm">Salam, dünýä!</span><span data-l="tr">Merhaba dünya!</span><span data-l="en">Hello, world!</span></h1><p><span data-l="ru">Красивый адаптивный сайт</span><span data-l="tm">Owadan adaptiw saýt</span><span data-l="tr">Güzel, duyarlı bir site</span><span data-l="en">A beautiful responsive website</span></p>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="box real">Ваша страница простая, но принцип тот же, что у Google и YouTube: HTML-файл → браузер → страница на экране. Разница только в количестве кода и стилей.</div>
+        <div class="box real"><span data-l="ru">Ваша страница простая, но принцип тот же, что у Google и YouTube: HTML-файл → браузер → страница на экране. Разница только в количестве кода и стилей.</span><span data-l="tm">Siziň sahypaňyz ýönekeý, ýöne ýörelgesi Google-daky we YouTube-dakydan tapawutlanmaýar: HTML faýly → brauzer → ekrandaky sahypa. Tapawut diňe kodyň we stilleriň mukdarynda.</span><span data-l="tr">Sayfanız basit, ama ilke Google ve YouTube ile aynı: HTML dosyası → tarayıcı → ekrandaki sayfa. Fark sadece kod ve stil miktarında.</span><span data-l="en">Your page is simple, but the principle is the same as Google and YouTube: HTML file → browser → page on the screen. The only difference is the amount of code and styles.</span></div>
     </section>
 
     <!-- 21 -->
     <section class="slide">
-        <div class="kicker">Итоги занятия 1</div>
-        <h2>📋 Что мы сегодня узнали</h2>
+        <div class="kicker"><span data-l="ru">Итоги занятия 1</span><span data-l="tm">1-nji sapagyň jemi</span><span data-l="tr">Ders 1 özeti</span><span data-l="en">Lesson 1 summary</span></div>
+        <h2><span data-l="ru">📋 Что мы сегодня узнали</span><span data-l="tm">📋 Şu gün nämeleri öwrendik</span><span data-l="tr">📋 Bugün neler öğrendik</span><span data-l="en">📋 What we learned today</span></h2>
         <div class="cols">
             <ul class="sum">
-                <li>Интернет — с 1969 года, веб — с 1989-го (Тим Бернерс-Ли).</li>
-                <li>Интернет работает по принципу «клиент — сервер».</li>
-                <li>Страница = <b>HTML</b> (структура) + <b>CSS</b> (вид) + <b>JS</b> (поведение).</li>
-                <li>Браузер рендерит страницу; <kbd>F12</kbd> открывает DevTools.</li>
+                <li><span data-l="ru">Интернет — с 1969 года, веб — с 1989-го (Тим Бернерс-Ли).</span><span data-l="tm">Internet — 1969-njy ýyldan, web — 1989-njy ýyldan bäri (Tim Berners-Li).</span><span data-l="tr">İnternet 1969'dan, web 1989'dan beri var (Tim Berners-Lee).</span><span data-l="en">The internet since 1969, the web since 1989 (Tim Berners-Lee).</span></li>
+                <li><span data-l="ru">Интернет работает по принципу «клиент — сервер».</span><span data-l="tm">Internet «klient — serwer» ýörelgesi boýunça işleýär.</span><span data-l="tr">İnternet «istemci — sunucu» ilkesiyle çalışır.</span><span data-l="en">The internet works on the «client — server» principle.</span></li>
+                <li><span data-l="ru">Страница = <b>HTML</b> (структура) + <b>CSS</b> (вид) + <b>JS</b> (поведение).</span><span data-l="tm">Sahypa = <b>HTML</b> (gurluş) + <b>CSS</b> (görnüş) + <b>JS</b> (özüni alyp barşy).</span><span data-l="tr">Sayfa = <b>HTML</b> (yapı) + <b>CSS</b> (görünüm) + <b>JS</b> (davranış).</span><span data-l="en">A page = <b>HTML</b> (structure) + <b>CSS</b> (look) + <b>JS</b> (behaviour).</span></li>
+                <li><span data-l="ru">Браузер рендерит страницу; <kbd>F12</kbd> открывает DevTools.</span><span data-l="tm">Brauzer sahypany çekýär; <kbd>F12</kbd> DevTools-y açýar.</span><span data-l="tr">Tarayıcı sayfayı çizer; <kbd>F12</kbd> DevTools'u açar.</span><span data-l="en">The browser renders the page; <kbd>F12</kbd> opens DevTools.</span></li>
             </ul>
             <ul class="sum">
-                <li>Веб-разработчики: frontend, backend, fullstack.</li>
-                <li>VS Code — наш редактор; <kbd>!</kbd> + <kbd>Tab</kbd> — шаблон страницы.</li>
-                <li>Live Server сам обновляет страницу после сохранения.</li>
-                <li>В <code>&lt;body&gt;</code> — всё видимое, в <code>&lt;head&gt;</code> — информация для браузера.</li>
+                <li><span data-l="ru">Веб-разработчики: frontend, backend, fullstack.</span><span data-l="tm">Web-programmistler: frontend, backend, fullstack.</span><span data-l="tr">Web geliştiriciler: frontend, backend, fullstack.</span><span data-l="en">Web developers: frontend, backend, fullstack.</span></li>
+                <li><span data-l="ru">VS Code — наш редактор; <kbd>!</kbd> + <kbd>Tab</kbd> — шаблон страницы.</span><span data-l="tm">VS Code — biziň redaktorymyz; <kbd>!</kbd> + <kbd>Tab</kbd> — sahypanyň şablony.</span><span data-l="tr">VS Code editörümüz; <kbd>!</kbd> + <kbd>Tab</kbd> — sayfa şablonu.</span><span data-l="en">VS Code is our editor; <kbd>!</kbd> + <kbd>Tab</kbd> gives a page template.</span></li>
+                <li><span data-l="ru">Live Server сам обновляет страницу после сохранения.</span><span data-l="tm">Live Server ýatda saklanandan soň sahypany özi täzeleýär.</span><span data-l="tr">Live Server kaydettikten sonra sayfayı kendisi yeniler.</span><span data-l="en">Live Server refreshes the page by itself after you save.</span></li>
+                <li><span data-l="ru">В <code>&lt;body&gt;</code> — всё видимое, в <code>&lt;head&gt;</code> — информация для браузера.</span><span data-l="tm"><code>&lt;body&gt;</code>-de — ähli görünýän zat, <code>&lt;head&gt;</code>-de — brauzer üçin maglumat.</span><span data-l="tr"><code>&lt;body&gt;</code>'de görünen her şey, <code>&lt;head&gt;</code>'de tarayıcı için bilgi.</span><span data-l="en"><code>&lt;body&gt;</code> holds everything visible, <code>&lt;head&gt;</code> holds information for the browser.</span></li>
             </ul>
         </div>
     </section>
 
     <!-- 22 -->
     <section class="slide">
-        <div class="kicker">Проверь себя</div>
-        <h2>✅ Десять вопросов по занятию 1</h2>
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Десять вопросов по занятию 1</span><span data-l="tm">✅ 1-nji sapak boýunça on sorag</span><span data-l="tr">✅ Ders 1 için on soru</span><span data-l="en">✅ Ten questions on lesson 1</span></h2>
         <ol class="quiz two">
-            <li><div class="q">В каком году Тим Бернерс-Ли придумал веб?</div><div class="ans step">В 1989-м.</div></li>
-            <li><div class="q">Что такое клиент и сервер?</div><div class="ans step">Клиент просит, сервер хранит сайт и отвечает.</div></li>
-            <li><div class="q">Из каких трёх технологий состоит страница?</div><div class="ans step">HTML, CSS, JavaScript.</div></li>
-            <li><div class="q">Что делает HTML? А CSS? А JS?</div><div class="ans step">Структура, внешний вид, поведение.</div></li>
-            <li><div class="q">Чем HTTPS отличается от HTTP?</div><div class="ans step">HTTPS шифрует данные.</div></li>
-            <li><div class="q">Как открыть DevTools?</div><div class="ans step"><kbd>F12</kbd> или правый клик → «Просмотреть код».</div></li>
-            <li><div class="q">Чем занят frontend-разработчик?</div><div class="ans step">Видимой частью сайта.</div></li>
-            <li><div class="q">Что делают <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>?</div><div class="ans step">Заголовок, абзац, ссылка.</div></li>
-            <li><div class="q">Где видимое содержимое: в head или в body?</div><div class="ans step">В <code>&lt;body&gt;</code>.</div></li>
-            <li><div class="q">Как быстро создать шаблон HTML?</div><div class="ans step"><kbd>!</kbd> + <kbd>Tab</kbd> в VS Code.</div></li>
+            <li><div class="q"><span data-l="ru">В каком году Тим Бернерс-Ли придумал веб?</span><span data-l="tm">Tim Berners-Li webi haýsy ýylda oýlap tapdy?</span><span data-l="tr">Tim Berners-Lee web'i hangi yıl icat etti?</span><span data-l="en">In what year did Tim Berners-Lee invent the web?</span></div><div class="ans step"><span data-l="ru">В 1989-м.</span><span data-l="tm">1989-njy ýylda.</span><span data-l="tr">1989'da.</span><span data-l="en">In 1989.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что такое клиент и сервер?</span><span data-l="tm">Klient we serwer näme?</span><span data-l="tr">İstemci ve sunucu nedir?</span><span data-l="en">What are a client and a server?</span></div><div class="ans step"><span data-l="ru">Клиент просит, сервер хранит сайт и отвечает.</span><span data-l="tm">Klient soraýar, serwer saýty saklaýar we jogap berýär.</span><span data-l="tr">İstemci ister, sunucu siteyi saklar ve yanıt verir.</span><span data-l="en">The client asks, the server stores the site and answers.</span></div></li>
+            <li><div class="q"><span data-l="ru">Из каких трёх технологий состоит страница?</span><span data-l="tm">Sahypa haýsy üç tehnologiýadan ybarat?</span><span data-l="tr">Sayfa hangi üç teknolojiden oluşur?</span><span data-l="en">Which three technologies make up a page?</span></div><div class="ans step">HTML, CSS, JavaScript.</div></li>
+            <li><div class="q"><span data-l="ru">Что делает HTML? А CSS? А JS?</span><span data-l="tm">HTML näme edýär? CSS näme? JS näme?</span><span data-l="tr">HTML ne yapar? Peki CSS? Ya JS?</span><span data-l="en">What does HTML do? And CSS? And JS?</span></div><div class="ans step"><span data-l="ru">Структура, внешний вид, поведение.</span><span data-l="tm">Gurluş, daşky görnüş, özüni alyp barşy.</span><span data-l="tr">Yapı, görünüm, davranış.</span><span data-l="en">Structure, look, behaviour.</span></div></li>
+            <li><div class="q"><span data-l="ru">Чем HTTPS отличается от HTTP?</span><span data-l="tm">HTTPS-iň HTTP-den tapawudy näme?</span><span data-l="tr">HTTPS'in HTTP'den farkı ne?</span><span data-l="en">How is HTTPS different from HTTP?</span></div><div class="ans step"><span data-l="ru">HTTPS шифрует данные.</span><span data-l="tm">HTTPS maglumatlary şifrleýär.</span><span data-l="tr">HTTPS verileri şifreler.</span><span data-l="en">HTTPS encrypts the data.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как открыть DevTools?</span><span data-l="tm">DevTools-y nädip açmaly?</span><span data-l="tr">DevTools nasıl açılır?</span><span data-l="en">How do you open DevTools?</span></div><div class="ans step"><kbd>F12</kbd> <span data-l="ru">или правый клик → «Просмотреть код».</span><span data-l="tm">ýa-da sag düwme → «Просмотреть код» (Inspect).</span><span data-l="tr">veya sağ tık → «İncele».</span><span data-l="en">or right-click → «Inspect».</span></div></li>
+            <li><div class="q"><span data-l="ru">Чем занят frontend-разработчик?</span><span data-l="tm">Frontend programmist näme bilen meşgul?</span><span data-l="tr">Frontend geliştirici ne yapar?</span><span data-l="en">What does a frontend developer work on?</span></div><div class="ans step"><span data-l="ru">Видимой частью сайта.</span><span data-l="tm">Saýtyň görünýän bölegi bilen.</span><span data-l="tr">Sitenin görünen kısmıyla.</span><span data-l="en">The visible part of a website.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что делают</span><span data-l="tm">Näme edýär:</span><span data-l="tr">Ne yapar:</span><span data-l="en">What do</span> <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>?</div><div class="ans step"><span data-l="ru">Заголовок, абзац, ссылка.</span><span data-l="tm">Sözbaşy, abzas, baglanyşyk.</span><span data-l="tr">Başlık, paragraf, bağlantı.</span><span data-l="en">Heading, paragraph, link.</span></div></li>
+            <li><div class="q"><span data-l="ru">Где видимое содержимое: в head или в body?</span><span data-l="tm">Görünýän mazmun nirede: head-de ýa body-de?</span><span data-l="tr">Görünen içerik nerede: head'de mi, body'de mi?</span><span data-l="en">Where is the visible content: in head or in body?</span></div><div class="ans step"><span data-l="ru">В</span><span data-l="tm">Şu ýerde:</span><span data-l="tr">Burada:</span><span data-l="en">In</span> <code>&lt;body&gt;</code>.</div></li>
+            <li><div class="q"><span data-l="ru">Как быстро создать шаблон HTML?</span><span data-l="tm">HTML şablonyny nädip çalt döretmeli?</span><span data-l="tr">HTML şablonu nasıl hızlıca oluşturulur?</span><span data-l="en">How do you quickly create an HTML template?</span></div><div class="ans step"><kbd>!</kbd> + <kbd>Tab</kbd> <span data-l="ru">в VS Code.</span><span data-l="tm">VS Code-da.</span><span data-l="tr">VS Code'da.</span><span data-l="en">in VS Code.</span></div></li>
         </ol>
     </section>
 

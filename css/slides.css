@@ -35,7 +35,7 @@ body { background: var(--surround); font-family: var(--sans); color: var(--text)
     border-radius: 8px; background: transparent; border: 0; cursor: pointer; white-space: nowrap;
 }
 .topbar a:hover, .topbar button:hover { background: #2f2b40; color: #fff; }
-.tb-title { color: #94a3b8; padding: 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tb-title { color: #94a3b8; padding: 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex-shrink: 1; }
 .tb-lessons { display: flex; gap: 2px; background: #16141f; padding: 3px; border-radius: 10px; }
 .topbar .tb-lessons a.on { background: var(--accent); color: #fff; font-weight: 600; }
 .tb-gap { flex: 1; }
@@ -445,3 +445,42 @@ pre .ln.mk-b { background: rgba(96, 165, 250, .22); margin: 0 -24px; padding: 0 
 
 .taglist { list-style: none; padding: 0 !important; display: flex; flex-direction: column; gap: 10px; font-size: 21px; line-height: 1.3; }
 .taglist li { margin: 0; }
+
+/* ==========================================================
+   Языки: RU · TM · TR · EN (js/slides.js ставит на <body> класс l-ru / l-tm / l-tr / l-en)
+   ========================================================== */
+body:not(.l-ru) [data-l="ru"], body:not(.l-tm) [data-l="tm"],
+body:not(.l-tr) [data-l="tr"], body:not(.l-en) [data-l="en"] { display: none !important; }
+
+.tb-langs { display: flex; gap: 2px; background: #16141f; padding: 3px; border-radius: 10px; }
+.topbar .tb-langs button { padding: 5px 10px; font-weight: 700; font-size: 13px; letter-spacing: .03em; }
+.topbar .tb-langs button.on { background: #f1f5f9; color: #16141f; }
+
+body.l-tm .box.analogy::before { content: "🎨 Meňzetme"; }
+body.l-tr .box.analogy::before { content: "🎨 Benzetme"; }
+body.l-en .box.analogy::before { content: "🎨 Analogy"; }
+body.l-tm .box.fact::before { content: "💡 Gyzykly maglumat"; }
+body.l-tr .box.fact::before { content: "💡 İlginç bilgi"; }
+body.l-en .box.fact::before { content: "💡 Fun fact"; }
+body.l-tm .box.mistake::before { content: "🚫 Täze başlaýanlaryň ýygy ýalňyşlygy"; }
+body.l-tr .box.mistake::before { content: "🚫 Yeni başlayanların sık hatası"; }
+body.l-en .box.mistake::before { content: "🚫 Common beginner mistake"; }
+body.l-tm .box.try::before { content: "🔧 Özüň synap gör"; }
+body.l-tr .box.try::before { content: "🔧 Kendin dene"; }
+body.l-en .box.try::before { content: "🔧 Try it yourself"; }
+body.l-tm .box.important::before { content: "❗ Möhüm"; }
+body.l-tr .box.important::before { content: "❗ Önemli"; }
+body.l-en .box.important::before { content: "❗ Important"; }
+body.l-tm .box.tip::before { content: "🏆 Hünärmeniň maslahaty"; }
+body.l-tr .box.tip::before { content: "🏆 Uzman tavsiyesi"; }
+body.l-en .box.tip::before { content: "🏆 Pro tip"; }
+body.l-tm .box.note::before { content: "📌 Ýatda sakla"; }
+body.l-tr .box.note::before { content: "📌 Unutma"; }
+body.l-en .box.note::before { content: "📌 Remember"; }
+body.l-tm .box.course::before { content: "🎓 Biziň kursumyzda"; }
+body.l-tr .box.course::before { content: "🎓 Kursumuzda"; }
+body.l-en .box.course::before { content: "🎓 In our course"; }
+body.l-tm .box.real::before { content: "🌍 Hakyky durmuşda"; }
+body.l-tr .box.real::before { content: "🌍 Gerçek hayatta"; }
+body.l-en .box.real::before { content: "🌍 In real life"; }
+.box[data-title]::before { content: attr(data-title) !important; }

@@ -6,13 +6,22 @@
  *           Home / End                — в начало / в конец
  *           F                         — полный экран (панель сверху прячется)
  *
+ * Языки: RU · TM · TR · EN — кнопки [data-setlang] в верхней панели.
+ *   Текст на каждом языке — элемент с data-l="ru|tm|tr|en"; виден только выбранный язык.
+ *   data-title-ru/-tm/-tr/-en → data-title (подписи плашек), data-label-* на .deck → подпись внизу,
+ *   data-title-* на <body> → заголовок вкладки. Выбор хранится в localStorage («hce-lang»).
+ *
  * Элементы с классом .step появляются по одному, прежде чем откроется следующий слайд.
  * Код в <pre data-lang="html|css|js"> подсвечивается сам; data-marks="3:a,6-8:b" выделяет строки.
+ * Скрипт подключается и к конспекту: там нет .deck — работают только подсветка и языки.
  */
 (function () {
     'use strict';
 
     var W = 1280, H = 720;
+    var LANGS = ['ru', 'tm', 'tr', 'en'];
+    var HTML_LANG = { ru: 'ru', tm: 'tk', tr: 'tr', en: 'en' };
+    var STORE = 'hce-lang';
 
     /* ---------- подсветка кода ---------- */
     function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
@@ -81,9 +90,39 @@
         }).join('');
     });
 
+    /* ---------- языки ---------- */
+    var lang = 'ru';
+    var langListeners = [];
+
+    function setLang(l) {
+        if (LANGS.indexOf(l) < 0) l = 'ru';
+        lang = l;
+        var body = document.body;
+        LANGS.forEach(function (x) { body.classList.toggle('l-' + x, x === l); });
+        document.documentElement.lang = HTML_LANG[l];
+        Array.prototype.forEach.call(document.querySelectorAll('[data-setlang]'), function (b) {
+            b.classList.toggle('on', b.getAttribute('data-setlang') === l);
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('[data-title-' + l + ']'), function (el) {
+            if (el === body) return;
+            el.setAttribute('data-title', el.getAttribute('data-title-' + l));
+        });
+        if (body.getAttribute('data-title-' + l)) document.title = body.getAttribute('data-title-' + l);
+        try { localStorage.setItem(STORE, l); } catch (e) { /* файл открыт без хранилища — не страшно */ }
+        langListeners.forEach(function (f) { f(l); });
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-setlang]'), function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-setlang')); this.blur(); });
+    });
+
+    var saved = 'ru';
+    try { saved = localStorage.getItem(STORE) || 'ru'; } catch (e) { /* нет хранилища */ }
+
     /* ---------- слайды ---------- */
     var deck = document.querySelector('.deck');
-    if (!deck) return;
+    if (!deck) { setLang(saved); window.__lang = { set: setLang }; return; }
+
     var viewport = document.querySelector('.viewport');
     var slides = Array.prototype.slice.call(deck.querySelectorAll('.slide'));
     var cur = 0;
@@ -93,12 +132,12 @@
     var foot = document.createElement('div');
     foot.className = 'deck-foot';
     foot.innerHTML = '<span class="lbl"></span>' +
-        '<button type="button" class="prev" title="Назад (←)">◀</button>' +
-        '<button type="button" class="next" title="Дальше (→)">▶</button>' +
+        '<button type="button" class="prev">◀</button>' +
+        '<button type="button" class="next">▶</button>' +
         '<span class="count"></span>';
-    foot.querySelector('.lbl').textContent = deck.getAttribute('data-label') || '';
     deck.appendChild(bar);
     deck.appendChild(foot);
+    var label = foot.querySelector('.lbl');
     var count = foot.querySelector('.count');
     var nextBtn = foot.querySelector('.next');
 
@@ -110,7 +149,14 @@
         deck.style.top = Math.max(0, (h - H * s) / 2) + 'px';
     }
 
-    function steps(i) { return Array.prototype.slice.call(slides[i].querySelectorAll('.step')); }
+    // шаги языка l: шаг внутри чужого языка не считается
+    function stepsFor(i, l) {
+        return Array.prototype.slice.call(slides[i].querySelectorAll('.step')).filter(function (e) {
+            var own = e.closest('[data-l]');
+            return !own || own.getAttribute('data-l') === l;
+        });
+    }
+    function steps(i) { return stepsFor(i, lang); }
     function hidden() { return steps(cur).filter(function (e) { return !e.classList.contains('shown'); }); }
 
     function update() {
@@ -124,7 +170,7 @@
         slides[cur].classList.remove('active');
         cur = i;
         slides[cur].classList.add('active');
-        steps(cur).forEach(function (e) { e.classList.toggle('shown', !!revealAll); });
+        slides[cur].querySelectorAll('.step').forEach(function (e) { e.classList.toggle('shown', !!revealAll); });
         if (history.replaceState) history.replaceState(null, '', '#' + (cur + 1));
         update();
     }
@@ -143,6 +189,24 @@
             document.exitFullscreen();
         }
     }
+
+    var TIPS = {
+        ru: ['Назад (←)', 'Дальше (→)'], tm: ['Yza (←)', 'Öňe (→)'],
+        tr: ['Geri (←)', 'İleri (→)'], en: ['Back (←)', 'Next (→)']
+    };
+    var lastLang = null;
+    langListeners.push(function (l) {
+        label.textContent = deck.getAttribute('data-label-' + l) || deck.getAttribute('data-label') || '';
+        foot.querySelector('.prev').title = TIPS[l][0];
+        nextBtn.title = TIPS[l][1];
+        // на новом языке открыто столько же шагов, сколько было открыто на прежнем
+        if (lastLang && lastLang !== l) {
+            var n = stepsFor(cur, lastLang).filter(function (e) { return e.classList.contains('shown'); }).length;
+            stepsFor(cur, l).forEach(function (e, k) { e.classList.toggle('shown', k < n); });
+        }
+        lastLang = l;
+        update();
+    });
 
     foot.querySelector('.prev').addEventListener('click', function () { prev(); this.blur(); });
     nextBtn.addEventListener('click', function () { next(); this.blur(); });
@@ -170,6 +234,7 @@
     var start = parseInt(location.hash.slice(1), 10);
     fit();
     show(isNaN(start) ? 0 : Math.min(Math.max(start - 1, 0), slides.length - 1), false);
+    setLang(saved);
 
-    window.__deck = { count: slides.length, show: show };
+    window.__deck = { count: slides.length, show: show, setLang: setLang };
 })();

@@ -6,39 +6,51 @@
     <title>Урок 1.2 — HTML, CSS и JavaScript</title>
     <link rel="stylesheet" href="../../css/slides.css">
 </head>
-<body>
+<body class="l-ru"
+      data-title-ru="Урок 1.2 — HTML, CSS и JavaScript"
+      data-title-tm="Bölüm 1.2 — HTML, CSS we JavaScript"
+      data-title-tr="Bölüm 1.2 — HTML, CSS ve JavaScript"
+      data-title-en="Part 1.2 — HTML, CSS and JavaScript">
 
 <header class="topbar">
-    <a href="../../index.html">← Курс</a>
-    <span class="tb-title">Занятие 1 · Введение в веб-разработку</span>
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 1 · Введение в веб-разработку</span><span data-l="tm">Sapak 1 · Web-işläp taýýarlamaga giriş</span><span data-l="tr">Ders 1 · Web geliştirmeye giriş</span><span data-l="en">Lesson 1 · Introduction to web development</span></span>
     <nav class="tb-lessons">
-        <a href="lecture-1.1.html">Урок 1.1</a>
-        <a href="lecture-1.2.html" class="on">Урок 1.2</a>
-        <a href="lecture-1.3.html">Урок 1.3</a>
+        <a href="lecture-1.1.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1.1</a>
+        <a href="lecture-1.2.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1.2</a>
+        <a href="lecture-1.3.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1.3</a>
     </nav>
     <span class="tb-gap"></span>
-    <a href="student.html">📓 Конспект</a>
-    <a href="tasks.html">📋 Задания</a>
-    <button type="button" data-action="fullscreen" title="Полный экран (F)">⛶ Экран</button>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
 </header>
 
 <main class="viewport">
-<div class="deck" data-label="Занятие 1 · Урок 1.2 — HTML, CSS и JavaScript">
+<div class="deck"
+     data-label-ru="Занятие 1 · Урок 1.2 — HTML, CSS и JavaScript"
+     data-label-tm="Sapak 1 · Bölüm 1.2 — HTML, CSS we JavaScript"
+     data-label-tr="Ders 1 · Bölüm 1.2 — HTML, CSS ve JavaScript"
+     data-label-en="Lesson 1 · Part 1.2 — HTML, CSS and JavaScript">
 
     <!-- 1 -->
     <section class="slide cover">
         <div class="cover-num">1.2</div>
         <div class="cover-main">
-            <div class="kicker">Занятие 1 · Урок 2 из 3</div>
-            <h1>HTML, CSS и JavaScript</h1>
-            <p class="lead">Из чего сделана любая веб-страница и какая технология за что отвечает.</p>
+            <div class="kicker"><span data-l="ru">Занятие 1 · Урок 2 из 3</span><span data-l="tm">Sapak 1 · 3 bölümiň 2-njisi</span><span data-l="tr">Ders 1 · Bölüm 2 / 3</span><span data-l="en">Lesson 1 · Part 2 of 3</span></div>
+            <h1>HTML, CSS <span data-l="ru">и</span><span data-l="tm">we</span><span data-l="tr">ve</span><span data-l="en">and</span> JavaScript</h1>
+            <p class="lead" data-l="ru">Из чего сделана любая веб-страница и какая технология за что отвечает.</p>
+            <p class="lead" data-l="tm">Islendik web-sahypa nämeden ýasalýar we haýsy tehnologiýa näme üçin jogap berýär.</p>
+            <p class="lead" data-l="tr">Her web sayfası neyden yapılır ve hangi teknoloji neyden sorumludur.</p>
+            <p class="lead" data-l="en">What every web page is made of and which technology is responsible for what.</p>
             <div class="goals">
-                <div class="goals-title">После урока вы сможете</div>
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
                 <ul>
-                    <li>объяснить роль HTML, CSS и JavaScript;</li>
-                    <li>читать простой HTML-код: теги и атрибуты;</li>
-                    <li>показать, как CSS меняет внешний вид страницы;</li>
-                    <li>рассказать, чем заняты frontend- и backend-разработчики.</li>
+                    <li><span data-l="ru">объяснить роль HTML, CSS и JavaScript;</span><span data-l="tm">HTML-iň, CSS-iň we JavaScript-iň wezipesini düşündirmek;</span><span data-l="tr">HTML, CSS ve JavaScript'in görevini açıklamak;</span><span data-l="en">explain the role of HTML, CSS and JavaScript;</span></li>
+                    <li><span data-l="ru">читать простой HTML-код: теги и атрибуты;</span><span data-l="tm">ýönekeý HTML kody okamak: tegler we atributlar;</span><span data-l="tr">basit HTML kodunu okumak: etiketler ve öznitelikler;</span><span data-l="en">read simple HTML code: tags and attributes;</span></li>
+                    <li><span data-l="ru">показать, как CSS меняет внешний вид страницы;</span><span data-l="tm">CSS-iň sahypanyň daşky görnüşini nähili üýtgedýändigini görkezmek;</span><span data-l="tr">CSS'in sayfanın görünümünü nasıl değiştirdiğini göstermek;</span><span data-l="en">show how CSS changes the look of a page;</span></li>
+                    <li><span data-l="ru">рассказать, чем заняты frontend- и backend-разработчики.</span><span data-l="tm">frontend we backend programmistleriň näme bilen meşgullanýandygyny gürrüň bermek.</span><span data-l="tr">frontend ve backend geliştiricilerin ne yaptığını anlatmak.</span><span data-l="en">tell what frontend and backend developers do.</span></li>
                 </ul>
             </div>
         </div>
@@ -46,96 +58,115 @@
 
     <!-- 2 -->
     <section class="slide">
-        <div class="kicker">Вспомним урок 1.1</div>
-        <h2>🤔 Три быстрых вопроса</h2>
+        <div class="kicker"><span data-l="ru">Вспомним урок 1.1</span><span data-l="tm">1.1-nji bölümi ýatlalyň</span><span data-l="tr">Bölüm 1.1'i hatırlayalım</span><span data-l="en">Remember part 1.1</span></div>
+        <h2><span data-l="ru">🤔 Три быстрых вопроса</span><span data-l="tm">🤔 Üç çalt sorag</span><span data-l="tr">🤔 Üç hızlı soru</span><span data-l="en">🤔 Three quick questions</span></h2>
         <ol class="quiz">
-            <li><div class="q">Браузер — это клиент или сервер?</div><div class="ans step">Клиент: он отправляет запросы.</div></li>
-            <li><div class="q">Что делает DNS?</div><div class="ans step">Переводит имя сайта в IP-адрес.</div></li>
-            <li><div class="q">Что сервер отправляет браузеру в ответ?</div><div class="ans step">Файлы сайта: HTML, CSS и JavaScript. О них сегодня и поговорим.</div></li>
+            <li><div class="q"><span data-l="ru">Браузер — это клиент или сервер?</span><span data-l="tm">Brauzer — klientmi ýa-da serwer?</span><span data-l="tr">Tarayıcı istemci mi, sunucu mu?</span><span data-l="en">Is a browser a client or a server?</span></div><div class="ans step"><span data-l="ru">Клиент: он отправляет запросы.</span><span data-l="tm">Klient: ol sorag iberýär.</span><span data-l="tr">İstemci: istek gönderir.</span><span data-l="en">A client: it sends requests.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что делает DNS?</span><span data-l="tm">DNS näme edýär?</span><span data-l="tr">DNS ne yapar?</span><span data-l="en">What does DNS do?</span></div><div class="ans step"><span data-l="ru">Переводит имя сайта в IP-адрес.</span><span data-l="tm">Saýtyň adyny IP-salga öwürýär.</span><span data-l="tr">Site adını IP adresine çevirir.</span><span data-l="en">Turns a site name into an IP address.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что сервер отправляет браузеру в ответ?</span><span data-l="tm">Serwer brauzere jogap edip näme iberýär?</span><span data-l="tr">Sunucu tarayıcıya yanıt olarak ne gönderir?</span><span data-l="en">What does the server send back to the browser?</span></div><div class="ans step"><span data-l="ru">Файлы сайта: HTML, CSS и JavaScript. О них сегодня и поговорим.</span><span data-l="tm">Saýtyň faýllaryny: HTML, CSS we JavaScript. Şu gün şolar barada gürrüň ederis.</span><span data-l="tr">Sitenin dosyalarını: HTML, CSS ve JavaScript. Bugün bunları konuşacağız.</span><span data-l="en">The website's files: HTML, CSS and JavaScript. That's what we'll talk about today.</span></div></li>
         </ol>
     </section>
 
     <!-- 3 -->
     <section class="slide">
-        <div class="kicker">Из чего состоит страница</div>
-        <h2>Три технологии любой веб-страницы</h2>
+        <div class="kicker"><span data-l="ru">Из чего состоит страница</span><span data-l="tm">Sahypa nämeden ybarat</span><span data-l="tr">Sayfa neyden oluşur</span><span data-l="en">What a page is made of</span></div>
+        <h2><span data-l="ru">Три технологии любой веб-страницы</span><span data-l="tm">Islendik web-sahypanyň üç tehnologiýasy</span><span data-l="tr">Her web sayfasının üç teknolojisi</span><span data-l="en">The three technologies of every web page</span></h2>
         <div class="cols-3">
             <div class="card blue center">
                 <div class="ico">📄</div>
                 <h3>HTML</h3>
-                <b>Что</b> на странице: заголовок, текст, картинка, кнопка.
+                <span data-l="ru"><b>Что</b> на странице: заголовок, текст, картинка, кнопка.</span><span data-l="tm">Sahypada <b>näme</b> bar: sözbaşy, tekst, surat, düwme.</span><span data-l="tr">Sayfada <b>ne</b> var: başlık, metin, resim, düğme.</span><span data-l="en"><b>What</b> is on the page: a heading, text, an image, a button.</span>
             </div>
             <div class="card purple center">
                 <div class="ico">🎨</div>
                 <h3>CSS</h3>
-                <b>Как</b> это выглядит: цвета, шрифты, отступы, тени.
+                <span data-l="ru"><b>Как</b> это выглядит: цвета, шрифты, отступы, тени.</span><span data-l="tm">Bu <b>nähili</b> görünýär: reňkler, şriftler, aralyklar, kölegeler.</span><span data-l="tr"><b>Nasıl</b> görünür: renkler, yazı tipleri, boşluklar, gölgeler.</span><span data-l="en"><b>How</b> it looks: colours, fonts, spacing, shadows.</span>
             </div>
             <div class="card amber center">
                 <div class="ico">⚡</div>
                 <h3>JavaScript</h3>
-                <b>Что происходит</b>: клики, анимации, загрузка данных.
+                <span data-l="ru"><b>Что происходит</b>: клики, анимации, загрузка данных.</span><span data-l="tm"><b>Näme bolýar</b>: basmalar, animasiýalar, maglumat ýüklemek.</span><span data-l="tr"><b>Ne olur</b>: tıklamalar, animasyonlar, veri yükleme.</span><span data-l="en"><b>What happens</b>: clicks, animations, loading data.</span>
             </div>
         </div>
-        <p>Любой сайт — Google, YouTube, TikTok — построен на этих трёх технологиях. Даже самый красивый и сложный.</p>
+        <p data-l="ru">Любой сайт — Google, YouTube, TikTok — построен на этих трёх технологиях. Даже самый красивый и сложный.</p>
+        <p data-l="tm">Islendik saýt — Google, YouTube, TikTok — şu üç tehnologiýa esaslanýar. Hatda iň owadan we iň çylşyrymlysy hem.</p>
+        <p data-l="tr">Her site — Google, YouTube, TikTok — bu üç teknoloji üzerine kuruludur. En güzeli ve en karmaşığı bile.</p>
+        <p data-l="en">Every website — Google, YouTube, TikTok — is built on these three technologies. Even the most beautiful and complex one.</p>
     </section>
 
     <!-- 4 -->
     <section class="slide">
-        <div class="kicker">Из чего состоит страница</div>
-        <h2>Аналогия: веб-страница — это человек</h2>
+        <div class="kicker"><span data-l="ru">Из чего состоит страница</span><span data-l="tm">Sahypa nämeden ybarat</span><span data-l="tr">Sayfa neyden oluşur</span><span data-l="en">What a page is made of</span></div>
+        <h2><span data-l="ru">Аналогия: веб-страница — это человек</span><span data-l="tm">Meňzetme: web-sahypa — bu adam</span><span data-l="tr">Benzetme: web sayfası bir insandır</span><span data-l="en">Analogy: a web page is a person</span></h2>
         <div class="cols-3">
             <div class="card blue center">
                 <div class="ico">🦴</div>
                 <h3>HTML</h3>
-                Скелет и органы — структура тела.
+                <span data-l="ru">Скелет и органы — структура тела.</span><span data-l="tm">Süňk we agzalar — bedeniň gurluşy.</span><span data-l="tr">İskelet ve organlar — vücudun yapısı.</span><span data-l="en">Skeleton and organs — the structure of the body.</span>
             </div>
             <div class="card purple center">
                 <div class="ico">👕</div>
                 <h3>CSS</h3>
-                Одежда и причёска — внешний вид.
+                <span data-l="ru">Одежда и причёска — внешний вид.</span><span data-l="tm">Egin-eşik we saç düzümi — daşky görnüş.</span><span data-l="tr">Kıyafet ve saç — dış görünüş.</span><span data-l="en">Clothes and hairstyle — the appearance.</span>
             </div>
             <div class="card amber center">
                 <div class="ico">💪</div>
                 <h3>JavaScript</h3>
-                Мышцы и нервы — движения и реакции.
+                <span data-l="ru">Мышцы и нервы — движения и реакции.</span><span data-l="tm">Myşsalar we nerwler — hereketler we täsirler.</span><span data-l="tr">Kaslar ve sinirler — hareketler ve tepkiler.</span><span data-l="en">Muscles and nerves — movement and reactions.</span>
             </div>
         </div>
-        <div class="box note">Без скелета нет тела. Без одежды некрасиво. Без мышц тело не двигается. Поэтому начинаем с HTML — со структуры.</div>
+        <div class="box note"><span data-l="ru">Без скелета нет тела. Без одежды некрасиво. Без мышц тело не двигается. Поэтому начинаем с HTML — со структуры.</span><span data-l="tm">Süňksüz beden ýok. Eşiksiz owadan däl. Myşsasyz beden hereket etmeýär. Şonuň üçin HTML-den — gurluşdan başlaýarys.</span><span data-l="tr">İskelet olmadan vücut olmaz. Kıyafetsiz güzel olmaz. Kaslar olmadan vücut hareket etmez. Bu yüzden HTML'den, yani yapıdan başlıyoruz.</span><span data-l="en">No skeleton — no body. No clothes — not pretty. No muscles — the body doesn't move. That's why we start with HTML — the structure.</span></div>
     </section>
 
     <!-- 5 -->
     <section class="slide">
         <div class="kicker">HTML</div>
-        <h2>HTML — структура страницы</h2>
-        <p><b>HTML</b> — HyperText Markup Language, язык гипертекстовой разметки. <b>Гипертекст</b> — это текст со ссылками: по ним можно перейти на другие страницы.</p>
-        <div class="box important"><b>HTML — не язык программирования!</b> Это язык <b>разметки</b>. Он не умеет складывать числа и принимать решения. HTML просто говорит браузеру: «Вот заголовок, вот абзац, вот картинка, вот ссылка».</div>
-        <div class="box analogy">Строительство дома: HTML — это чертёж. Он говорит: здесь стена, здесь дверь, здесь окно. А какого цвета стены и какие обои — это уже работа CSS.</div>
+        <h2><span data-l="ru">HTML — структура страницы</span><span data-l="tm">HTML — sahypanyň gurluşy</span><span data-l="tr">HTML — sayfanın yapısı</span><span data-l="en">HTML — the structure of a page</span></h2>
+        <p data-l="ru"><b>HTML</b> — HyperText Markup Language, язык гипертекстовой разметки. <b>Гипертекст</b> — это текст со ссылками: по ним можно перейти на другие страницы.</p>
+        <p data-l="tm"><b>HTML</b> — HyperText Markup Language, gipertekst belgileme dili. <b>Gipertekst</b> — baglanyşykly tekst: olar arkaly beýleki sahypalara geçip bolýar.</p>
+        <p data-l="tr"><b>HTML</b> — HyperText Markup Language, yani hiper metin işaretleme dili. <b>Hiper metin</b>, bağlantılar içeren metindir: onlarla başka sayfalara geçilebilir.</p>
+        <p data-l="en"><b>HTML</b> stands for HyperText Markup Language. <b>Hypertext</b> is text with links: you can follow them to other pages.</p>
+        <div class="box important"><span data-l="ru"><b>HTML — не язык программирования!</b> Это язык <b>разметки</b>. Он не умеет складывать числа и принимать решения. HTML просто говорит браузеру: «Вот заголовок, вот абзац, вот картинка, вот ссылка».</span><span data-l="tm"><b>HTML — programmirleme dili däl!</b> Bu <b>belgileme</b> dili. Ol san goşup ýa-da karar kabul edip bilmeýär. HTML diňe brauzere aýdýar: «Ine sözbaşy, ine abzas, ine surat, ine baglanyşyk».</span><span data-l="tr"><b>HTML bir programlama dili değildir!</b> Bir <b>işaretleme</b> dilidir. Sayı toplayamaz, karar veremez. HTML sadece tarayıcıya şunu söyler: «İşte başlık, işte paragraf, işte resim, işte bağlantı».</span><span data-l="en"><b>HTML is not a programming language!</b> It is a <b>markup</b> language. It can't add numbers or make decisions. HTML simply tells the browser: «Here is a heading, here is a paragraph, here is an image, here is a link».</span></div>
+        <div class="box analogy"><span data-l="ru">Строительство дома: HTML — это чертёж. Он говорит: здесь стена, здесь дверь, здесь окно. А какого цвета стены и какие обои — это уже работа CSS.</span><span data-l="tm">Jaý gurmak: HTML — bu çyzgy. Ol aýdýar: şu ýerde diwar, şu ýerde gapy, şu ýerde penjire. Diwarlaryň reňki we oboýlar bolsa eýýäm CSS-iň işi.</span><span data-l="tr">Ev inşası: HTML bir plandır. Şunu söyler: burada duvar, burada kapı, burada pencere. Duvarların rengi ve duvar kâğıdı ise CSS'in işidir.</span><span data-l="en">Building a house: HTML is the blueprint. It says: here is a wall, here is a door, here is a window. The colour of the walls and the wallpaper are CSS's job.</span></div>
     </section>
 
     <!-- 6 -->
     <section class="slide">
         <div class="kicker">HTML</div>
-        <h2>Теги — слова в угловых скобках</h2>
-        <p>HTML-код состоит из <b>тегов</b>. Большинство тегов работают в паре: открывающий и закрывающий. Всё, что между ними, — <b>содержимое</b> тега.</p>
+        <h2><span data-l="ru">Теги — слова в угловых скобках</span><span data-l="tm">Tegler — burç ýaýlaryndaky sözler</span><span data-l="tr">Etiketler — açılı parantez içindeki kelimeler</span><span data-l="en">Tags — words in angle brackets</span></h2>
+        <p data-l="ru">HTML-код состоит из <b>тегов</b>. Большинство тегов работают в паре: открывающий и закрывающий. Всё, что между ними, — <b>содержимое</b> тега.</p>
+        <p data-l="tm">HTML kody <b>teglerden</b> ybarat. Tegleriň köpüsi jübüt bolup işleýär: açyjy we ýapyjy. Olaryň arasyndaky ähli zat — tegiň <b>mazmuny</b>.</p>
+        <p data-l="tr">HTML kodu <b>etiketlerden</b> oluşur. Çoğu etiket çift olarak çalışır: açılış ve kapanış. Aralarındaki her şey etiketin <b>içeriğidir</b>.</p>
+        <p data-l="en">HTML code is made of <b>tags</b>. Most tags come in pairs: an opening one and a closing one. Everything between them is the tag's <b>content</b>.</p>
         <div class="anatomy">
             <div class="tk o">&lt;h1&gt;</div>
-            <div class="tk x">Это заголовок</div>
+            <div class="tk x"><span data-l="ru">Это заголовок</span><span data-l="tm">Bu sözbaşy</span><span data-l="tr">Bu bir başlık</span><span data-l="en">This is a heading</span></div>
             <div class="tk c">&lt;/h1&gt;</div>
-            <div class="lb">открывающий тег</div>
-            <div class="lb">содержимое</div>
-            <div class="lb">закрывающий тег —<br>с косой чертой <b>/</b></div>
+            <div class="lb"><span data-l="ru">открывающий тег</span><span data-l="tm">açyjy teg</span><span data-l="tr">açılış etiketi</span><span data-l="en">opening tag</span></div>
+            <div class="lb"><span data-l="ru">содержимое</span><span data-l="tm">mazmun</span><span data-l="tr">içerik</span><span data-l="en">content</span></div>
+            <div class="lb"><span data-l="ru">закрывающий тег —<br>с косой чертой <b>/</b></span><span data-l="tm">ýapyjy teg —<br><b>/</b> çyzygy bilen</span><span data-l="tr">kapanış etiketi —<br><b>/</b> eğik çizgisiyle</span><span data-l="en">closing tag —<br>with a slash <b>/</b></span></div>
         </div>
-        <pre data-lang="html">
+        <pre data-lang="html" data-l="ru">
 &lt;h1&gt;Это заголовок&lt;/h1&gt;
 &lt;p&gt;Это абзац текста.&lt;/p&gt;</pre>
+        <pre data-lang="html" data-l="tm">
+&lt;h1&gt;Bu sözbaşy&lt;/h1&gt;
+&lt;p&gt;Bu tekst abzasy.&lt;/p&gt;</pre>
+        <pre data-lang="html" data-l="tr">
+&lt;h1&gt;Bu bir başlık&lt;/h1&gt;
+&lt;p&gt;Bu bir paragraf.&lt;/p&gt;</pre>
+        <pre data-lang="html" data-l="en">
+&lt;h1&gt;This is a heading&lt;/h1&gt;
+&lt;p&gt;This is a paragraph.&lt;/p&gt;</pre>
     </section>
 
     <!-- 7 -->
     <section class="slide">
         <div class="kicker">HTML</div>
-        <h2>Простая HTML-страница и что видит браузер</h2>
+        <h2><span data-l="ru">Простая HTML-страница и что видит браузер</span><span data-l="tm">Ýönekeý HTML sahypa we brauzeriň görkezýäni</span><span data-l="tr">Basit bir HTML sayfası ve tarayıcının gösterdiği</span><span data-l="en">A simple HTML page and what the browser shows</span></h2>
         <div class="cols wide-left">
-            <pre data-lang="html" class="sm">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
 &lt;!DOCTYPE html&gt;
 &lt;html&gt;
 &lt;head&gt;
@@ -148,17 +179,60 @@
     &lt;a href="https://google.com"&gt;Перейти в Google&lt;/a&gt;
 &lt;/body&gt;
 &lt;/html&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Meniň ilkinji saýtym&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Salam, dünýä!&lt;/h1&gt;
+    &lt;p&gt;Bu meniň ilkinji saýtym.&lt;/p&gt;
+    &lt;img src="photo.jpg" alt="Surat"&gt;
+    &lt;a href="https://google.com"&gt;Google-a geç&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;İlk sitem&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Merhaba dünya!&lt;/h1&gt;
+    &lt;p&gt;Bu benim ilk sitem.&lt;/p&gt;
+    &lt;img src="photo.jpg" alt="Fotoğraf"&gt;
+    &lt;a href="https://google.com"&gt;Google'a git&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My first website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+    &lt;p&gt;This is my first website.&lt;/p&gt;
+    &lt;img src="photo.jpg" alt="Photo"&gt;
+    &lt;a href="https://google.com"&gt;Go to Google&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+            </div>
             <div class="stack">
                 <div class="browser">
-                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="tab">Мой первый сайт</span></div>
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="tab"><span data-l="ru">Мой первый сайт</span><span data-l="tm">Meniň ilkinji saýtym</span><span data-l="tr">İlk sitem</span><span data-l="en">My first website</span></span></div>
                     <div class="page">
-                        <h1>Привет, мир!</h1>
-                        <p>Это мой первый сайт.</p>
-                        <div class="broken">🖼️ Фото</div>
-                        <div><a>Перейти в Google</a></div>
+                        <h1><span data-l="ru">Привет, мир!</span><span data-l="tm">Salam, dünýä!</span><span data-l="tr">Merhaba dünya!</span><span data-l="en">Hello, world!</span></h1>
+                        <p><span data-l="ru">Это мой первый сайт.</span><span data-l="tm">Bu meniň ilkinji saýtym.</span><span data-l="tr">Bu benim ilk sitem.</span><span data-l="en">This is my first website.</span></p>
+                        <div class="broken">🖼️ <span data-l="ru">Фото</span><span data-l="tm">Surat</span><span data-l="tr">Fotoğraf</span><span data-l="en">Photo</span></div>
+                        <div><a><span data-l="ru">Перейти в Google</span><span data-l="tm">Google-a geç</span><span data-l="tr">Google'a git</span><span data-l="en">Go to Google</span></a></div>
                     </div>
                 </div>
-                <p class="small muted">Файла <code>photo.jpg</code> рядом нет, поэтому вместо картинки браузер показал текст из <code>alt</code>.</p>
+                <p class="small muted" data-l="ru">Файла <code>photo.jpg</code> рядом нет, поэтому вместо картинки браузер показал текст из <code>alt</code>.</p>
+                <p class="small muted" data-l="tm"><code>photo.jpg</code> faýly ýanynda ýok, şonuň üçin brauzer suratyň ýerine <code>alt</code>-daky teksti görkezdi.</p>
+                <p class="small muted" data-l="tr">Yanında <code>photo.jpg</code> dosyası yok, bu yüzden tarayıcı resim yerine <code>alt</code> içindeki metni gösterdi.</p>
+                <p class="small muted" data-l="en">There is no <code>photo.jpg</code> file next to the page, so instead of the image the browser showed the text from <code>alt</code>.</p>
             </div>
         </div>
     </section>
@@ -166,87 +240,102 @@
     <!-- 8 -->
     <section class="slide">
         <div class="kicker">HTML</div>
-        <h2>Три правила, которые видны в этом коде</h2>
+        <h2><span data-l="ru">Три правила, которые видны в этом коде</span><span data-l="tm">Bu kodda görünýän üç düzgün</span><span data-l="tr">Bu kodda görülen üç kural</span><span data-l="en">Three rules you can see in this code</span></h2>
         <div class="cols-3">
             <div class="card">
                 <div class="ico">🪆</div>
-                <h3>Вложенность</h3>
-                Теги вкладываются друг в друга, как матрёшки: <code>&lt;h1&gt;</code> лежит внутри <code>&lt;body&gt;</code>.
+                <h3><span data-l="ru">Вложенность</span><span data-l="tm">Içine salmak</span><span data-l="tr">İç içe yerleştirme</span><span data-l="en">Nesting</span></h3>
+                <span data-l="ru">Теги вкладываются друг в друга, как матрёшки: <code>&lt;h1&gt;</code> лежит внутри <code>&lt;body&gt;</code>.</span><span data-l="tm">Tegler biri-biriniň içine salynýar, matrýoşka ýaly: <code>&lt;h1&gt;</code> <code>&lt;body&gt;</code>-iň içinde ýerleşýär.</span><span data-l="tr">Etiketler matruşka gibi iç içe yerleştirilir: <code>&lt;h1&gt;</code>, <code>&lt;body&gt;</code>'nin içindedir.</span><span data-l="en">Tags go inside each other, like nesting dolls: <code>&lt;h1&gt;</code> sits inside <code>&lt;body&gt;</code>.</span>
             </div>
             <div class="card">
                 <div class="ico">🧩</div>
-                <h3>Одиночные теги</h3>
-                У некоторых тегов нет закрывающей пары: <code>&lt;img&gt;</code> (картинка), <code>&lt;br&gt;</code> (перенос строки).
+                <h3><span data-l="ru">Одиночные теги</span><span data-l="tm">Ýeke tegler</span><span data-l="tr">Tekil etiketler</span><span data-l="en">Single tags</span></h3>
+                <span data-l="ru">У некоторых тегов нет закрывающей пары: <code>&lt;img&gt;</code> (картинка), <code>&lt;br&gt;</code> (перенос строки).</span><span data-l="tm">Käbir tegleriň ýapyjy jübüti ýok: <code>&lt;img&gt;</code> (surat), <code>&lt;br&gt;</code> (setir geçirmek).</span><span data-l="tr">Bazı etiketlerin kapanış eşi yoktur: <code>&lt;img&gt;</code> (resim), <code>&lt;br&gt;</code> (satır sonu).</span><span data-l="en">Some tags have no closing pair: <code>&lt;img&gt;</code> (image), <code>&lt;br&gt;</code> (line break).</span>
             </div>
             <div class="card">
                 <div class="ico">🏷️</div>
-                <h3>Атрибуты</h3>
-                Дополнительная информация внутри открывающего тега: <code>src="photo.jpg"</code>, <code>href="…"</code>.
+                <h3><span data-l="ru">Атрибуты</span><span data-l="tm">Atributlar</span><span data-l="tr">Öznitelikler</span><span data-l="en">Attributes</span></h3>
+                <span data-l="ru">Дополнительная информация внутри открывающего тега: <code>src="photo.jpg"</code>, <code>href="…"</code>.</span><span data-l="tm">Açyjy tegiň içindäki goşmaça maglumat: <code>src="photo.jpg"</code>, <code>href="…"</code>.</span><span data-l="tr">Açılış etiketinin içindeki ek bilgi: <code>src="photo.jpg"</code>, <code>href="…"</code>.</span><span data-l="en">Extra information inside the opening tag: <code>src="photo.jpg"</code>, <code>href="…"</code>.</span>
             </div>
         </div>
-        <pre data-lang="html" class="sm">
+        <pre data-lang="html" class="sm" data-l="ru">
 &lt;body&gt;
     &lt;img src="photo.jpg" alt="Фото"&gt;   &lt;!-- img вложен в body, атрибуты src и alt --&gt;
+&lt;/body&gt;</pre>
+        <pre data-lang="html" class="sm" data-l="tm">
+&lt;body&gt;
+    &lt;img src="photo.jpg" alt="Surat"&gt;   &lt;!-- img body-niň içinde; atributlary src we alt --&gt;
+&lt;/body&gt;</pre>
+        <pre data-lang="html" class="sm" data-l="tr">
+&lt;body&gt;
+    &lt;img src="photo.jpg" alt="Fotoğraf"&gt;   &lt;!-- img, body'nin içinde; öznitelikleri src ve alt --&gt;
+&lt;/body&gt;</pre>
+        <pre data-lang="html" class="sm" data-l="en">
+&lt;body&gt;
+    &lt;img src="photo.jpg" alt="Photo"&gt;   &lt;!-- img is inside body; its attributes are src and alt --&gt;
 &lt;/body&gt;</pre>
     </section>
 
     <!-- 9 -->
     <section class="slide">
         <div class="kicker">HTML</div>
-        <h2>Основные HTML-теги</h2>
+        <h2><span data-l="ru">Основные HTML-теги</span><span data-l="tm">Esasy HTML tegleri</span><span data-l="tr">Temel HTML etiketleri</span><span data-l="en">Main HTML tags</span></h2>
         <table>
-            <tr><th>Тег</th><th>Что делает</th><th>Где встречается</th></tr>
-            <tr><td><code>&lt;h1&gt;</code> … <code>&lt;h6&gt;</code></td><td>Заголовки: от главного до самого мелкого</td><td>Название страницы, разделов</td></tr>
-            <tr><td><code>&lt;p&gt;</code></td><td>Абзац (параграф) текста</td><td>Обычный текст</td></tr>
-            <tr><td><code>&lt;a&gt;</code></td><td>Ссылка</td><td>Переход на другую страницу</td></tr>
-            <tr><td><code>&lt;img&gt;</code></td><td>Картинка</td><td>Фото, иконка, логотип</td></tr>
-            <tr><td><code>&lt;ul&gt;</code> <code>&lt;ol&gt;</code> <code>&lt;li&gt;</code></td><td>Списки и их пункты</td><td>Меню, перечисления</td></tr>
-            <tr><td><code>&lt;button&gt;</code></td><td>Кнопка</td><td>«Отправить», «Купить»</td></tr>
-            <tr><td><code>&lt;div&gt;</code></td><td>Блок-контейнер</td><td>Группировка элементов</td></tr>
+            <tr><th><span data-l="ru">Тег</span><span data-l="tm">Teg</span><span data-l="tr">Etiket</span><span data-l="en">Tag</span></th><th><span data-l="ru">Что делает</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What it does</span></th><th><span data-l="ru">Где встречается</span><span data-l="tm">Nirede duş gelýär</span><span data-l="tr">Nerede kullanılır</span><span data-l="en">Where you see it</span></th></tr>
+            <tr><td><code>&lt;h1&gt;</code> … <code>&lt;h6&gt;</code></td><td><span data-l="ru">Заголовки: от главного до самого мелкого</span><span data-l="tm">Sözbaşylar: esasysyndan iň ownugyna çenli</span><span data-l="tr">Başlıklar: en önemliden en küçüğe</span><span data-l="en">Headings: from the main one to the smallest</span></td><td><span data-l="ru">Название страницы, разделов</span><span data-l="tm">Sahypanyň, bölümleriň ady</span><span data-l="tr">Sayfa ve bölüm adları</span><span data-l="en">Page and section titles</span></td></tr>
+            <tr><td><code>&lt;p&gt;</code></td><td><span data-l="ru">Абзац (параграф) текста</span><span data-l="tm">Tekst abzasy</span><span data-l="tr">Metin paragrafı</span><span data-l="en">A paragraph of text</span></td><td><span data-l="ru">Обычный текст</span><span data-l="tm">Adaty tekst</span><span data-l="tr">Normal metin</span><span data-l="en">Regular text</span></td></tr>
+            <tr><td><code>&lt;a&gt;</code></td><td><span data-l="ru">Ссылка</span><span data-l="tm">Baglanyşyk (link)</span><span data-l="tr">Bağlantı</span><span data-l="en">Link</span></td><td><span data-l="ru">Переход на другую страницу</span><span data-l="tm">Başga sahypa geçmek</span><span data-l="tr">Başka sayfaya geçiş</span><span data-l="en">Going to another page</span></td></tr>
+            <tr><td><code>&lt;img&gt;</code></td><td><span data-l="ru">Картинка</span><span data-l="tm">Surat</span><span data-l="tr">Resim</span><span data-l="en">Image</span></td><td><span data-l="ru">Фото, иконка, логотип</span><span data-l="tm">Surat, nyşan, logotip</span><span data-l="tr">Fotoğraf, simge, logo</span><span data-l="en">Photo, icon, logo</span></td></tr>
+            <tr><td><code>&lt;ul&gt;</code> <code>&lt;ol&gt;</code> <code>&lt;li&gt;</code></td><td><span data-l="ru">Списки и их пункты</span><span data-l="tm">Sanawlar we olaryň bentleri</span><span data-l="tr">Listeler ve öğeleri</span><span data-l="en">Lists and their items</span></td><td><span data-l="ru">Меню, перечисления</span><span data-l="tm">Menýular, sanawlar</span><span data-l="tr">Menüler, sıralamalar</span><span data-l="en">Menus, enumerations</span></td></tr>
+            <tr><td><code>&lt;button&gt;</code></td><td><span data-l="ru">Кнопка</span><span data-l="tm">Düwme</span><span data-l="tr">Düğme</span><span data-l="en">Button</span></td><td><span data-l="ru">«Отправить», «Купить»</span><span data-l="tm">«Ibermek», «Satyn almak»</span><span data-l="tr">«Gönder», «Satın al»</span><span data-l="en">«Send», «Buy»</span></td></tr>
+            <tr><td><code>&lt;div&gt;</code></td><td><span data-l="ru">Блок-контейнер</span><span data-l="tm">Blok-konteýner</span><span data-l="tr">Blok kapsayıcı</span><span data-l="en">Block container</span></td><td><span data-l="ru">Группировка элементов</span><span data-l="tm">Elementleri toparlamak</span><span data-l="tr">Öğeleri gruplama</span><span data-l="en">Grouping elements</span></td></tr>
         </table>
     </section>
 
     <!-- 10 -->
     <section class="slide">
         <div class="kicker">HTML</div>
-        <h2>Почему начинаем именно с HTML</h2>
-        <div class="box mistake"><b>«Буду учить только CSS, HTML скучный».</b> CSS без HTML — как одежда без тела: нельзя оформить то, чего нет. Сначала создаём структуру (HTML), потом её украшаем (CSS). Если учить CSS без понимания HTML, начнётся путаница.</div>
-        <div class="box real">Каждый красивый сайт внутри — это обычные теги: <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;div&gt;</code>. Откройте DevTools на любом сайте — и вы узнаете многие из них уже сегодня.</div>
+        <h2><span data-l="ru">Почему начинаем именно с HTML</span><span data-l="tm">Näme üçin HTML-den başlaýarys</span><span data-l="tr">Neden HTML ile başlıyoruz</span><span data-l="en">Why we start with HTML</span></h2>
+        <div class="box mistake"><span data-l="ru"><b>«Буду учить только CSS, HTML скучный».</b> CSS без HTML — как одежда без тела: нельзя оформить то, чего нет. Сначала создаём структуру (HTML), потом её украшаем (CSS). Если учить CSS без понимания HTML, начнётся путаница.</span><span data-l="tm"><b>«Diňe CSS öwrenerin, HTML gyzyksyz».</b> HTML-siz CSS — bedensiz eşik ýaly: ýok zady bezäp bolmaýar. Ilki gurluşy (HTML) döredýäris, soň ony bezeýäris (CSS). CSS-i HTML-e düşünmän öwrenseň, bulaşyklyk başlar.</span><span data-l="tr"><b>«Sadece CSS öğreneceğim, HTML sıkıcı».</b> HTML'siz CSS, bedensiz kıyafet gibidir: olmayan bir şeyi süsleyemezsiniz. Önce yapıyı (HTML) kurarız, sonra süsleriz (CSS). HTML'i anlamadan CSS öğrenmek kafa karışıklığına yol açar.</span><span data-l="en"><b>«I'll only learn CSS, HTML is boring».</b> CSS without HTML is like clothes without a body: you can't style what doesn't exist. First we build the structure (HTML), then we decorate it (CSS). Learning CSS without understanding HTML leads to confusion.</span></div>
+        <div class="box real"><span data-l="ru">Каждый красивый сайт внутри — это обычные теги: <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;div&gt;</code>. Откройте DevTools на любом сайте — и вы узнаете многие из них уже сегодня.</span><span data-l="tm">Islendik owadan saýtyň içi — adaty tegler: <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;div&gt;</code>. Islendik saýtda DevTools-y açyň — olaryň köpüsini şu günden tanarsyňyz.</span><span data-l="tr">Her güzel sitenin içinde sıradan etiketler vardır: <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;div&gt;</code>. Herhangi bir sitede DevTools'u açın — birçoğunu bugünden tanıyacaksınız.</span><span data-l="en">Inside every beautiful website are ordinary tags: <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;div&gt;</code>. Open DevTools on any site — you'll recognise many of them already today.</span></div>
     </section>
 
     <!-- 11 -->
     <section class="slide">
-        <div class="kicker">Проверь себя</div>
-        <h2>✅ Ответьте устно</h2>
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Ответьте устно</span><span data-l="tm">✅ Dilden jogap beriň</span><span data-l="tr">✅ Sözlü cevaplayın</span><span data-l="en">✅ Answer out loud</span></h2>
         <ol class="quiz">
-            <li><div class="q">HTML — это язык программирования?</div><div class="ans step">Нет! Это язык разметки.</div></li>
-            <li><div class="q">Какой тег создаёт самый важный заголовок?</div><div class="ans step"><code>&lt;h1&gt;</code></div></li>
-            <li><div class="q">Какой тег создаёт ссылку?</div><div class="ans step"><code>&lt;a href="…"&gt;</code></div></li>
-            <li><div class="q">Что будет, если не закрыть тег <code>&lt;p&gt;</code>?</div><div class="ans step">Браузер попробует угадать, но может показать неправильно. Закрывайте теги всегда!</div></li>
-            <li><div class="q">Чем <code>&lt;h1&gt;</code> отличается от <code>&lt;h6&gt;</code>?</div><div class="ans step">h1 — главный (самый крупный) заголовок, h6 — самый мелкий.</div></li>
+            <li><div class="q"><span data-l="ru">HTML — это язык программирования?</span><span data-l="tm">HTML — programmirleme dilimi?</span><span data-l="tr">HTML bir programlama dili mi?</span><span data-l="en">Is HTML a programming language?</span></div><div class="ans step"><span data-l="ru">Нет! Это язык разметки.</span><span data-l="tm">Ýok! Bu belgileme dili.</span><span data-l="tr">Hayır! Bir işaretleme dili.</span><span data-l="en">No! It's a markup language.</span></div></li>
+            <li><div class="q"><span data-l="ru">Какой тег создаёт самый важный заголовок?</span><span data-l="tm">Iň möhüm sözbaşyny haýsy teg döredýär?</span><span data-l="tr">En önemli başlığı hangi etiket oluşturur?</span><span data-l="en">Which tag makes the most important heading?</span></div><div class="ans step"><code>&lt;h1&gt;</code></div></li>
+            <li><div class="q"><span data-l="ru">Какой тег создаёт ссылку?</span><span data-l="tm">Baglanyşygy haýsy teg döredýär?</span><span data-l="tr">Bağlantıyı hangi etiket oluşturur?</span><span data-l="en">Which tag makes a link?</span></div><div class="ans step"><code>&lt;a href="…"&gt;</code></div></li>
+            <li><div class="q"><span data-l="ru">Что будет, если не закрыть тег <code>&lt;p&gt;</code>?</span><span data-l="tm"><code>&lt;p&gt;</code> tegi ýapylmasa näme bolar?</span><span data-l="tr"><code>&lt;p&gt;</code> etiketi kapatılmazsa ne olur?</span><span data-l="en">What happens if you don't close the <code>&lt;p&gt;</code> tag?</span></div><div class="ans step"><span data-l="ru">Браузер попробует угадать, но может показать неправильно. Закрывайте теги всегда!</span><span data-l="tm">Brauzer çaklamaga synanyşar, ýöne nädogry görkezip biler. Tegleri hemişe ýapyň!</span><span data-l="tr">Tarayıcı tahmin etmeye çalışır ama yanlış gösterebilir. Etiketleri her zaman kapatın!</span><span data-l="en">The browser will try to guess, but it may show it wrong. Always close your tags!</span></div></li>
+            <li><div class="q"><span data-l="ru">Чем <code>&lt;h1&gt;</code> отличается от <code>&lt;h6&gt;</code>?</span><span data-l="tm"><code>&lt;h1&gt;</code>-iň <code>&lt;h6&gt;</code>-dan tapawudy näme?</span><span data-l="tr"><code>&lt;h1&gt;</code> ile <code>&lt;h6&gt;</code> arasındaki fark ne?</span><span data-l="en">How is <code>&lt;h1&gt;</code> different from <code>&lt;h6&gt;</code>?</span></div><div class="ans step"><span data-l="ru">h1 — главный (самый крупный) заголовок, h6 — самый мелкий.</span><span data-l="tm">h1 — esasy (iň uly) sözbaşy, h6 — iň ownugy.</span><span data-l="tr">h1 ana (en büyük) başlık, h6 en küçüğü.</span><span data-l="en">h1 is the main (largest) heading, h6 is the smallest.</span></div></li>
         </ol>
     </section>
 
     <!-- 12 -->
     <section class="slide">
         <div class="kicker">CSS</div>
-        <h2>CSS — внешний вид</h2>
-        <p><b>CSS</b> — Cascading Style Sheets, каскадные таблицы стилей. CSS отвечает за то, <b>как</b> выглядит страница.</p>
+        <h2><span data-l="ru">CSS — внешний вид</span><span data-l="tm">CSS — daşky görnüş</span><span data-l="tr">CSS — görünüm</span><span data-l="en">CSS — the look</span></h2>
+        <p data-l="ru"><b>CSS</b> — Cascading Style Sheets, каскадные таблицы стилей. CSS отвечает за то, <b>как</b> выглядит страница.</p>
+        <p data-l="tm"><b>CSS</b> — Cascading Style Sheets, kaskad stil tablisalary. CSS sahypanyň <b>nähili</b> görünýändigi üçin jogap berýär.</p>
+        <p data-l="tr"><b>CSS</b> — Cascading Style Sheets, yani basamaklı stil sayfaları. CSS sayfanın <b>nasıl</b> göründüğünden sorumludur.</p>
+        <p data-l="en"><b>CSS</b> stands for Cascading Style Sheets. CSS is responsible for <b>how</b> a page looks.</p>
         <div class="cols">
             <ul class="icolist">
-                <li>🎨 <b>Цвета</b> — фон, текст, рамки, кнопки</li>
-                <li>🔤 <b>Шрифты</b> — размер, жирность, начертание</li>
-                <li>📏 <b>Размеры</b> — ширина, высота, отступы</li>
-                <li>📍 <b>Расположение</b> — где что стоит</li>
-                <li>✨ <b>Анимации</b> — плавные переходы, эффекты</li>
+                <li><span data-l="ru">🎨 <b>Цвета</b> — фон, текст, рамки, кнопки</span><span data-l="tm">🎨 <b>Reňkler</b> — fon, tekst, çarçuwalar, düwmeler</span><span data-l="tr">🎨 <b>Renkler</b> — arka plan, metin, kenarlıklar, düğmeler</span><span data-l="en">🎨 <b>Colours</b> — background, text, borders, buttons</span></li>
+                <li><span data-l="ru">🔤 <b>Шрифты</b> — размер, жирность, начертание</span><span data-l="tm">🔤 <b>Şriftler</b> — ölçeg, galyňlyk, görnüş</span><span data-l="tr">🔤 <b>Yazı tipleri</b> — boyut, kalınlık, stil</span><span data-l="en">🔤 <b>Fonts</b> — size, weight, style</span></li>
+                <li><span data-l="ru">📏 <b>Размеры</b> — ширина, высота, отступы</span><span data-l="tm">📏 <b>Ölçegler</b> — ini, beýikligi, aralyklar</span><span data-l="tr">📏 <b>Boyutlar</b> — genişlik, yükseklik, boşluklar</span><span data-l="en">📏 <b>Sizes</b> — width, height, spacing</span></li>
+                <li><span data-l="ru">📍 <b>Расположение</b> — где что стоит</span><span data-l="tm">📍 <b>Ýerleşiş</b> — nämäniň nirede durýandygy</span><span data-l="tr">📍 <b>Yerleşim</b> — neyin nerede durduğu</span><span data-l="en">📍 <b>Layout</b> — where everything goes</span></li>
+                <li><span data-l="ru">✨ <b>Анимации</b> — плавные переходы, эффекты</span><span data-l="tm">✨ <b>Animasiýalar</b> — ýumşak geçişler, effektler</span><span data-l="tr">✨ <b>Animasyonlar</b> — yumuşak geçişler, efektler</span><span data-l="en">✨ <b>Animations</b> — smooth transitions, effects</span></li>
             </ul>
             <div>
-                <div class="small muted">Так выглядит правило CSS:</div>
+                <div class="small muted"><span data-l="ru">Так выглядит правило CSS:</span><span data-l="tm">CSS düzgüni şeýle görünýär:</span><span data-l="tr">Bir CSS kuralı böyle görünür:</span><span data-l="en">This is what a CSS rule looks like:</span></div>
                 <div class="rule"><span class="r-sel">h1</span> { <span class="r-prop">color</span>: <span class="r-val">red</span>; }</div>
                 <ul class="rule-legend">
-                    <li><span class="mono r-sel">h1</span> — селектор: <b>кого</b> оформляем</li>
-                    <li><span class="mono r-prop">color</span> — свойство: <b>что</b> меняем</li>
-                    <li><span class="mono r-val">red</span> — значение: <b>на что</b> меняем</li>
+                    <li><span class="mono r-sel">h1</span> <span data-l="ru">— селектор: <b>кого</b> оформляем</span><span data-l="tm">— selektor: <b>nämäni</b> bezeýäris</span><span data-l="tr">— seçici: <b>neyi</b> biçimlendiriyoruz</span><span data-l="en">— selector: <b>what</b> we style</span></li>
+                    <li><span class="mono r-prop">color</span> <span data-l="ru">— свойство: <b>что</b> меняем</span><span data-l="tm">— häsiýet: <b>nämäni</b> üýtgedýäris</span><span data-l="tr">— özellik: <b>neyi</b> değiştiriyoruz</span><span data-l="en">— property: <b>what</b> we change</span></li>
+                    <li><span class="mono r-val">red</span> <span data-l="ru">— значение: <b>на что</b> меняем</span><span data-l="tm">— baha: <b>nämä</b> üýtgedýäris</span><span data-l="tr">— değer: <b>neye</b> değiştiriyoruz</span><span data-l="en">— value: <b>what</b> we change it to</span></li>
                 </ul>
             </div>
         </div>
@@ -255,44 +344,56 @@
     <!-- 13 -->
     <section class="slide">
         <div class="kicker">CSS</div>
-        <h2>Один HTML — два совершенно разных вида</h2>
-        <pre data-lang="html" class="sm">
+        <h2><span data-l="ru">Один HTML — два совершенно разных вида</span><span data-l="tm">Bir HTML — iki bütinleý başga görnüş</span><span data-l="tr">Aynı HTML — tamamen farklı iki görünüm</span><span data-l="en">One HTML — two completely different looks</span></h2>
+        <pre data-lang="html" class="sm" data-l="ru">
 &lt;h1&gt;Привет, мир!&lt;/h1&gt;
 &lt;p&gt;Это мой первый сайт.&lt;/p&gt;
 &lt;button&gt;Нажми меня&lt;/button&gt;</pre>
+        <pre data-lang="html" class="sm" data-l="tm">
+&lt;h1&gt;Salam, dünýä!&lt;/h1&gt;
+&lt;p&gt;Bu meniň ilkinji saýtym.&lt;/p&gt;
+&lt;button&gt;Bas meni&lt;/button&gt;</pre>
+        <pre data-lang="html" class="sm" data-l="tr">
+&lt;h1&gt;Merhaba dünya!&lt;/h1&gt;
+&lt;p&gt;Bu benim ilk sitem.&lt;/p&gt;
+&lt;button&gt;Bana tıkla&lt;/button&gt;</pre>
+        <pre data-lang="html" class="sm" data-l="en">
+&lt;h1&gt;Hello, world!&lt;/h1&gt;
+&lt;p&gt;This is my first website.&lt;/p&gt;
+&lt;button&gt;Click me&lt;/button&gt;</pre>
         <div class="cols">
             <div>
-                <div class="lab bad">Без CSS</div>
+                <div class="lab bad"><span data-l="ru">Без CSS</span><span data-l="tm">CSS-siz</span><span data-l="tr">CSS'siz</span><span data-l="en">Without CSS</span></div>
                 <div class="browser">
                     <div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
                     <div class="page">
-                        <h1>Привет, мир!</h1>
-                        <p>Это мой первый сайт.</p>
-                        <span class="fakebtn">Нажми меня</span>
+                        <h1><span data-l="ru">Привет, мир!</span><span data-l="tm">Salam, dünýä!</span><span data-l="tr">Merhaba dünya!</span><span data-l="en">Hello, world!</span></h1>
+                        <p><span data-l="ru">Это мой первый сайт.</span><span data-l="tm">Bu meniň ilkinji saýtym.</span><span data-l="tr">Bu benim ilk sitem.</span><span data-l="en">This is my first website.</span></p>
+                        <span class="fakebtn"><span data-l="ru">Нажми меня</span><span data-l="tm">Bas meni</span><span data-l="tr">Bana tıkla</span><span data-l="en">Click me</span></span>
                     </div>
                 </div>
             </div>
             <div>
-                <div class="lab good">С CSS</div>
+                <div class="lab good"><span data-l="ru">С CSS</span><span data-l="tm">CSS bilen</span><span data-l="tr">CSS ile</span><span data-l="en">With CSS</span></div>
                 <div class="browser">
                     <div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
                     <div class="page dark">
-                        <h1>Привет, мир!</h1>
-                        <p>Это мой первый сайт.</p>
-                        <span class="pillbtn">Нажми меня</span>
+                        <h1><span data-l="ru">Привет, мир!</span><span data-l="tm">Salam, dünýä!</span><span data-l="tr">Merhaba dünya!</span><span data-l="en">Hello, world!</span></h1>
+                        <p><span data-l="ru">Это мой первый сайт.</span><span data-l="tm">Bu meniň ilkinji saýtym.</span><span data-l="tr">Bu benim ilk sitem.</span><span data-l="en">This is my first website.</span></p>
+                        <span class="pillbtn"><span data-l="ru">Нажми меня</span><span data-l="tm">Bas meni</span><span data-l="tr">Bana tıkla</span><span data-l="en">Click me</span></span>
                     </div>
                 </div>
             </div>
         </div>
-        <p class="small muted center">HTML одинаковый — изменился только CSS.</p>
+        <p class="small muted center"><span data-l="ru">HTML одинаковый — изменился только CSS.</span><span data-l="tm">HTML birmeňzeş — diňe CSS üýtgedi.</span><span data-l="tr">HTML aynı — sadece CSS değişti.</span><span data-l="en">The HTML is the same — only the CSS changed.</span></p>
     </section>
 
     <!-- 14 -->
     <section class="slide">
         <div class="kicker">CSS</div>
-        <h2>Вот CSS, который это сделал</h2>
-        <p class="small">Текст между <code>/*</code> и <code>*/</code> — это комментарии. Браузер их пропускает: они написаны для людей.</p>
-        <div class="cols">
+        <h2><span data-l="ru">Вот CSS, который это сделал</span><span data-l="tm">Muny eden CSS ine şu</span><span data-l="tr">Bunu yapan CSS işte bu</span><span data-l="en">Here is the CSS that did it</span></h2>
+        <p class="small"><span data-l="ru">Текст между <code>/*</code> и <code>*/</code> — это комментарии. Браузер их пропускает: они написаны для людей.</span><span data-l="tm"><code>/*</code> bilen <code>*/</code> arasyndaky tekst — teswirler. Brauzer olary geçýär: olar adamlar üçin ýazylýar.</span><span data-l="tr"><code>/*</code> ile <code>*/</code> arasındaki metin yorumdur. Tarayıcı onları atlar: insanlar için yazılır.</span><span data-l="en">Text between <code>/*</code> and <code>*/</code> is a comment. The browser skips it: it's written for people.</span></p>
+        <div class="cols" data-l="ru">
             <pre data-lang="css" class="sm">
 body {
     background-color: #1a1a2e; /* тёмный фон */
@@ -317,69 +418,147 @@ button {
     cursor: pointer;      /* курсор-рука */
 }</pre>
         </div>
+        <div class="cols" data-l="tm">
+            <pre data-lang="css" class="sm">
+body {
+    background-color: #1a1a2e; /* garaňky fon */
+    color: white;          /* ak tekst */
+    font-family: Arial;    /* şrift */
+    text-align: center;    /* ortada */
+    padding: 50px;         /* aralyklar */
+}
+
+h1 {
+    color: #e94560;     /* gyzyl reňk */
+    font-size: 48px;    /* iri şrift */
+}</pre>
+            <pre data-lang="css" class="sm">
+button {
+    background: #e94560;  /* gyzyl düwme */
+    color: white;         /* ak tekst */
+    border: none;         /* çarçuwasyz */
+    padding: 15px 40px;   /* içki aralyklar */
+    font-size: 18px;      /* tekstiň ölçegi */
+    border-radius: 25px;  /* tegelek burçlar */
+    cursor: pointer;      /* el kursory */
+}</pre>
+        </div>
+        <div class="cols" data-l="tr">
+            <pre data-lang="css" class="sm">
+body {
+    background-color: #1a1a2e; /* koyu arka plan */
+    color: white;          /* beyaz metin */
+    font-family: Arial;    /* yazı tipi */
+    text-align: center;    /* ortalı */
+    padding: 50px;         /* boşluklar */
+}
+
+h1 {
+    color: #e94560;     /* kırmızı renk */
+    font-size: 48px;    /* büyük yazı */
+}</pre>
+            <pre data-lang="css" class="sm">
+button {
+    background: #e94560;  /* kırmızı düğme */
+    color: white;         /* beyaz metin */
+    border: none;         /* kenarlıksız */
+    padding: 15px 40px;   /* iç boşluklar */
+    font-size: 18px;      /* metin boyutu */
+    border-radius: 25px;  /* yuvarlak köşeler */
+    cursor: pointer;      /* el imleci */
+}</pre>
+        </div>
+        <div class="cols" data-l="en">
+            <pre data-lang="css" class="sm">
+body {
+    background-color: #1a1a2e; /* dark background */
+    color: white;          /* white text */
+    font-family: Arial;    /* font */
+    text-align: center;    /* centred */
+    padding: 50px;         /* spacing */
+}
+
+h1 {
+    color: #e94560;     /* red colour */
+    font-size: 48px;    /* big font */
+}</pre>
+            <pre data-lang="css" class="sm">
+button {
+    background: #e94560;  /* red button */
+    color: white;         /* white text */
+    border: none;         /* no border */
+    padding: 15px 40px;   /* inner spacing */
+    font-size: 18px;      /* text size */
+    border-radius: 25px;  /* round corners */
+    cursor: pointer;      /* hand cursor */
+}</pre>
+        </div>
     </section>
 
     <!-- 15 -->
     <section class="slide">
         <div class="kicker">CSS</div>
-        <h2>Ещё пример: карточка товара</h2>
+        <h2><span data-l="ru">Ещё пример: карточка товара</span><span data-l="tm">Ýene bir mysal: haryt kartoçkasy</span><span data-l="tr">Bir örnek daha: ürün kartı</span><span data-l="en">Another example: a product card</span></h2>
         <div class="cols mid">
             <div>
-                <div class="lab bad">Без CSS — просто текст</div>
+                <div class="lab bad"><span data-l="ru">Без CSS — просто текст</span><span data-l="tm">CSS-siz — ýönekeý tekst</span><span data-l="tr">CSS'siz — sadece metin</span><span data-l="en">Without CSS — just text</span></div>
                 <div class="prod-raw">
-                    <b>Наушники Pro</b><br>
-                    Цена: 350 манат<br>
-                    <a>Купить</a>
+                    <b><span data-l="ru">Наушники Pro</span><span data-l="tm">Pro gulaklyklar</span><span data-l="tr">Pro kulaklık</span><span data-l="en">Headphones Pro</span></b><br>
+                    <span data-l="ru">Цена: 350 манат</span><span data-l="tm">Bahasy: 350 manat</span><span data-l="tr">Fiyat: 350 manat</span><span data-l="en">Price: 350 manat</span><br>
+                    <a><span data-l="ru">Купить</span><span data-l="tm">Satyn al</span><span data-l="tr">Satın al</span><span data-l="en">Buy</span></a>
                 </div>
             </div>
             <div>
-                <div class="lab good">С CSS — красивая карточка</div>
+                <div class="lab good"><span data-l="ru">С CSS — красивая карточка</span><span data-l="tm">CSS bilen — owadan kartoçka</span><span data-l="tr">CSS ile — güzel bir kart</span><span data-l="en">With CSS — a nice card</span></div>
                 <div class="prod">
-                    <div class="pn">Наушники Pro</div>
-                    <div class="pp">350 манат</div>
-                    <span class="pb">Купить</span>
+                    <div class="pn"><span data-l="ru">Наушники Pro</span><span data-l="tm">Pro gulaklyklar</span><span data-l="tr">Pro kulaklık</span><span data-l="en">Headphones Pro</span></div>
+                    <div class="pp">350 <span data-l="ru">манат</span><span data-l="tm">manat</span><span data-l="tr">manat</span><span data-l="en">manat</span></div>
+                    <span class="pb"><span data-l="ru">Купить</span><span data-l="tm">Satyn al</span><span data-l="tr">Satın al</span><span data-l="en">Buy</span></span>
                 </div>
             </div>
         </div>
-        <div class="box fact">До CSS (1996 год) весь дизайн писали прямо в HTML: цвета, шрифты, расположение — всё в одном файле. Такой код прозвали «спагетти». CSS навёл порядок: содержимое (HTML) отдельно, оформление (CSS) отдельно.</div>
+        <div class="box fact"><span data-l="ru">До CSS (1996 год) весь дизайн писали прямо в HTML: цвета, шрифты, расположение — всё в одном файле. Такой код прозвали «спагетти». CSS навёл порядок: содержимое (HTML) отдельно, оформление (CSS) отдельно.</span><span data-l="tm">CSS-den öň (1996-njy ýyl) ähli dizaýny gös-göni HTML-de ýazýardylar: reňkler, şriftler, ýerleşiş — hemmesi bir faýlda. Şeýle kody «spagetti» diýip atlandyrdylar. CSS tertip girizdi: mazmun (HTML) aýratyn, bezeg (CSS) aýratyn.</span><span data-l="tr">CSS'ten önce (1996) tüm tasarım doğrudan HTML'e yazılırdı: renkler, yazı tipleri, yerleşim — hepsi tek dosyada. Böyle koda «spagetti» denirdi. CSS düzen getirdi: içerik (HTML) ayrı, tasarım (CSS) ayrı.</span><span data-l="en">Before CSS (1996) all design was written right in the HTML: colours, fonts, layout — all in one file. Such code was called «spaghetti». CSS brought order: content (HTML) separately, styling (CSS) separately.</span></div>
     </section>
 
     <!-- 16 -->
     <section class="slide">
-        <div class="kicker">Эксперимент</div>
-        <h2>Выключаем CSS на настоящем сайте</h2>
+        <div class="kicker"><span data-l="ru">Эксперимент</span><span data-l="tm">Synag</span><span data-l="tr">Deney</span><span data-l="en">Experiment</span></div>
+        <h2><span data-l="ru">Выключаем CSS на настоящем сайте</span><span data-l="tm">Hakyky saýtda CSS-i öçürýäris</span><span data-l="tr">Gerçek bir sitede CSS'i kapatıyoruz</span><span data-l="en">Turning off CSS on a real website</span></h2>
         <ol class="chain">
-            <li><span>Откройте красивый сайт, например <b>apple.com</b>.</span></li>
-            <li><span>Нажмите <kbd>F12</kbd> и откройте вкладку <b>Console</b> (Консоль).</span></li>
-            <li><span>Вставьте команду и нажмите <kbd>Enter</kbd>:</span></li>
+            <li><span><span data-l="ru">Откройте красивый сайт, например <b>apple.com</b>.</span><span data-l="tm">Owadan saýty açyň, meselem <b>apple.com</b>.</span><span data-l="tr">Güzel bir site açın, örneğin <b>apple.com</b>.</span><span data-l="en">Open a beautiful website, for example <b>apple.com</b>.</span></span></li>
+            <li><span><span data-l="ru">Нажмите <kbd>F12</kbd> и откройте вкладку <b>Console</b> (Консоль).</span><span data-l="tm"><kbd>F12</kbd> basyň we <b>Console</b> goýmasyny açyň.</span><span data-l="tr"><kbd>F12</kbd>'ye basın ve <b>Console</b> (Konsol) sekmesini açın.</span><span data-l="en">Press <kbd>F12</kbd> and open the <b>Console</b> tab.</span></span></li>
+            <li><span><span data-l="ru">Вставьте команду и нажмите <kbd>Enter</kbd>:</span><span data-l="tm">Buýrugy goýuň we <kbd>Enter</kbd> basyň:</span><span data-l="tr">Komutu yapıştırın ve <kbd>Enter</kbd>'a basın:</span><span data-l="en">Paste the command and press <kbd>Enter</kbd>:</span></span></li>
         </ol>
         <pre data-lang="js">document.querySelectorAll('style, link[rel="stylesheet"]').forEach(el => el.remove())</pre>
         <div class="cols">
-            <div class="box note">Сайт станет простым текстом, как в 90-х. Вся красота была в CSS, а осталось содержимое — HTML. Вернуть всё: <kbd>F5</kbd>.</div>
-            <div class="box important" data-title="⚠️ Если Chrome не даёт вставить">Chrome покажет предупреждение и подскажет, какую фразу ввести (в английской версии — <code>allow pasting</code>). Введите её и вставьте команду ещё раз.</div>
+            <div class="box note"><span data-l="ru">Сайт станет простым текстом, как в 90-х. Вся красота была в CSS, а осталось содержимое — HTML. Вернуть всё: <kbd>F5</kbd>.</span><span data-l="tm">Saýt 90-njy ýyllardaky ýaly ýönekeý tekste öwrüler. Ähli owadanlyk CSS-de eken, galany bolsa mazmun — HTML. Hemmesini yzyna getirmek: <kbd>F5</kbd>.</span><span data-l="tr">Site 90'lardaki gibi düz metne dönüşür. Tüm güzellik CSS'teymiş; geriye kalan içerik HTML'dir. Hepsini geri getirmek için: <kbd>F5</kbd>.</span><span data-l="en">The site turns into plain text, like in the 90s. All the beauty was in the CSS; what's left is the content — HTML. To bring it all back: <kbd>F5</kbd>.</span></div>
+            <div class="box important" data-title-ru="⚠️ Если Chrome не даёт вставить" data-title-tm="⚠️ Chrome goýmaga rugsat bermese" data-title-tr="⚠️ Chrome yapıştırmaya izin vermezse" data-title-en="⚠️ If Chrome won't let you paste" data-title="⚠️ Если Chrome не даёт вставить"><span data-l="ru">Chrome покажет предупреждение и подскажет, какую фразу ввести (в английской версии — <code>allow pasting</code>). Введите её и вставьте команду ещё раз.</span><span data-l="tm">Chrome duýduryş görkezer we haýsy sözi ýazmalydygyny aýdar (iňlis dilindäki wersiýasynda — <code>allow pasting</code>). Şony ýazyň we buýrugy ýene bir gezek goýuň.</span><span data-l="tr">Chrome bir uyarı gösterir ve hangi ifadeyi yazmanız gerektiğini söyler (İngilizce sürümde <code>allow pasting</code>). Onu yazın ve komutu tekrar yapıştırın.</span><span data-l="en">Chrome will show a warning and tell you which phrase to type (in the English version it's <code>allow pasting</code>). Type it and paste the command again.</span></div>
         </div>
     </section>
 
     <!-- 17 -->
     <section class="slide">
         <div class="kicker">JavaScript</div>
-        <h2>JavaScript — поведение страницы</h2>
-        <p><b>JavaScript</b> (JS) — настоящий язык программирования. HTML и CSS — это <b>статика</b>, неподвижная картинка. JavaScript добавляет <b>динамику</b>: страница начинает «оживать».</p>
+        <h2><span data-l="ru">JavaScript — поведение страницы</span><span data-l="tm">JavaScript — sahypanyň özüni alyp barşy</span><span data-l="tr">JavaScript — sayfanın davranışı</span><span data-l="en">JavaScript — the page's behaviour</span></h2>
+        <p data-l="ru"><b>JavaScript</b> (JS) — настоящий язык программирования. HTML и CSS — это <b>статика</b>, неподвижная картинка. JavaScript добавляет <b>динамику</b>: страница начинает «оживать».</p>
+        <p data-l="tm"><b>JavaScript</b> (JS) — hakyky programmirleme dili. HTML we CSS — bu <b>statika</b>, hereketsiz surat. JavaScript <b>dinamika</b> goşýar: sahypa «janlanýar».</p>
+        <p data-l="tr"><b>JavaScript</b> (JS) gerçek bir programlama dilidir. HTML ve CSS <b>statiktir</b>, hareketsiz bir resim gibi. JavaScript <b>dinamizm</b> katar: sayfa «canlanır».</p>
+        <p data-l="en"><b>JavaScript</b> (JS) is a real programming language. HTML and CSS are <b>static</b>, like a still picture. JavaScript adds <b>dynamics</b>: the page «comes alive».</p>
         <div class="acts">
-            <div><span class="do">Нажали «Нравится»</span><span class="ar">→</span><span class="res">счётчик лайков вырос</span></div>
-            <div><span class="do">Печатаете в поиске Google</span><span class="ar">→</span><span class="res">появляются подсказки</span></div>
-            <div><span class="do">Листаете ленту Instagram</span><span class="ar">→</span><span class="res">загружаются новые посты</span></div>
-            <div><span class="do">Ошиблись, заполняя форму</span><span class="ar">→</span><span class="res">появилось сообщение об ошибке</span></div>
-            <div><span class="do">Нажали ▶ на YouTube</span><span class="ar">→</span><span class="res">видео запустилось</span></div>
+            <div><span class="do"><span data-l="ru">Нажали «Нравится»</span><span data-l="tm">«Halamak» düwmesine basdyňyz</span><span data-l="tr">«Beğen»e bastınız</span><span data-l="en">You pressed «Like»</span></span><span class="ar">→</span><span class="res"><span data-l="ru">счётчик лайков вырос</span><span data-l="tm">laýklaryň sany artdy</span><span data-l="tr">beğeni sayısı arttı</span><span data-l="en">the like counter went up</span></span></div>
+            <div><span class="do"><span data-l="ru">Печатаете в поиске Google</span><span data-l="tm">Google-da gözleg ýazýarsyňyz</span><span data-l="tr">Google'da arama yazıyorsunuz</span><span data-l="en">You type in Google search</span></span><span class="ar">→</span><span class="res"><span data-l="ru">появляются подсказки</span><span data-l="tm">maslahatlar peýda bolýar</span><span data-l="tr">öneriler çıkıyor</span><span data-l="en">suggestions appear</span></span></div>
+            <div><span class="do"><span data-l="ru">Листаете ленту Instagram</span><span data-l="tm">Instagram lentasyny aşak süýşürýärsiňiz</span><span data-l="tr">Instagram akışını kaydırıyorsunuz</span><span data-l="en">You scroll the Instagram feed</span></span><span class="ar">→</span><span class="res"><span data-l="ru">загружаются новые посты</span><span data-l="tm">täze postlar ýüklenýär</span><span data-l="tr">yeni gönderiler yükleniyor</span><span data-l="en">new posts load</span></span></div>
+            <div><span class="do"><span data-l="ru">Ошиблись, заполняя форму</span><span data-l="tm">Formany doldurmakda ýalňyşdyňyz</span><span data-l="tr">Formu doldururken hata yaptınız</span><span data-l="en">You made a mistake in a form</span></span><span class="ar">→</span><span class="res"><span data-l="ru">появилось сообщение об ошибке</span><span data-l="tm">ýalňyşlyk barada habar çykdy</span><span data-l="tr">hata mesajı çıktı</span><span data-l="en">an error message appeared</span></span></div>
+            <div><span class="do"><span data-l="ru">Нажали ▶ на YouTube</span><span data-l="tm">YouTube-da ▶ basdyňyz</span><span data-l="tr">YouTube'da ▶'ye bastınız</span><span data-l="en">You pressed ▶ on YouTube</span></span><span class="ar">→</span><span class="res"><span data-l="ru">видео запустилось</span><span data-l="tm">wideo başlady</span><span data-l="tr">video başladı</span><span data-l="en">the video started</span></span></div>
         </div>
     </section>
 
     <!-- 18 -->
     <section class="slide">
         <div class="kicker">JavaScript</div>
-        <h2>Попробуем JavaScript прямо сейчас</h2>
-        <p class="small">Откройте любой сайт → <kbd>F12</kbd> → вкладка <b>Console</b> и введите по одной строке. Изменения видны только вам и пропадут после обновления.</p>
-        <pre data-lang="js" class="sm">
+        <h2><span data-l="ru">Попробуем JavaScript прямо сейчас</span><span data-l="tm">JavaScript-i häzir synap göreliň</span><span data-l="tr">JavaScript'i hemen deneyelim</span><span data-l="en">Let's try JavaScript right now</span></h2>
+        <p class="small"><span data-l="ru">Откройте любой сайт → <kbd>F12</kbd> → вкладка <b>Console</b> и введите по одной строке. Изменения видны только вам и пропадут после обновления.</span><span data-l="tm">Islendik saýty açyň → <kbd>F12</kbd> → <b>Console</b> goýmasy we setirleri bir-birden ýazyň. Üýtgeşmeleri diňe siz görýärsiňiz, sahypa täzelenende olar ýitýär.</span><span data-l="tr">Herhangi bir site açın → <kbd>F12</kbd> → <b>Console</b> sekmesi ve satırları tek tek yazın. Değişiklikleri sadece siz görürsünüz ve yenileyince kaybolur.</span><span data-l="en">Open any website → <kbd>F12</kbd> → the <b>Console</b> tab, and type the lines one at a time. Only you see the changes, and they disappear after a reload.</span></p>
+        <pre data-lang="js" class="sm" data-l="ru">
 // Показать всплывающее окно
 alert('Привет! Я JavaScript!');
 
@@ -388,104 +567,131 @@ document.body.style.backgroundColor = 'lightblue';
 
 // Изменить текст заголовка
 document.querySelector('h1').textContent = 'Я изменил заголовок!';</pre>
-        <div class="box course">Мы изучаем <b>HTML и CSS</b> — этого хватает, чтобы делать красивые адаптивные сайты. JavaScript — следующий этап, но знать о нём полезно уже сейчас.</div>
+        <pre data-lang="js" class="sm" data-l="tm">
+// Açylýan penjiräni görkezmek
+alert('Salam! Men JavaScript!');
+
+// Sahypanyň fon reňkini üýtgetmek
+document.body.style.backgroundColor = 'lightblue';
+
+// Sözbaşynyň tekstini üýtgetmek
+document.querySelector('h1').textContent = 'Men sözbaşyny üýtgetdim!';</pre>
+        <pre data-lang="js" class="sm" data-l="tr">
+// Açılır pencere göster
+alert('Merhaba! Ben JavaScript!');
+
+// Sayfanın arka plan rengini değiştir
+document.body.style.backgroundColor = 'lightblue';
+
+// Başlığın metnini değiştir
+document.querySelector('h1').textContent = 'Başlığı değiştirdim!';</pre>
+        <pre data-lang="js" class="sm" data-l="en">
+// Show a pop-up window
+alert('Hi! I am JavaScript!');
+
+// Change the page background colour
+document.body.style.backgroundColor = 'lightblue';
+
+// Change the heading text
+document.querySelector('h1').textContent = 'I changed the heading!';</pre>
+        <div class="box course"><span data-l="ru">Мы изучаем <b>HTML и CSS</b> — этого хватает, чтобы делать красивые адаптивные сайты. JavaScript — следующий этап, но знать о нём полезно уже сейчас.</span><span data-l="tm">Biz <b>HTML we CSS</b> öwrenýäris — owadan adaptiw saýtlary ýasamak üçin şu ýeterlik. JavaScript — indiki tapgyr, ýöne ol barada eýýäm häzir bilmek peýdaly.</span><span data-l="tr"><b>HTML ve CSS</b> öğreniyoruz — güzel, duyarlı siteler yapmak için bu yeterli. JavaScript bir sonraki adım, ama onu şimdiden bilmek faydalı.</span><span data-l="en">We are learning <b>HTML and CSS</b> — that's enough to build beautiful responsive websites. JavaScript is the next step, but it's useful to know about it already.</span></div>
     </section>
 
     <!-- 19 -->
     <section class="slide">
-        <div class="kicker">Примеры сайтов</div>
-        <h2>HTML, CSS и JS на настоящих сайтах</h2>
+        <div class="kicker"><span data-l="ru">Примеры сайтов</span><span data-l="tm">Saýtlaryň mysallary</span><span data-l="tr">Site örnekleri</span><span data-l="en">Website examples</span></div>
+        <h2><span data-l="ru">HTML, CSS и JS на настоящих сайтах</span><span data-l="tm">Hakyky saýtlarda HTML, CSS we JS</span><span data-l="tr">Gerçek sitelerde HTML, CSS ve JS</span><span data-l="en">HTML, CSS and JS on real websites</span></h2>
         <table>
-            <tr><th>Сайт</th><th>📄 HTML — что на странице</th><th>🎨 CSS — как выглядит</th><th>⚡ JS — что происходит</th></tr>
-            <tr><td><b>Google</b></td><td>Логотип, поле поиска, кнопки</td><td>Всё по центру, цвета, шрифты</td><td>Подсказки при вводе, голосовой поиск</td></tr>
-            <tr><td><b>YouTube</b></td><td>Видео, названия, описания</td><td>Сетка из видео, тёмная тема</td><td>Плеер, бесконечная лента</td></tr>
-            <tr><td><b>Instagram</b></td><td>Фото, комментарии, имена</td><td>Карточки постов, кружки stories</td><td>Лайки, комментарии, подгрузка ленты</td></tr>
+            <tr><th><span data-l="ru">Сайт</span><span data-l="tm">Saýt</span><span data-l="tr">Site</span><span data-l="en">Website</span></th><th>📄 HTML — <span data-l="ru">что на странице</span><span data-l="tm">sahypada näme bar</span><span data-l="tr">sayfada ne var</span><span data-l="en">what's on the page</span></th><th>🎨 CSS — <span data-l="ru">как выглядит</span><span data-l="tm">nähili görünýär</span><span data-l="tr">nasıl görünür</span><span data-l="en">how it looks</span></th><th>⚡ JS — <span data-l="ru">что происходит</span><span data-l="tm">näme bolýar</span><span data-l="tr">ne olur</span><span data-l="en">what happens</span></th></tr>
+            <tr><td><b>Google</b></td><td><span data-l="ru">Логотип, поле поиска, кнопки</span><span data-l="tm">Logotip, gözleg meýdançasy, düwmeler</span><span data-l="tr">Logo, arama kutusu, düğmeler</span><span data-l="en">Logo, search box, buttons</span></td><td><span data-l="ru">Всё по центру, цвета, шрифты</span><span data-l="tm">Hemme zat ortada, reňkler, şriftler</span><span data-l="tr">Her şey ortada, renkler, yazı tipleri</span><span data-l="en">Everything centred, colours, fonts</span></td><td><span data-l="ru">Подсказки при вводе, голосовой поиск</span><span data-l="tm">Ýazanyňda maslahatlar, ses bilen gözleg</span><span data-l="tr">Yazarken öneriler, sesli arama</span><span data-l="en">Suggestions as you type, voice search</span></td></tr>
+            <tr><td><b>YouTube</b></td><td><span data-l="ru">Видео, названия, описания</span><span data-l="tm">Wideolar, atlar, düşündirişler</span><span data-l="tr">Videolar, başlıklar, açıklamalar</span><span data-l="en">Videos, titles, descriptions</span></td><td><span data-l="ru">Сетка из видео, тёмная тема</span><span data-l="tm">Wideolaryň tory, garaňky tema</span><span data-l="tr">Video ızgarası, koyu tema</span><span data-l="en">Video grid, dark theme</span></td><td><span data-l="ru">Плеер, бесконечная лента</span><span data-l="tm">Pleýer, gutarnyksyz lenta</span><span data-l="tr">Oynatıcı, sonsuz akış</span><span data-l="en">Player, endless feed</span></td></tr>
+            <tr><td><b>Instagram</b></td><td><span data-l="ru">Фото, комментарии, имена</span><span data-l="tm">Suratlar, teswirler, atlar</span><span data-l="tr">Fotoğraflar, yorumlar, isimler</span><span data-l="en">Photos, comments, names</span></td><td><span data-l="ru">Карточки постов, кружки stories</span><span data-l="tm">Post kartoçkalary, stories tegelekleri</span><span data-l="tr">Gönderi kartları, hikâye daireleri</span><span data-l="en">Post cards, story circles</span></td><td><span data-l="ru">Лайки, комментарии, подгрузка ленты</span><span data-l="tm">Laýklar, teswirler, lentany ýüklemek</span><span data-l="tr">Beğeniler, yorumlar, akış yükleme</span><span data-l="en">Likes, comments, loading the feed</span></td></tr>
         </table>
-        <div class="box try">Откройте один из этих сайтов дома и найдите на нём по одному примеру HTML, CSS и JavaScript.</div>
+        <div class="box try"><span data-l="ru">Откройте один из этих сайтов дома и найдите на нём по одному примеру HTML, CSS и JavaScript.</span><span data-l="tm">Öýde şu saýtlaryň birini açyň we onda HTML, CSS we JavaScript-e bir mysal tapyň.</span><span data-l="tr">Evde bu sitelerden birini açın ve üzerinde HTML, CSS ve JavaScript'e birer örnek bulun.</span><span data-l="en">At home, open one of these websites and find one example each of HTML, CSS and JavaScript on it.</span></div>
     </section>
 
     <!-- 20 -->
     <section class="slide">
-        <div class="kicker">Игра</div>
-        <h2>HTML, CSS или JavaScript?</h2>
+        <div class="kicker"><span data-l="ru">Игра</span><span data-l="tm">Oýun</span><span data-l="tr">Oyun</span><span data-l="en">Game</span></div>
+        <h2><span data-l="ru">HTML, CSS или JavaScript?</span><span data-l="tm">HTML, CSS ýa-da JavaScript?</span><span data-l="tr">HTML, CSS mi JavaScript mi?</span><span data-l="en">HTML, CSS or JavaScript?</span></h2>
         <div class="game">
-            <div class="gi"><span>1. Текст «Добро пожаловать» на странице</span><span class="badge html step">HTML</span></div>
-            <div class="gi"><span>2. Красный цвет кнопки</span><span class="badge css step">CSS</span></div>
-            <div class="gi"><span>3. По нажатию кнопки появляется окно</span><span class="badge js step">JavaScript</span></div>
-            <div class="gi"><span>4. Картинка логотипа</span><span class="badge html step">HTML</span></div>
-            <div class="gi"><span>5. Скруглённые углы у карточки</span><span class="badge css step">CSS</span></div>
-            <div class="gi"><span>6. Подсказки при вводе в поиск</span><span class="badge js step">JavaScript</span></div>
-            <div class="gi"><span>7. Меню «Главная, О нас, Контакты»</span><span class="badge html step">HTML</span></div>
-            <div class="gi"><span>8. Шрифт Arial размером 18px</span><span class="badge css step">CSS</span></div>
+            <div class="gi"><span><span data-l="ru">1. Текст «Добро пожаловать» на странице</span><span data-l="tm">1. Sahypadaky «Hoş geldiňiz» teksti</span><span data-l="tr">1. Sayfadaki «Hoş geldiniz» metni</span><span data-l="en">1. The text «Welcome» on the page</span></span><span class="badge html step">HTML</span></div>
+            <div class="gi"><span><span data-l="ru">2. Красный цвет кнопки</span><span data-l="tm">2. Düwmäniň gyzyl reňki</span><span data-l="tr">2. Düğmenin kırmızı rengi</span><span data-l="en">2. The red colour of a button</span></span><span class="badge css step">CSS</span></div>
+            <div class="gi"><span><span data-l="ru">3. По нажатию кнопки появляется окно</span><span data-l="tm">3. Düwmä basanyňda penjire çykýar</span><span data-l="tr">3. Düğmeye basınca pencere açılıyor</span><span data-l="en">3. A window appears when you press a button</span></span><span class="badge js step">JavaScript</span></div>
+            <div class="gi"><span><span data-l="ru">4. Картинка логотипа</span><span data-l="tm">4. Logotipiň suraty</span><span data-l="tr">4. Logo resmi</span><span data-l="en">4. The logo image</span></span><span class="badge html step">HTML</span></div>
+            <div class="gi"><span><span data-l="ru">5. Скруглённые углы у карточки</span><span data-l="tm">5. Kartoçkanyň tegelek burçlary</span><span data-l="tr">5. Kartın yuvarlatılmış köşeleri</span><span data-l="en">5. Rounded corners on a card</span></span><span class="badge css step">CSS</span></div>
+            <div class="gi"><span><span data-l="ru">6. Подсказки при вводе в поиск</span><span data-l="tm">6. Gözlegde ýazanyňda maslahatlar</span><span data-l="tr">6. Aramaya yazarken çıkan öneriler</span><span data-l="en">6. Suggestions as you type a search</span></span><span class="badge js step">JavaScript</span></div>
+            <div class="gi"><span><span data-l="ru">7. Меню «Главная, О нас, Контакты»</span><span data-l="tm">7. «Baş sahypa, Biz barada, Habarlaşmak» menýusy</span><span data-l="tr">7. «Ana sayfa, Hakkımızda, İletişim» menüsü</span><span data-l="en">7. The menu «Home, About, Contact»</span></span><span class="badge html step">HTML</span></div>
+            <div class="gi"><span><span data-l="ru">8. Шрифт Arial размером 18px</span><span data-l="tm">8. 18px ölçegli Arial şrifti</span><span data-l="tr">8. 18px boyutunda Arial yazı tipi</span><span data-l="en">8. The Arial font at 18px</span></span><span class="badge css step">CSS</span></div>
         </div>
     </section>
 
     <!-- 21 -->
     <section class="slide">
-        <div class="kicker">Профессии</div>
-        <h2>Кто делает сайты</h2>
+        <div class="kicker"><span data-l="ru">Профессии</span><span data-l="tm">Hünärler</span><span data-l="tr">Meslekler</span><span data-l="en">Jobs</span></div>
+        <h2><span data-l="ru">Кто делает сайты</span><span data-l="tm">Saýtlary kim ýasaýar</span><span data-l="tr">Siteleri kim yapar</span><span data-l="en">Who builds websites</span></h2>
         <div class="cols-3">
             <div class="card blue">
                 <div class="ico">🖥️</div>
                 <h3>Frontend</h3>
-                <b>Видимая часть</b> сайта: кнопки, меню, формы, анимации — всё, что видит пользователь.
+                <span data-l="ru"><b>Видимая часть</b> сайта: кнопки, меню, формы, анимации — всё, что видит пользователь.</span><span data-l="tm">Saýtyň <b>görünýän bölegi</b>: düwmeler, menýular, formalar, animasiýalar — ulanyjynyň görýän ähli zady.</span><span data-l="tr">Sitenin <b>görünen kısmı</b>: düğmeler, menüler, formlar, animasyonlar — kullanıcının gördüğü her şey.</span><span data-l="en">The <b>visible part</b> of a website: buttons, menus, forms, animations — everything the user sees.</span>
                 <div class="tech">HTML, CSS, JavaScript, React</div>
             </div>
             <div class="card green">
                 <div class="ico">⚙️</div>
                 <h3>Backend</h3>
-                <b>Невидимая часть</b> «за кулисами»: данные, вход в аккаунт, оплата.
-                <div class="tech">Python, Node.js, PHP, Java, базы данных</div>
+                <span data-l="ru"><b>Невидимая часть</b> «за кулисами»: данные, вход в аккаунт, оплата.</span><span data-l="tm">«Sahnanyň arkasyndaky» <b>görünmeýän bölek</b>: maglumatlar, hasaba girmek, töleg.</span><span data-l="tr">«Perde arkasındaki» <b>görünmeyen kısım</b>: veriler, hesaba giriş, ödeme.</span><span data-l="en">The <b>invisible part</b> «behind the scenes»: data, logging in, payments.</span>
+                <div class="tech">Python, Node.js, PHP, Java, <span data-l="ru">базы данных</span><span data-l="tm">maglumatlar binýatlary</span><span data-l="tr">veritabanları</span><span data-l="en">databases</span></div>
             </div>
             <div class="card purple">
                 <div class="ico">🧩</div>
                 <h3>Fullstack</h3>
-                Умеет <b>и то, и другое</b> — работает и с фронтендом, и с бэкендом.
-                <div class="tech">всё вместе</div>
+                <span data-l="ru">Умеет <b>и то, и другое</b> — работает и с фронтендом, и с бэкендом.</span><span data-l="tm"><b>Ikisini hem</b> başarýar — frontend bilen hem, backend bilen hem işleýär.</span><span data-l="tr"><b>Her ikisini de</b> bilir — hem frontend hem backend ile çalışır.</span><span data-l="en">Can do <b>both</b> — works with the frontend and the backend.</span>
+                <div class="tech"><span data-l="ru">всё вместе</span><span data-l="tm">hemmesi bilelikde</span><span data-l="tr">hepsi birlikte</span><span data-l="en">all of it</span></div>
             </div>
         </div>
-        <div class="box analogy">Строительство здания: frontend — архитектор и дизайнер интерьеров (то, что видят жильцы). Backend — инженеры, которые прокладывают трубы и провода внутри стен. Fullstack — мастер, который умеет и то, и другое.</div>
+        <div class="box analogy"><span data-l="ru">Строительство здания: frontend — архитектор и дизайнер интерьеров (то, что видят жильцы). Backend — инженеры, которые прокладывают трубы и провода внутри стен. Fullstack — мастер, который умеет и то, и другое.</span><span data-l="tm">Jaý gurmak: frontend — arhitektor we içki bezegçi (ýaşaýjylaryň görýän zady). Backend — diwarlaryň içinden turbalary we simleri geçirýän inženerler. Fullstack — ikisini hem başarýan ussa.</span><span data-l="tr">Bina inşası: frontend, mimar ve iç mimardır (oturanların gördüğü kısım). Backend, duvarların içine boru ve kablo döşeyen mühendislerdir. Fullstack ise her ikisini de yapabilen ustadır.</span><span data-l="en">Constructing a building: frontend is the architect and interior designer (what residents see). Backend is the engineers who lay pipes and wires inside the walls. Fullstack is a master who can do both.</span></div>
     </section>
 
     <!-- 22 -->
     <section class="slide">
-        <div class="kicker">Профессии</div>
-        <h2>Ещё профессии в вебе — и где здесь мы</h2>
+        <div class="kicker"><span data-l="ru">Профессии</span><span data-l="tm">Hünärler</span><span data-l="tr">Meslekler</span><span data-l="en">Jobs</span></div>
+        <h2><span data-l="ru">Ещё профессии в вебе — и где здесь мы</span><span data-l="tm">Webde ýene hünärler — we biz nirede</span><span data-l="tr">Webde başka meslekler — ve biz neredeyiz</span><span data-l="en">More jobs on the web — and where we are</span></h2>
         <div class="cols">
             <table>
-                <tr><th>Роль</th><th>Что делает</th></tr>
-                <tr><td><b>Веб-дизайнер</b></td><td>Рисует макеты сайтов в Figma</td></tr>
-                <tr><td><b>UX/UI-дизайнер</b></td><td>Делает интерфейс удобным</td></tr>
-                <tr><td><b>Верстальщик</b></td><td>Превращает макет в HTML и CSS</td></tr>
-                <tr><td><b>DevOps</b></td><td>Настраивает серверы и выкладку сайтов</td></tr>
+                <tr><th><span data-l="ru">Роль</span><span data-l="tm">Wezipe</span><span data-l="tr">Rol</span><span data-l="en">Role</span></th><th><span data-l="ru">Что делает</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What they do</span></th></tr>
+                <tr><td><b><span data-l="ru">Веб-дизайнер</span><span data-l="tm">Web-dizaýner</span><span data-l="tr">Web tasarımcısı</span><span data-l="en">Web designer</span></b></td><td><span data-l="ru">Рисует макеты сайтов в Figma</span><span data-l="tm">Figma-da saýtlaryň maketini çekýär</span><span data-l="tr">Figma'da site tasarımları çizer</span><span data-l="en">Draws website designs in Figma</span></td></tr>
+                <tr><td><b><span data-l="ru">UX/UI-дизайнер</span><span data-l="tm">UX/UI dizaýner</span><span data-l="tr">UX/UI tasarımcısı</span><span data-l="en">UX/UI designer</span></b></td><td><span data-l="ru">Делает интерфейс удобным</span><span data-l="tm">Interfeýsi amatly edýär</span><span data-l="tr">Arayüzü kullanışlı yapar</span><span data-l="en">Makes the interface easy to use</span></td></tr>
+                <tr><td><b><span data-l="ru">Верстальщик</span><span data-l="tm">HTML/CSS ussasy</span><span data-l="tr">HTML/CSS kodlayıcı</span><span data-l="en">HTML/CSS coder</span></b></td><td><span data-l="ru">Превращает макет в HTML и CSS</span><span data-l="tm">Maketi HTML we CSS-e öwürýär</span><span data-l="tr">Tasarımı HTML ve CSS'e dönüştürür</span><span data-l="en">Turns a design into HTML and CSS</span></td></tr>
+                <tr><td><b>DevOps</b></td><td><span data-l="ru">Настраивает серверы и выкладку сайтов</span><span data-l="tm">Serwerleri we saýtlaryň ýerleşdirilişini sazlaýar</span><span data-l="tr">Sunucuları ve sitelerin yayına alınmasını ayarlar</span><span data-l="en">Sets up servers and publishing of websites</span></td></tr>
             </table>
-            <div class="box course">Наш курс — <b>фундамент фронтенда</b>. После него вы сможете:
+            <div class="box course"><span data-l="ru">Наш курс — <b>фундамент фронтенда</b>. После него вы сможете:</span><span data-l="tm">Biziň kursumyz — <b>frontendiň binýady</b>. Ondan soň siz şulary başararsyňyz:</span><span data-l="tr">Kursumuz <b>frontend'in temeli</b>. Sonrasında şunları yapabileceksiniz:</span><span data-l="en">Our course is <b>the foundation of frontend</b>. After it you will be able to:</span>
                 <ul>
-                    <li>делать красивые адаптивные сайты;</li>
-                    <li>верстать по макетам из Figma;</li>
-                    <li>работать с Bootstrap и Tailwind;</li>
-                    <li>перейти к JavaScript и React.</li>
+                    <li><span data-l="ru">делать красивые адаптивные сайты;</span><span data-l="tm">owadan adaptiw saýtlary ýasamak;</span><span data-l="tr">güzel, duyarlı siteler yapmak;</span><span data-l="en">build beautiful responsive websites;</span></li>
+                    <li><span data-l="ru">верстать по макетам из Figma;</span><span data-l="tm">Figma maketleri boýunça sahypa ýasamak;</span><span data-l="tr">Figma tasarımlarından sayfa kodlamak;</span><span data-l="en">build pages from Figma designs;</span></li>
+                    <li><span data-l="ru">работать с Bootstrap и Tailwind;</span><span data-l="tm">Bootstrap we Tailwind bilen işlemek;</span><span data-l="tr">Bootstrap ve Tailwind ile çalışmak;</span><span data-l="en">work with Bootstrap and Tailwind;</span></li>
+                    <li><span data-l="ru">перейти к JavaScript и React.</span><span data-l="tm">JavaScript-e we React-e geçmek.</span><span data-l="tr">JavaScript ve React'e geçmek.</span><span data-l="en">move on to JavaScript and React.</span></li>
                 </ul>
             </div>
         </div>
-        <p class="small muted">Сайт нужен каждой компании, работать можно удалённо, а результат виден сразу: люди пользуются тем, что вы сделали.</p>
+        <p class="small muted"><span data-l="ru">Сайт нужен каждой компании, работать можно удалённо, а результат виден сразу: люди пользуются тем, что вы сделали.</span><span data-l="tm">Saýt her kompaniýa gerek, uzakdan işläp bolýar, netijesi bolsa derrew görünýär: adamlar siziň ýasan zadyňyzy ulanýarlar.</span><span data-l="tr">Her şirketin bir siteye ihtiyacı var, uzaktan çalışılabilir ve sonuç hemen görünür: insanlar yaptığınız şeyi kullanır.</span><span data-l="en">Every company needs a website, you can work remotely, and you see the result right away: people use what you made.</span></p>
     </section>
 
     <!-- 23 -->
     <section class="slide">
-        <div class="kicker">Итоги урока 1.2</div>
-        <h2>📋 Что мы узнали</h2>
+        <div class="kicker"><span data-l="ru">Итоги урока 1.2</span><span data-l="tm">1.2-nji bölümiň jemi</span><span data-l="tr">Bölüm 1.2 özeti</span><span data-l="en">Summary of part 1.2</span></div>
+        <h2><span data-l="ru">📋 Что мы узнали</span><span data-l="tm">📋 Nämeleri öwrendik</span><span data-l="tr">📋 Neler öğrendik</span><span data-l="en">📋 What we learned</span></h2>
         <table>
-            <tr><th>Технология</th><th>Расшифровка</th><th>Роль</th><th>Аналогия</th></tr>
-            <tr><td><b>HTML</b></td><td>HyperText Markup Language</td><td>Структура и содержимое</td><td>Скелет</td></tr>
-            <tr><td><b>CSS</b></td><td>Cascading Style Sheets</td><td>Внешний вид</td><td>Одежда</td></tr>
-            <tr><td><b>JavaScript</b></td><td>—</td><td>Поведение, интерактивность</td><td>Мышцы</td></tr>
+            <tr><th><span data-l="ru">Технология</span><span data-l="tm">Tehnologiýa</span><span data-l="tr">Teknoloji</span><span data-l="en">Technology</span></th><th><span data-l="ru">Расшифровка</span><span data-l="tm">Doly ady</span><span data-l="tr">Açılımı</span><span data-l="en">Stands for</span></th><th><span data-l="ru">Роль</span><span data-l="tm">Wezipesi</span><span data-l="tr">Görevi</span><span data-l="en">Role</span></th><th><span data-l="ru">Аналогия</span><span data-l="tm">Meňzetme</span><span data-l="tr">Benzetme</span><span data-l="en">Analogy</span></th></tr>
+            <tr><td><b>HTML</b></td><td>HyperText Markup Language</td><td><span data-l="ru">Структура и содержимое</span><span data-l="tm">Gurluş we mazmun</span><span data-l="tr">Yapı ve içerik</span><span data-l="en">Structure and content</span></td><td><span data-l="ru">Скелет</span><span data-l="tm">Süňk</span><span data-l="tr">İskelet</span><span data-l="en">Skeleton</span></td></tr>
+            <tr><td><b>CSS</b></td><td>Cascading Style Sheets</td><td><span data-l="ru">Внешний вид</span><span data-l="tm">Daşky görnüş</span><span data-l="tr">Görünüm</span><span data-l="en">Appearance</span></td><td><span data-l="ru">Одежда</span><span data-l="tm">Eşik</span><span data-l="tr">Kıyafet</span><span data-l="en">Clothes</span></td></tr>
+            <tr><td><b>JavaScript</b></td><td>—</td><td><span data-l="ru">Поведение, интерактивность</span><span data-l="tm">Özüni alyp barşy, interaktiwlik</span><span data-l="tr">Davranış, etkileşim</span><span data-l="en">Behaviour, interactivity</span></td><td><span data-l="ru">Мышцы</span><span data-l="tm">Myşsalar</span><span data-l="tr">Kaslar</span><span data-l="en">Muscles</span></td></tr>
         </table>
         <ul class="sum">
-            <li>Теги обычно парные: <code>&lt;h1&gt;…&lt;/h1&gt;</code>; атрибуты пишутся внутри открывающего тега: <code>src="…"</code>.</li>
-            <li>Правило CSS: <code>селектор { свойство: значение; }</code></li>
+            <li><span data-l="ru">Теги обычно парные: <code>&lt;h1&gt;…&lt;/h1&gt;</code>; атрибуты пишутся внутри открывающего тега: <code>src="…"</code>.</span><span data-l="tm">Tegler adatça jübüt: <code>&lt;h1&gt;…&lt;/h1&gt;</code>; atributlar açyjy tegiň içinde ýazylýar: <code>src="…"</code>.</span><span data-l="tr">Etiketler genelde çifttir: <code>&lt;h1&gt;…&lt;/h1&gt;</code>; öznitelikler açılış etiketinin içine yazılır: <code>src="…"</code>.</span><span data-l="en">Tags usually come in pairs: <code>&lt;h1&gt;…&lt;/h1&gt;</code>; attributes go inside the opening tag: <code>src="…"</code>.</span></li>
+            <li><span data-l="ru">Правило CSS: <code>селектор { свойство: значение; }</code></span><span data-l="tm">CSS düzgüni: <code>selektor { häsiýet: baha; }</code></span><span data-l="tr">CSS kuralı: <code>seçici { özellik: değer; }</code></span><span data-l="en">A CSS rule: <code>selector { property: value; }</code></span></li>
         </ul>
-        <div class="next-up">Дальше, урок 1.3 → ставим VS Code и делаем <b>первую страницу своими руками</b></div>
+        <div class="next-up"><span data-l="ru">Дальше, урок 1.3 → ставим VS Code и делаем <b>первую страницу своими руками</b></span><span data-l="tm">Indiki, 1.3-nji bölüm → VS Code gurnaýarys we <b>ilkinji sahypany öz elimiz bilen</b> ýasaýarys</span><span data-l="tr">Sırada Bölüm 1.3 → VS Code kuruyoruz ve <b>ilk sayfayı kendi elimizle</b> yapıyoruz</span><span data-l="en">Next, part 1.3 → we install VS Code and build <b>our first page by hand</b></span></div>
     </section>
 
 </div>
