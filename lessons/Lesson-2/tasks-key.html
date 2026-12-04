@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ключ к заданиям — Занятие 2 (для учителя)</title>
+    <link rel="stylesheet" href="../../css/notes.css">
+</head>
+<body class="l-ru" data-lang-fixed="ru">
+
+<header class="topbar">
+    <a href="../../index.html">← Курс</a>
+    <span class="tb-title">Занятие 2 · Ключ к заданиям</span>
+    <span class="tb-label">Лекция:</span>
+    <nav class="tb-lessons">
+        <a href="lecture-2.1.html">2.1</a>
+        <a href="lecture-2.2.html">2.2</a>
+        <a href="lecture-2.3.html">2.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <a href="student.html">📓 Конспект</a>
+    <a href="tasks.html">📋 Задания</a>
+    <button type="button" onclick="window.print()">🖨 Печать</button>
+</header>
+
+<main class="sheet">
+
+    <div class="doc-head">
+        <div class="kicker">🔑 Ключ к заданиям · Занятие 2</div>
+        <h1>Инструменты разработчика</h1>
+        <div class="key-warn">Только для учителя. Ученикам не раздаётся; со страниц учеников ссылки сюда нет.</div>
+    </div>
+
+    <!-- 1 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">1</div><div><h2>Что делает клавиша?</h2><div class="sub">Урок 2.1 · лёгкое · 5 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Клавиши</th><th>Ответ</th></tr>
+            <tr><td>1</td><td><kbd>Ctrl</kbd>+<kbd>/</kbd></td><td>Закомментировать / раскомментировать строку</td></tr>
+            <tr><td>2</td><td><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd></td><td>Копия строки вниз</td></tr>
+            <tr><td>3</td><td><kbd>Alt</kbd>+<kbd>↑</kbd></td><td>Переместить строку вверх</td></tr>
+            <tr><td>4</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd></td><td>Удалить строку</td></tr>
+            <tr><td>5</td><td><kbd>Ctrl</kbd>+<kbd>D</kbd></td><td>Выделить следующее такое же слово (ещё один курсор)</td></tr>
+            <tr><td>6</td><td><kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd></td><td>Выровнять код (Prettier)</td></tr>
+            <tr><td>7</td><td><kbd>Ctrl</kbd>+<kbd>P</kbd></td><td>Открыть файл по имени</td></tr>
+            <tr><td>8</td><td><kbd>Ctrl</kbd>+<kbd>`</kbd></td><td>Открыть / закрыть терминал</td></tr>
+        </table>
+        <p><b>Принимать:</b> 6 правильных из 8; своими словами («делает комментарий», «дублирует строку»).</p>
+        <div class="box mistake"><kbd>Alt</kbd>+<kbd>↑</kbd> — «копирует строку вверх». Копирует <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd>, а <kbd>Alt</kbd>+<kbd>↑</kbd> только переносит строку.</div>
+    </section>
+
+    <!-- 2 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">2</div><div><h2>Тренажёр: только клавиатура</h2><div class="sub">Урок 2.1 · лёгкое · 5 мин</div></div></div>
+        <p><b>Что должно получиться</b> (вместо «Аман» — имя ученика; на TM/TR/EN своя фраза):</p>
+        <pre data-lang="html" id="model2">
+&lt;p&gt;Привет, Аман!&lt;/p&gt;
+&lt;p&gt;Привет, Аман!&lt;/p&gt;
+&lt;!-- &lt;p&gt;Привет, Аман!&lt;/p&gt; --&gt;</pre>
+        <p><b>Проверять глазами:</b> ровно три строки, имя во всех трёх, закомментированная — последняя. Попросите повторить шаги 4–5 при вас: мышку не трогать.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>В одной строке осталось «мир»</td><td><kbd>Ctrl</kbd>+<kbd>D</kbd> нажимали, не выделив слово: первое нажатие только выделяет слово под курсором, и совпадений набирается на одно меньше</td></tr>
+            <tr><td>Закомментированная строка не в самом низу</td><td><kbd>Alt</kbd>+<kbd>↓</kbd> нажали меньше трёх раз или курсор стоял на другой строке</td></tr>
+            <tr><td>Осталось четыре строки</td><td>Не нажали <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd> или после <kbd>Ctrl</kbd>+<kbd>Z</kbd> не нажали <kbd>Ctrl</kbd>+<kbd>Y</kbd></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>/</kbd> ничего не делает</td><td>Файл не HTML: внизу справа в VS Code «Plain Text» — файл сохранён без <code>.html</code></td></tr>
+        </table>
+    </section>
+
+    <!-- 3 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">3</div><div><h2>Emmet → HTML</h2><div class="sub">Урок 2.1 · лёгкое · 5 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Сокращение</th><th>Результат</th></tr>
+            <tr><td>1</td><td><code>h2{Мои фильмы}</code></td><td><code>&lt;h2&gt;Мои фильмы&lt;/h2&gt;</code></td></tr>
+            <tr><td>2</td><td><code>ol&gt;li*3</code></td><td><code>&lt;ol&gt;</code> и внутри три пустых <code>&lt;li&gt;&lt;/li&gt;</code>, потом <code>&lt;/ol&gt;</code></td></tr>
+            <tr><td>3</td><td><code>p.note</code></td><td><code>&lt;p class="note"&gt;&lt;/p&gt;</code></td></tr>
+            <tr><td>4</td><td><code>div#top</code></td><td><code>&lt;div id="top"&gt;&lt;/div&gt;</code></td></tr>
+            <tr><td>5</td><td><code>ul&gt;li*3{Фильм $}</code></td><td><code>&lt;ul&gt;</code> с пунктами <code>&lt;li&gt;Фильм 1&lt;/li&gt;</code>, <code>&lt;li&gt;Фильм 2&lt;/li&gt;</code>, <code>&lt;li&gt;Фильм 3&lt;/li&gt;</code></td></tr>
+            <tr><td>6</td><td><code>h1{Меню}+p</code></td><td><code>&lt;h1&gt;Меню&lt;/h1&gt;</code>, под ним <code>&lt;p&gt;&lt;/p&gt;</code></td></tr>
+        </table>
+        <p><b>Принимать:</b> 5 из 6. Переносы строк и отступы — любые; теги должны быть закрыты. На TM/TR/EN в 1, 5, 6 свой текст (<code>Filmlerim</code>, <code>Film $</code>, <code>Menýu</code> / <code>Menü</code> / <code>Menu</code>) — структура та же.</p>
+        <div class="box mistake">В пункте 5 написано «Фильм $» вместо «Фильм 1, 2, 3»: ученик не знает, что <code>$</code> заменяется номером. В пункте 2 — один <code>&lt;li&gt;</code>: <code>*3</code> прочитали как текст.</div>
+    </section>
+
+    <!-- 4 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">4</div><div><h2>HTML → Emmet (наоборот)</h2><div class="sub">Урок 2.1 · среднее · 10 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Что дано</th><th>Ответ (и что тоже верно)</th></tr>
+            <tr><td>1</td><td><code>&lt;h2&gt;Контакты&lt;/h2&gt;</code></td><td><code>h2{Контакты}</code></td></tr>
+            <tr><td>2</td><td><code>&lt;div class="card"&gt;&lt;/div&gt;</code></td><td><code>.card</code> · <code>div.card</code></td></tr>
+            <tr><td>3</td><td><code>&lt;ol&gt;</code> с четырьмя <code>&lt;li&gt;</code></td><td><code>ol&gt;li*4</code></td></tr>
+            <tr><td>4</td><td><code>&lt;ul&gt;</code> с «Урок 1, 2, 3»</td><td><code>ul&gt;li*3{Урок $}</code> · <code>ul&gt;li{Урок $}*3</code></td></tr>
+            <tr><td>5</td><td><code>&lt;h2&gt;</code>, под ним два <code>&lt;p&gt;</code></td><td><code>h2+p*2</code> · <code>h2+p+p</code></td></tr>
+            <tr><td>6</td><td><code>div.card</code>, внутри <code>&lt;h3&gt;</code> и <code>&lt;p&gt;</code></td><td><code>.card&gt;h3+p</code> · <code>div.card&gt;h3+p</code></td></tr>
+        </table>
+        <p><b>Принимать:</b> любое сокращение, которое в VS Code даёт тот же HTML. Пусть ученик сам проверит своё сокращение клавишей <kbd>Tab</kbd>.</p>
+        <table>
+            <tr><th>Ответ ученика</th><th>Что получится на самом деле</th></tr>
+            <tr><td><code>ul&gt;li*3{Урок 1}</code></td><td>Три пункта «Урок 1» — нужен <code>$</code></td></tr>
+            <tr><td><code>.card&gt;h3&gt;p</code></td><td><code>&lt;p&gt;</code> оказывается внутри <code>&lt;h3&gt;</code> — нужен <code>+</code></td></tr>
+            <tr><td><code>h2&gt;p*2</code></td><td>Оба <code>&lt;p&gt;</code> внутри <code>&lt;h2&gt;</code> — нужен <code>+</code></td></tr>
+            <tr><td><code>ol*4&gt;li</code></td><td>Четыре списка по одному пункту — <code>*4</code> поставили не туда</td></tr>
+        </table>
+    </section>
+
+    <!-- 5 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">5</div><div><h2>Своя страница под рентгеном</h2><div class="sub">Урок 2.2 · лёгкое · 10 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>Элемент</th><th>Свойство</th><th>Значение (Chrome, страница без CSS)</th></tr>
+            <tr><td><code>&lt;h1&gt;</code></td><td><code>font-size</code></td><td>32px</td></tr>
+            <tr><td><code>&lt;h1&gt;</code></td><td><code>font-weight</code></td><td>700</td></tr>
+            <tr><td><code>&lt;h2&gt;</code></td><td><code>font-size</code></td><td>24px</td></tr>
+            <tr><td><code>&lt;p&gt;</code></td><td><code>font-size</code></td><td>16px</td></tr>
+            <tr><td><code>&lt;body&gt;</code></td><td><code>margin</code></td><td>8px (со всех сторон)</td></tr>
+            <tr><td><code>&lt;body&gt;</code></td><td><code>font-family</code></td><td>"Times New Roman"</td></tr>
+        </table>
+        <p><b>Во сколько раз <code>&lt;h1&gt;</code> крупнее <code>&lt;p&gt;</code>:</b> в 2 раза (32 : 16).</p>
+        <ul>
+            <li>Принимать <code>font-weight: bold</code> вместо 700 и <code>font-family</code> без кавычек.</li>
+            <li>Если в настройках Chrome шрифт по умолчанию меняли, <code>font-family</code> будет другим — засчитывать то, что показал Computed.</li>
+        </ul>
+        <table>
+            <tr><th>Что ученик записал</th><th>В чём ошибка</th></tr>
+            <tr><td><code>font-size: 2em</code> у <code>&lt;h1&gt;</code></td><td>Смотрел в <b>Styles</b> (правило браузера «user agent stylesheet»), а не в <b>Computed</b></td></tr>
+            <tr><td>У <code>&lt;h1&gt;</code> другой размер, шрифт Arial</td><td>Открыл страницу с CSS (например, из урока 2.3), а не «Обо мне» с занятия 1</td></tr>
+        </table>
+    </section>
+
+    <!-- 6 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">6</div><div><h2>Перекрась чужой сайт</h2><div class="sub">Урок 2.2 · среднее · 10 мин</div></div></div>
+        <p><b>Проверять глазами:</b> на экране ученика сайт с шестью изменениями; после <kbd>F5</kbd> — снова прежний. В таблице «было / стало» — любые реальные значения: цвета как <code>rgb(…)</code> или <code>#…</code>, размер в <code>px</code>.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>Значение в Styles зачёркнуто, рядом жёлтый значок ⚠, на странице ничего не изменилось</td><td>Опечатка в значении: <code>color: rde</code>, <code>font-size: 40</code> без <code>px</code>. Такое значение браузер пропускает</td></tr>
+            <tr><td>Свойство зачёркнуто без значка</td><td>Его перебивает другое правило выше в панели Styles. Менять там или добавить свойство в <code>element.style { }</code></td></tr>
+            <tr><td>Нужного свойства у элемента нет</td><td>Не ошибка: свойство добавляют в <code>element.style { }</code> вверху Styles — клик внутри скобок, имя, <kbd>Tab</kbd>, значение</td></tr>
+            <tr><td>Все изменения пропали</td><td>Страница обновилась (<kbd>F5</kbd> или сайт сам перезагрузился). Так и должно быть: изменения DevTools временные</td></tr>
+        </table>
+    </section>
+
+    <!-- 7 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">7</div><div><h2>Моя страница «Мои любимые …»</h2><div class="sub">Урок 2.3 · среднее · 25 мин</div></div></div>
+        <p><b>Образец</b> (русская версия, тема «игры»; цвета подобраны в DevTools):</p>
+        <pre data-lang="html" id="model7">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Мои любимые игры&lt;/title&gt;
+    &lt;style&gt;
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #e9f5f2;
+        }
+        h1 {
+            color: #2a9d8f;
+            text-align: center;
+        }
+        .game {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 12px;
+            border-left: 4px solid #2a9d8f;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Мои любимые игры&lt;/h1&gt;
+    &lt;p&gt;Игры, в которые я играю с друзьями.&lt;/p&gt;
+    &lt;h2&gt;ТОП-3&lt;/h2&gt;
+    &lt;div class="game"&gt;
+        &lt;h3&gt;1. Minecraft&lt;/h3&gt;
+        &lt;p&gt;Строим целый мир из кубиков.&lt;/p&gt;
+        &lt;p&gt;Жанр: песочница&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="game"&gt;
+        &lt;h3&gt;2. FIFA&lt;/h3&gt;
+        &lt;p&gt;Футбол с друзьями и командами всего мира.&lt;/p&gt;
+        &lt;p&gt;Жанр: спорт&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="game"&gt;
+        &lt;h3&gt;3. Roblox&lt;/h3&gt;
+        &lt;p&gt;Тысячи игр, которые делают сами игроки.&lt;/p&gt;
+        &lt;p&gt;Жанр: платформа для игр&lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;h2&gt;Полезные ссылки&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="https://www.minecraft.net"&gt;Minecraft&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.roblox.com"&gt;Roblox&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p><b>Принимать</b> по списку «Проверьте себя» из листка: папка латиницей и <code>index.html</code> через Live Server, свой <code>lang</code> и <code>&lt;title&gt;</code>, <code>&lt;h1&gt;</code> с абзацем, 3 карточки с <code>&lt;h3&gt;</code> и двумя <code>&lt;p&gt;</code>, свой класс в HTML и CSS, 2 ссылки с <code>https://</code>, <code>&lt;style&gt;</code> в <code>&lt;head&gt;</code> со своими цветами. Попросите показать: какое значение подобрали в DevTools и где оно в коде; режим устройства.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>Карточки без белого фона и полоски, текст прямо на фоне страницы</td><td>Класс в HTML и CSS не совпадает: <code>class="game"</code>, а в CSS осталось <code>.movie</code> (или опечатка)</td></tr>
+            <tr><td>Вторая и третья карточки сдвинуты вправо и лежат внутри первой</td><td>Не закрыт <code>&lt;/div&gt;</code> первой карточки. В Elements второй блок виден внутри первого</td></tr>
+            <tr><td>Всё ниже заголовка крупное, жирное, цвета заголовка и по центру</td><td>Нет <b>/</b> в <code>&lt;/h1&gt;</code>: остальная страница попала внутрь второго <code>&lt;h1&gt;</code> и получила его стили</td></tr>
+            <tr><td>Вверху страницы виден сам код CSS обычным текстом, стилей нет</td><td>CSS написан без тега <code>&lt;style&gt;</code> вокруг</td></tr>
+            <tr><td>Подобранный в DevTools цвет пропал после <kbd>F5</kbd></td><td>Значение не перенесли в файл или файл не сохранён: на вкладке VS Code белая точка ●</td></tr>
+        </table>
+    </section>
+
+    <!-- 8 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">8</div><div><h2>★ Найди и исправь 3 ошибки</h2><div class="sub">Урок 2.3 · бонус · 10 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Строка</th><th>Ошибка</th><th>Исправление</th></tr>
+            <tr><td>1</td><td>16</td><td><code>&lt;h1&gt;…&lt;h1&gt;</code> — во втором теге нет <b>/</b></td><td><code>&lt;/h1&gt;</code></td></tr>
+            <tr><td>2</td><td>19–20</td><td>Первая карточка не закрыта: перед второй нет <code>&lt;/div&gt;</code></td><td>Добавить <code>&lt;/div&gt;</code> после строки 19</td></tr>
+            <tr><td>3</td><td>24</td><td><code>class="gmae"</code> — опечатка, в CSS <code>.game</code></td><td><code>class="game"</code></td></tr>
+        </table>
+        <p>Номера строк одинаковые во всех четырёх языковых версиях. <b>Принимать:</b> найдены и исправлены все три; номер строки ±1.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>Какие ошибки ещё остались</th></tr>
+            <tr><td>Весь текст красный, крупный, жирный и по центру; FIFA и Roblox сдвинуты внутрь первой карточки; у Roblox нет красной полоски</td><td>Все три (так выглядит страница сразу после набора)</td></tr>
+            <tr><td>Текст обычный, но FIFA и Roblox сдвинуты вправо внутри первой карточки; у Roblox нет полоски</td><td>2 и 3</td></tr>
+            <tr><td>Карточки ровные, но у Roblox нет белого фона и полоски, текст прижат к краю страницы</td><td>Только 3</td></tr>
+        </table>
+        <p><b>Исправленный код</b> (русская версия):</p>
+        <pre data-lang="html" class="sm" id="model8">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Мои любимые игры&lt;/title&gt;
+    &lt;style&gt;
+        body { font-family: Arial, sans-serif; background-color: #f0f0f0; }
+        h1 { color: #e94560; text-align: center; }
+        .game {
+            background: white; padding: 15px; margin: 10px 0;
+            border-left: 4px solid #e94560;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Мои любимые игры&lt;/h1&gt;
+    &lt;div class="game"&gt;
+        &lt;h3&gt;Minecraft&lt;/h3&gt;
+        &lt;p&gt;Строим мир из кубиков.&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="game"&gt;
+        &lt;h3&gt;FIFA&lt;/h3&gt;
+        &lt;p&gt;Футбол с друзьями.&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="game"&gt;
+        &lt;h3&gt;Roblox&lt;/h3&gt;
+        &lt;p&gt;Тысячи игр в одной.&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    </section>
+
+    <!-- ДЗ -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">🏠</div><div><h2>Домашнее задание</h2><div class="sub">Две части · около 30 минут</div></div></div>
+        <ul>
+            <li><b>Часть 1.</b> Заполнена таблица по трём сайтам. <code>font-family</code> часто — список (<code>Roboto, Arial, sans-serif</code>): засчитывать весь список или первый шрифт. Цвета — в любом виде (<code>rgb(…)</code>, <code>#…</code>).</li>
+            <li>Фон <code>&lt;body&gt;</code> <code>rgba(0, 0, 0, 0)</code> — это «прозрачный», не чёрный. Правильно, если ученик нашёл цвет у <code>&lt;html&gt;</code> или у большого блока внутри; «прозрачный» без поиска дальше — попросить найти настоящий цвет.</li>
+            <li>Если <code>&lt;h1&gt;</code> на сайте нет — засчитывать цвет самого крупного заголовка.</li>
+            <li><b>Часть 2.</b> Три картинки из <b>Capture node screenshot</b> (Chrome сохраняет их в папку «Загрузки»). На каждой — изменённые текст и цвета. Если ученик сделал снимок всего экрана — тоже засчитывать, но показать, как снять один элемент.</li>
+        </ul>
+    </section>
+
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

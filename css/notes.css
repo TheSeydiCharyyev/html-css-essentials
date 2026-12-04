@@ -299,3 +299,130 @@ body.no-hints .hint { display: none; }
     .lang, .hint, .result, .browser, .check { break-inside: avoid; }
     .write .fill-cell { color: transparent; }
 }
+
+/* ==========================================================
+   Макеты с занятия 2: окно VS Code, DevTools, модель блока, страница с карточками.
+   На экране — тёмные, как в программах; при печати — светлые (чёрно-белый принтер).
+   ========================================================== */
+table.keys td:first-child:not([colspan]) { white-space: nowrap; width: 1%; }
+pre.sm { font-size: .76rem; line-height: 1.4; padding: .55rem .9rem; }
+pre.numbered { counter-reset: ln; }
+pre.numbered .ln::before {
+    counter-increment: ln; content: counter(ln); display: inline-block;
+    width: 1.4em; margin-right: .9em; text-align: right; color: #64748b;
+}
+pre.sm .ln.mk-a, pre.sm .ln.mk-b { margin: 0 -.9rem; padding: 0 .9rem; }
+.cap { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: .2rem 0 .3rem; }
+pre .ln.mk-a { background: rgba(251, 191, 36, .2); margin: 0 -1.1rem; padding: 0 1.1rem; }
+pre .ln.mk-b { background: rgba(96, 165, 250, .25); margin: 0 -1.1rem; padding: 0 1.1rem; }
+
+.pin {
+    display: inline-grid; place-items: center; width: 1.15rem; height: 1.15rem; border-radius: 50%; flex: 0 0 auto;
+    background: #fbbf24; color: #1e1b2e; font: 800 .68rem/1 var(--sans);
+}
+.pins { list-style: none; margin: 0; padding: 0; font-size: .88rem; line-height: 1.35; }
+.pins li { display: grid; grid-template-columns: 1.5rem 1fr; gap: .2rem; align-items: start; margin: .18rem 0; }
+.pins .pin { margin-top: .1rem; }
+
+.vsc { border-radius: 10px; overflow: hidden; background: #1e1e1e; color: #ccc; font-size: .7rem; line-height: 1.4; }
+.vsc .pin { position: absolute; right: .2rem; top: .2rem; }
+.vsc-title { background: #323233; text-align: center; padding: .15rem; font-size: .66rem; }
+.vsc-main { display: grid; grid-template-columns: 1.9rem 6.6rem 1fr 1.5rem; height: 9.2rem; }
+.vsc-act { background: #333; display: flex; flex-direction: column; align-items: center; gap: .45rem; padding-top: .4rem; position: relative; font-size: .8rem; }
+.vsc-act .pin { left: .35rem; right: auto; top: auto; bottom: .3rem; }
+.vsc-side { background: #252526; padding: .25rem 0; position: relative; }
+.vsc-side div { padding: .02rem .5rem; white-space: nowrap; }
+.vsc-side .h { font-size: .58rem; letter-spacing: .08em; color: #bbb; }
+.vsc-side .on { background: #37373d; color: #fff; }
+.vsc-side .pin { top: auto; bottom: .3rem; }
+.vsc-ed { display: grid; grid-template-rows: 1.4rem 1fr 1.9rem; min-width: 0; }
+.vsc-tabs { background: #252526; display: flex; position: relative; }
+.vsc-tabs span { padding: .2rem .6rem; border-right: 1px solid #1e1e1e; color: #999; }
+.vsc-tabs .on { background: #1e1e1e; color: #fff; }
+.vsc-code { font-family: var(--mono); font-variant-ligatures: none; padding: .3rem .5rem; white-space: pre; position: relative; overflow: hidden; }
+.vsc-code .t { color: #569cd6; } .vsc-code .p { color: #808080; }
+.vsc-panel { border-top: 1px solid #3c3c3c; padding: .3rem .5rem; font-size: .58rem; letter-spacing: .05em; color: #aaa; position: relative; }
+.vsc-mini { border-left: 1px solid #2a2a2a; position: relative; }
+.vsc-mini i { display: block; height: 2px; margin: .3rem .25rem 0; background: #555; border-radius: 2px; }
+.vsc-mini .pin { right: .17rem; top: auto; bottom: .3rem; }
+.vsc-status { background: #007acc; color: #fff; font-size: .62rem; padding: .12rem .5rem; display: flex; gap: 1.1rem; position: relative; }
+.vsc-status .pin { top: 50%; transform: translateY(-50%); }
+
+.dtm { display: grid; grid-template-columns: 1.1fr 1fr; background: #202124; border-radius: 10px; overflow: hidden; color: #e8eaed; font-family: var(--mono); font-variant-ligatures: none; font-size: .74rem; line-height: 1.55; }
+.dtm .tabs { grid-column: 1 / -1; display: flex; background: #292a2d; font-family: var(--sans); font-size: .7rem; border-bottom: 1px solid #3c4043; }
+.dtm .tabs span { padding: .2rem .65rem; color: #9aa0a6; }
+.dtm .tabs .on { color: #8ab4f8; box-shadow: inset 0 -2px 0 #8ab4f8; }
+.dtm .tree, .dtm .side { padding: .35rem .65rem; }
+.dtm .tree { border-right: 1px solid #3c4043; }
+.dtm .tree div, .dtm .side div { white-space: nowrap; }
+.dtm .side-tabs { font-family: var(--sans); font-size: .68rem; color: #9aa0a6; display: flex; gap: .7rem; margin-bottom: .15rem; }
+.dtm .side-tabs .on { color: #e8eaed; border-bottom: 2px solid #8ab4f8; }
+.dtm .i1 { padding-left: .9rem; } .dtm .i2 { padding-left: 1.8rem; }
+.dtm .sel { background: #394457; }
+.dtm .t { color: #5db0d7; } .dtm .pr { color: #9cdcfe; } .dtm .v { color: #f28b82; } .dtm .m { color: #9aa0a6; }
+.dtm .cbx { display: inline-block; width: .6rem; height: .6rem; border: 1.5px solid #8ab4f8; border-radius: 2px; background: #8ab4f8; margin-right: .3rem; vertical-align: -.05rem; }
+.dtm .cbx.off { background: none; border-color: #9aa0a6; }
+.dtm .off-line { text-decoration: line-through; color: #9aa0a6; }
+.dtm .sw { display: inline-block; width: .6rem; height: .6rem; border: 1px solid #9aa0a6; vertical-align: -.05rem; margin-right: .2rem; }
+.dtm .lb { font-family: var(--sans); font-size: .66rem; color: #fbbf24; margin-top: .15rem; }
+
+.bmodel { font-family: var(--mono); font-size: .78rem; text-align: center; color: #1e1b2e; max-width: 17rem; margin: 0 auto; }
+.bmodel .bm { border: 1.5px dashed rgba(0, 0, 0, .35); padding: .15rem .7rem .55rem; }
+.bmodel .bm > span { display: block; text-align: left; font-family: var(--sans); font-weight: 700; font-size: .72rem; }
+.bmodel .m { background: #f9cc9d; }
+.bmodel .b { background: #fddd9b; border-style: solid; border-color: #1e1b2e; }
+.bmodel .pd { background: #c3d08b; }
+.bmodel .c { background: #8cb6c0; padding: .45rem; font-weight: 700; }
+
+.movies { background: #f0f0f0; font-family: Arial, sans-serif; padding: .45rem 1rem .55rem; color: #000; font-size: .78rem; line-height: 1.3; }
+.movies h1 { color: #e94560; text-align: center; font-size: 1.25rem; margin: .1rem 0 .3rem; font-family: Arial, sans-serif; }
+.movies h2 { font-size: .98rem; margin: .3rem 0 .15rem; color: #000; font-family: Arial, sans-serif; }
+.movies h3 { font-size: .85rem; margin: 0 0 .05rem; color: #000; font-family: Arial, sans-serif; }
+.movies h3::before { content: none; }
+.movies p { margin: 0 0 .2rem; }
+.movie-card { background: #fff; padding: .3rem .6rem; margin: .3rem 0; border-radius: 6px; border-left: 3px solid #e94560; }
+.movie-card p { margin: 0; font-size: .74rem; }
+.movie-card.tuned { border-left-color: #2563eb; border-radius: 14px; box-shadow: 0 2px 10px rgba(0, 0, 0, .15); }
+.movies a { color: #0000ee; text-decoration: underline; }
+.movies ul { margin: 0 0 .2rem 1.3rem; }
+.movies li { margin: 0; } .movies li::marker { color: #000; }
+.movies.alt { background: #e9f5f2; }
+.movies.alt h1 { color: #2a9d8f; }
+.movies.alt .movie-card { border-left-color: #2a9d8f; border-radius: 12px; }
+
+/* шаги внутри условия — в строку: «1) … 2) …» */
+ol.inl { list-style: none; margin: .1rem 0; padding: 0; counter-reset: s; display: inline; }
+ol.inl li { display: inline; margin: 0 .25rem 0 0; }
+ol.inl li::before { counter-increment: s; content: counter(s) ") "; font-weight: 800; color: var(--accent-dark); }
+
+/* задание «HTML → Emmet»: карточки с кодом и строкой для ответа */
+.emq { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem .8rem; margin: .5rem 0 .2rem; }
+.emq .q { border: 1.5px solid var(--line); border-radius: 10px; padding: .3rem .6rem .45rem; }
+.emq .qn { font-weight: 800; color: var(--accent-dark); font-size: .8rem; }
+.emq pre { margin: .2rem 0 .35rem; padding: .4rem .7rem; font-size: .76rem; line-height: 1.4; }
+.emq .ans { font-size: .85rem; }
+.emq .blank { min-width: 9em; }
+
+@media print {
+    .vsc, .dtm, .bmodel, .movies, .pins { break-inside: avoid; }
+    table.can-break { break-inside: auto; }
+    .emq .q { break-inside: avoid; }
+    .vsc { border: 1px solid #9ca3af; background: #fff; color: #111; }
+    .vsc-title, .vsc-act, .vsc-side, .vsc-tabs, .vsc-tabs .on, .vsc-side .on { background: #f1f1f4; color: #111; }
+    .vsc-side .h { color: #444; }
+    .vsc-tabs span { border-color: #d1d5db; color: #333; }
+    .vsc-code .t { color: #0b5c8a; } .vsc-code .p { color: #666; }
+    .vsc-panel { border-color: #d1d5db; color: #444; }
+    .vsc-mini { border-color: #d1d5db; } .vsc-mini i { background: #bbb; }
+    .vsc-status { background: #e5e7eb; color: #111; }
+    .pin { box-shadow: 0 0 0 1px #92400e; }
+    .dtm { background: #fff; color: #111; border: 1px solid #9ca3af; }
+    .dtm .tabs { background: #f1f1f4; border-color: #d1d5db; }
+    .dtm .tabs span { color: #444; } .dtm .tabs .on { color: #0b5c8a; box-shadow: inset 0 -2px 0 #0b5c8a; }
+    .dtm .tree { border-color: #d1d5db; }
+    .dtm .side-tabs { color: #444; } .dtm .side-tabs .on { color: #111; border-color: #0b5c8a; }
+    .dtm .sel { background: #e0e7ff; }
+    .dtm .t { color: #0b5c8a; } .dtm .pr { color: #7e22ce; } .dtm .v { color: #a3125a; } .dtm .m, .dtm .off-line { color: #666; }
+    .dtm .lb { color: #92400e; }
+    pre .ln.mk-a { background: #fef3c7; } pre .ln.mk-b { background: #dbeafe; }
+}
