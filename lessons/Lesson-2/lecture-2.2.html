@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 2.2 — DevTools: смотрим и меняем любой сайт</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body class="l-ru"
+      data-title-ru="Урок 2.2 — DevTools: смотрим и меняем любой сайт"
+      data-title-tm="Bölüm 2.2 — DevTools: islendik saýty görýäris we üýtgedýäris"
+      data-title-tr="Bölüm 2.2 — DevTools: herhangi bir siteyi inceliyor ve değiştiriyoruz"
+      data-title-en="Part 2.2 — DevTools: inspecting and changing any website">
+
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 2 · Инструменты разработчика</span><span data-l="tm">Sapak 2 · Programmistiň gurallary</span><span data-l="tr">Ders 2 · Geliştirici araçları</span><span data-l="en">Lesson 2 · Developer tools</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-2.1.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 2.1</a>
+        <a href="lecture-2.2.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 2.2</a>
+        <a href="lecture-2.3.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 2.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
+</header>
+
+<main class="viewport">
+<div class="deck"
+     data-label-ru="Занятие 2 · Урок 2.2 — DevTools: Elements и Styles"
+     data-label-tm="Sapak 2 · Bölüm 2.2 — DevTools: Elements we Styles"
+     data-label-tr="Ders 2 · Bölüm 2.2 — DevTools: Elements ve Styles"
+     data-label-en="Lesson 2 · Part 2.2 — DevTools: Elements and Styles">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">2.2</div>
+        <div class="cover-main">
+            <div class="kicker"><span data-l="ru">Занятие 2 · Урок 2 из 3</span><span data-l="tm">Sapak 2 · 3 bölümiň 2-njisi</span><span data-l="tr">Ders 2 · Bölüm 2 / 3</span><span data-l="en">Lesson 2 · Part 2 of 3</span></div>
+            <h1><span data-l="ru">DevTools: смотрим и меняем любой сайт</span><span data-l="tm">DevTools: islendik saýty görýäris we üýtgedýäris</span><span data-l="tr">DevTools: herhangi bir siteyi inceliyor ve değiştiriyoruz</span><span data-l="en">DevTools: inspecting and changing any website</span></h1>
+            <p class="lead" data-l="ru">Как устроена любая страница изнутри и как поменять её вид прямо в браузере.</p>
+            <p class="lead" data-l="tm">Islendik sahypanyň içi nähili gurlupdyr we onuň görnüşini gös-göni brauzerde nädip üýtgetmeli.</p>
+            <p class="lead" data-l="tr">Herhangi bir sayfanın içi nasıl kurulur ve görünümü doğrudan tarayıcıda nasıl değiştirilir.</p>
+            <p class="lead" data-l="en">How any page is built inside, and how to change its look right in the browser.</p>
+            <div class="goals">
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
+                <ul>
+                    <li><span data-l="ru">открывать DevTools тремя способами;</span><span data-l="tm">DevTools-y üç usul bilen açmak;</span><span data-l="tr">DevTools'u üç yolla açmak;</span><span data-l="en">open DevTools in three ways;</span></li>
+                    <li><span data-l="ru">читать дерево HTML во вкладке Elements;</span><span data-l="tm">Elements goýmasynda HTML agajyny okamak;</span><span data-l="tr">Elements sekmesinde HTML ağacını okumak;</span><span data-l="en">read the HTML tree in the Elements tab;</span></li>
+                    <li><span data-l="ru">менять стили в панели Styles;</span><span data-l="tm">Styles panelinde stilleri üýtgetmek;</span><span data-l="tr">Styles panelinde stilleri değiştirmek;</span><span data-l="en">change styles in the Styles panel;</span></li>
+                    <li><span data-l="ru">смотреть сайт как на телефоне и пользоваться Console.</span><span data-l="tm">saýta telefondaky ýaly seretmek we Console-y ulanmak.</span><span data-l="tr">siteyi telefondaki gibi görmek ve Console'u kullanmak.</span><span data-l="en">view a site as on a phone and use the Console.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Вспомним урок 2.1</span><span data-l="tm">2.1-nji bölümi ýatlalyň</span><span data-l="tr">Bölüm 2.1'i hatırlayalım</span><span data-l="en">Remember part 2.1</span></div>
+        <h2><span data-l="ru">🤔 Три быстрых вопроса</span><span data-l="tm">🤔 Üç çalt sorag</span><span data-l="tr">🤔 Üç hızlı soru</span><span data-l="en">🤔 Three quick questions</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Как открыть DevTools?</span><span data-l="tm">DevTools-y nädip açmaly?</span><span data-l="tr">DevTools nasıl açılır?</span><span data-l="en">How do you open DevTools?</span></div><div class="ans step"><kbd>F12</kbd></div></li>
+            <li><div class="q"><span data-l="ru">Изменения в DevTools сохраняются после обновления страницы?</span><span data-l="tm">DevTools-daky üýtgeşmeler sahypa täzelenenden soň saklanýarmy?</span><span data-l="tr">DevTools'taki değişiklikler sayfa yenilenince kalır mı?</span><span data-l="en">Do changes in DevTools stay after a page reload?</span></div><div class="ans step"><span data-l="ru">Нет, они временные.</span><span data-l="tm">Ýok, olar wagtlaýyn.</span><span data-l="tr">Hayır, geçicidir.</span><span data-l="en">No, they're temporary.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что делает <kbd>Ctrl</kbd>+<kbd>D</kbd> в VS Code?</span><span data-l="tm">VS Code-da <kbd>Ctrl</kbd>+<kbd>D</kbd> näme edýär?</span><span data-l="tr">VS Code'da <kbd>Ctrl</kbd>+<kbd>D</kbd> ne yapar?</span><span data-l="en">What does <kbd>Ctrl</kbd>+<kbd>D</kbd> do in VS Code?</span></div><div class="ans step"><span data-l="ru">Выделяет следующее такое же слово.</span><span data-l="tm">Indiki şeýle sözi saýlaýar.</span><span data-l="tr">Sonraki aynı kelimeyi seçer.</span><span data-l="en">Selects the next same word.</span></div></li>
+        </ol>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker">DevTools</div>
+        <h2><span data-l="ru">Заглянуть под капот любого сайта</span><span data-l="tm">Islendik saýtyň içine seretmek</span><span data-l="tr">Her sitenin kaputunun altına bakmak</span><span data-l="en">Look under the hood of any website</span></h2>
+        <p data-l="ru">Какой шрифт у Apple? Какие отступы у карточек на YouTube? Какого цвета кнопка у Google? DevTools покажут это за секунды.</p>
+        <p data-l="tm">Apple haýsy şrifti ulanýar? YouTube-daky kartoçkalaryň aralyklary nähili? Google-yň düwmesi haýsy reňkde? DevTools muny birnäçe sekuntda görkezer.</p>
+        <p data-l="tr">Apple hangi yazı tipini kullanıyor? YouTube'daki kartların boşlukları ne kadar? Google'ın düğmesi hangi renk? DevTools bunu saniyeler içinde gösterir.</p>
+        <p data-l="en">Which font does Apple use? How much spacing do YouTube's cards have? What colour is Google's button? DevTools shows it in seconds.</p>
+        <table>
+            <tr><th><span data-l="ru">Способ</span><span data-l="tm">Usul</span><span data-l="tr">Yol</span><span data-l="en">Way</span></th><th><span data-l="ru">Что нажать</span><span data-l="tm">Näme basmaly</span><span data-l="tr">Neye basılır</span><span data-l="en">What to press</span></th></tr>
+            <tr><td><span data-l="ru">Клавиша</span><span data-l="tm">Düwme</span><span data-l="tr">Tuş</span><span data-l="en">Key</span></td><td><kbd>F12</kbd></td></tr>
+            <tr><td><span data-l="ru">Сочетание клавиш</span><span data-l="tm">Düwmeleriň utgaşmasy</span><span data-l="tr">Kısayol</span><span data-l="en">Shortcut</span></td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd></td></tr>
+            <tr><td><span data-l="ru">Правый клик по элементу</span><span data-l="tm">Elementde sag düwme</span><span data-l="tr">Öğeye sağ tık</span><span data-l="en">Right-click an element</span></td><td><span data-l="ru">«Просмотреть код»</span><span data-l="tm">«Просмотреть код» (Inspect)</span><span data-l="tr">«İncele»</span><span data-l="en">«Inspect»</span></td></tr>
+            <tr><td><span data-l="ru">Сразу выбрать элемент</span><span data-l="tm">Elementi derrew saýlamak</span><span data-l="tr">Öğeyi hemen seçmek</span><span data-l="en">Pick an element right away</span></td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd></td></tr>
+        </table>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker">DevTools</div>
+        <h2><span data-l="ru">Окно DevTools: дерево слева, стили справа</span><span data-l="tm">DevTools penjiresi: çepde agaç, sagda stiller</span><span data-l="tr">DevTools penceresi: solda ağaç, sağda stiller</span><span data-l="en">The DevTools window: tree on the left, styles on the right</span></h2>
+        <div class="dt-wide">
+            <div class="tabs"><span class="on">Elements</span><span>Console</span><span>Sources</span><span>Network</span></div>
+            <div class="tree">
+                <div>▼ &lt;<span class="dt-t">html</span>&gt;</div>
+                <div class="i1">▶ &lt;<span class="dt-t">head</span>&gt;<span class="muted2">…</span>&lt;/<span class="dt-t">head</span>&gt;</div>
+                <div class="i1">▼ &lt;<span class="dt-t">body</span>&gt;</div>
+                <div class="i2 sel">&lt;<span class="dt-t">h1</span>&gt;<span data-l="ru">Привет!</span><span data-l="tm">Salam!</span><span data-l="tr">Merhaba!</span><span data-l="en">Hello!</span>&lt;/<span class="dt-t">h1</span>&gt;</div>
+                <div class="i2">&lt;<span class="dt-t">p</span>&gt;<span class="muted2">…</span>&lt;/<span class="dt-t">p</span>&gt;</div>
+                <div class="i2">▶ &lt;<span class="dt-t">ul</span>&gt;<span class="muted2">…</span>&lt;/<span class="dt-t">ul</span>&gt;</div>
+                <div class="i1">&lt;/<span class="dt-t">body</span>&gt;</div>
+                <div>&lt;/<span class="dt-t">html</span>&gt;</div>
+                <div class="tag-lb">↑ <span data-l="ru">дерево HTML</span><span data-l="tm">HTML agajy</span><span data-l="tr">HTML ağacı</span><span data-l="en">HTML tree</span></div>
+            </div>
+            <div class="side">
+                <div class="side-tabs"><span class="on">Styles</span><span>Computed</span><span>Layout</span></div>
+                <div><span class="muted2">element.style</span> {</div>
+                <div>}</div>
+                <div><span class="dt-t">h1</span> {</div>
+                <div class="i1"><span class="cbx"></span><span class="dt-p">color</span>: <span class="swatch" style="background:#e94560"></span><span class="dt-v">#e94560</span>;</div>
+                <div class="i1"><span class="cbx"></span><span class="dt-p">font-size</span>: <span class="dt-v">32px</span>;</div>
+                <div class="i1"><span class="cbx off"></span><span class="off-line">text-align: center;</span></div>
+                <div>}</div>
+                <div class="tag-lb">↑ <span data-l="ru">стили выбранного элемента</span><span data-l="tm">saýlanan elementiň stilleri</span><span data-l="tr">seçili öğenin stilleri</span><span data-l="en">styles of the selected element</span></div>
+            </div>
+        </div>
+        <p class="small muted"><span data-l="ru">Наведите мышку на строку в дереве — этот элемент подсветится на странице.</span><span data-l="tm">Agaçdaky setiriň üstüne siçany getiriň — bu element sahypada ýagtylanar.</span><span data-l="tr">Ağaçtaki bir satırın üzerine gelin — o öğe sayfada vurgulanır.</span><span data-l="en">Hover over a line in the tree — that element lights up on the page.</span></p>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker">Elements</div>
+        <h2><span data-l="ru">Что можно делать во вкладке Elements</span><span data-l="tm">Elements goýmasynda näme edip bolýar</span><span data-l="tr">Elements sekmesinde neler yapılabilir</span><span data-l="en">What you can do in the Elements tab</span></h2>
+        <ul class="icolist">
+            <li><span data-l="ru">🎯 <b>Выбрать элемент:</b> <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> и клик по странице.</span><span data-l="tm">🎯 <b>Elementi saýlamak:</b> <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> we sahypa basmak.</span><span data-l="tr">🎯 <b>Öğe seçmek:</b> <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> ve sayfaya tıklamak.</span><span data-l="en">🎯 <b>Pick an element:</b> <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> and click the page.</span></li>
+            <li><span data-l="ru">✏️ <b>Изменить текст:</b> двойной клик по тексту в дереве.</span><span data-l="tm">✏️ <b>Teksti üýtgetmek:</b> agaçdaky tekste iki gezek basmak.</span><span data-l="tr">✏️ <b>Metni değiştirmek:</b> ağaçtaki metne çift tıklamak.</span><span data-l="en">✏️ <b>Edit text:</b> double-click the text in the tree.</span></li>
+            <li><span data-l="ru">🏷️ <b>Изменить тег или атрибут:</b> двойной клик по нему.</span><span data-l="tm">🏷️ <b>Tegi ýa-da atributy üýtgetmek:</b> oňa iki gezek basmak.</span><span data-l="tr">🏷️ <b>Etiketi veya özniteliği değiştirmek:</b> üzerine çift tıklamak.</span><span data-l="en">🏷️ <b>Edit a tag or attribute:</b> double-click it.</span></li>
+            <li><span data-l="ru">🗑️ <b>Удалить элемент:</b> выбрать и нажать <kbd>Delete</kbd>.</span><span data-l="tm">🗑️ <b>Elementi pozmak:</b> saýlap, <kbd>Delete</kbd> basmak.</span><span data-l="tr">🗑️ <b>Öğeyi silmek:</b> seçip <kbd>Delete</kbd>'e basmak.</span><span data-l="en">🗑️ <b>Delete an element:</b> select it and press <kbd>Delete</kbd>.</span></li>
+            <li><span data-l="ru">↕️ <b>Поменять порядок:</b> перетащить строку мышкой.</span><span data-l="tm">↕️ <b>Tertibi üýtgetmek:</b> setiri siçan bilen süýräp geçirmek.</span><span data-l="tr">↕️ <b>Sırayı değiştirmek:</b> satırı fareyle sürüklemek.</span><span data-l="en">↕️ <b>Change the order:</b> drag a line with the mouse.</span></li>
+        </ul>
+        <div class="box important"><span data-l="ru">Всё это меняется только у вас и только до обновления страницы. Сам сайт вы не ломаете.</span><span data-l="tm">Bularyň hemmesi diňe sizde we diňe sahypa täzelenýänçä üýtgeýär. Saýtyň özüni döwmeýärsiňiz.</span><span data-l="tr">Bunların hepsi sadece sizde ve sadece sayfa yenilenene kadar değişir. Sitenin kendisini bozmazsınız.</span><span data-l="en">All of this changes only for you and only until the page is reloaded. You don't break the website itself.</span></div>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker">Elements</div>
+        <h2><span data-l="ru">Попробуем на новостном сайте</span><span data-l="tm">Habar saýtynda synap göreliň</span><span data-l="tr">Bir haber sitesinde deneyelim</span><span data-l="en">Let's try it on a news website</span></h2>
+        <div class="box try">
+            <span data-l="ru">Откройте любой новостной сайт и:</span><span data-l="tm">Islendik habar saýtyny açyň we:</span><span data-l="tr">Herhangi bir haber sitesi açın ve:</span><span data-l="en">Open any news website and:</span>
+            <ol>
+                <li><span data-l="ru">найдите главный заголовок через <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>;</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> bilen esasy sözbaşyny tapyň;</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> ile ana başlığı bulun;</span><span data-l="en">find the main heading with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>;</span></li>
+                <li><span data-l="ru">поменяйте его текст на что-нибудь смешное;</span><span data-l="tm">onuň tekstini gülkünç bir zada üýtgediň;</span><span data-l="tr">metnini komik bir şeyle değiştirin;</span><span data-l="en">change its text to something funny;</span></li>
+                <li><span data-l="ru">удалите рекламный баннер (<kbd>Delete</kbd>);</span><span data-l="tm">mahabat bannerini pozuň (<kbd>Delete</kbd>);</span><span data-l="tr">bir reklam bannerını silin (<kbd>Delete</kbd>);</span><span data-l="en">delete an advert banner (<kbd>Delete</kbd>);</span></li>
+                <li><span data-l="ru">найдите картинку и посмотрите её атрибуты <code>src</code> и <code>alt</code>.</span><span data-l="tm">bir suraty tapyň we onuň <code>src</code> we <code>alt</code> atributlaryna serediň.</span><span data-l="tr">bir resim bulun ve <code>src</code> ile <code>alt</code> özniteliklerine bakın.</span><span data-l="en">find an image and look at its <code>src</code> and <code>alt</code> attributes.</span></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide section">
+        <div class="kicker">Styles</div>
+        <h2><span data-l="ru">Меняем внешний вид в реальном времени</span><span data-l="tm">Daşky görnüşi şol bada üýtgedýäris</span><span data-l="tr">Görünümü canlı olarak değiştiriyoruz</span><span data-l="en">Changing the look in real time</span></h2>
+        <p data-l="ru">Справа от дерева — панель Styles: все CSS-правила выбранного элемента. Любое изменение сразу видно на странице.</p>
+        <p data-l="tm">Agajyň sagynda — Styles paneli: saýlanan elementiň ähli CSS düzgünleri. Islendik üýtgeşme sahypada derrew görünýär.</p>
+        <p data-l="tr">Ağacın sağında Styles paneli var: seçili öğenin tüm CSS kuralları. Her değişiklik sayfada hemen görünür.</p>
+        <p data-l="en">To the right of the tree is the Styles panel: all the CSS rules of the selected element. Any change shows up on the page right away.</p>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide">
+        <div class="kicker">Styles</div>
+        <h2><span data-l="ru">Как менять стили</span><span data-l="tm">Stilleri nädip üýtgetmeli</span><span data-l="tr">Stiller nasıl değiştirilir</span><span data-l="en">How to change styles</span></h2>
+        <div class="cols mid" style="grid-template-columns: 1.25fr 1fr;">
+            <ol class="chain">
+                <li><span><span data-l="ru">Выберите элемент на странице.</span><span data-l="tm">Sahypada element saýlaň.</span><span data-l="tr">Sayfada bir öğe seçin.</span><span data-l="en">Select an element on the page.</span></span></li>
+                <li><span><span data-l="ru">Кликните по значению свойства — и впишите новое.</span><span data-l="tm">Häsiýetiň bahasyna basyň — we täzesini ýazyň.</span><span data-l="tr">Bir özelliğin değerine tıklayın ve yenisini yazın.</span><span data-l="en">Click a property's value and type a new one.</span></span></li>
+                <li><span><span data-l="ru">Кликните по пустому месту в правиле — добавьте новое свойство.</span><span data-l="tm">Düzgündäki boş ýere basyň — täze häsiýet goşuň.</span><span data-l="tr">Kuraldaki boş bir yere tıklayın — yeni bir özellik ekleyin.</span><span data-l="en">Click an empty spot in a rule to add a new property.</span></span></li>
+                <li><span><span data-l="ru">Снимите галочку — свойство отключится.</span><span data-l="tm">Belligi aýyryň — häsiýet öçer.</span><span data-l="tr">İşareti kaldırın — özellik kapanır.</span><span data-l="en">Untick a box to switch a property off.</span></span></li>
+            </ol>
+            <div class="dt-wide" style="grid-template-columns: 1fr;">
+                <div class="tabs"><span class="on">Styles</span><span>Computed</span></div>
+                <div class="side">
+                    <div><span class="muted2">element.style</span> {</div>
+                    <div class="i1"><span class="cbx"></span><span class="dt-p">background</span>: <span class="swatch" style="background:#fef3c7"></span><span class="dt-v">#fef3c7</span>;</div>
+                    <div>}</div>
+                    <div><span class="dt-t">h1</span> {</div>
+                    <div class="i1"><span class="cbx"></span><span class="dt-p">color</span>: <span class="swatch" style="background:#e94560"></span><span class="dt-v">#e94560</span>;</div>
+                    <div class="i1"><span class="cbx"></span><span class="dt-p">font-size</span>: <span class="dt-v">32px</span>;</div>
+                    <div class="i1"><span class="cbx off"></span><span class="off-line">text-align: center;</span></div>
+                    <div>}</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker">Styles</div>
+        <h2><span data-l="ru">Что попробовать поменять</span><span data-l="tm">Nämäni üýtgedip görmeli</span><span data-l="tr">Neleri değiştirmeyi deneyin</span><span data-l="en">What to try changing</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Свойство</span><span data-l="tm">Häsiýet</span><span data-l="tr">Özellik</span><span data-l="en">Property</span></th><th><span data-l="ru">Что меняет</span><span data-l="tm">Nämäni üýtgedýär</span><span data-l="tr">Neyi değiştirir</span><span data-l="en">What it changes</span></th><th><span data-l="ru">Пример значения</span><span data-l="tm">Baha mysal</span><span data-l="tr">Örnek değer</span><span data-l="en">Example value</span></th></tr>
+            <tr><td><code>color</code></td><td><span data-l="ru">Цвет текста</span><span data-l="tm">Tekstiň reňki</span><span data-l="tr">Metin rengi</span><span data-l="en">Text colour</span></td><td><code>red</code>, <code>#ff0000</code></td></tr>
+            <tr><td><code>background-color</code></td><td><span data-l="ru">Цвет фона</span><span data-l="tm">Fonuň reňki</span><span data-l="tr">Arka plan rengi</span><span data-l="en">Background colour</span></td><td><code>yellow</code>, <code>#ffd700</code></td></tr>
+            <tr><td><code>font-size</code></td><td><span data-l="ru">Размер шрифта</span><span data-l="tm">Şriftiň ölçegi</span><span data-l="tr">Yazı boyutu</span><span data-l="en">Font size</span></td><td><code>24px</code></td></tr>
+            <tr><td><code>font-weight</code></td><td><span data-l="ru">Жирность</span><span data-l="tm">Galyňlyk</span><span data-l="tr">Kalınlık</span><span data-l="en">Weight</span></td><td><code>bold</code>, <code>700</code></td></tr>
+            <tr><td><code>padding</code></td><td><span data-l="ru">Внутренний отступ</span><span data-l="tm">Içki aralyk</span><span data-l="tr">İç boşluk</span><span data-l="en">Inner spacing</span></td><td><code>20px</code></td></tr>
+            <tr><td><code>margin</code></td><td><span data-l="ru">Внешний отступ</span><span data-l="tm">Daşky aralyk</span><span data-l="tr">Dış boşluk</span><span data-l="en">Outer spacing</span></td><td><code>10px</code></td></tr>
+            <tr><td><code>border</code></td><td><span data-l="ru">Рамка</span><span data-l="tm">Çarçuwa</span><span data-l="tr">Kenarlık</span><span data-l="en">Border</span></td><td><code>2px solid red</code></td></tr>
+            <tr><td><code>border-radius</code></td><td><span data-l="ru">Скругление углов</span><span data-l="tm">Burçlary tegelemek</span><span data-l="tr">Köşe yuvarlama</span><span data-l="en">Rounded corners</span></td><td><code>10px</code>, <code>50%</code></td></tr>
+            <tr><td><code>display</code></td><td><span data-l="ru">Спрятать элемент</span><span data-l="tm">Elementi gizlemek</span><span data-l="tr">Öğeyi gizlemek</span><span data-l="en">Hide the element</span></td><td><code>none</code></td></tr>
+        </table>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide">
+        <div class="kicker">Styles</div>
+        <h2><span data-l="ru">Два приёма, которые экономят время</span><span data-l="tm">Wagt tygşytlaýan iki usul</span><span data-l="tr">Zaman kazandıran iki ipucu</span><span data-l="en">Two time-saving tricks</span></h2>
+        <div class="cols">
+            <div class="card purple">
+                <div class="ico">🎨</div>
+                <h3><span data-l="ru">Палитра и пипетка</span><span data-l="tm">Reňk saýlaýjy we pipetka</span><span data-l="tr">Renk seçici ve damlalık</span><span data-l="en">Colour picker and eyedropper</span></h3>
+                <span data-l="ru">Кликните по цветному квадратику рядом с цветом — откроется палитра. Пипеткой можно взять цвет с любого места экрана.</span><span data-l="tm">Reňkiň ýanyndaky reňkli inedördül şekile basyň — reňk saýlaýjy açylar. Pipetka bilen ekranyň islendik ýerinden reňk alyp bolýar.</span><span data-l="tr">Bir rengin yanındaki renkli kareye tıklayın — renk seçici açılır. Damlalıkla ekranın herhangi bir yerinden renk alabilirsiniz.</span><span data-l="en">Click the coloured square next to a colour and the picker opens. With the eyedropper you can take a colour from anywhere on the screen.</span>
+            </div>
+            <div class="card blue">
+                <div class="ico">⬆️⬇️</div>
+                <h3><span data-l="ru">Стрелки для чисел</span><span data-l="tm">Sanlar üçin oklar</span><span data-l="tr">Sayılar için oklar</span><span data-l="en">Arrows for numbers</span></h3>
+                <span data-l="ru">Встаньте на число и нажимайте <kbd>↑</kbd> / <kbd>↓</kbd>: шаг 1. С <kbd>Shift</kbd> шаг 10, с <kbd>Alt</kbd> — 0,1.</span><span data-l="tm">Sanyň üstünde durup <kbd>↑</kbd> / <kbd>↓</kbd> basyň: ädim 1. <kbd>Shift</kbd> bilen ädim 10, <kbd>Alt</kbd> bilen — 0,1.</span><span data-l="tr">Bir sayının üzerindeyken <kbd>↑</kbd> / <kbd>↓</kbd>'ye basın: adım 1. <kbd>Shift</kbd> ile adım 10, <kbd>Alt</kbd> ile 0,1.</span><span data-l="en">Put the cursor on a number and press <kbd>↑</kbd> / <kbd>↓</kbd>: step 1. With <kbd>Shift</kbd> the step is 10, with <kbd>Alt</kbd> it's 0.1.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker">Styles</div>
+        <h2><span data-l="ru">Пять изменений — и совсем другой вид</span><span data-l="tm">Bäş üýtgeşme — we bütinleý başga görnüş</span><span data-l="tr">Beş değişiklik — bambaşka bir görünüm</span><span data-l="en">Five changes — a completely different look</span></h2>
+        <div class="cols mid">
+            <div>
+                <div class="lab bad"><span data-l="ru">До</span><span data-l="tm">Öň</span><span data-l="tr">Önce</span><span data-l="en">Before</span></div>
+                <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page"><h2 style="margin-top:0;"><span data-l="ru">Заголовок статьи</span><span data-l="tm">Makalanyň sözbaşysy</span><span data-l="tr">Makale başlığı</span><span data-l="en">Article title</span></h2><p><span data-l="ru">Обычный текст без стилей.</span><span data-l="tm">Stilsiz adaty tekst.</span><span data-l="tr">Stilsiz normal metin.</span><span data-l="en">Plain text with no styles.</span></p></div>
+                </div>
+            </div>
+            <div>
+                <div class="lab good"><span data-l="ru">После</span><span data-l="tm">Soň</span><span data-l="tr">Sonra</span><span data-l="en">After</span></div>
+                <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page" style="padding:16px;"><div style="background:#fef3c7;color:#92400e;padding:16px 20px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.15);font-family:Arial,sans-serif;"><h2 style="margin:0 0 6px;color:#92400e;font-family:Arial,sans-serif;"><span data-l="ru">Заголовок статьи</span><span data-l="tm">Makalanyň sözbaşysy</span><span data-l="tr">Makale başlığı</span><span data-l="en">Article title</span></h2><p style="margin:0;"><span data-l="ru">Обычный текст без стилей.</span><span data-l="tm">Stilsiz adaty tekst.</span><span data-l="tr">Stilsiz normal metin.</span><span data-l="en">Plain text with no styles.</span></p></div></div>
+                </div>
+            </div>
+        </div>
+        <p class="small"><span data-l="ru">Тот же HTML — в DevTools поменяли пять свойств:</span><span data-l="tm">Şol bir HTML — DevTools-da bäş häsiýet üýtgedildi:</span><span data-l="tr">Aynı HTML — DevTools'ta beş özellik değiştirildi:</span><span data-l="en">The same HTML — five properties were changed in DevTools:</span> <code>background</code> <code>color</code> <code>padding</code> <code>border-radius</code> <code>box-shadow</code></p>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker">Computed</div>
+        <h2><span data-l="ru">Вкладка Computed и модель блока</span><span data-l="tm">Computed goýmasy we blok modeli</span><span data-l="tr">Computed sekmesi ve kutu modeli</span><span data-l="en">The Computed tab and the box model</span></h2>
+        <div class="cols mid">
+            <div>
+                <p data-l="ru"><b>Computed</b> показывает итоговые стили элемента — после всех правил CSS. Там же схема: содержимое, внутренний отступ (<code>padding</code>), рамка (<code>border</code>), внешний отступ (<code>margin</code>).</p>
+                <p data-l="tm"><b>Computed</b> elementiň ahyrky stillerini görkezýär — ähli CSS düzgünlerinden soň. Şol ýerde shema hem bar: mazmun, içki aralyk (<code>padding</code>), çarçuwa (<code>border</code>), daşky aralyk (<code>margin</code>).</p>
+                <p data-l="tr"><b>Computed</b>, öğenin son stillerini gösterir — tüm CSS kurallarından sonra. Orada bir şema da var: içerik, iç boşluk (<code>padding</code>), kenarlık (<code>border</code>), dış boşluk (<code>margin</code>).</p>
+                <p data-l="en"><b>Computed</b> shows the element's final styles — after all CSS rules. There's also a diagram: content, inner spacing (<code>padding</code>), <code>border</code>, outer spacing (<code>margin</code>).</p>
+                <p class="mt small muted" data-l="ru">Наведите мышку на любой слой — он подсветится на странице. Подробно — на занятии 7.</p>
+                <p class="mt small muted" data-l="tm">Islendik gatlagyň üstüne siçany getiriň — ol sahypada ýagtylanar. Jikme-jik — 7-nji sapakda.</p>
+                <p class="mt small muted" data-l="tr">Herhangi bir katmanın üzerine gelin — sayfada vurgulanır. Ayrıntılar 7. derste.</p>
+                <p class="mt small muted" data-l="en">Hover over any layer and it lights up on the page. More in lesson 7.</p>
+            </div>
+            <div class="boxmodel">
+                <div class="bm m"><span class="lbl">margin</span>
+                    <div class="bm b"><span class="lbl">border</span>
+                        <div class="bm pd"><span class="lbl">padding</span>
+                            <div class="c">300 × 200</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Ответьте устно</span><span data-l="tm">✅ Dilden jogap beriň</span><span data-l="tr">✅ Sözlü cevaplayın</span><span data-l="en">✅ Answer out loud</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Что показывает вкладка Elements?</span><span data-l="tm">Elements goýmasy nämäni görkezýär?</span><span data-l="tr">Elements sekmesi neyi gösterir?</span><span data-l="en">What does the Elements tab show?</span></div><div class="ans step"><span data-l="ru">HTML-структуру страницы в виде дерева.</span><span data-l="tm">Sahypanyň HTML gurluşyny agaç görnüşinde.</span><span data-l="tr">Sayfanın HTML yapısını ağaç şeklinde.</span><span data-l="en">The page's HTML structure as a tree.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как выбрать элемент на странице?</span><span data-l="tm">Sahypada elementi nädip saýlamaly?</span><span data-l="tr">Sayfada bir öğe nasıl seçilir?</span><span data-l="en">How do you pick an element on the page?</span></div><div class="ans step"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> <span data-l="ru">и клик по нему.</span><span data-l="tm">we oňa basmak.</span><span data-l="tr">ve üzerine tıklamak.</span><span data-l="en">and click it.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как поменять CSS в DevTools?</span><span data-l="tm">DevTools-da CSS-i nädip üýtgetmeli?</span><span data-l="tr">DevTools'ta CSS nasıl değiştirilir?</span><span data-l="en">How do you change CSS in DevTools?</span></div><div class="ans step"><span data-l="ru">Кликнуть по значению в панели Styles и вписать новое.</span><span data-l="tm">Styles panelinde baha basyp, täzesini ýazmak.</span><span data-l="tr">Styles panelinde bir değere tıklayıp yenisini yazmak.</span><span data-l="en">Click a value in the Styles panel and type a new one.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как спрятать элемент через Styles?</span><span data-l="tm">Styles arkaly elementi nädip gizlemeli?</span><span data-l="tr">Styles ile bir öğe nasıl gizlenir?</span><span data-l="en">How do you hide an element with Styles?</span></div><div class="ans step"><code>display: none</code></div></li>
+            <li><div class="q"><span data-l="ru">Как менять число стрелками с шагом 10?</span><span data-l="tm">Sany oklar bilen 10 ädim bilen nädip üýtgetmeli?</span><span data-l="tr">Bir sayı oklarla 10'ar 10'ar nasıl değiştirilir?</span><span data-l="en">How do you change a number with the arrows in steps of 10?</span></div><div class="ans step"><kbd>Shift</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd></div></li>
+        </ol>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide section">
+        <div class="kicker"><span data-l="ru">Продвинутые приёмы</span><span data-l="tm">Ösen usullar</span><span data-l="tr">İleri teknikler</span><span data-l="en">Advanced tricks</span></div>
+        <h2><span data-l="ru">Ещё три суперспособности DevTools</span><span data-l="tm">DevTools-yň ýene üç gudraty</span><span data-l="tr">DevTools'un üç süper gücü daha</span><span data-l="en">Three more DevTools superpowers</span></h2>
+        <div class="road">
+            <span><span data-l="ru">📱 Режим устройства</span><span data-l="tm">📱 Enjam režimi</span><span data-l="tr">📱 Cihaz modu</span><span data-l="en">📱 Device mode</span></span>
+            <span>⌨️ Console</span>
+            <span><span data-l="ru">📸 Скриншот элемента</span><span data-l="tm">📸 Elementiň suraty</span><span data-l="tr">📸 Öğe görüntüsü</span><span data-l="en">📸 Element screenshot</span></span>
+        </div>
+    </section>
+
+    <!-- 15 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Продвинутые приёмы</span><span data-l="tm">Ösen usullar</span><span data-l="tr">İleri teknikler</span><span data-l="en">Advanced tricks</span></div>
+        <h2><span data-l="ru">Режим устройства: сайт как на телефоне</span><span data-l="tm">Enjam režimi: saýt telefondaky ýaly</span><span data-l="tr">Cihaz modu: site telefondaki gibi</span><span data-l="en">Device mode: the site as on a phone</span></h2>
+        <div class="cols mid" style="grid-template-columns: 1.5fr 1fr;">
+            <div class="stack">
+                <ol class="chain">
+                    <li><span><span data-l="ru">Откройте DevTools и нажмите <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> (или значок 📱).</span><span data-l="tm">DevTools-y açyň we <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> basyň (ýa-da 📱 nyşany).</span><span data-l="tr">DevTools'u açın ve <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>'ye basın (veya 📱 simgesi).</span><span data-l="en">Open DevTools and press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> (or the 📱 icon).</span></span></li>
+                    <li><span><span data-l="ru">Выберите устройство в списке вверху: iPhone, iPad, Samsung…</span><span data-l="tm">Ýokardaky sanawdan enjamy saýlaň: iPhone, iPad, Samsung…</span><span data-l="tr">Üstteki listeden bir cihaz seçin: iPhone, iPad, Samsung…</span><span data-l="en">Choose a device in the list at the top: iPhone, iPad, Samsung…</span></span></li>
+                    <li><span><span data-l="ru">Или впишите ширину экрана вручную.</span><span data-l="tm">Ýa-da ekranyň inini el bilen ýazyň.</span><span data-l="tr">Ya da ekran genişliğini elle yazın.</span><span data-l="en">Or type the screen width yourself.</span></span></li>
+                </ol>
+                <div class="box course"><span data-l="ru">Этот режим понадобится в модуле «Адаптивный дизайн». Пока просто знайте, что он есть.</span><span data-l="tm">Bu režim «Adaptiw dizaýn» modulynda gerek bolar. Häzirlikçe onuň bardygyny biliň.</span><span data-l="tr">Bu mod «Duyarlı tasarım» modülünde lazım olacak. Şimdilik var olduğunu bilmeniz yeter.</span><span data-l="en">You'll need this mode in the «Responsive design» module. For now, just know it exists.</span></div>
+            </div>
+            <div class="phone" style="margin:0 auto;">
+                <div class="ph-bar"></div>
+                <div class="ph-page">
+                    <h1><span data-l="ru">Мои фильмы</span><span data-l="tm">Filmlerim</span><span data-l="tr">Filmlerim</span><span data-l="en">My films</span></h1>
+                    <div class="ph-card"><b>Interstellar</b>2014</div>
+                    <div class="ph-card"><b>Inception</b>2010</div>
+                    <div class="ph-card"><b>The Matrix</b>1999</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 16 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Продвинутые приёмы</span><span data-l="tm">Ösen usullar</span><span data-l="tr">İleri teknikler</span><span data-l="en">Advanced tricks</span></div>
+        <h2><span data-l="ru">Console: полезные команды</span><span data-l="tm">Console: peýdaly buýruklar</span><span data-l="tr">Console: faydalı komutlar</span><span data-l="en">Console: useful commands</span></h2>
+        <pre data-lang="js" class="sm" data-l="ru">
+// Обвести все ссылки красной рамкой
+document.querySelectorAll('a').forEach(a => a.style.border = '2px solid red');
+
+// Сколько картинок на странице?
+document.querySelectorAll('img').length;
+
+// Разрешить менять любой текст прямо на странице
+document.designMode = 'on';</pre>
+        <pre data-lang="js" class="sm" data-l="tm">
+// Ähli baglanyşyklary gyzyl çarçuwa bilen tegelemek
+document.querySelectorAll('a').forEach(a => a.style.border = '2px solid red');
+
+// Sahypada näçe surat bar?
+document.querySelectorAll('img').length;
+
+// Sahypadaky islendik teksti gös-göni üýtgetmäge rugsat bermek
+document.designMode = 'on';</pre>
+        <pre data-lang="js" class="sm" data-l="tr">
+// Tüm bağlantıları kırmızı çerçeveyle işaretle
+document.querySelectorAll('a').forEach(a => a.style.border = '2px solid red');
+
+// Sayfada kaç resim var?
+document.querySelectorAll('img').length;
+
+// Sayfadaki her metni doğrudan düzenlemeye izin ver
+document.designMode = 'on';</pre>
+        <pre data-lang="js" class="sm" data-l="en">
+// Outline all links with a red border
+document.querySelectorAll('a').forEach(a => a.style.border = '2px solid red');
+
+// How many images are on the page?
+document.querySelectorAll('img').length;
+
+// Let you edit any text right on the page
+document.designMode = 'on';</pre>
+        <div class="box try"><span data-l="ru">Введите <code>document.designMode = 'on'</code> и кликайте по любому тексту на странице: его можно править, как в Word. Выключить: <code>document.designMode = 'off'</code>.</span><span data-l="tm"><code>document.designMode = 'on'</code> ýazyň we sahypadaky islendik tekste basyň: ony Word-daky ýaly düzedip bolýar. Öçürmek: <code>document.designMode = 'off'</code>.</span><span data-l="tr"><code>document.designMode = 'on'</code> yazın ve sayfadaki herhangi bir metne tıklayın: Word'deki gibi düzenlenebilir. Kapatmak için: <code>document.designMode = 'off'</code>.</span><span data-l="en">Type <code>document.designMode = 'on'</code> and click any text on the page: you can edit it like in Word. To switch it off: <code>document.designMode = 'off'</code>.</span></div>
+    </section>
+
+    <!-- 17 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Продвинутые приёмы</span><span data-l="tm">Ösen usullar</span><span data-l="tr">İleri teknikler</span><span data-l="en">Advanced tricks</span></div>
+        <h2><span data-l="ru">Скриншот элемента и учёба у других</span><span data-l="tm">Elementiň suraty we başgalardan öwrenmek</span><span data-l="tr">Öğe görüntüsü ve başkalarından öğrenmek</span><span data-l="en">Element screenshots and learning from others</span></h2>
+        <ol class="chain">
+            <li><span><span data-l="ru">Правый клик по строке в Elements → <b>Capture node screenshot</b> — картинка элемента скачается сама.</span><span data-l="tm">Elements-däki setirde sag düwme → <b>Capture node screenshot</b> — elementiň suraty özi ýüklener.</span><span data-l="tr">Elements'te bir satıra sağ tık → <b>Capture node screenshot</b> — öğenin resmi kendiliğinden iner.</span><span data-l="en">Right-click a line in Elements → <b>Capture node screenshot</b> — the element's picture downloads by itself.</span></span></li>
+        </ol>
+        <div class="box real"><span data-l="ru">Разработчики постоянно смотрят, как сделаны сайты, которые им нравятся: выбирают элемент, изучают его стили и пробуют похожее у себя. Это нормальная часть работы.</span><span data-l="tm">Programmistler halaýan saýtlarynyň nähili ýasalandygyna hemişe seredýärler: elementi saýlaýarlar, onuň stillerini öwrenýärler we özlerinde meňzeşini synap görýärler. Bu işiň adaty bölegi.</span><span data-l="tr">Geliştiriciler beğendikleri sitelerin nasıl yapıldığına sürekli bakar: bir öğe seçer, stillerini inceler ve benzerini kendi işlerinde dener. Bu, işin normal bir parçasıdır.</span><span data-l="en">Developers constantly look at how the websites they like are built: they pick an element, study its styles and try something similar in their own work. That's a normal part of the job.</span></div>
+    </section>
+
+    <!-- 18 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Итоги урока 2.2</span><span data-l="tm">2.2-nji bölümiň jemi</span><span data-l="tr">Bölüm 2.2 özeti</span><span data-l="en">Summary of part 2.2</span></div>
+        <h2><span data-l="ru">📋 Что мы узнали</span><span data-l="tm">📋 Nämeleri öwrendik</span><span data-l="tr">📋 Neler öğrendik</span><span data-l="en">📋 What we learned</span></h2>
+        <div class="cols">
+            <ul class="sum">
+                <li><span data-l="ru">DevTools: <kbd>F12</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd>, правый клик → «Просмотреть код». Выбор элемента — <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>.</span><span data-l="tm">DevTools: <kbd>F12</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd>, sag düwme → «Просмотреть код» (Inspect). Element saýlamak — <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>.</span><span data-l="tr">DevTools: <kbd>F12</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd>, sağ tık → «İncele». Öğe seçmek — <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>.</span><span data-l="en">DevTools: <kbd>F12</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd>, right-click → «Inspect». Pick an element — <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>.</span></li>
+                <li><span data-l="ru"><b>Elements</b> — дерево HTML: меняем текст и теги, удаляем и переставляем элементы.</span><span data-l="tm"><b>Elements</b> — HTML agajy: teksti we tegleri üýtgedýäris, elementleri pozýarys we ýerini çalyşýarys.</span><span data-l="tr"><b>Elements</b> — HTML ağacı: metni ve etiketleri değiştirir, öğeleri siler ve yerlerini değiştiririz.</span><span data-l="en"><b>Elements</b> — the HTML tree: we change text and tags, delete and rearrange elements.</span></li>
+                <li><span data-l="ru"><b>Styles</b> — CSS элемента: меняем значения, добавляем свойства, выключаем галочкой.</span><span data-l="tm"><b>Styles</b> — elementiň CSS-i: bahalary üýtgedýäris, häsiýet goşýarys, bellik bilen öçürýäris.</span><span data-l="tr"><b>Styles</b> — öğenin CSS'i: değerleri değiştirir, özellik ekler, işaretle kapatırız.</span><span data-l="en"><b>Styles</b> — the element's CSS: we change values, add properties, switch them off with a tick box.</span></li>
+            </ul>
+            <ul class="sum">
+                <li><span data-l="ru">Палитра, пипетка и стрелки <kbd>↑</kbd>/<kbd>↓</kbd> для чисел.</span><span data-l="tm">Reňk saýlaýjy, pipetka we sanlar üçin <kbd>↑</kbd>/<kbd>↓</kbd> oklar.</span><span data-l="tr">Renk seçici, damlalık ve sayılar için <kbd>↑</kbd>/<kbd>↓</kbd> okları.</span><span data-l="en">The colour picker, the eyedropper and <kbd>↑</kbd>/<kbd>↓</kbd> for numbers.</span></li>
+                <li><span data-l="ru"><b>Computed</b> — итоговые стили и модель блока.</span><span data-l="tm"><b>Computed</b> — ahyrky stiller we blok modeli.</span><span data-l="tr"><b>Computed</b> — son stiller ve kutu modeli.</span><span data-l="en"><b>Computed</b> — final styles and the box model.</span></li>
+                <li><span data-l="ru"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> — режим устройства; <b>Console</b> — команды JavaScript.</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> — enjam režimi; <b>Console</b> — JavaScript buýruklary.</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> — cihaz modu; <b>Console</b> — JavaScript komutları.</span><span data-l="en"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> — device mode; <b>Console</b> — JavaScript commands.</span></li>
+            </ul>
+        </div>
+        <div class="next-up"><span data-l="ru">Дальше, урок 2.3 → практика: <b>делаем страницу и меняем её в DevTools</b></span><span data-l="tm">Indiki, 2.3-nji bölüm → amaly iş: <b>sahypa ýasaýarys we ony DevTools-da üýtgedýäris</b></span><span data-l="tr">Sırada Bölüm 2.3 → uygulama: <b>bir sayfa yapıp DevTools'ta değiştiriyoruz</b></span><span data-l="en">Next, part 2.3 → practice: <b>build a page and change it in DevTools</b></span></div>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

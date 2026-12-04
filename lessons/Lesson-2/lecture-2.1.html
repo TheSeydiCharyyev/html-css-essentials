@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 2.1 — VS Code на максимум</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body class="l-ru"
+      data-title-ru="Урок 2.1 — VS Code на максимум"
+      data-title-tm="Bölüm 2.1 — VS Code-dan doly peýdalanmak"
+      data-title-tr="Bölüm 2.1 — VS Code'u sonuna kadar kullanmak"
+      data-title-en="Part 2.1 — Getting the most out of VS Code">
+
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 2 · Инструменты разработчика</span><span data-l="tm">Sapak 2 · Programmistiň gurallary</span><span data-l="tr">Ders 2 · Geliştirici araçları</span><span data-l="en">Lesson 2 · Developer tools</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-2.1.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 2.1</a>
+        <a href="lecture-2.2.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 2.2</a>
+        <a href="lecture-2.3.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 2.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
+</header>
+
+<main class="viewport">
+<div class="deck"
+     data-label-ru="Занятие 2 · Урок 2.1 — VS Code: клавиши, Emmet, расширения"
+     data-label-tm="Sapak 2 · Bölüm 2.1 — VS Code: düwmeler, Emmet, giňeltmeler"
+     data-label-tr="Ders 2 · Bölüm 2.1 — VS Code: kısayollar, Emmet, eklentiler"
+     data-label-en="Lesson 2 · Part 2.1 — VS Code: shortcuts, Emmet, extensions">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">2.1</div>
+        <div class="cover-main">
+            <div class="kicker"><span data-l="ru">Занятие 2 · Урок 1 из 3</span><span data-l="tm">Sapak 2 · 3 bölümiň 1-njisi</span><span data-l="tr">Ders 2 · Bölüm 1 / 3</span><span data-l="en">Lesson 2 · Part 1 of 3</span></div>
+            <h1><span data-l="ru">VS Code на максимум</span><span data-l="tm">VS Code-dan doly peýdalanmak</span><span data-l="tr">VS Code'u sonuna kadar kullanmak</span><span data-l="en">Getting the most out of VS Code</span></h1>
+            <p class="lead" data-l="ru">Горячие клавиши, несколько курсоров, Emmet и расширения — чтобы писать HTML в разы быстрее.</p>
+            <p class="lead" data-l="tm">Çalt düwmeler, birnäçe kursor, Emmet we giňeltmeler — HTML-i birnäçe esse çalt ýazmak üçin.</p>
+            <p class="lead" data-l="tr">Klavye kısayolları, çoklu imleç, Emmet ve eklentiler — HTML'i kat kat hızlı yazmak için.</p>
+            <p class="lead" data-l="en">Keyboard shortcuts, multiple cursors, Emmet and extensions — to write HTML many times faster.</p>
+            <div class="goals">
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
+                <ul>
+                    <li><span data-l="ru">ориентироваться в окне VS Code;</span><span data-l="tm">VS Code penjiresinde ugur tapmak;</span><span data-l="tr">VS Code penceresinde yolunuzu bulmak;</span><span data-l="en">find your way around the VS Code window;</span></li>
+                    <li><span data-l="ru">работать горячими клавишами и несколькими курсорами;</span><span data-l="tm">çalt düwmeler we birnäçe kursor bilen işlemek;</span><span data-l="tr">kısayollar ve çoklu imleçle çalışmak;</span><span data-l="en">work with shortcuts and multiple cursors;</span></li>
+                    <li><span data-l="ru">набирать HTML с помощью Emmet;</span><span data-l="tm">Emmet arkaly HTML ýazmak;</span><span data-l="tr">Emmet ile HTML yazmak;</span><span data-l="en">type HTML with Emmet;</span></li>
+                    <li><span data-l="ru">настроить Live Server, Prettier и сам VS Code.</span><span data-l="tm">Live Server-i, Prettier-i we VS Code-yň özüni sazlamak.</span><span data-l="tr">Live Server'ı, Prettier'ı ve VS Code'un kendisini ayarlamak.</span><span data-l="en">set up Live Server, Prettier and VS Code itself.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Вспомним занятие 1</span><span data-l="tm">1-nji sapagy ýatlalyň</span><span data-l="tr">Ders 1'i hatırlayalım</span><span data-l="en">Remember lesson 1</span></div>
+        <h2><span data-l="ru">🤔 Три быстрых вопроса</span><span data-l="tm">🤔 Üç çalt sorag</span><span data-l="tr">🤔 Üç hızlı soru</span><span data-l="en">🤔 Three quick questions</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Где видимое содержимое страницы: в <code>&lt;head&gt;</code> или в <code>&lt;body&gt;</code>?</span><span data-l="tm">Sahypanyň görünýän mazmuny nirede: <code>&lt;head&gt;</code>-de ýa-da <code>&lt;body&gt;</code>-de?</span><span data-l="tr">Sayfanın görünen içeriği nerede: <code>&lt;head&gt;</code>'de mi, <code>&lt;body&gt;</code>'de mi?</span><span data-l="en">Where is the visible content of a page: in <code>&lt;head&gt;</code> or in <code>&lt;body&gt;</code>?</span></div><div class="ans step"><span data-l="ru">В</span><span data-l="tm">Şu ýerde:</span><span data-l="tr">Burada:</span><span data-l="en">In</span> <code>&lt;body&gt;</code>.</div></li>
+            <li><div class="q"><span data-l="ru">Что делает Live Server?</span><span data-l="tm">Live Server näme edýär?</span><span data-l="tr">Live Server ne yapar?</span><span data-l="en">What does Live Server do?</span></div><div class="ans step"><span data-l="ru">Сам обновляет страницу в браузере после сохранения.</span><span data-l="tm">Ýatda saklanandan soň brauzerdäki sahypany özi täzeleýär.</span><span data-l="tr">Kaydettikten sonra tarayıcıdaki sayfayı kendisi yeniler.</span><span data-l="en">Refreshes the page in the browser by itself after you save.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как за секунду создать шаблон страницы?</span><span data-l="tm">Sahypanyň şablonyny bir sekuntda nädip döretmeli?</span><span data-l="tr">Bir saniyede sayfa şablonu nasıl oluşturulur?</span><span data-l="en">How do you create a page template in a second?</span></div><div class="ans step"><kbd>!</kbd> + <kbd>Tab</kbd></div></li>
+        </ol>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker">VS Code</div>
+        <h2><span data-l="ru">Из чего состоит окно VS Code</span><span data-l="tm">VS Code penjiresi nämelerden ybarat</span><span data-l="tr">VS Code penceresi nelerden oluşur</span><span data-l="en">What the VS Code window is made of</span></h2>
+        <div class="cols mid" style="grid-template-columns: 1.2fr 1fr;">
+            <div class="ui">
+                <div class="ui-title">index.html — my-site — Visual Studio Code</div>
+                <div class="ui-main">
+                    <div class="ui-act"><span>📄</span><span>🔍</span><span>🧩</span><b class="n" style="right:auto;left:10px;top:auto;bottom:10px;">1</b></div>
+                    <div class="ui-side"><div class="h">EXPLORER</div><div>▾ MY-SITE</div><div class="on">&lt;&gt; index.html</div><div># style.css</div><b class="n" style="top:auto;bottom:10px;">2</b></div>
+                    <div class="ui-ed">
+                        <div class="ui-tabs"><span class="on">index.html</span><span>style.css</span><b class="n" style="top:4px;">3</b></div>
+                        <div class="ui-code"><span style="color:#808080">&lt;</span><span style="color:#569cd6">body</span><span style="color:#808080">&gt;</span>
+  <span style="color:#808080">&lt;</span><span style="color:#569cd6">h1</span><span style="color:#808080">&gt;</span>Hello!<span style="color:#808080">&lt;/</span><span style="color:#569cd6">h1</span><span style="color:#808080">&gt;</span>
+  <span style="color:#808080">&lt;</span><span style="color:#569cd6">p</span><span style="color:#808080">&gt;</span>Text<span style="color:#808080">&lt;/</span><span style="color:#569cd6">p</span><span style="color:#808080">&gt;</span>
+<span style="color:#808080">&lt;/</span><span style="color:#569cd6">body</span><span style="color:#808080">&gt;</span><b class="n">4</b></div>
+                        <div class="ui-panel">TERMINAL · PROBLEMS · OUTPUT<b class="n">6</b></div>
+                    </div>
+                    <div class="ui-mini"><i></i><i style="width:60%"></i><i></i><i style="width:40%"></i><b class="n" style="right:4px;top:auto;bottom:10px;">5</b></div>
+                </div>
+                <div class="ui-status"><span>Ln 2, Col 9</span><span>HTML</span><span>Go Live</span><b class="n">7</b></div>
+            </div>
+            <ol class="legend-n">
+                <li><span class="n">1</span><span><span data-l="ru">Панель действий — переключает разделы</span><span data-l="tm">Hereket paneli — bölümleri çalyşýar</span><span data-l="tr">Etkinlik çubuğu — bölümler arasında geçiş</span><span data-l="en">Activity bar — switches sections</span></span></li>
+                <li><span class="n">2</span><span><span data-l="ru">Explorer — файлы и папки проекта</span><span data-l="tm">Explorer — taslamanyň faýllary we bukjalary</span><span data-l="tr">Explorer — projenin dosya ve klasörleri</span><span data-l="en">Explorer — the project's files and folders</span></span></li>
+                <li><span class="n">3</span><span><span data-l="ru">Вкладки открытых файлов</span><span data-l="tm">Açyk faýllaryň goýmalary</span><span data-l="tr">Açık dosyaların sekmeleri</span><span data-l="en">Tabs of open files</span></span></li>
+                <li><span class="n">4</span><span><span data-l="ru">Редактор — здесь пишем код</span><span data-l="tm">Redaktor — kody şu ýerde ýazýarys</span><span data-l="tr">Editör — kodu burada yazarız</span><span data-l="en">Editor — where we write code</span></span></li>
+                <li><span class="n">5</span><span><span data-l="ru">Миникарта — весь файл в уменьшенном виде</span><span data-l="tm">Minikarta — tutuş faýl kiçeldilen görnüşde</span><span data-l="tr">Mini harita — tüm dosyanın küçük hâli</span><span data-l="en">Minimap — the whole file in miniature</span></span></li>
+                <li><span class="n">6</span><span><span data-l="ru">Нижняя панель: терминал, ошибки</span><span data-l="tm">Aşaky panel: terminal, ýalňyşlar</span><span data-l="tr">Alt panel: terminal, sorunlar</span><span data-l="en">Bottom panel: terminal, problems</span></span></li>
+                <li><span class="n">7</span><span><span data-l="ru">Строка состояния: язык файла, Go Live</span><span data-l="tm">Ýagdaý setiri: faýlyň dili, Go Live</span><span data-l="tr">Durum çubuğu: dosya dili, Go Live</span><span data-l="en">Status bar: file language, Go Live</span></span></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker">VS Code</div>
+        <h2><span data-l="ru">Панель действий: три главных раздела</span><span data-l="tm">Hereket paneli: üç esasy bölüm</span><span data-l="tr">Etkinlik çubuğu: üç ana bölüm</span><span data-l="en">The activity bar: three main sections</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Раздел</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Section</span></th><th><span data-l="ru">Клавиши</span><span data-l="tm">Düwmeler</span><span data-l="tr">Tuşlar</span><span data-l="en">Keys</span></th><th><span data-l="ru">Что там</span><span data-l="tm">Onda näme bar</span><span data-l="tr">Ne var</span><span data-l="en">What's there</span></th></tr>
+            <tr><td>📁 <b>Explorer</b></td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd></td><td><span data-l="ru">Файлы и папки проекта</span><span data-l="tm">Taslamanyň faýllary we bukjalary</span><span data-l="tr">Projenin dosya ve klasörleri</span><span data-l="en">The project's files and folders</span></td></tr>
+            <tr><td>🔍 <b>Search</b></td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd></td><td><span data-l="ru">Поиск по всем файлам проекта</span><span data-l="tm">Taslamanyň ähli faýllarynda gözleg</span><span data-l="tr">Projenin tüm dosyalarında arama</span><span data-l="en">Search in all project files</span></td></tr>
+            <tr><td>🧩 <b>Extensions</b></td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd></td><td><span data-l="ru">Установка расширений</span><span data-l="tm">Giňeltmeleri gurnamak</span><span data-l="tr">Eklenti kurma</span><span data-l="en">Installing extensions</span></td></tr>
+        </table>
+        <div class="box fact"><span data-l="ru">VS Code сделан на тех же технологиях, что мы изучаем: HTML, CSS и JavaScript (платформа Electron). По сути, это веб-приложение, которое работает как обычная программа.</span><span data-l="tm">VS Code biziň öwrenýän tehnologiýalarymyzda ýasalan: HTML, CSS we JavaScript (Electron platformasy). Aslynda, bu adaty programma ýaly işleýän web-goşundy.</span><span data-l="tr">VS Code, öğrendiğimiz teknolojilerle yapılmıştır: HTML, CSS ve JavaScript (Electron platformu). Aslında normal bir program gibi çalışan bir web uygulamasıdır.</span><span data-l="en">VS Code is built with the same technologies we're learning: HTML, CSS and JavaScript (the Electron platform). In fact, it's a web app that works like a regular program.</span></div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide section">
+        <div class="kicker"><span data-l="ru">Горячие клавиши</span><span data-l="tm">Çalt düwmeler</span><span data-l="tr">Klavye kısayolları</span><span data-l="en">Keyboard shortcuts</span></div>
+        <h2><span data-l="ru">Меньше мышки — больше скорости</span><span data-l="tm">Siçan az — tizlik köp</span><span data-l="tr">Daha az fare, daha çok hız</span><span data-l="en">Less mouse, more speed</span></h2>
+        <p data-l="ru">Профессионалы редко тянутся к мышке, когда пишут код. Не учите всё сразу: начните с 5–6 клавиш и добавляйте новые постепенно.</p>
+        <p data-l="tm">Hünärmenler kod ýazanlarynda siçana seýrek el uzadýarlar. Hemmesini birden öwrenmäň: 5–6 düwmeden başlaň we täzelerini kem-kemden goşuň.</p>
+        <p data-l="tr">Profesyoneller kod yazarken fareye nadiren uzanır. Hepsini birden öğrenmeyin: 5–6 kısayolla başlayın, yenilerini yavaş yavaş ekleyin.</p>
+        <p data-l="en">Professionals rarely reach for the mouse when they write code. Don't learn everything at once: start with 5–6 shortcuts and add new ones gradually.</p>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Горячие клавиши</span><span data-l="tm">Çalt düwmeler</span><span data-l="tr">Klavye kısayolları</span><span data-l="en">Keyboard shortcuts</span></div>
+        <h2><span data-l="ru">Базовые клавиши</span><span data-l="tm">Esasy düwmeler</span><span data-l="tr">Temel kısayollar</span><span data-l="en">The basics</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Клавиши</span><span data-l="tm">Düwmeler</span><span data-l="tr">Tuşlar</span><span data-l="en">Keys</span></th><th><span data-l="ru">Что делают</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What they do</span></th><th><span data-l="ru">Когда нужно</span><span data-l="tm">Haçan gerek</span><span data-l="tr">Ne zaman</span><span data-l="en">When</span></th></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td><span data-l="ru">Сохранить файл</span><span data-l="tm">Faýly ýatda saklamak</span><span data-l="tr">Dosyayı kaydet</span><span data-l="en">Save the file</span></td><td><span data-l="ru">После каждого изменения</span><span data-l="tm">Her üýtgeşmeden soň</span><span data-l="tr">Her değişiklikten sonra</span><span data-l="en">After every change</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td><span data-l="ru">Отменить</span><span data-l="tm">Ýatyrmak</span><span data-l="tr">Geri al</span><span data-l="en">Undo</span></td><td><span data-l="ru">Сделали ошибку</span><span data-l="tm">Ýalňyşlyk goýberdiňiz</span><span data-l="tr">Hata yaptınız</span><span data-l="en">You made a mistake</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Y</kbd></td><td><span data-l="ru">Вернуть отменённое</span><span data-l="tm">Ýatyrylany yzyna getirmek</span><span data-l="tr">Geri alınanı yinele</span><span data-l="en">Redo</span></td><td><span data-l="ru">Отменили лишнее</span><span data-l="tm">Artykmaç ýatyrdyňyz</span><span data-l="tr">Fazla geri aldınız</span><span data-l="en">You undid too much</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> <span class="small muted"><span data-l="ru">(без выделения)</span><span data-l="tm">(saýlamazdan)</span><span data-l="tr">(seçmeden)</span><span data-l="en">(no selection)</span></span></td><td><span data-l="ru">Копирует всю строку</span><span data-l="tm">Tutuş setiri göçürýär</span><span data-l="tr">Tüm satırı kopyalar</span><span data-l="en">Copies the whole line</span></td><td><span data-l="ru">Курсор просто стоит в строке</span><span data-l="tm">Kursor diňe setirde dur</span><span data-l="tr">İmleç sadece satırda durur</span><span data-l="en">The cursor just sits in the line</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>X</kbd> <span class="small muted"><span data-l="ru">(без выделения)</span><span data-l="tm">(saýlamazdan)</span><span data-l="tr">(seçmeden)</span><span data-l="en">(no selection)</span></span></td><td><span data-l="ru">Вырезает всю строку</span><span data-l="tm">Tutuş setiri kesip alýar</span><span data-l="tr">Tüm satırı keser</span><span data-l="en">Cuts the whole line</span></td><td><span data-l="ru">Убрать или перенести строку</span><span data-l="tm">Setiri aýyrmak ýa-da göçürmek</span><span data-l="tr">Satırı silmek veya taşımak</span><span data-l="en">Remove or move a line</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>V</kbd></td><td><span data-l="ru">Вставить</span><span data-l="tm">Goýmak</span><span data-l="tr">Yapıştır</span><span data-l="en">Paste</span></td><td>—</td></tr>
+        </table>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Горячие клавиши</span><span data-l="tm">Çalt düwmeler</span><span data-l="tr">Klavye kısayolları</span><span data-l="en">Keyboard shortcuts</span></div>
+        <h2><span data-l="ru">Работа со строками</span><span data-l="tm">Setirler bilen işlemek</span><span data-l="tr">Satırlarla çalışma</span><span data-l="en">Working with lines</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Клавиши</span><span data-l="tm">Düwmeler</span><span data-l="tr">Tuşlar</span><span data-l="en">Keys</span></th><th><span data-l="ru">Что делают</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What they do</span></th></tr>
+            <tr><td><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd></td><td><span data-l="ru">Скопировать строку вниз</span><span data-l="tm">Setiri aşak göçürmek</span><span data-l="tr">Satırı aşağı kopyala</span><span data-l="en">Copy the line down</span></td></tr>
+            <tr><td><kbd>Alt</kbd>+<kbd>↑</kbd> / <kbd>↓</kbd></td><td><span data-l="ru">Переместить строку вверх / вниз</span><span data-l="tm">Setiri ýokary / aşak süýşürmek</span><span data-l="tr">Satırı yukarı / aşağı taşı</span><span data-l="en">Move the line up / down</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd></td><td><span data-l="ru">Удалить строку</span><span data-l="tm">Setiri pozmak</span><span data-l="tr">Satırı sil</span><span data-l="en">Delete the line</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>/</kbd></td><td><span data-l="ru">Закомментировать / раскомментировать</span><span data-l="tm">Teswire öwürmek / yzyna gaýtarmak</span><span data-l="tr">Yoruma al / yorumdan çıkar</span><span data-l="en">Comment / uncomment</span></td></tr>
+            <tr><td><kbd>Alt</kbd>+<kbd>Z</kbd></td><td><span data-l="ru">Переносить длинные строки на экране</span><span data-l="tm">Uzyn setirleri ekranda geçirmek</span><span data-l="tr">Uzun satırları ekranda kaydır</span><span data-l="en">Wrap long lines on screen</span></td></tr>
+        </table>
+        <div class="box tip"><span data-l="ru">Выберите 3 клавиши и пользуйтесь только ими весь день. Завтра добавьте ещё 3. Через неделю они станут привычкой — как у водителя, который уже не думает о педалях.</span><span data-l="tm">3 düwme saýlaň we bütin gün diňe olary ulanyň. Ertir ýene 3-sini goşuň. Bir hepdeden olar endige öwrüler — pedallar barada eýýäm pikir etmeýän sürüji ýaly.</span><span data-l="tr">3 kısayol seçin ve bütün gün sadece onları kullanın. Yarın 3 tane daha ekleyin. Bir hafta sonra alışkanlık olurlar — artık pedalları düşünmeyen bir sürücü gibi.</span><span data-l="en">Pick 3 shortcuts and use only them all day. Tomorrow add 3 more. In a week they'll be a habit — like a driver who no longer thinks about the pedals.</span></div>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Горячие клавиши</span><span data-l="tm">Çalt düwmeler</span><span data-l="tr">Klavye kısayolları</span><span data-l="en">Keyboard shortcuts</span></div>
+        <h2><span data-l="ru">Быстрые переходы</span><span data-l="tm">Çalt geçişler</span><span data-l="tr">Hızlı geçişler</span><span data-l="en">Quick navigation</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Клавиши</span><span data-l="tm">Düwmeler</span><span data-l="tr">Tuşlar</span><span data-l="en">Keys</span></th><th><span data-l="ru">Что делают</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What they do</span></th></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>P</kbd></td><td><span data-l="ru">Открыть файл по имени</span><span data-l="tm">Faýly ady boýunça açmak</span><span data-l="tr">Dosyayı adıyla aç</span><span data-l="en">Open a file by name</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td><td><span data-l="ru">Поиск в текущем файле</span><span data-l="tm">Häzirki faýlda gözleg</span><span data-l="tr">Bu dosyada ara</span><span data-l="en">Search in the current file</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd></td><td><span data-l="ru">Поиск по всему проекту</span><span data-l="tm">Tutuş taslamada gözleg</span><span data-l="tr">Tüm projede ara</span><span data-l="en">Search the whole project</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>`</kbd></td><td><span data-l="ru">Открыть / закрыть терминал</span><span data-l="tm">Terminaly açmak / ýapmak</span><span data-l="tr">Terminali aç / kapat</span><span data-l="en">Open / close the terminal</span></td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>,</kbd></td><td><span data-l="ru">Открыть настройки</span><span data-l="tm">Sazlamalary açmak</span><span data-l="tr">Ayarları aç</span><span data-l="en">Open settings</span></td></tr>
+        </table>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Горячие клавиши</span><span data-l="tm">Çalt düwmeler</span><span data-l="tr">Klavye kısayolları</span><span data-l="en">Keyboard shortcuts</span></div>
+        <h2><span data-l="ru">Несколько курсоров: печатаем в разных местах сразу</span><span data-l="tm">Birnäçe kursor: birnäçe ýerde birden ýazýarys</span><span data-l="tr">Çoklu imleç: birkaç yerde aynı anda yazmak</span><span data-l="en">Multiple cursors: typing in several places at once</span></h2>
+        <div class="cols mid">
+            <table>
+                <tr><th><span data-l="ru">Клавиши</span><span data-l="tm">Düwmeler</span><span data-l="tr">Tuşlar</span><span data-l="en">Keys</span></th><th><span data-l="ru">Что делают</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What they do</span></th></tr>
+                <tr><td><kbd>Alt</kbd> + <span data-l="ru">клик</span><span data-l="tm">basmak</span><span data-l="tr">tık</span><span data-l="en">click</span></td><td><span data-l="ru">Поставить ещё один курсор</span><span data-l="tm">Ýene bir kursor goýmak</span><span data-l="tr">Bir imleç daha ekle</span><span data-l="en">Add another cursor</span></td></tr>
+                <tr><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd></td><td><span data-l="ru">Курсор на строку выше / ниже</span><span data-l="tm">Bir setir ýokarda / aşakda kursor</span><span data-l="tr">Üst / alt satıra imleç</span><span data-l="en">A cursor on the line above / below</span></td></tr>
+                <tr><td><kbd>Ctrl</kbd>+<kbd>D</kbd></td><td><span data-l="ru">Выделить следующее такое же слово</span><span data-l="tm">Indiki şeýle sözi saýlamak</span><span data-l="tr">Sonraki aynı kelimeyi seç</span><span data-l="en">Select the next same word</span></td></tr>
+            </table>
+            <div>
+                <pre data-l="ru"><span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Пункт</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Пункт</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Пункт</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Пункт</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Пункт</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span></pre>
+                <pre data-l="tm"><span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Bent</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Bent</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Bent</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Bent</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Bent</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span></pre>
+                <pre data-l="tr"><span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Madde</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Madde</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Madde</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Madde</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Madde</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span></pre>
+                <pre data-l="en"><span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Item</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Item</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Item</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Item</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="t">li</span><span class="p">&gt;</span><span class="sel">Item</span><span class="caret"></span><span class="p">&lt;/</span><span class="t">li</span><span class="p">&gt;</span></pre>
+            </div>
+        </div>
+        <div class="box try"><span data-l="ru">Напишите 5 строк <code>&lt;li&gt;Пункт&lt;/li&gt;</code>. Выделите «Пункт» в первой строке, нажмите <kbd>Ctrl</kbd>+<kbd>D</kbd> четыре раза и печатайте — слово меняется во всех строках сразу.</span><span data-l="tm">5 setir <code>&lt;li&gt;Bent&lt;/li&gt;</code> ýazyň. Birinji setirde «Bent» sözüni saýlaň, <kbd>Ctrl</kbd>+<kbd>D</kbd> dört gezek basyň we ýazyň — söz ähli setirlerde birden üýtgeýär.</span><span data-l="tr">5 satır <code>&lt;li&gt;Madde&lt;/li&gt;</code> yazın. İlk satırda «Madde»yi seçin, <kbd>Ctrl</kbd>+<kbd>D</kbd>'ye dört kez basın ve yazın — kelime tüm satırlarda aynı anda değişir.</span><span data-l="en">Type 5 lines of <code>&lt;li&gt;Item&lt;/li&gt;</code>. Select «Item» in the first line, press <kbd>Ctrl</kbd>+<kbd>D</kbd> four times and type — the word changes in all lines at once.</span></div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide section">
+        <div class="kicker">Emmet</div>
+        <h2><span data-l="ru">Emmet — суперсила VS Code</span><span data-l="tm">Emmet — VS Code-yň gudraty</span><span data-l="tr">Emmet — VS Code'un süper gücü</span><span data-l="en">Emmet — VS Code's superpower</span></h2>
+        <p data-l="ru">Вы пишете короткое сокращение, нажимаете Tab — и Emmet превращает его в готовый HTML. Так быстрее и без ошибок: Emmet не забудет закрыть тег.</p>
+        <p data-l="tm">Gysga gysgaltma ýazýarsyňyz, Tab basýarsyňyz — Emmet ony taýýar HTML-e öwürýär. Bu has çalt we ýalňyşsyz: Emmet tegi ýapmagy ýatdan çykarmaz.</p>
+        <p data-l="tr">Kısa bir kısaltma yazar, Tab'a basarsınız — Emmet onu hazır HTML'e çevirir. Daha hızlı ve hatasız: Emmet etiketi kapatmayı unutmaz.</p>
+        <p data-l="en">You type a short abbreviation, press Tab — and Emmet turns it into ready HTML. It's faster and error-free: Emmet never forgets to close a tag.</p>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker">Emmet</div>
+        <h2><span data-l="ru">Простые сокращения</span><span data-l="tm">Ýönekeý gysgaltmalar</span><span data-l="tr">Basit kısaltmalar</span><span data-l="en">Simple abbreviations</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Пишете</span><span data-l="tm">Ýazýarsyňyz</span><span data-l="tr">Yazarsınız</span><span data-l="en">You type</span></th><th></th><th><span data-l="ru">Получаете</span><span data-l="tm">Alýarsyňyz</span><span data-l="tr">Elde edersiniz</span><span data-l="en">You get</span></th></tr>
+            <tr><td><code>!</code></td><td><kbd>Tab</kbd></td><td><span data-l="ru">полный шаблон страницы</span><span data-l="tm">sahypanyň doly şablony</span><span data-l="tr">tam sayfa şablonu</span><span data-l="en">the full page template</span></td></tr>
+            <tr><td><code>h1</code></td><td><kbd>Tab</kbd></td><td><code>&lt;h1&gt;&lt;/h1&gt;</code></td></tr>
+            <tr><td><code>p</code></td><td><kbd>Tab</kbd></td><td><code>&lt;p&gt;&lt;/p&gt;</code></td></tr>
+            <tr><td><code>a</code></td><td><kbd>Tab</kbd></td><td><code>&lt;a href=""&gt;&lt;/a&gt;</code></td></tr>
+            <tr><td><code>img</code></td><td><kbd>Tab</kbd></td><td><code>&lt;img src="" alt=""&gt;</code></td></tr>
+            <tr><td><code>div</code></td><td><kbd>Tab</kbd></td><td><code>&lt;div&gt;&lt;/div&gt;</code></td></tr>
+        </table>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker">Emmet</div>
+        <h2><span data-l="ru">Сокращения посложнее</span><span data-l="tm">Çylşyrymlyrak gysgaltmalar</span><span data-l="tr">Daha güçlü kısaltmalar</span><span data-l="en">More powerful abbreviations</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Сокращение</span><span data-l="tm">Gysgaltma</span><span data-l="tr">Kısaltma</span><span data-l="en">Abbreviation</span></th><th><span data-l="ru">Результат</span><span data-l="tm">Netije</span><span data-l="tr">Sonuç</span><span data-l="en">Result</span></th><th><span data-l="ru">Что значит</span><span data-l="tm">Manysy</span><span data-l="tr">Anlamı</span><span data-l="en">Meaning</span></th></tr>
+            <tr><td><code>h1{<span data-l="ru">Привет</span><span data-l="tm">Salam</span><span data-l="tr">Merhaba</span><span data-l="en">Hello</span>}</code></td><td><code>&lt;h1&gt;<span data-l="ru">Привет</span><span data-l="tm">Salam</span><span data-l="tr">Merhaba</span><span data-l="en">Hello</span>&lt;/h1&gt;</code></td><td><code>{ }</code> — <span data-l="ru">текст внутри</span><span data-l="tm">içindäki tekst</span><span data-l="tr">içindeki metin</span><span data-l="en">text inside</span></td></tr>
+            <tr><td><code>ul&gt;li*3</code></td><td><code>&lt;ul&gt;</code> + 3 × <code>&lt;li&gt;</code></td><td><code>&gt;</code> — <span data-l="ru">внутрь</span><span data-l="tm">içine</span><span data-l="tr">içine</span><span data-l="en">inside</span>, <code>*3</code> — <span data-l="ru">три раза</span><span data-l="tm">üç gezek</span><span data-l="tr">üç kez</span><span data-l="en">three times</span></td></tr>
+            <tr><td><code>div.card</code></td><td><code>&lt;div class="card"&gt;&lt;/div&gt;</code></td><td><code>.</code> — <span data-l="ru">класс</span><span data-l="tm">klas</span><span data-l="tr">sınıf</span><span data-l="en">class</span></td></tr>
+            <tr><td><code>div#main</code></td><td><code>&lt;div id="main"&gt;&lt;/div&gt;</code></td><td><code>#</code> — id</td></tr>
+            <tr><td><code>li*3{<span data-l="ru">Пункт</span><span data-l="tm">Bent</span><span data-l="tr">Madde</span><span data-l="en">Item</span> $}</code></td><td><span data-l="ru">Пункт 1, Пункт 2, Пункт 3</span><span data-l="tm">Bent 1, Bent 2, Bent 3</span><span data-l="tr">Madde 1, Madde 2, Madde 3</span><span data-l="en">Item 1, Item 2, Item 3</span></td><td><code>$</code> — <span data-l="ru">номер</span><span data-l="tm">belgi</span><span data-l="tr">numara</span><span data-l="en">number</span></td></tr>
+            <tr><td><code>p&gt;lorem</code></td><td><span data-l="ru">абзац случайного текста</span><span data-l="tm">tötänleýin tekst abzasy</span><span data-l="tr">rastgele metin paragrafı</span><span data-l="en">a paragraph of filler text</span></td><td><code>lorem</code> — <span data-l="ru">текст-заглушка</span><span data-l="tm">ýer tutujy tekst</span><span data-l="tr">yer tutucu metin</span><span data-l="en">placeholder text</span></td></tr>
+        </table>
+        <p class="small muted"><span data-l="ru">Классы и id понадобятся для CSS — подробно на занятии 6.</span><span data-l="tm">Klaslar we id CSS üçin gerek bolar — 6-njy sapakda jikme-jik.</span><span data-l="tr">Sınıflar ve id CSS için gerekecek — 6. derste ayrıntılı.</span><span data-l="en">Classes and ids are for CSS — more in lesson 6.</span></p>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker">Emmet</div>
+        <h2><span data-l="ru">Одна строка Emmet — семь строк HTML</span><span data-l="tm">Emmet-iň bir setiri — HTML-iň ýedi setiri</span><span data-l="tr">Bir satır Emmet — yedi satır HTML</span><span data-l="en">One line of Emmet — seven lines of HTML</span></h2>
+        <div class="cols mid" style="grid-template-columns: 1.4fr 1fr;">
+            <div class="stack">
+                <pre data-lang="html" data-l="ru">nav&gt;ul&gt;li*3&gt;a{Пункт $}</pre>
+                <pre data-lang="html" data-l="tm">nav&gt;ul&gt;li*3&gt;a{Bent $}</pre>
+                <pre data-lang="html" data-l="tr">nav&gt;ul&gt;li*3&gt;a{Madde $}</pre>
+                <pre data-lang="html" data-l="en">nav&gt;ul&gt;li*3&gt;a{Item $}</pre>
+                <div class="center" style="font-size:30px;color:var(--accent);font-weight:800;line-height:1;">↓ <kbd>Tab</kbd></div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;nav&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href=""&gt;Пункт 1&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=""&gt;Пункт 2&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=""&gt;Пункт 3&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;nav&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href=""&gt;Bent 1&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=""&gt;Bent 2&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=""&gt;Bent 3&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;nav&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href=""&gt;Madde 1&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=""&gt;Madde 2&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=""&gt;Madde 3&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;nav&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href=""&gt;Item 1&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=""&gt;Item 2&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=""&gt;Item 3&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;</pre>
+            </div>
+            <div class="browser">
+                <div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                <div class="page"><ul style="margin:0;"><li><a><span data-l="ru">Пункт</span><span data-l="tm">Bent</span><span data-l="tr">Madde</span><span data-l="en">Item</span> 1</a></li><li><a><span data-l="ru">Пункт</span><span data-l="tm">Bent</span><span data-l="tr">Madde</span><span data-l="en">Item</span> 2</a></li><li><a><span data-l="ru">Пункт</span><span data-l="tm">Bent</span><span data-l="tr">Madde</span><span data-l="en">Item</span> 3</a></li></ul></div>
+            </div>
+        </div>
+        <p class="small muted"><span data-l="ru"><code>nav</code> — тег для меню сайта, мы разберём его на занятии 5.</span><span data-l="tm"><code>nav</code> — saýtyň menýusy üçin teg, ony 5-nji sapakda öwreneris.</span><span data-l="tr"><code>nav</code> — site menüsü için bir etiket, onu 5. derste göreceğiz.</span><span data-l="en"><code>nav</code> is the tag for a site menu; we'll cover it in lesson 5.</span></p>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide">
+        <div class="kicker">Emmet</div>
+        <h2><span data-l="ru">Emmet в деле</span><span data-l="tm">Emmet işde</span><span data-l="tr">Emmet iş başında</span><span data-l="en">Emmet in action</span></h2>
+        <div class="cols">
+        <div class="box try">
+            <span data-l="ru">Создайте новый HTML-файл, напишите каждое сокращение и нажмите <kbd>Tab</kbd>:</span><span data-l="tm">Täze HTML faýl dörediň, her gysgaltmany ýazyň we <kbd>Tab</kbd> basyň:</span><span data-l="tr">Yeni bir HTML dosyası oluşturun, her kısaltmayı yazıp <kbd>Tab</kbd>'a basın:</span><span data-l="en">Create a new HTML file, type each abbreviation and press <kbd>Tab</kbd>:</span>
+            <ul>
+                <li><code>!</code></li>
+                <li><code>h1{<span data-l="ru">Мой сайт</span><span data-l="tm">Meniň saýtym</span><span data-l="tr">Sitem</span><span data-l="en">My site</span>}</code></li>
+                <li><code>ul&gt;li*5{<span data-l="ru">Пункт</span><span data-l="tm">Bent</span><span data-l="tr">Madde</span><span data-l="en">Item</span> $}</code></li>
+                <li><code>div.card&gt;h2{<span data-l="ru">Заголовок</span><span data-l="tm">Sözbaşy</span><span data-l="tr">Başlık</span><span data-l="en">Title</span>}+p{<span data-l="ru">Описание</span><span data-l="tm">Düşündiriş</span><span data-l="tr">Açıklama</span><span data-l="en">Description</span>}</code></li>
+                <li><code>p*3&gt;lorem</code></li>
+            </ul>
+        </div>
+        <div class="stack">
+        <div class="box important" data-title-ru="❓ Emmet не работает?" data-title-tm="❓ Emmet işlemeýärmi?" data-title-tr="❓ Emmet çalışmıyor mu?" data-title-en="❓ Emmet not working?" data-title="❓ Emmet не работает?"><span data-l="ru">Проверьте: файл сохранён как <code>.html</code>, а в правом нижнем углу VS Code написано «HTML», а не «Plain Text».</span><span data-l="tm">Barlaň: faýl <code>.html</code> bolup ýatda saklandy, VS Code-yň aşaky sag burçunda bolsa «Plain Text» däl-de, «HTML» ýazylandyr.</span><span data-l="tr">Kontrol edin: dosya <code>.html</code> olarak kaydedildi mi, VS Code'un sağ alt köşesinde «Plain Text» değil «HTML» yazıyor mu.</span><span data-l="en">Check that the file is saved as <code>.html</code> and that the bottom-right corner of VS Code says «HTML», not «Plain Text».</span></div>
+        <div class="box fact"><span data-l="ru"><b>Lorem ipsum</b> — перемешанный отрывок из трактата Цицерона (45 год до н. э.). Слова латинские, но смысла в них нет: такой текст нужен, только чтобы заполнить место.</span><span data-l="tm"><b>Lorem ipsum</b> — Siseronyň traktatyndan (b.e.öň 45-nji ýyl) garyşdyrylan bölek. Sözler latyn dilinde, ýöne manysy ýok: beýle tekst diňe ýer tutmak üçin gerek.</span><span data-l="tr"><b>Lorem ipsum</b>, Çiçero'nun bir eserinden (MÖ 45) karıştırılmış bir parçadır. Kelimeler Latince ama anlamsızdır: bu metin sadece yer doldurmak içindir.</span><span data-l="en"><b>Lorem ipsum</b> is a scrambled passage from a work by Cicero (45 BC). The words are Latin but make no sense: the text is there only to fill space.</span></div>
+        </div>
+        </div>
+    </section>
+
+    <!-- 15 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Расширения</span><span data-l="tm">Giňeltmeler</span><span data-l="tr">Eklentiler</span><span data-l="en">Extensions</span></div>
+        <h2><span data-l="ru">Live Server: как пользоваться</span><span data-l="tm">Live Server: nädip ulanmaly</span><span data-l="tr">Live Server: nasıl kullanılır</span><span data-l="en">Live Server: how to use it</span></h2>
+        <ol class="chain">
+            <li><span><span data-l="ru">Правый клик по HTML-файлу → <b>Open with Live Server</b> — или кнопка <b>Go Live</b> внизу справа.</span><span data-l="tm">HTML faýlynda sag düwme → <b>Open with Live Server</b> — ýa-da aşakda sagda <b>Go Live</b> düwmesi.</span><span data-l="tr">HTML dosyasına sağ tık → <b>Open with Live Server</b> — veya sağ alttaki <b>Go Live</b> düğmesi.</span><span data-l="en">Right-click an HTML file → <b>Open with Live Server</b> — or the <b>Go Live</b> button at the bottom right.</span></span></li>
+            <li><span><span data-l="ru">Страница откроется по адресу <code>http://127.0.0.1:5500</code>.</span><span data-l="tm">Sahypa <code>http://127.0.0.1:5500</code> salgysynda açylar.</span><span data-l="tr">Sayfa <code>http://127.0.0.1:5500</code> adresinde açılır.</span><span data-l="en">The page opens at <code>http://127.0.0.1:5500</code>.</span></span></li>
+            <li><span><span data-l="ru">Каждое <kbd>Ctrl</kbd>+<kbd>S</kbd> сразу обновляет страницу в браузере.</span><span data-l="tm">Her <kbd>Ctrl</kbd>+<kbd>S</kbd> brauzerdäki sahypany derrew täzeleýär.</span><span data-l="tr">Her <kbd>Ctrl</kbd>+<kbd>S</kbd> tarayıcıdaki sayfayı hemen yeniler.</span><span data-l="en">Every <kbd>Ctrl</kbd>+<kbd>S</kbd> refreshes the page in the browser right away.</span></span></li>
+        </ol>
+        <div class="box mistake"><span data-l="ru"><b>«Live Server не работает».</b> Чаще всего открыт отдельный файл, а не папка. Открывайте в VS Code папку проекта: <b>File → Open Folder</b>. Без открытой папки Live Server не запускается.</span><span data-l="tm"><b>«Live Server işlemeýär».</b> Köplenç bukja däl-de, ýeke faýl açylan bolýar. VS Code-da taslamanyň bukjasyny açyň: <b>File → Open Folder</b>. Bukja açylmasa, Live Server işe girmeýär.</span><span data-l="tr"><b>«Live Server çalışmıyor».</b> Çoğu zaman klasör değil, tek bir dosya açılmıştır. VS Code'da proje klasörünü açın: <b>File → Open Folder</b>. Açık klasör olmadan Live Server başlamaz.</span><span data-l="en"><b>«Live Server doesn't work».</b> Most often a single file is open instead of a folder. Open the project folder in VS Code: <b>File → Open Folder</b>. Without an open folder, Live Server won't start.</span></div>
+    </section>
+
+    <!-- 16 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Расширения</span><span data-l="tm">Giňeltmeler</span><span data-l="tr">Eklentiler</span><span data-l="en">Extensions</span></div>
+        <h2><span data-l="ru">Prettier: ровный код одной кнопкой</span><span data-l="tm">Prettier: bir düwme bilen tertipli kod</span><span data-l="tr">Prettier: tek tuşla düzenli kod</span><span data-l="en">Prettier: tidy code with one keypress</span></h2>
+        <p class="small" data-l="ru">Нажмите <kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd> — Prettier выровняет отступы и разложит теги по строкам. Если VS Code спросит, каким форматером пользоваться, выберите Prettier.</p>
+        <p class="small" data-l="tm"><kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd> basyň — Prettier aralyklary deňlär we tegleri setirlere bölüşdirer. VS Code haýsy formatlaýjyny ulanmalydygyny sorasa, Prettier-i saýlaň.</p>
+        <p class="small" data-l="tr"><kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>'ye basın — Prettier girintileri düzeltir ve etiketleri satırlara yerleştirir. VS Code hangi biçimlendiriciyi kullanacağınızı sorarsa Prettier'ı seçin.</p>
+        <p class="small" data-l="en">Press <kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd> — Prettier fixes the indentation and puts tags on their own lines. If VS Code asks which formatter to use, choose Prettier.</p>
+        <div class="cols">
+            <div>
+                <div class="lab bad"><span data-l="ru">До Prettier</span><span data-l="tm">Prettier-den öň</span><span data-l="tr">Prettier'dan önce</span><span data-l="en">Before Prettier</span></div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;div&gt;&lt;h1&gt;Привет&lt;/h1&gt;&lt;p&gt;Это текст&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Пункт 1&lt;/li&gt;
+&lt;li&gt;Пункт 2&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;div&gt;&lt;h1&gt;Salam&lt;/h1&gt;&lt;p&gt;Bu tekst&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Bent 1&lt;/li&gt;
+&lt;li&gt;Bent 2&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;div&gt;&lt;h1&gt;Merhaba&lt;/h1&gt;&lt;p&gt;Bu metin&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Madde 1&lt;/li&gt;
+&lt;li&gt;Madde 2&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;div&gt;&lt;h1&gt;Hello&lt;/h1&gt;&lt;p&gt;This is text&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Item 1&lt;/li&gt;
+&lt;li&gt;Item 2&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</pre>
+            </div>
+            <div>
+                <div class="lab good"><span data-l="ru">После Prettier</span><span data-l="tm">Prettier-den soň</span><span data-l="tr">Prettier'dan sonra</span><span data-l="en">After Prettier</span></div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;div&gt;
+  &lt;h1&gt;Привет&lt;/h1&gt;
+  &lt;p&gt;Это текст&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Пункт 1&lt;/li&gt;
+    &lt;li&gt;Пункт 2&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;div&gt;
+  &lt;h1&gt;Salam&lt;/h1&gt;
+  &lt;p&gt;Bu tekst&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Bent 1&lt;/li&gt;
+    &lt;li&gt;Bent 2&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;div&gt;
+  &lt;h1&gt;Merhaba&lt;/h1&gt;
+  &lt;p&gt;Bu metin&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Madde 1&lt;/li&gt;
+    &lt;li&gt;Madde 2&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;div&gt;
+  &lt;h1&gt;Hello&lt;/h1&gt;
+  &lt;p&gt;This is text&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Item 1&lt;/li&gt;
+    &lt;li&gt;Item 2&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;</pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- 17 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Расширения</span><span data-l="tm">Giňeltmeler</span><span data-l="tr">Eklentiler</span><span data-l="en">Extensions</span></div>
+        <h2><span data-l="ru">Auto Rename Tag и ещё два полезных</span><span data-l="tm">Auto Rename Tag we ýene iki peýdaly giňeltme</span><span data-l="tr">Auto Rename Tag ve iki faydalı eklenti daha</span><span data-l="en">Auto Rename Tag and two more useful ones</span></h2>
+        <div class="diff">
+            <div class="dh"><span data-l="ru">Меняете</span><span data-l="tm">Üýtgedýärsiňiz</span><span data-l="tr">Değiştirirsiniz</span><span data-l="en">You change</span></div><div></div><div class="dh"><span data-l="ru">Само меняется</span><span data-l="tm">Özi üýtgeýär</span><span data-l="tr">Kendiliğinden değişir</span><span data-l="en">Changes by itself</span></div>
+            <pre data-lang="html" class="old">&lt;h1&gt;…&lt;/h1&gt;</pre><div class="to">→</div><pre data-lang="html" class="new">&lt;h2&gt;…&lt;/h2&gt;</pre>
+        </div>
+        <p class="small"><span data-l="ru">С Auto Rename Tag достаточно поменять открывающий тег — закрывающий поменяется сам.</span><span data-l="tm">Auto Rename Tag bilen açyjy tegi üýtgetmek ýeterlik — ýapyjysy özi üýtgär.</span><span data-l="tr">Auto Rename Tag ile açılış etiketini değiştirmek yeterli — kapanış etiketi kendiliğinden değişir.</span><span data-l="en">With Auto Rename Tag, you only change the opening tag — the closing one changes by itself.</span></p>
+        <table>
+            <tr><th><span data-l="ru">По желанию</span><span data-l="tm">Islege görä</span><span data-l="tr">İsteğe bağlı</span><span data-l="en">Optional</span></th><th><span data-l="ru">Зачем</span><span data-l="tm">Näme üçin</span><span data-l="tr">Ne işe yarar</span><span data-l="en">What for</span></th></tr>
+            <tr><td><b>indent-rainbow</b></td><td><span data-l="ru">Раскрашивает отступы — легче видеть вложенность тегов</span><span data-l="tm">Aralyklary reňkleýär — tegleriň biri-biriniň içindeligi has gowy görünýär</span><span data-l="tr">Girintileri renklendirir — iç içe etiketler daha kolay görünür</span><span data-l="en">Colours the indentation — nesting is easier to see</span></td></tr>
+            <tr><td><b>Image Preview</b></td><td><span data-l="ru">Показывает картинку рядом с путём к ней в коде</span><span data-l="tm">Koddaky ýoluň ýanynda suraty görkezýär</span><span data-l="tr">Koddaki yolun yanında resmi gösterir</span><span data-l="en">Shows the image next to its path in the code</span></td></tr>
+        </table>
+    </section>
+
+    <!-- 18 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Настройки</span><span data-l="tm">Sazlamalar</span><span data-l="tr">Ayarlar</span><span data-l="en">Settings</span></div>
+        <h2><span data-l="ru">Настроим VS Code под себя:</span><span data-l="tm">VS Code-y özümize görä sazlalyň:</span><span data-l="tr">VS Code'u kendimize göre ayarlayalım:</span><span data-l="en">Make VS Code your own:</span> <kbd>Ctrl</kbd>+<kbd>,</kbd></h2>
+        <table>
+            <tr><th><span data-l="ru">Настройка</span><span data-l="tm">Sazlama</span><span data-l="tr">Ayar</span><span data-l="en">Setting</span></th><th><span data-l="ru">Что поставить</span><span data-l="tm">Näme goýmaly</span><span data-l="tr">Ne seçilmeli</span><span data-l="en">What to choose</span></th><th><span data-l="ru">Зачем</span><span data-l="tm">Näme üçin</span><span data-l="tr">Neden</span><span data-l="en">Why</span></th></tr>
+            <tr><td><b>Format On Save</b></td><td><span data-l="ru">включить</span><span data-l="tm">açmak</span><span data-l="tr">açık</span><span data-l="en">on</span></td><td><span data-l="ru">код выравнивается при каждом <kbd>Ctrl</kbd>+<kbd>S</kbd></span><span data-l="tm">kod her <kbd>Ctrl</kbd>+<kbd>S</kbd>-de tertipleşýär</span><span data-l="tr">kod her <kbd>Ctrl</kbd>+<kbd>S</kbd>'de düzenlenir</span><span data-l="en">code is tidied on every <kbd>Ctrl</kbd>+<kbd>S</kbd></span></td></tr>
+            <tr><td><b>Font Size</b></td><td>16–18</td><td><span data-l="ru">крупнее, легче читать</span><span data-l="tm">iriräk, okamak aňsat</span><span data-l="tr">daha büyük, okuması kolay</span><span data-l="en">bigger and easier to read</span></td></tr>
+            <tr><td><b>Word Wrap</b></td><td>on</td><td><span data-l="ru">длинные строки переносятся</span><span data-l="tm">uzyn setirler geçirilýär</span><span data-l="tr">uzun satırlar kaydırılır</span><span data-l="en">long lines wrap</span></td></tr>
+            <tr><td><b><span data-l="ru">Тема</span><span data-l="tm">Tema</span><span data-l="tr">Tema</span><span data-l="en">Theme</span></b> · <kbd>Ctrl</kbd>+<kbd>K</kbd>, <kbd>Ctrl</kbd>+<kbd>T</kbd></td><td>Dark Modern / Light Modern</td><td><span data-l="ru">тёмная или светлая</span><span data-l="tm">garaňky ýa-da ýagty</span><span data-l="tr">koyu veya açık</span><span data-l="en">dark or light</span></td></tr>
+        </table>
+        <div class="box important"><span data-l="ru">Не включайте <b>Auto Save</b> с задержкой (<code>afterDelay</code>): при нём Format On Save не выравнивает код. Лучше привыкнуть нажимать <kbd>Ctrl</kbd>+<kbd>S</kbd>.</span><span data-l="tm"><b>Auto Save</b>-i wagt bilen (<code>afterDelay</code>) açmaň: onda Format On Save kody tertiplemeýär. <kbd>Ctrl</kbd>+<kbd>S</kbd> basmaga endik etmek has gowy.</span><span data-l="tr"><b>Auto Save</b>'i gecikmeli (<code>afterDelay</code>) açmayın: o zaman Format On Save kodu düzenlemez. <kbd>Ctrl</kbd>+<kbd>S</kbd>'ye basmaya alışmak daha iyi.</span><span data-l="en">Don't turn on <b>Auto Save</b> with a delay (<code>afterDelay</code>): with it, Format On Save doesn't tidy your code. Better get used to pressing <kbd>Ctrl</kbd>+<kbd>S</kbd>.</span></div>
+    </section>
+
+    <!-- 19 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Ответьте устно</span><span data-l="tm">✅ Dilden jogap beriň</span><span data-l="tr">✅ Sözlü cevaplayın</span><span data-l="en">✅ Answer out loud</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Как скопировать строку вниз?</span><span data-l="tm">Setiri aşak nädip göçürmeli?</span><span data-l="tr">Bir satır aşağıya nasıl kopyalanır?</span><span data-l="en">How do you copy a line down?</span></div><div class="ans step"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd></div></li>
+            <li><div class="q"><span data-l="ru">Что получится из <code>ul&gt;li*5</code>?</span><span data-l="tm"><code>ul&gt;li*5</code>-den näme alnar?</span><span data-l="tr"><code>ul&gt;li*5</code> ne üretir?</span><span data-l="en">What do you get from <code>ul&gt;li*5</code>?</span></div><div class="ans step"><span data-l="ru">Список из пяти пунктов.</span><span data-l="tm">Bäş bentli sanaw.</span><span data-l="tr">Beş maddelik bir liste.</span><span data-l="en">A list with five items.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как выровнять весь код в файле?</span><span data-l="tm">Faýldaky ähli kody nädip tertiplemeli?</span><span data-l="tr">Dosyadaki tüm kod nasıl düzenlenir?</span><span data-l="en">How do you tidy all the code in a file?</span></div><div class="ans step"><kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd> (Prettier)</div></li>
+            <li><div class="q"><span data-l="ru">Что делает <kbd>Ctrl</kbd>+<kbd>D</kbd>?</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>D</kbd> näme edýär?</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>D</kbd> ne yapar?</span><span data-l="en">What does <kbd>Ctrl</kbd>+<kbd>D</kbd> do?</span></div><div class="ans step"><span data-l="ru">Выделяет следующее такое же слово — ещё один курсор.</span><span data-l="tm">Indiki şeýle sözi saýlaýar — ýene bir kursor.</span><span data-l="tr">Sonraki aynı kelimeyi seçer — bir imleç daha.</span><span data-l="en">Selects the next same word — one more cursor.</span></div></li>
+            <li><div class="q"><span data-l="ru">Почему Live Server может не запуститься?</span><span data-l="tm">Live Server näme üçin işe girmän biler?</span><span data-l="tr">Live Server neden başlamayabilir?</span><span data-l="en">Why might Live Server not start?</span></div><div class="ans step"><span data-l="ru">Открыт файл, а не папка проекта.</span><span data-l="tm">Taslamanyň bukjasy däl-de, faýl açylan.</span><span data-l="tr">Proje klasörü değil, bir dosya açılmış.</span><span data-l="en">A file is open, not the project folder.</span></div></li>
+        </ol>
+    </section>
+
+    <!-- 20 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Итоги урока 2.1</span><span data-l="tm">2.1-nji bölümiň jemi</span><span data-l="tr">Bölüm 2.1 özeti</span><span data-l="en">Summary of part 2.1</span></div>
+        <h2><span data-l="ru">📋 Что мы узнали</span><span data-l="tm">📋 Nämeleri öwrendik</span><span data-l="tr">📋 Neler öğrendik</span><span data-l="en">📋 What we learned</span></h2>
+        <div class="cols">
+            <ul class="sum">
+                <li><span data-l="ru">Окно VS Code: панель действий, Explorer, вкладки, редактор, строка состояния.</span><span data-l="tm">VS Code penjiresi: hereket paneli, Explorer, goýmalar, redaktor, ýagdaý setiri.</span><span data-l="tr">VS Code penceresi: etkinlik çubuğu, Explorer, sekmeler, editör, durum çubuğu.</span><span data-l="en">The VS Code window: activity bar, Explorer, tabs, editor, status bar.</span></li>
+                <li><span data-l="ru">Строки: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd> — копия, <kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> — переместить, <kbd>Ctrl</kbd>+<kbd>/</kbd> — комментарий.</span><span data-l="tm">Setirler: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd> — göçürmek, <kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> — süýşürmek, <kbd>Ctrl</kbd>+<kbd>/</kbd> — teswir.</span><span data-l="tr">Satırlar: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd> — kopya, <kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> — taşı, <kbd>Ctrl</kbd>+<kbd>/</kbd> — yorum.</span><span data-l="en">Lines: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd> — copy, <kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> — move, <kbd>Ctrl</kbd>+<kbd>/</kbd> — comment.</span></li>
+                <li><span data-l="ru"><kbd>Ctrl</kbd>+<kbd>D</kbd> и <kbd>Alt</kbd>+клик — несколько курсоров.</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>D</kbd> we <kbd>Alt</kbd>+basmak — birnäçe kursor.</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>D</kbd> ve <kbd>Alt</kbd>+tık — çoklu imleç.</span><span data-l="en"><kbd>Ctrl</kbd>+<kbd>D</kbd> and <kbd>Alt</kbd>+click — multiple cursors.</span></li>
+            </ul>
+            <ul class="sum">
+                <li><span data-l="ru">Emmet: <code>!</code> <code>&gt;</code> <code>*</code> <code>{}</code> <code>.</code> <code>#</code> <code>$</code> <code>lorem</code>.</span><span data-l="tm">Emmet: <code>!</code> <code>&gt;</code> <code>*</code> <code>{}</code> <code>.</code> <code>#</code> <code>$</code> <code>lorem</code>.</span><span data-l="tr">Emmet: <code>!</code> <code>&gt;</code> <code>*</code> <code>{}</code> <code>.</code> <code>#</code> <code>$</code> <code>lorem</code>.</span><span data-l="en">Emmet: <code>!</code> <code>&gt;</code> <code>*</code> <code>{}</code> <code>.</code> <code>#</code> <code>$</code> <code>lorem</code>.</span></li>
+                <li><span data-l="ru">Live Server работает, когда открыта папка; Prettier — <kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>.</span><span data-l="tm">Live Server bukja açyk bolanda işleýär; Prettier — <kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>.</span><span data-l="tr">Live Server klasör açıkken çalışır; Prettier — <kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>.</span><span data-l="en">Live Server works when a folder is open; Prettier — <kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>.</span></li>
+                <li><span data-l="ru">Format On Save — да; Auto Save с задержкой — нет.</span><span data-l="tm">Format On Save — hawa; wagt bilen Auto Save — ýok.</span><span data-l="tr">Format On Save — evet; gecikmeli Auto Save — hayır.</span><span data-l="en">Format On Save — yes; Auto Save with a delay — no.</span></li>
+            </ul>
+        </div>
+        <div class="next-up"><span data-l="ru">Дальше, урок 2.2 → DevTools: <b>смотрим и меняем любой сайт</b></span><span data-l="tm">Indiki, 2.2-nji bölüm → DevTools: <b>islendik saýty görýäris we üýtgedýäris</b></span><span data-l="tr">Sırada Bölüm 2.2 → DevTools: <b>herhangi bir siteyi inceliyor ve değiştiriyoruz</b></span><span data-l="en">Next, part 2.2 → DevTools: <b>inspecting and changing any website</b></span></div>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

@@ -484,3 +484,83 @@ body.l-tm .box.real::before { content: "🌍 Hakyky durmuşda"; }
 body.l-tr .box.real::before { content: "🌍 Gerçek hayatta"; }
 body.l-en .box.real::before { content: "🌍 In real life"; }
 .box[data-title]::before { content: attr(data-title) !important; }
+
+/* ==========================================================
+   Занятие 2: окно VS Code с номерами, выделения, DevTools, box model, телефон
+   ========================================================== */
+.ui { border-radius: 12px; overflow: hidden; background: #1e1e1e; color: #ccc; font-size: 14px; box-shadow: 0 10px 30px rgba(15, 23, 42, .3); position: relative; }
+.ui .ui-title { background: #323233; text-align: center; padding: 6px; font-size: 13px; }
+.ui .ui-main { display: grid; grid-template-columns: 44px 150px 1fr 34px; height: 300px; }
+.ui .ui-act { background: #333; display: flex; flex-direction: column; align-items: center; gap: 14px; padding-top: 12px; font-size: 18px; position: relative; }
+.ui .ui-side { background: #252526; padding: 8px 0; position: relative; }
+.ui .ui-side div { padding: 3px 12px; white-space: nowrap; }
+.ui .ui-side .h { font-size: 11px; letter-spacing: .08em; color: #bbb; }
+.ui .ui-side .on { background: #37373d; color: #fff; }
+.ui .ui-ed { display: grid; grid-template-rows: 32px 1fr 70px; min-width: 0; }
+.ui .ui-tabs { background: #252526; display: flex; position: relative; }
+.ui .ui-tabs span { padding: 7px 14px; border-right: 1px solid #1e1e1e; color: #999; }
+.ui .ui-tabs .on { background: #1e1e1e; color: #fff; }
+.ui .ui-code { font-family: var(--mono); font-variant-ligatures: none; font-size: 14px; line-height: 1.6; padding: 8px 12px; position: relative; overflow: hidden; white-space: pre; }
+.ui .ui-panel { border-top: 1px solid #3c3c3c; padding: 8px 12px; font-size: 12px; letter-spacing: .05em; color: #aaa; position: relative; }
+.ui .ui-mini { background: #1e1e1e; border-left: 1px solid #2a2a2a; position: relative; }
+.ui .ui-mini i { display: block; height: 3px; margin: 6px 6px 0; background: #555; border-radius: 2px; }
+.ui .ui-status { background: #007acc; color: #fff; font-size: 12px; padding: 4px 12px; display: flex; gap: 22px; position: relative; }
+.ui .n, .legend-n .n {
+    display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+    background: #fbbf24; color: #1e1b2e; font: 800 14px var(--sans); box-shadow: 0 0 0 2px #1e1e1e;
+}
+.ui .n { position: absolute; right: 6px; top: 6px; }
+.ui .ui-status .n { top: 50%; transform: translateY(-50%); }
+.legend-n { list-style: none; padding: 0 !important; display: flex; flex-direction: column; gap: 8px; font-size: 20px; line-height: 1.35; }
+.legend-n li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; margin: 0; }
+.legend-n .n { box-shadow: none; margin-top: 2px; }
+
+pre .sel { background: rgba(96, 165, 250, .45); border-radius: 3px; }
+pre .caret { display: inline-block; width: 2px; height: 1.1em; background: #fff; vertical-align: -.15em; margin-left: 1px; }
+
+.dt-wide { display: grid; grid-template-columns: 1.15fr 1fr; background: #202124; border-radius: 14px; overflow: hidden; color: #e8eaed; font-family: var(--mono); font-variant-ligatures: none; font-size: 17px; box-shadow: 0 8px 24px rgba(15, 23, 42, .2); }
+.dt-wide .tabs { grid-column: 1 / -1; display: flex; background: #292a2d; font-family: var(--sans); font-size: 15px; border-bottom: 1px solid #3c4043; }
+.dt-wide .tabs span { padding: 8px 14px; color: #9aa0a6; }
+.dt-wide .tabs .on { color: #8ab4f8; box-shadow: inset 0 -3px 0 #8ab4f8; }
+.dt-wide .tree { padding: 10px 14px; line-height: 1.65; border-right: 1px solid #3c4043; background: none; border-radius: 0; font-size: 17px; }
+.dt-wide .tree div { padding: 0; white-space: nowrap; }
+.dt-wide .side { padding: 10px 14px; line-height: 1.6; }
+.dt-wide .side-tabs { font-family: var(--sans); font-size: 14px; color: #9aa0a6; margin-bottom: 6px; display: flex; gap: 14px; }
+.dt-wide .side-tabs .on { color: #e8eaed; border-bottom: 2px solid #8ab4f8; }
+.dt-wide .sel { background: #394457; box-shadow: -14px 0 0 #394457, 14px 0 0 #394457; }
+.dt-wide .i1 { padding-left: 18px !important; } .dt-wide .i2 { padding-left: 36px !important; } .dt-wide .i3 { padding-left: 54px !important; }
+.dt-wide .muted2 { color: #9aa0a6; }
+.dt-wide .cbx { display: inline-block; width: 13px; height: 13px; border: 1.5px solid #8ab4f8; border-radius: 2px; background: #8ab4f8; margin-right: 6px; vertical-align: -1px; }
+.dt-wide .cbx.off { background: none; border-color: #9aa0a6; }
+.dt-wide .off-line { text-decoration: line-through; color: #9aa0a6; }
+.dt-wide .swatch { display: inline-block; width: 12px; height: 12px; border: 1px solid #9aa0a6; vertical-align: -1px; margin-right: 4px; }
+.dt-wide .tag-lb { font-family: var(--sans); font-size: 13px; color: #fbbf24; margin-top: 6px; }
+
+.boxmodel { font-family: var(--mono); font-size: 16px; text-align: center; color: #1e1b2e; }
+.boxmodel .bm { border: 2px dashed rgba(0, 0, 0, .35); padding: 8px 18px 14px; position: relative; }
+.boxmodel .bm > .lbl { display: block; text-align: left; font-family: var(--sans); font-weight: 700; font-size: 15px; margin-bottom: 6px; }
+.boxmodel .m { background: #f9cc9d; }
+.boxmodel .b { background: #fddd9b; border-style: solid; border-color: #1e1b2e; }
+.boxmodel .pd { background: #c3d08b; }
+.boxmodel .c { background: #8cb6c0; padding: 14px 18px; font-weight: 700; }
+
+.phone { width: 230px; border: 10px solid #1e1b2e; border-radius: 30px; overflow: hidden; background: #f0f0f0; box-shadow: 0 10px 30px rgba(15, 23, 42, .25); }
+.phone .ph-bar { height: 22px; background: #1e1b2e; }
+.phone .ph-page { padding: 10px; font-family: Arial, sans-serif; font-size: 12px; line-height: 1.3; min-height: 300px; }
+.phone .ph-page h1 { font-size: 18px; color: #e94560; text-align: center; margin: 4px 0 8px; }
+.phone .ph-card { background: #fff; border-left: 3px solid #e94560; border-radius: 6px; padding: 8px; margin: 6px 0; }
+.phone .ph-card b { display: block; font-size: 13px; color: #111; }
+
+.movies { background: #f0f0f0; font-family: Arial, sans-serif; padding: 12px 22px; color: #000; font-size: 16px; line-height: 1.3; text-align: left; }
+.movies h1 { color: #e94560; text-align: center; font-size: 28px; margin: 4px 0 8px; font-family: Arial, sans-serif; }
+.movies h2 { font-size: 20px; margin: 8px 0 4px; font-family: Arial, sans-serif; color: #000; }
+.movies p { margin: 0 0 6px; }
+.movie-card { background: #fff; padding: 8px 12px; margin: 6px 0; border-radius: 8px; border-left: 4px solid #e94560; }
+.movie-card h3 { font-size: 17px; margin: 0 0 2px; color: #000; font-family: Arial, sans-serif; }
+.movie-card p { margin: 0; font-size: 14px; }
+.movie-card.tuned { border-left-color: #2563eb; border-radius: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, .15); }
+.movie-card .movie-card { margin-left: 0; }
+
+/* подсветка строк в коде мелким шрифтом: у .sm и .xs поля меньше, выступ должен совпадать с ними */
+pre.sm .ln.mk-a, pre.sm .ln.mk-b { margin: 0 -22px; padding: 0 22px; }
+pre.xs .ln.mk-a, pre.xs .ln.mk-b { margin: 0 -20px; padding: 0 20px; }
