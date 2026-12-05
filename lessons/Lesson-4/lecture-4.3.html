@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 4.3 — Практика: фотогалерея</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body class="l-ru"
+      data-title-ru="Урок 4.3 — Практика: фотогалерея"
+      data-title-tm="Bölüm 4.3 — Amaly iş: fotogalereýa"
+      data-title-tr="Bölüm 4.3 — Uygulama: fotoğraf galerisi"
+      data-title-en="Part 4.3 — Practice: a photo gallery">
+
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 4 · Ссылки, изображения, пути</span><span data-l="tm">Sapak 4 · Baglanyşyklar, suratlar, ýollar</span><span data-l="tr">Ders 4 · Bağlantılar, resimler, yollar</span><span data-l="en">Lesson 4 · Links, images, paths</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-4.1.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 4.1</a>
+        <a href="lecture-4.2.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 4.2</a>
+        <a href="lecture-4.3.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 4.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
+</header>
+
+<main class="viewport">
+<div class="deck"
+     data-label-ru="Занятие 4 · Урок 4.3 — Практика: фотогалерея из двух страниц"
+     data-label-tm="Sapak 4 · Bölüm 4.3 — Amaly iş: iki sahypaly fotogalereýa"
+     data-label-tr="Ders 4 · Bölüm 4.3 — Uygulama: iki sayfalık fotoğraf galerisi"
+     data-label-en="Lesson 4 · Part 4.3 — Practice: a two-page photo gallery">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">4.3</div>
+        <div class="cover-main">
+            <div class="kicker"><span data-l="ru">Занятие 4 · Урок 3 из 3</span><span data-l="tm">Sapak 4 · 3 bölümiň 3-njisi</span><span data-l="tr">Ders 4 · Bölüm 3 / 3</span><span data-l="en">Lesson 4 · Part 3 of 3</span></div>
+            <h1><span data-l="ru">Практика: фотогалерея</span><span data-l="tm">Amaly iş: fotogalereýa</span><span data-l="tr">Uygulama: fotoğraf galerisi</span><span data-l="en">Practice: a photo gallery</span></h1>
+            <p class="lead" data-l="ru">Сайт из двух страниц: главная и галерея с подписями. Ссылки между ними, логотип-ссылка и «Наверх».</p>
+            <p class="lead" data-l="tm">Iki sahypaly saýt: baş sahypa we ýazgyly galereýa. Olaryň arasyndaky baglanyşyklar, logotip-baglanyşyk we «Ýokaryk».</p>
+            <p class="lead" data-l="tr">İki sayfalık bir site: ana sayfa ve açıklamalı galeri. Aralarında bağlantılar, logo bağlantısı ve «Yukarı».</p>
+            <p class="lead" data-l="en">A two-page site: a home page and a gallery with captions. Links between them, a logo link and «Back to top».</p>
+            <div class="goals">
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
+                <ul>
+                    <li><span data-l="ru">собрать проект из нескольких файлов и папки с картинками;</span><span data-l="tm">birnäçe faýldan we suratlar bukjasyndan taslama ýygnamak;</span><span data-l="tr">birkaç dosya ve bir resim klasöründen proje kurmak;</span><span data-l="en">build a project from several files and an images folder;</span></li>
+                    <li><span data-l="ru">связать страницы ссылками;</span><span data-l="tm">sahypalary baglanyşyklar bilen baglamak;</span><span data-l="tr">sayfaları bağlantılarla bağlamak;</span><span data-l="en">connect pages with links;</span></li>
+                    <li><span data-l="ru">вставить картинки с подписями и <code>alt</code>;</span><span data-l="tm">suratlary ýazgylar we <code>alt</code> bilen goýmak;</span><span data-l="tr">resimleri açıklamalar ve <code>alt</code> ile eklemek;</span><span data-l="en">add images with captions and <code>alt</code>;</span></li>
+                    <li><span data-l="ru">найти неверный путь по Console.</span><span data-l="tm">nädogry ýoly Console arkaly tapmak.</span><span data-l="tr">yanlış bir yolu Console ile bulmak.</span><span data-l="en">find a wrong path with the Console.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide section">
+        <div class="kicker"><span data-l="ru">Практика</span><span data-l="tm">Amaly iş</span><span data-l="tr">Uygulama</span><span data-l="en">Practice</span></div>
+        <h2><span data-l="ru">Сайт «Природа Туркменистана»</span><span data-l="tm">«Türkmenistanyň tebigaty» saýty</span><span data-l="tr">«Türkmenistan'ın doğası» sitesi</span><span data-l="en">The «Nature of Turkmenistan» site</span></h2>
+        <div class="road">
+            <span><span data-l="ru">1. Папка</span><span data-l="tm">1. Bukja</span><span data-l="tr">1. Klasör</span><span data-l="en">1. Folder</span></span><i>→</i>
+            <span><span data-l="ru">2. Главная</span><span data-l="tm">2. Baş sahypa</span><span data-l="tr">2. Ana sayfa</span><span data-l="en">2. Home</span></span><i>→</i>
+            <span><span data-l="ru">3. Галерея</span><span data-l="tm">3. Galereýa</span><span data-l="tr">3. Galeri</span><span data-l="en">3. Gallery</span></span><i>→</i>
+            <span><span data-l="ru">4. Ссылки</span><span data-l="tm">4. Baglanyşyklar</span><span data-l="tr">4. Bağlantılar</span><span data-l="en">4. Links</span></span><i>→</i>
+            <span><span data-l="ru">5. Проверка</span><span data-l="tm">5. Barlamak</span><span data-l="tr">5. Kontrol</span><span data-l="en">5. Check</span></span>
+        </div>
+        <p data-l="ru">Картинки — свои фото с телефона или папка <code>images</code> от учителя: четыре рисунка и логотип.</p>
+        <p data-l="tm">Suratlar — telefonyňyzdaky öz suratlaryňyz ýa-da mugallymdan <code>images</code> bukjasy: dört çyzgy we logotip.</p>
+        <p data-l="tr">Resimler — telefonunuzdaki kendi fotoğraflarınız ya da öğretmenden <code>images</code> klasörü: dört çizim ve bir logo.</p>
+        <p data-l="en">Images — your own phone photos or the teacher's <code>images</code> folder: four drawings and a logo.</p>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 1 из 5</span><span data-l="tm">5 ädimiň 1-njisi</span><span data-l="tr">Adım 1 / 5</span><span data-l="en">Step 1 of 5</span></div>
+        <h2><span data-l="ru">Папка проекта</span><span data-l="tm">Taslamanyň bukjasy</span><span data-l="tr">Proje klasörü</span><span data-l="en">The project folder</span></h2>
+        <div class="cols mid" style="grid-template-columns: 0.75fr 1.25fr;">
+            <div class="tree">
+                <div class="h">EXPLORER</div>
+                <div>▾ MY-GALLERY</div>
+                <div class="on">&nbsp;&nbsp;<span class="ic">&lt;&gt;</span>index.html</div>
+                <div>&nbsp;&nbsp;<span class="ic">&lt;&gt;</span>gallery.html</div>
+                <div>&nbsp;&nbsp;▾ images</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🖼 logo.png</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🖼 desert.jpg</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🖼 mountains.jpg</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🖼 sea.jpg</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🖼 crater.jpg</div>
+            </div>
+            <ol class="chain">
+                <li><span><span data-l="ru">Создайте папку <code>my-gallery</code>, внутри — папку <code>images</code>.</span><span data-l="tm"><code>my-gallery</code> bukjasyny dörediň, içinde — <code>images</code> bukjasyny.</span><span data-l="tr"><code>my-gallery</code> klasörünü, içinde de <code>images</code> klasörünü oluşturun.</span><span data-l="en">Create a <code>my-gallery</code> folder with an <code>images</code> folder inside.</span></span></li>
+                <li><span><span data-l="ru">Положите в <code>images</code> картинки. Свои фото переименуйте: латиница, строчные, без пробелов.</span><span data-l="tm"><code>images</code>-e suratlary goýuň. Öz suratlaryňyzyň adyny üýtgediň: latyn harplary, kiçi harplar, boşluksyz.</span><span data-l="tr">Resimleri <code>images</code>'a koyun. Kendi fotoğraflarınızı yeniden adlandırın: Latin harfler, küçük harf, boşluksuz.</span><span data-l="en">Put the images into <code>images</code>. Rename your own photos: Latin letters, lowercase, no spaces.</span></span></li>
+                <li><span><span data-l="ru">Откройте <code>my-gallery</code> в VS Code и создайте <code>index.html</code> и <code>gallery.html</code> (<code>!</code> + <kbd>Tab</kbd>).</span><span data-l="tm"><code>my-gallery</code>-ni VS Code-da açyň we <code>index.html</code> bilen <code>gallery.html</code> dörediň (<code>!</code> + <kbd>Tab</kbd>).</span><span data-l="tr"><code>my-gallery</code>'yi VS Code'da açın ve <code>index.html</code> ile <code>gallery.html</code> oluşturun (<code>!</code> + <kbd>Tab</kbd>).</span><span data-l="en">Open <code>my-gallery</code> in VS Code and create <code>index.html</code> and <code>gallery.html</code> (<code>!</code> + <kbd>Tab</kbd>).</span></span></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 2 из 5</span><span data-l="tm">5 ädimiň 2-njisi</span><span data-l="tr">Adım 2 / 5</span><span data-l="en">Step 2 of 5</span></div>
+        <h2><span data-l="ru">Главная: <code>index.html</code></span><span data-l="tm">Baş sahypa: <code>index.html</code></span><span data-l="tr">Ana sayfa: <code>index.html</code></span><span data-l="en">Home: <code>index.html</code></span></h2>
+        <pre data-lang="html" class="xs numbered" data-l="ru">
+&lt;a href="index.html"&gt;
+  &lt;img src="images/logo.png" alt="На главную" width="80" height="80"&gt;
+&lt;/a&gt;
+&lt;h1&gt;Природа Туркменистана&lt;/h1&gt;
+&lt;p&gt;Галерея рисунков о природе нашей страны.&lt;/p&gt;
+&lt;p&gt;&lt;a href="index.html"&gt;Главная&lt;/a&gt; | &lt;a href="gallery.html"&gt;Галерея&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src="images/desert.jpg" alt="Рисунок: песчаные барханы под солнцем" width="400" height="250"&gt;
+  &lt;figcaption&gt;Пустыня Каракум&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Karakum_Desert" target="_blank"&gt;О Каракумах в Википедии&lt;/a&gt;&lt;/p&gt;</pre>
+        <pre data-lang="html" class="xs numbered" data-l="tm">
+&lt;a href="index.html"&gt;
+  &lt;img src="images/logo.png" alt="Baş sahypa" width="80" height="80"&gt;
+&lt;/a&gt;
+&lt;h1&gt;Türkmenistanyň tebigaty&lt;/h1&gt;
+&lt;p&gt;Ýurdumyzyň tebigaty barada suratlar galereýasy.&lt;/p&gt;
+&lt;p&gt;&lt;a href="index.html"&gt;Baş sahypa&lt;/a&gt; | &lt;a href="gallery.html"&gt;Galereýa&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src="images/desert.jpg" alt="Surat: gün astyndaky çägelikler" width="400" height="250"&gt;
+  &lt;figcaption&gt;Garagum çöli&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Karakum_Desert" target="_blank"&gt;Wikipedia-da Garagum barada&lt;/a&gt;&lt;/p&gt;</pre>
+        <pre data-lang="html" class="xs numbered" data-l="tr">
+&lt;a href="index.html"&gt;
+  &lt;img src="images/logo.png" alt="Ana sayfaya" width="80" height="80"&gt;
+&lt;/a&gt;
+&lt;h1&gt;Türkmenistan'ın doğası&lt;/h1&gt;
+&lt;p&gt;Ülkemizin doğası hakkında bir çizim galerisi.&lt;/p&gt;
+&lt;p&gt;&lt;a href="index.html"&gt;Ana sayfa&lt;/a&gt; | &lt;a href="gallery.html"&gt;Galeri&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src="images/desert.jpg" alt="Çizim: güneş altında kum tepeleri" width="400" height="250"&gt;
+  &lt;figcaption&gt;Karakum Çölü&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Karakum_Desert" target="_blank"&gt;Vikipedi'de Karakum&lt;/a&gt;&lt;/p&gt;</pre>
+        <pre data-lang="html" class="xs numbered" data-l="en">
+&lt;a href="index.html"&gt;
+  &lt;img src="images/logo.png" alt="Home" width="80" height="80"&gt;
+&lt;/a&gt;
+&lt;h1&gt;Nature of Turkmenistan&lt;/h1&gt;
+&lt;p&gt;A gallery of drawings about our country's nature.&lt;/p&gt;
+&lt;p&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt; | &lt;a href="gallery.html"&gt;Gallery&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src="images/desert.jpg" alt="Drawing: sand dunes under the sun" width="400" height="250"&gt;
+  &lt;figcaption&gt;The Karakum Desert&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Karakum_Desert" target="_blank"&gt;The Karakum on Wikipedia&lt;/a&gt;&lt;/p&gt;</pre>
+        <p class="small muted"><span data-l="ru">Код — внутри <code>&lt;body&gt;</code>. Не забудьте <code>lang</code> и <code>&lt;title&gt;</code>. <code>alt</code> начинается со слова «Рисунок», потому что наши картинки нарисованы, а не сфотографированы.</span><span data-l="tm">Kod — <code>&lt;body&gt;</code>-iň içinde. <code>lang</code>-y we <code>&lt;title&gt;</code>-i ýatdan çykarmaň. <code>alt</code> «Surat» sözi bilen başlaýar, sebäbi biziň suratlarymyz surata düşürilen däl-de, çekilen.</span><span data-l="tr">Kod <code>&lt;body&gt;</code> içinde. <code>lang</code> ve <code>&lt;title&gt;</code>'ı unutmayın. <code>alt</code> «Çizim» kelimesiyle başlar, çünkü resimlerimiz fotoğraf değil, çizimdir.</span><span data-l="en">The code goes inside <code>&lt;body&gt;</code>. Don't forget <code>lang</code> and <code>&lt;title&gt;</code>. The <code>alt</code> starts with «Drawing» because our images are drawn, not photographed.</span></p>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 3 из 5</span><span data-l="tm">5 ädimiň 3-njisi</span><span data-l="tr">Adım 3 / 5</span><span data-l="en">Step 3 of 5</span></div>
+        <h2><span data-l="ru">Галерея: <code>gallery.html</code></span><span data-l="tm">Galereýa: <code>gallery.html</code></span><span data-l="tr">Galeri: <code>gallery.html</code></span><span data-l="en">Gallery: <code>gallery.html</code></span></h2>
+        <div class="cols">
+            <div class="stack">
+                <pre data-lang="html" class="xs" data-l="ru">
+&lt;h1&gt;Галерея&lt;/h1&gt;
+&lt;p&gt;&lt;a href="index.html"&gt;На главную&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src="images/mountains.jpg"
+       alt="Рисунок: горы со снежными вершинами"
+       width="400" height="250"&gt;
+  &lt;figcaption&gt;Горы Копетдаг&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;!-- ещё три figure: sea.jpg, crater.jpg, desert.jpg --&gt;
+&lt;p&gt;&lt;a href="#top"&gt;Наверх&lt;/a&gt;&lt;/p&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tm">
+&lt;h1&gt;Galereýa&lt;/h1&gt;
+&lt;p&gt;&lt;a href="index.html"&gt;Baş sahypa&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src="images/mountains.jpg"
+       alt="Surat: gar örtükli depeli daglar"
+       width="400" height="250"&gt;
+  &lt;figcaption&gt;Köpetdag daglary&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;!-- ýene üç figure: sea.jpg, crater.jpg, desert.jpg --&gt;
+&lt;p&gt;&lt;a href="#top"&gt;Ýokaryk&lt;/a&gt;&lt;/p&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tr">
+&lt;h1&gt;Galeri&lt;/h1&gt;
+&lt;p&gt;&lt;a href="index.html"&gt;Ana sayfa&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src="images/mountains.jpg"
+       alt="Çizim: karlı zirveli dağlar"
+       width="400" height="250"&gt;
+  &lt;figcaption&gt;Kopet Dağları&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;!-- üç figure daha: sea.jpg, crater.jpg, desert.jpg --&gt;
+&lt;p&gt;&lt;a href="#top"&gt;Yukarı&lt;/a&gt;&lt;/p&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="en">
+&lt;h1&gt;Gallery&lt;/h1&gt;
+&lt;p&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src="images/mountains.jpg"
+       alt="Drawing: mountains with snowy peaks"
+       width="400" height="250"&gt;
+  &lt;figcaption&gt;The Kopet Dag mountains&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;!-- three more figures: sea.jpg, crater.jpg, desert.jpg --&gt;
+&lt;p&gt;&lt;a href="#top"&gt;Back to top&lt;/a&gt;&lt;/p&gt;</pre>
+            </div>
+            <div class="stack">
+                <table>
+                    <tr><th><span data-l="ru">Файл</span><span data-l="tm">Faýl</span><span data-l="tr">Dosya</span><span data-l="en">File</span></th><th><span data-l="ru">Подпись</span><span data-l="tm">Ýazgy</span><span data-l="tr">Açıklama</span><span data-l="en">Caption</span></th></tr>
+                    <tr><td><code>mountains.jpg</code></td><td><span data-l="ru">Горы Копетдаг</span><span data-l="tm">Köpetdag daglary</span><span data-l="tr">Kopet Dağları</span><span data-l="en">The Kopet Dag mountains</span></td></tr>
+                    <tr><td><code>sea.jpg</code></td><td><span data-l="ru">Каспийское море</span><span data-l="tm">Hazar deňzi</span><span data-l="tr">Hazar Denizi</span><span data-l="en">The Caspian Sea</span></td></tr>
+                    <tr><td><code>crater.jpg</code></td><td><span data-l="ru">Газовый кратер Дарваза</span><span data-l="tm">Derweze gaz krateri</span><span data-l="tr">Derweze gaz krateri</span><span data-l="en">The Darvaza gas crater</span></td></tr>
+                    <tr><td><code>desert.jpg</code></td><td><span data-l="ru">Пустыня Каракум</span><span data-l="tm">Garagum çöli</span><span data-l="tr">Karakum Çölü</span><span data-l="en">The Karakum Desert</span></td></tr>
+                </table>
+                <div class="box tip"><span data-l="ru">Следующие <code>figure</code> — быстро: выделите первую и <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd>. Потом поменяйте имя файла, <code>alt</code> и подпись.</span><span data-l="tm">Indiki <code>figure</code>-leri çalt goşuň: birinjisini saýlaň we <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd>. Soňra faýlyň adyny, <code>alt</code>-y we ýazgyny üýtgediň.</span><span data-l="tr">Sonraki <code>figure</code>'ları hızlıca ekleyin: ilkini seçip <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd>. Sonra dosya adını, <code>alt</code>'ı ve açıklamayı değiştirin.</span><span data-l="en">Add the next <code>figure</code>s fast: select the first and press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd>. Then change the file name, <code>alt</code> and caption.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 4 из 5</span><span data-l="tm">5 ädimiň 4-njisi</span><span data-l="tr">Adım 4 / 5</span><span data-l="en">Step 4 of 5</span></div>
+        <h2><span data-l="ru">Все ссылки сайта</span><span data-l="tm">Saýtyň ähli baglanyşyklary</span><span data-l="tr">Sitenin tüm bağlantıları</span><span data-l="en">All the site's links</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Откуда</span><span data-l="tm">Nireden</span><span data-l="tr">Nereden</span><span data-l="en">From</span></th><th><span data-l="ru">Ссылка</span><span data-l="tm">Baglanyşyk</span><span data-l="tr">Bağlantı</span><span data-l="en">Link</span></th><th><code>href</code></th></tr>
+            <tr><td>index.html</td><td><span data-l="ru">логотип и «Главная»</span><span data-l="tm">logotip we «Baş sahypa»</span><span data-l="tr">logo ve «Ana sayfa»</span><span data-l="en">logo and «Home»</span></td><td><code>index.html</code></td></tr>
+            <tr><td>index.html</td><td><span data-l="ru">«Галерея»</span><span data-l="tm">«Galereýa»</span><span data-l="tr">«Galeri»</span><span data-l="en">«Gallery»</span></td><td><code>gallery.html</code></td></tr>
+            <tr><td>index.html</td><td><span data-l="ru">Википедия, в новой вкладке</span><span data-l="tm">Wikipedia, täze goýmada</span><span data-l="tr">Vikipedi, yeni sekmede</span><span data-l="en">Wikipedia, in a new tab</span></td><td><code>https://…</code> + <code>target="_blank"</code></td></tr>
+            <tr><td>gallery.html</td><td><span data-l="ru">«На главную»</span><span data-l="tm">«Baş sahypa»</span><span data-l="tr">«Ana sayfa»</span><span data-l="en">«Home»</span></td><td><code>index.html</code></td></tr>
+            <tr><td>gallery.html</td><td><span data-l="ru">«Наверх» внизу страницы</span><span data-l="tm">sahypanyň aşagynda «Ýokaryk»</span><span data-l="tr">sayfanın altında «Yukarı»</span><span data-l="en">«Back to top» at the bottom</span></td><td><code>#top</code></td></tr>
+        </table>
+        <div class="box note"><span data-l="ru">Обе страницы лежат в одной папке, поэтому пути простые — только имя файла. Картинки — в соседней папке: <code>images/…</code>.</span><span data-l="tm">Iki sahypa hem bir bukjada ýatyr, şonuň üçin ýollar ýönekeý — diňe faýlyň ady. Suratlar — goňşy bukjada: <code>images/…</code>.</span><span data-l="tr">İki sayfa aynı klasörde, bu yüzden yollar basit — sadece dosya adı. Resimler yandaki klasörde: <code>images/…</code>.</span><span data-l="en">Both pages are in the same folder, so the paths are simple — just the file name. The images are in the folder next to them: <code>images/…</code>.</span></div>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Результат</span><span data-l="tm">Netije</span><span data-l="tr">Sonuç</span><span data-l="en">Result</span></div>
+        <h2><span data-l="ru">Вот что должно получиться</span><span data-l="tm">Ine, şeýle bolmaly</span><span data-l="tr">Ortaya çıkması gereken bu</span><span data-l="en">This is what you should get</span></h2>
+        <div class="cols">
+            <div class="browser">
+                <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/index.html</span></div>
+                <div class="page raw" style="zoom:.54;">
+                    <a><img src="images/logo.png" alt="" width="80" height="80"></a>
+                    <h1><span data-l="ru">Природа Туркменистана</span><span data-l="tm">Türkmenistanyň tebigaty</span><span data-l="tr">Türkmenistan'ın doğası</span><span data-l="en">Nature of Turkmenistan</span></h1>
+                    <p><span data-l="ru">Галерея рисунков о природе нашей страны.</span><span data-l="tm">Ýurdumyzyň tebigaty barada suratlar galereýasy.</span><span data-l="tr">Ülkemizin doğası hakkında bir çizim galerisi.</span><span data-l="en">A gallery of drawings about our country's nature.</span></p>
+                    <p><a><span data-l="ru">Главная</span><span data-l="tm">Baş sahypa</span><span data-l="tr">Ana sayfa</span><span data-l="en">Home</span></a> | <a><span data-l="ru">Галерея</span><span data-l="tm">Galereýa</span><span data-l="tr">Galeri</span><span data-l="en">Gallery</span></a></p>
+                    <figure style="margin:16px 40px;"><img src="images/desert.jpg" alt="" width="400" height="250" style="display:block;"><figcaption><span data-l="ru">Пустыня Каракум</span><span data-l="tm">Garagum çöli</span><span data-l="tr">Karakum Çölü</span><span data-l="en">The Karakum Desert</span></figcaption></figure>
+                    <p><a><span data-l="ru">О Каракумах в Википедии</span><span data-l="tm">Wikipedia-da Garagum barada</span><span data-l="tr">Vikipedi'de Karakum</span><span data-l="en">The Karakum on Wikipedia</span></a></p>
+                </div>
+            </div>
+            <div class="browser">
+                <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/gallery.html</span></div>
+                <div class="page raw" style="zoom:.54;">
+                    <h1><span data-l="ru">Галерея</span><span data-l="tm">Galereýa</span><span data-l="tr">Galeri</span><span data-l="en">Gallery</span></h1>
+                    <p><a><span data-l="ru">На главную</span><span data-l="tm">Baş sahypa</span><span data-l="tr">Ana sayfa</span><span data-l="en">Home</span></a></p>
+                    <figure style="margin:16px 40px;"><img src="images/mountains.jpg" alt="" width="400" height="250" style="display:block;"><figcaption><span data-l="ru">Горы Копетдаг</span><span data-l="tm">Köpetdag daglary</span><span data-l="tr">Kopet Dağları</span><span data-l="en">The Kopet Dag mountains</span></figcaption></figure>
+                    <figure style="margin:16px 40px;"><img src="images/sea.jpg" alt="" width="400" height="250" style="display:block;"><figcaption><span data-l="ru">Каспийское море</span><span data-l="tm">Hazar deňzi</span><span data-l="tr">Hazar Denizi</span><span data-l="en">The Caspian Sea</span></figcaption></figure>
+                    <p style="color:#666;">…</p>
+                </div>
+            </div>
+        </div>
+        <p class="small muted"><span data-l="ru">Без CSS картинки стоят друг под другом. Сеткой из карточек галерея станет в модуле про CSS Grid.</span><span data-l="tm">CSS-siz suratlar biri-biriniň aşagynda durýar. Galereýa CSS Grid barada modulda kartoçkalaryň setkasyna öwrüler.</span><span data-l="tr">CSS olmadan resimler alt alta durur. Galeri, CSS Grid modülünde bir kart ızgarasına dönüşecek.</span><span data-l="en">Without CSS the images sit one under another. The gallery becomes a grid of cards in the CSS Grid module.</span></p>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 5 из 5</span><span data-l="tm">5 ädimiň 5-njisi</span><span data-l="tr">Adım 5 / 5</span><span data-l="en">Step 5 of 5</span></div>
+        <h2><span data-l="ru">Проверка</span><span data-l="tm">Barlamak</span><span data-l="tr">Kontrol</span><span data-l="en">The check</span></h2>
+        <ol class="chain">
+            <li><span><span data-l="ru">Все картинки видны — нет значков «битой» картинки.</span><span data-l="tm">Ähli suratlar görünýär — «döwük» suratyň nyşanlary ýok.</span><span data-l="tr">Tüm resimler görünüyor — «bozuk» resim simgesi yok.</span><span data-l="en">All images show — no «broken image» icons.</span></span></li>
+            <li><span><span data-l="ru">Console (<kbd>F12</kbd>) без красных строк <code>404</code>. Одна про <code>favicon.ico</code> — значок вкладки, её можно не замечать.</span><span data-l="tm">Console (<kbd>F12</kbd>) gyzyl <code>404</code> setirlersiz. <code>favicon.ico</code> barada biri — goýmanyň nyşany, ony üns bermän bilersiňiz.</span><span data-l="tr">Console (<kbd>F12</kbd>) kırmızı <code>404</code> satırları olmadan. <code>favicon.ico</code> ile ilgili olan sekme simgesidir, görmezden gelebilirsiniz.</span><span data-l="en">The Console (<kbd>F12</kbd>) has no red <code>404</code> lines. One about <code>favicon.ico</code> (the tab icon) can be ignored.</span></span></li>
+            <li><span><span data-l="ru">Ссылки ведут туда и обратно; логотип — на главную; «Наверх» работает.</span><span data-l="tm">Baglanyşyklar ol ýere we yzyna alyp barýar; logotip — baş sahypa; «Ýokaryk» işleýär.</span><span data-l="tr">Bağlantılar gidip geliyor; logo ana sayfaya; «Yukarı» çalışıyor.</span><span data-l="en">Links go there and back; the logo leads home; «Back to top» works.</span></span></li>
+            <li><span><span data-l="ru">Проверка <code>alt</code>: временно переименуйте папку <code>images</code> — вместо картинок должны появиться описания.</span><span data-l="tm"><code>alt</code> barlagy: <code>images</code> bukjasynyň adyny wagtlaýyn üýtgediň — suratlaryň ýerine düşündirişler peýda bolmaly.</span><span data-l="tr"><code>alt</code> kontrolü: <code>images</code> klasörünü geçici olarak yeniden adlandırın — resimlerin yerine açıklamalar çıkmalı.</span><span data-l="en">The <code>alt</code> check: temporarily rename the <code>images</code> folder — descriptions should appear instead of the images.</span></span></li>
+            <li><span><kbd>Ctrl</kbd>+<kbd>S</kbd> — <span data-l="ru">код выровнялся; имена файлов — латиница, строчные.</span><span data-l="tm">kod tertiplendi; faýl atlary — latyn harplary, kiçi harplar.</span><span data-l="tr">kod düzenlendi; dosya adları Latin harf, küçük harf.</span><span data-l="en">the code got tidied; file names are Latin, lowercase.</span></span></li>
+        </ol>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Своя галерея</span><span data-l="tm">Öz galereýaňyz</span><span data-l="tr">Kendi galeriniz</span><span data-l="en">Your own gallery</span></div>
+        <h2><span data-l="ru">Теперь — галерея на вашу тему</span><span data-l="tm">Indi — siziň temaňyza galereýa</span><span data-l="tr">Şimdi kendi konunuzda bir galeri</span><span data-l="en">Now — a gallery on your own topic</span></h2>
+        <div class="box try">
+            <span data-l="ru">Ваш город, школа, любимые места, животные, блюда… Снимите 4 фото на телефон или нарисуйте и сфотографируйте.</span><span data-l="tm">Şäheriňiz, mekdebiňiz, halaýan ýerleriňiz, haýwanlar, naharlar… Telefona 4 surat düşüriň ýa-da çekip, suratyny alyň.</span><span data-l="tr">Şehriniz, okulunuz, sevdiğiniz yerler, hayvanlar, yemekler… Telefonla 4 fotoğraf çekin ya da çizip fotoğrafını alın.</span><span data-l="en">Your city, school, favourite places, animals, dishes… Take 4 photos on your phone, or draw something and photograph it.</span>
+            <ul>
+                <li><span data-l="ru">две страницы и папка <code>images</code>; ссылки между страницами;</span><span data-l="tm">iki sahypa we <code>images</code> bukjasy; sahypalaryň arasynda baglanyşyklar;</span><span data-l="tr">iki sayfa ve <code>images</code> klasörü; sayfalar arası bağlantılar;</span><span data-l="en">two pages and an <code>images</code> folder; links between the pages;</span></li>
+                <li><span data-l="ru">4+ картинки в <code>figure</code> с подписью и понятным <code>alt</code>;</span><span data-l="tm"><code>figure</code>-de ýazgyly we düşnükli <code>alt</code>-ly 4+ surat;</span><span data-l="tr"><code>figure</code> içinde açıklamalı ve anlaşılır <code>alt</code>'lı 4+ resim;</span><span data-l="en">4+ images in <code>figure</code> with a caption and a clear <code>alt</code>;</span></li>
+                <li><span data-l="ru">размеры в пропорции картинки; логотип-ссылка и «Наверх».</span><span data-l="tm">suratyň proporsiýasyndaky ölçegler; logotip-baglanyşyk we «Ýokaryk».</span><span data-l="tr">resmin oranında boyutlar; logo bağlantısı ve «Yukarı».</span><span data-l="en">sizes in the image's proportions; a logo link and «Back to top».</span></li>
+            </ul>
+        </div>
+        <div class="box tip"><span data-l="ru">Фото с телефона тяжёлые. Уменьшите до ширины 800–1200 px в Paint (<b>Изменить размер</b>) и сохраните как JPEG.</span><span data-l="tm">Telefondan suratlar agyr. Olary Paint-de (<b>Resize</b>) 800–1200 px ine çenli kiçeldiň we JPEG edip ýatda saklaň.</span><span data-l="tr">Telefon fotoğrafları ağırdır. Paint'te (<b>Yeniden boyutlandır</b>) 800–1200 px genişliğe küçültüp JPEG olarak kaydedin.</span><span data-l="en">Phone photos are heavy. Shrink them to 800–1200 px wide in Paint (<b>Resize</b>) and save as JPEG.</span></div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Кто успел — бонус</span><span data-l="tm">Kim ýetişse — bonus</span><span data-l="tr">Bitirenlere bonus</span><span data-l="en">Done early? Bonus</span></div>
+        <h2><span data-l="ru">★ Ещё три приёма</span><span data-l="tm">★ Ýene üç usul</span><span data-l="tr">★ Üç teknik daha</span><span data-l="en">★ Three more tricks</span></h2>
+        <div class="box try">
+            <ol>
+                <li><span data-l="ru">Маленькая картинка — ссылка на большую: <code>&lt;a href="images/sea.jpg"&gt;&lt;img src="images/sea.jpg" alt="…" width="160" height="100"&gt;&lt;/a&gt;</code>.</span><span data-l="tm">Kiçi surat — uly surata baglanyşyk: <code>&lt;a href="images/sea.jpg"&gt;&lt;img src="images/sea.jpg" alt="…" width="160" height="100"&gt;&lt;/a&gt;</code>.</span><span data-l="tr">Küçük resim büyük resme bağlantı: <code>&lt;a href="images/sea.jpg"&gt;&lt;img src="images/sea.jpg" alt="…" width="160" height="100"&gt;&lt;/a&gt;</code>.</span><span data-l="en">A small image that links to the big one: <code>&lt;a href="images/sea.jpg"&gt;&lt;img src="images/sea.jpg" alt="…" width="160" height="100"&gt;&lt;/a&gt;</code>.</span></li>
+                <li><span data-l="ru">Ссылка «Скачать рисунок» с атрибутом <code>download</code>.</span><span data-l="tm"><code>download</code> atributly «Suraty ýükläp al» baglanyşygy.</span><span data-l="tr"><code>download</code> öznitelikli «Çizimi indir» bağlantısı.</span><span data-l="en">A «Download the drawing» link with the <code>download</code> attribute.</span></li>
+                <li><span data-l="ru">Третья страница <code>pages/about.html</code> — в подпапке. Пути оттуда: <code>../index.html</code>, <code>../images/logo.png</code>.</span><span data-l="tm">Üçünji sahypa <code>pages/about.html</code> — kiçi bukjada. Ondan ýollar: <code>../index.html</code>, <code>../images/logo.png</code>.</span><span data-l="tr">Üçüncü sayfa <code>pages/about.html</code> — bir alt klasörde. Oradan yollar: <code>../index.html</code>, <code>../images/logo.png</code>.</span><span data-l="en">A third page, <code>pages/about.html</code>, in a subfolder. Paths from there: <code>../index.html</code>, <code>../images/logo.png</code>.</span></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Найди ошибку</span><span data-l="tm">Ýalňyşy tap</span><span data-l="tr">Hatayı bul</span><span data-l="en">Find the bug</span></div>
+        <h2><span data-l="ru">🐞 Почему вместо картинок — значки?</span><span data-l="tm">🐞 Näme üçin suratlaryň ýerine nyşanlar?</span><span data-l="tr">🐞 Resimler yerine neden simgeler var?</span><span data-l="en">🐞 Why are there icons instead of images?</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <pre data-lang="html" class="xs numbered">
+&lt;a href="index.htm"&gt;…&lt;/a&gt;
+&lt;figure&gt;
+  &lt;img src="image/desert.jpg" alt="…"&gt;
+  …
+&lt;figure&gt;
+  &lt;img src="images/sea.jpeg" alt="…"&gt;
+  …
+&lt;figure&gt;
+  &lt;img src="images/mountains.jpg" alt="…"&gt;</pre>
+                <div class="browser step"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page raw" style="font-size:15px;">
+                        <div class="broken" style="display:flex;margin-left:24px;">🖼️ <span data-l="ru">Рисунок: барханы</span><span data-l="tm">Surat: çägelikler</span><span data-l="tr">Çizim: kum tepeleri</span><span data-l="en">Drawing: dunes</span></div>
+                        <div class="broken" style="display:flex;margin-left:24px;">🖼️ <span data-l="ru">Рисунок: закат над морем</span><span data-l="tm">Surat: deňziň üstünde gün ýaşmasy</span><span data-l="tr">Çizim: deniz üzerinde gün batımı</span><span data-l="en">Drawing: sunset over the sea</span></div>
+                        <img src="images/mountains.jpg" alt="" width="160" height="100" style="display:block;">
+                    </div></div>
+            </div>
+            <div class="stack">
+                <div class="box mistake step" data-title-ru="Три ошибки в путях" data-title-tm="Ýollarda üç ýalňyşlyk" data-title-tr="Yollarda üç hata" data-title-en="Three path bugs" data-title="Три ошибки в путях"><span data-l="ru">Строка 3: папка <code>image</code>, а не <code>images</code>. Строка 6: файл <code>sea.jpg</code>, а не <code>.jpeg</code>. Строка 1: <code>index.htm</code> — на клик Live Server ответит «Cannot GET /index.htm».</span><span data-l="tm">3-nji setir: bukja <code>images</code> däl-de, <code>image</code>. 6-njy setir: faýl <code>.jpeg</code> däl-de, <code>sea.jpg</code>. 1-nji setir: <code>index.htm</code> — basanyňyzda Live Server «Cannot GET /index.htm» diýip jogap berer.</span><span data-l="tr">Satır 3: klasör <code>images</code> değil <code>image</code>. Satır 6: dosya <code>.jpeg</code> değil <code>sea.jpg</code>. Satır 1: <code>index.htm</code> — tıklayınca Live Server «Cannot GET /index.htm» der.</span><span data-l="en">Line 3: the folder is <code>image</code>, not <code>images</code>. Line 6: the file is <code>sea.jpg</code>, not <code>.jpeg</code>. Line 1: <code>index.htm</code> — on click Live Server answers «Cannot GET /index.htm».</span></div>
+                <div class="box tip step"><span data-l="ru">Как найти: Console покажет красные строки «404 (Not Found)» — по одной на каждый ненайденный файл. Сверяйте путь с папкой буква в букву.</span><span data-l="tm">Nädip tapmaly: Console gyzyl «404 (Not Found)» setirlerini görkezer — tapylmadyk her faýl üçin bir setir. Ýoly bukja bilen harpma-harp deňeşdiriň.</span><span data-l="tr">Nasıl bulunur: Console kırmızı «404 (Not Found)» satırları gösterir — bulunamayan her dosya için bir tane. Yolu klasörle harfi harfine karşılaştırın.</span><span data-l="en">How to find them: the Console shows red «404 (Not Found)» lines — one for each file it couldn't find. Compare the path with the folder letter by letter.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Итоги занятия 4</span><span data-l="tm">4-nji sapagyň jemi</span><span data-l="tr">Ders 4 özeti</span><span data-l="en">Lesson 4 summary</span></div>
+        <h2><span data-l="ru">📋 Что мы сегодня узнали</span><span data-l="tm">📋 Şu gün nämeleri öwrendik</span><span data-l="tr">📋 Bugün neler öğrendik</span><span data-l="en">📋 What we learned today</span></h2>
+        <div class="cols">
+            <ul class="sum">
+                <li><span data-l="ru"><code>&lt;a href="…"&gt;</code>: чужой сайт — с <code>https://</code>, свой файл — относительный путь.</span><span data-l="tm"><code>&lt;a href="…"&gt;</code>: başga saýt — <code>https://</code> bilen, öz faýlyňyz — otnositel ýol.</span><span data-l="tr"><code>&lt;a href="…"&gt;</code>: başka site — <code>https://</code> ile, kendi dosyanız — göreli yol.</span><span data-l="en"><code>&lt;a href="…"&gt;</code>: another site — with <code>https://</code>, your own file — a relative path.</span></li>
+                <li><span data-l="ru"><code>target="_blank"</code> — новая вкладка; <code>mailto:</code>, <code>tel:</code>, <code>download</code>.</span><span data-l="tm"><code>target="_blank"</code> — täze goýma; <code>mailto:</code>, <code>tel:</code>, <code>download</code>.</span><span data-l="tr"><code>target="_blank"</code> — yeni sekme; <code>mailto:</code>, <code>tel:</code>, <code>download</code>.</span><span data-l="en"><code>target="_blank"</code> — a new tab; <code>mailto:</code>, <code>tel:</code>, <code>download</code>.</span></li>
+                <li><span data-l="ru">Якорь: <code>id</code> + <code>href="#…"</code>; <code>../</code> — папка выше.</span><span data-l="tm">Labyr: <code>id</code> + <code>href="#…"</code>; <code>../</code> — ýokardaky bukja.</span><span data-l="tr">Çapa: <code>id</code> + <code>href="#…"</code>; <code>../</code> — bir üst klasör.</span><span data-l="en">Anchor: <code>id</code> + <code>href="#…"</code>; <code>../</code> — the folder above.</span></li>
+                <li><span data-l="ru">Имена файлов — латиница, строчные, без пробелов.</span><span data-l="tm">Faýl atlary — latyn harplary, kiçi harplar, boşluksyz.</span><span data-l="tr">Dosya adları — Latin harf, küçük harf, boşluksuz.</span><span data-l="en">File names — Latin, lowercase, no spaces.</span></li>
+            </ul>
+            <ul class="sum">
+                <li><span data-l="ru"><code>&lt;img src alt&gt;</code>: <code>alt</code> — что на картинке; <code>alt=""</code> — для украшений.</span><span data-l="tm"><code>&lt;img src alt&gt;</code>: <code>alt</code> — suratda näme bar; <code>alt=""</code> — bezegler üçin.</span><span data-l="tr"><code>&lt;img src alt&gt;</code>: <code>alt</code> resimde ne olduğu; <code>alt=""</code> süslemeler için.</span><span data-l="en"><code>&lt;img src alt&gt;</code>: <code>alt</code> — what's in the image; <code>alt=""</code> — for decorations.</span></li>
+                <li><span data-l="ru"><code>width</code>/<code>height</code> — без <code>px</code>, в пропорции.</span><span data-l="tm"><code>width</code>/<code>height</code> — <code>px</code>-siz, proporsiýada.</span><span data-l="tr"><code>width</code>/<code>height</code> — <code>px</code> olmadan, oranlı.</span><span data-l="en"><code>width</code>/<code>height</code> — no <code>px</code>, in proportion.</span></li>
+                <li><span data-l="ru">JPEG/WebP — фото, PNG/SVG — логотипы; для сайта хватит 100–300 КБ.</span><span data-l="tm">JPEG/WebP — fotosurat, PNG/SVG — logotipler; saýt üçin 100–300 KB ýeterlik.</span><span data-l="tr">JPEG/WebP fotoğraf, PNG/SVG logo; site için 100–300 KB yeter.</span><span data-l="en">JPEG/WebP — photos, PNG/SVG — logos; 100–300 KB is enough for a site.</span></li>
+                <li><span data-l="ru"><code>figure</code> + <code>figcaption</code>; неверный путь — 404 в Console.</span><span data-l="tm"><code>figure</code> + <code>figcaption</code>; nädogry ýol — Console-da 404.</span><span data-l="tr"><code>figure</code> + <code>figcaption</code>; yanlış yol — Console'da 404.</span><span data-l="en"><code>figure</code> + <code>figcaption</code>; a wrong path shows as 404 in the Console.</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Десять вопросов по занятию 4</span><span data-l="tm">✅ 4-nji sapak boýunça on sorag</span><span data-l="tr">✅ Ders 4 için on soru</span><span data-l="en">✅ Ten questions on lesson 4</span></h2>
+        <ol class="quiz two">
+            <li><div class="q"><span data-l="ru">Какой атрибут даёт ссылке адрес?</span><span data-l="tm">Haýsy atribut baglanyşyga salgy berýär?</span><span data-l="tr">Bağlantıya adresi hangi öznitelik verir?</span><span data-l="en">Which attribute gives a link its address?</span></div><div class="ans step"><code>href</code></div></li>
+            <li><div class="q"><span data-l="ru">Почему <code>href="google.com"</code> не работает?</span><span data-l="tm"><code>href="google.com"</code> näme üçin işlemeýär?</span><span data-l="tr"><code>href="google.com"</code> neden çalışmaz?</span><span data-l="en">Why doesn't <code>href="google.com"</code> work?</span></div><div class="ans step"><span data-l="ru">Нет <code>https://</code>.</span><span data-l="tm"><code>https://</code> ýok.</span><span data-l="tr"><code>https://</code> yok.</span><span data-l="en">No <code>https://</code>.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как открыть ссылку в новой вкладке?</span><span data-l="tm">Baglanyşygy täze goýmada nädip açmaly?</span><span data-l="tr">Bağlantı yeni sekmede nasıl açılır?</span><span data-l="en">How do you open a link in a new tab?</span></div><div class="ans step"><code>target="_blank"</code></div></li>
+            <li><div class="q"><span data-l="ru">Ссылка к <code>id="map"</code>?</span><span data-l="tm"><code>id="map"</code>-e baglanyşyk?</span><span data-l="tr"><code>id="map"</code>'e bağlantı?</span><span data-l="en">A link to <code>id="map"</code>?</span></div><div class="ans step"><code>href="#map"</code></div></li>
+            <li><div class="q"><span data-l="ru">Что значит <code>../</code>?</span><span data-l="tm"><code>../</code> näme aňladýar?</span><span data-l="tr"><code>../</code> ne demek?</span><span data-l="en">What does <code>../</code> mean?</span></div><div class="ans step"><span data-l="ru">Папка выше.</span><span data-l="tm">Ýokardaky bukja.</span><span data-l="tr">Bir üst klasör.</span><span data-l="en">The folder above.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что увидим, если картинки нет, а <code>alt</code> есть?</span><span data-l="tm">Surat ýok, <code>alt</code> bar bolsa, näme göreris?</span><span data-l="tr">Resim yok ama <code>alt</code> varsa ne görürüz?</span><span data-l="en">What do we see if the image is missing but <code>alt</code> exists?</span></div><div class="ans step"><span data-l="ru">Значок и текст <code>alt</code>.</span><span data-l="tm">Nyşan we <code>alt</code> teksti.</span><span data-l="tr">Simge ve <code>alt</code> metni.</span><span data-l="en">An icon and the <code>alt</code> text.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как не растянуть картинку?</span><span data-l="tm">Suraty nädip uzaltmaly däl?</span><span data-l="tr">Resim nasıl gerilmez?</span><span data-l="en">How do you avoid stretching an image?</span></div><div class="ans step"><span data-l="ru">Только <code>width</code> или оба размера в пропорции.</span><span data-l="tm">Diňe <code>width</code> ýa-da iki ölçeg hem proporsiýada.</span><span data-l="tr">Sadece <code>width</code> ya da iki boyut oranlı.</span><span data-l="en">Only <code>width</code>, or both sizes in proportion.</span></div></li>
+            <li><div class="q"><span data-l="ru">Формат для фото? Для логотипа?</span><span data-l="tm">Fotosurat üçin format? Logotip üçin?</span><span data-l="tr">Fotoğraf için biçim? Logo için?</span><span data-l="en">Format for a photo? For a logo?</span></div><div class="ans step">JPEG/WebP · PNG/SVG</div></li>
+            <li><div class="q"><span data-l="ru">Зачем <code>figcaption</code>?</span><span data-l="tm"><code>figcaption</code> näme üçin?</span><span data-l="tr"><code>figcaption</code> ne için?</span><span data-l="en">What is <code>figcaption</code> for?</span></div><div class="ans step"><span data-l="ru">Подпись к картинке.</span><span data-l="tm">Surata ýazgy.</span><span data-l="tr">Resim açıklaması.</span><span data-l="en">A caption for the image.</span></div></li>
+            <li><div class="q"><span data-l="ru">Где увидеть, что файл не найден?</span><span data-l="tm">Faýlyň tapylmandygyny nirede görmeli?</span><span data-l="tr">Dosyanın bulunamadığı nerede görülür?</span><span data-l="en">Where can you see that a file wasn't found?</span></div><div class="ans step"><span data-l="ru">Console: красная строка 404.</span><span data-l="tm">Console: gyzyl 404 setiri.</span><span data-l="tr">Console: kırmızı 404 satırı.</span><span data-l="en">Console: a red 404 line.</span></div></li>
+        </ol>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

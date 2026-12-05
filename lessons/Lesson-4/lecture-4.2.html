@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 4.2 — Картинки на странице</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body class="l-ru"
+      data-title-ru="Урок 4.2 — Картинки на странице"
+      data-title-tm="Bölüm 4.2 — Sahypadaky suratlar"
+      data-title-tr="Bölüm 4.2 — Sayfadaki resimler"
+      data-title-en="Part 4.2 — Images on the page">
+
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 4 · Ссылки, изображения, пути</span><span data-l="tm">Sapak 4 · Baglanyşyklar, suratlar, ýollar</span><span data-l="tr">Ders 4 · Bağlantılar, resimler, yollar</span><span data-l="en">Lesson 4 · Links, images, paths</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-4.1.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 4.1</a>
+        <a href="lecture-4.2.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 4.2</a>
+        <a href="lecture-4.3.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 4.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
+</header>
+
+<main class="viewport">
+<div class="deck"
+     data-label-ru="Занятие 4 · Урок 4.2 — Картинки: src, alt, размеры, форматы, подписи"
+     data-label-tm="Sapak 4 · Bölüm 4.2 — Suratlar: src, alt, ölçegler, formatlar, ýazgylar"
+     data-label-tr="Ders 4 · Bölüm 4.2 — Resimler: src, alt, boyutlar, biçimler, açıklamalar"
+     data-label-en="Lesson 4 · Part 4.2 — Images: src, alt, sizes, formats, captions">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">4.2</div>
+        <div class="cover-main">
+            <div class="kicker"><span data-l="ru">Занятие 4 · Урок 2 из 3</span><span data-l="tm">Sapak 4 · 3 bölümiň 2-njisi</span><span data-l="tr">Ders 4 · Bölüm 2 / 3</span><span data-l="en">Lesson 4 · Part 2 of 3</span></div>
+            <h1><span data-l="ru">Картинки на странице</span><span data-l="tm">Sahypadaky suratlar</span><span data-l="tr">Sayfadaki resimler</span><span data-l="en">Images on the page</span></h1>
+            <p class="lead" data-l="ru">Как вставить картинку, описать её словами, не растянуть и выбрать правильный формат файла.</p>
+            <p class="lead" data-l="tm">Suraty nädip goýmaly, ony sözler bilen düşündirmeli, uzaltmaly däl we dogry faýl formatyny saýlamaly.</p>
+            <p class="lead" data-l="tr">Bir resmi nasıl eklersiniz, sözle nasıl açıklarsınız, nasıl germezsiniz ve doğru dosya biçimini nasıl seçersiniz.</p>
+            <p class="lead" data-l="en">How to add an image, describe it in words, avoid stretching it and pick the right file format.</p>
+            <div class="goals">
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
+                <ul>
+                    <li><span data-l="ru">вставлять картинки с правильными <code>src</code> и <code>alt</code>;</span><span data-l="tm">suratlary dogry <code>src</code> we <code>alt</code> bilen goýmak;</span><span data-l="tr">resimleri doğru <code>src</code> ve <code>alt</code> ile eklemek;</span><span data-l="en">add images with correct <code>src</code> and <code>alt</code>;</span></li>
+                    <li><span data-l="ru">задавать размеры и не растягивать картинку;</span><span data-l="tm">ölçegleri bermek we suraty uzaltmazlyk;</span><span data-l="tr">boyutları vermek ve resmi germemek;</span><span data-l="en">set sizes without stretching the image;</span></li>
+                    <li><span data-l="ru">выбирать формат: JPEG, PNG, SVG, WebP, GIF;</span><span data-l="tm">formaty saýlamak: JPEG, PNG, SVG, WebP, GIF;</span><span data-l="tr">biçim seçmek: JPEG, PNG, SVG, WebP, GIF;</span><span data-l="en">pick a format: JPEG, PNG, SVG, WebP, GIF;</span></li>
+                    <li><span data-l="ru">делать подписи и картинки-ссылки.</span><span data-l="tm">ýazgylary we surat-baglanyşyklary ýasamak.</span><span data-l="tr">açıklamalar ve resim bağlantıları yapmak.</span><span data-l="en">make captions and image links.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Вспомним урок 4.1</span><span data-l="tm">4.1-nji bölümi ýatlalyň</span><span data-l="tr">Bölüm 4.1'i hatırlayalım</span><span data-l="en">Remember part 4.1</span></div>
+        <h2><span data-l="ru">🤔 Три быстрых вопроса</span><span data-l="tm">🤔 Üç çalt sorag</span><span data-l="tr">🤔 Üç hızlı soru</span><span data-l="en">🤔 Three quick questions</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Как открыть ссылку в новой вкладке?</span><span data-l="tm">Baglanyşygy täze goýmada nädip açmaly?</span><span data-l="tr">Bir bağlantı yeni sekmede nasıl açılır?</span><span data-l="en">How do you open a link in a new tab?</span></div><div class="ans step"><code>target="_blank"</code></div></li>
+            <li><div class="q"><span data-l="ru">Мы в <code>pages/about.html</code>. Путь к <code>index.html</code>?</span><span data-l="tm">Biz <code>pages/about.html</code>-de. <code>index.html</code>-e ýol?</span><span data-l="tr"><code>pages/about.html</code> içindeyiz. <code>index.html</code>'e yol?</span><span data-l="en">We're in <code>pages/about.html</code>. The path to <code>index.html</code>?</span></div><div class="ans step"><code>../index.html</code></div></li>
+            <li><div class="q"><span data-l="ru">Как сделать ссылку к <code>&lt;h2 id="contacts"&gt;</code>?</span><span data-l="tm"><code>&lt;h2 id="contacts"&gt;</code>-e nädip baglanyşyk ýasamaly?</span><span data-l="tr"><code>&lt;h2 id="contacts"&gt;</code>'a nasıl bağlantı yapılır?</span><span data-l="en">How do you link to <code>&lt;h2 id="contacts"&gt;</code>?</span></div><div class="ans step"><code>&lt;a href="#contacts"&gt;</code></div></li>
+        </ol>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Картинки</span><span data-l="tm">Suratlar</span><span data-l="tr">Resimler</span><span data-l="en">Images</span></div>
+        <h2><span data-l="ru">Тег <code>&lt;img&gt;</code></span><span data-l="tm"><code>&lt;img&gt;</code> tegi</span><span data-l="tr"><code>&lt;img&gt;</code> etiketi</span><span data-l="en">The <code>&lt;img&gt;</code> tag</span></h2>
+        <div class="rule" data-l="ru">&lt;<span class="r-sel">img</span> <span class="r-prop">src</span>=<span class="r-val">"images/desert.jpg"</span> <span class="r-prop">alt</span>=<span class="r-val">"Барханы пустыни"</span>&gt;</div>
+        <div class="rule" data-l="tm">&lt;<span class="r-sel">img</span> <span class="r-prop">src</span>=<span class="r-val">"images/desert.jpg"</span> <span class="r-prop">alt</span>=<span class="r-val">"Çölüň çägelikleri"</span>&gt;</div>
+        <div class="rule" data-l="tr">&lt;<span class="r-sel">img</span> <span class="r-prop">src</span>=<span class="r-val">"images/desert.jpg"</span> <span class="r-prop">alt</span>=<span class="r-val">"Çöl kum tepeleri"</span>&gt;</div>
+        <div class="rule" data-l="en">&lt;<span class="r-sel">img</span> <span class="r-prop">src</span>=<span class="r-val">"images/desert.jpg"</span> <span class="r-prop">alt</span>=<span class="r-val">"Desert sand dunes"</span>&gt;</div>
+        <div class="cols mid">
+            <ul class="rule-legend">
+                <li><span class="mono r-sel">img</span> — <span data-l="ru">одиночный тег, закрывать не нужно</span><span data-l="tm">ýeke teg, ýapmak gerek däl</span><span data-l="tr">tekil etiket, kapatılmaz</span><span data-l="en">a single tag, no closing tag</span></li>
+                <li><span class="mono r-prop">src</span> — <span data-l="ru">путь к файлу (<i>source</i>, «источник»)</span><span data-l="tm">faýla ýol (<i>source</i>, «çeşme»)</span><span data-l="tr">dosya yolu (<i>source</i>, «kaynak»)</span><span data-l="en">the path to the file (<i>source</i>)</span></li>
+                <li><span class="mono r-prop">alt</span> — <span data-l="ru">что на картинке, словами</span><span data-l="tm">suratda näme bar, sözler bilen</span><span data-l="tr">resimde ne olduğu, sözle</span><span data-l="en">what's in the image, in words</span></li>
+            </ul>
+            <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                <div class="page" style="padding:10px;"><img src="images/desert.jpg" alt="" width="400" height="250" style="display:block;max-width:100%;height:auto;"></div></div>
+        </div>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Картинки</span><span data-l="tm">Suratlar</span><span data-l="tr">Resimler</span><span data-l="en">Images</span></div>
+        <h2><span data-l="ru">Что видно, если картинка не загрузилась</span><span data-l="tm">Surat ýüklenmese, näme görünýär</span><span data-l="tr">Resim yüklenmezse ne görünür</span><span data-l="en">What you see if the image fails to load</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Код</span><span data-l="tm">Kod</span><span data-l="tr">Kod</span><span data-l="en">Code</span></th><th><span data-l="ru">Что покажет Chrome</span><span data-l="tm">Chrome näme görkezer</span><span data-l="tr">Chrome ne gösterir</span><span data-l="en">What Chrome shows</span></th></tr>
+            <tr><td><code data-l="ru">alt="Рыжий кот"</code><code data-l="tm">alt="Sary pişik"</code><code data-l="tr">alt="Turuncu kedi"</code><code data-l="en">alt="Ginger cat"</code></td><td><span class="broken" style="font-family:Arial,sans-serif;">🖼️ <span data-l="ru">Рыжий кот</span><span data-l="tm">Sary pişik</span><span data-l="tr">Turuncu kedi</span><span data-l="en">Ginger cat</span></span> — <span data-l="ru">значок и текст из <code>alt</code></span><span data-l="tm">nyşan we <code>alt</code>-daky tekst</span><span data-l="tr">simge ve <code>alt</code> metni</span><span data-l="en">an icon and the <code>alt</code> text</span></td></tr>
+            <tr><td><span data-l="ru">без <code>alt</code></span><span data-l="tm"><code>alt</code>-syz</span><span data-l="tr"><code>alt</code> olmadan</span><span data-l="en">no <code>alt</code></span></td><td><span class="broken">🖼️</span> — <span data-l="ru">только значок: что здесь было — непонятно</span><span data-l="tm">diňe nyşan: bu ýerde näme bolandygy düşnüksiz</span><span data-l="tr">sadece simge: burada ne olduğu anlaşılmaz</span><span data-l="en">just an icon: no idea what was here</span></td></tr>
+            <tr><td><code>alt=""</code></td><td><span data-l="ru">ничего — пусто</span><span data-l="tm">hiç zat — boş</span><span data-l="tr">hiçbir şey — boş</span><span data-l="en">nothing at all — empty</span></td></tr>
+        </table>
+        <div class="box real"><span data-l="ru">Незрячие люди слушают сайт программой чтения с экрана. Она читает <code>alt</code>. Без <code>alt</code> программа скажет «рисунок» или прочитает имя файла вроде <code>IMG_2034.jpg</code> — и человек не узнает, что на картинке.</span><span data-l="tm">Görmeýän adamlar saýty ekrandan okaýan programma bilen diňleýärler. Ol <code>alt</code>-y okaýar. <code>alt</code> bolmasa, programma «surat» diýer ýa-da <code>IMG_2034.jpg</code> ýaly faýlyň adyny okar — we adam suratda näme bardygyny bilmez.</span><span data-l="tr">Görme engelli insanlar siteyi ekran okuyucuyla dinler. Ekran okuyucu <code>alt</code>'ı okur. <code>alt</code> yoksa «resim» der ya da <code>IMG_2034.jpg</code> gibi bir dosya adını okur — ve kişi resimde ne olduğunu öğrenemez.</span><span data-l="en">Blind people listen to a site with a screen reader, which reads <code>alt</code>. Without <code>alt</code> it says «image» or reads a file name like <code>IMG_2034.jpg</code> — and the person never learns what's in the picture.</span></div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Картинки</span><span data-l="tm">Suratlar</span><span data-l="tr">Resimler</span><span data-l="en">Images</span></div>
+        <h2><span data-l="ru">Какой <code>alt</code> хороший</span><span data-l="tm">Haýsy <code>alt</code> gowy</span><span data-l="tr">Hangi <code>alt</code> iyidir</span><span data-l="en">What makes a good <code>alt</code></span></h2>
+        <div class="cols">
+            <div>
+                <div class="lab good"><span data-l="ru">Хорошо</span><span data-l="tm">Gowy</span><span data-l="tr">İyi</span><span data-l="en">Good</span></div>
+                <ul>
+                    <li><code data-l="ru">alt="Рыжий кот спит на подоконнике"</code><code data-l="tm">alt="Sary pişik penjirede ýatyr"</code><code data-l="tr">alt="Turuncu kedi pencere önünde uyuyor"</code><code data-l="en">alt="Ginger cat asleep on a windowsill"</code></li>
+                    <li><code data-l="ru">alt="Логотип школы"</code><code data-l="tm">alt="Mekdebiň logotipi"</code><code data-l="tr">alt="Okulun logosu"</code><code data-l="en">alt="School logo"</code></li>
+                </ul>
+                <p class="small"><span data-l="ru">Коротко, о главном — так, будто рассказываете другу по телефону.</span><span data-l="tm">Gysga, esasy zat barada — dostuňyza telefonda gürrüň berýän ýaly.</span><span data-l="tr">Kısa, önemli olanı — bir arkadaşınıza telefonda anlatır gibi.</span><span data-l="en">Short and to the point — as if describing it to a friend on the phone.</span></p>
+            </div>
+            <div>
+                <div class="lab bad"><span data-l="ru">Плохо</span><span data-l="tm">Erbet</span><span data-l="tr">Kötü</span><span data-l="en">Bad</span></div>
+                <ul>
+                    <li><code data-l="ru">alt="фото"</code><code data-l="tm">alt="surat"</code><code data-l="tr">alt="fotoğraf"</code><code data-l="en">alt="photo"</code>, <code data-l="ru">alt="картинка"</code><code data-l="tm">alt="şekil"</code><code data-l="tr">alt="resim"</code><code data-l="en">alt="picture"</code> — <span data-l="ru">и так ясно, что картинка</span><span data-l="tm">onsuz hem suratdygy belli</span><span data-l="tr">resim olduğu zaten belli</span><span data-l="en">obviously it's a picture</span></li>
+                    <li><code>alt="IMG_2034.jpg"</code> — <span data-l="ru">имя файла ничего не говорит</span><span data-l="tm">faýlyň ady hiç zat aýtmaýar</span><span data-l="tr">dosya adı bir şey anlatmaz</span><span data-l="en">a file name tells nothing</span></li>
+                    <li><span data-l="ru">нет <code>alt</code> вовсе</span><span data-l="tm"><code>alt</code> düýbünden ýok</span><span data-l="tr">hiç <code>alt</code> yok</span><span data-l="en">no <code>alt</code> at all</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="box note"><span data-l="ru"><code>alt=""</code> — правильно для <b>украшений</b> (узор, разделитель): программа чтения их пропустит. Для картинки со смыслом пустой <code>alt</code> — плохо.</span><span data-l="tm"><code>alt=""</code> — <b>bezegler</b> (nagyş, aýryjy) üçin dogry: okaýan programma olary geçer. Manyly surat üçin boş <code>alt</code> — erbet.</span><span data-l="tr"><code>alt=""</code> <b>süslemeler</b> (desen, ayırıcı) için doğrudur: ekran okuyucu onları atlar. Anlamlı bir resim için boş <code>alt</code> kötüdür.</span><span data-l="en"><code>alt=""</code> is right for <b>decorations</b> (a pattern, a divider): screen readers skip them. For a meaningful image, an empty <code>alt</code> is bad.</span></div>
+        <p class="small muted"><span data-l="ru">Google тоже читает <code>alt</code>, чтобы понять, что на картинке, — это помогает в поиске по картинкам.</span><span data-l="tm">Google hem suratda näme bardygyna düşünmek üçin <code>alt</code>-y okaýar — bu suratlar boýunça gözlegde kömek edýär.</span><span data-l="tr">Google da resimde ne olduğunu anlamak için <code>alt</code>'ı okur — bu, görsel aramada yardımcı olur.</span><span data-l="en">Google also reads <code>alt</code> to understand what an image shows — it helps in image search.</span></p>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Размеры</span><span data-l="tm">Ölçegler</span><span data-l="tr">Boyutlar</span><span data-l="en">Sizes</span></div>
+        <h2><span data-l="ru"><code>width</code> и <code>height</code>: размеры в пикселях</span><span data-l="tm"><code>width</code> we <code>height</code>: pikseldäki ölçegler</span><span data-l="tr"><code>width</code> ve <code>height</code>: piksel cinsinden boyutlar</span><span data-l="en"><code>width</code> and <code>height</code>: sizes in pixels</span></h2>
+        <div class="cols-3">
+            <div class="stack">
+                <pre data-lang="html" class="xs">&lt;img … width="240"&gt;</pre>
+                <div class="browser"><div class="page" style="padding:8px;"><img src="images/mountains.jpg" alt="" width="240" style="display:block;"></div></div>
+                <p class="small"><span data-l="ru">✅ Только ширина — высота подстроится сама, пропорции целы.</span><span data-l="tm">✅ Diňe ini — beýikligi özi sazlanar, proporsiýalar bitin.</span><span data-l="tr">✅ Sadece genişlik — yükseklik kendiliğinden ayarlanır, oranlar korunur.</span><span data-l="en">✅ Width only — height adjusts, proportions kept.</span></p>
+            </div>
+            <div class="stack">
+                <pre data-lang="html" class="xs">&lt;img … width="240" height="150"&gt;</pre>
+                <div class="browser"><div class="page" style="padding:8px;"><img src="images/mountains.jpg" alt="" width="240" height="150" style="display:block;"></div></div>
+                <p class="small"><span data-l="ru">✅ Обе — в пропорции картинки (800 × 500 → 240 × 150).</span><span data-l="tm">✅ Ikisi hem — suratyň proporsiýasynda (800 × 500 → 240 × 150).</span><span data-l="tr">✅ İkisi de resmin oranında (800 × 500 → 240 × 150).</span><span data-l="en">✅ Both, in proportion (800 × 500 → 240 × 150).</span></p>
+            </div>
+            <div class="stack">
+                <pre data-lang="html" class="xs">&lt;img … width="240" height="240"&gt;</pre>
+                <div class="browser"><div class="page" style="padding:8px;"><img src="images/mountains.jpg" alt="" width="240" height="240" style="display:block;"></div></div>
+                <p class="small"><span data-l="ru">❌ Не в пропорции — картинка растянута.</span><span data-l="tm">❌ Proporsiýada däl — surat uzaldylan.</span><span data-l="tr">❌ Oransız — resim gerilmiş.</span><span data-l="en">❌ Out of proportion — stretched.</span></p>
+            </div>
+        </div>
+        <div class="box note"><span data-l="ru">Пишем просто число, без <code>px</code>: <code>width="240"</code>. Браузер поймёт и <code>"240px"</code>, но так не принято.</span><span data-l="tm">Diňe sany ýazýarys, <code>px</code>-siz: <code>width="240"</code>. Brauzer <code>"240px"</code>-i hem düşüner, ýöne beýle ýazmak kabul edilmedik.</span><span data-l="tr">Sadece sayı yazarız, <code>px</code> olmadan: <code>width="240"</code>. Tarayıcı <code>"240px"</code>'i de anlar ama böyle yazılmaz.</span><span data-l="en">Write just the number, no <code>px</code>: <code>width="240"</code>. <code>"240px"</code> works too, but isn't the convention.</span></div>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Размеры</span><span data-l="tm">Ölçegler</span><span data-l="tr">Boyutlar</span><span data-l="en">Sizes</span></div>
+        <h2><span data-l="ru">Зачем писать размеры</span><span data-l="tm">Ölçegleri näme üçin ýazmaly</span><span data-l="tr">Boyutlar neden yazılır</span><span data-l="en">Why write the sizes</span></h2>
+        <ol class="chain">
+            <li><span><span data-l="ru">Браузер сначала показывает текст, а картинки догружает потом.</span><span data-l="tm">Brauzer ilki teksti görkezýär, suratlary bolsa soň ýükleýär.</span><span data-l="tr">Tarayıcı önce metni gösterir, resimleri sonra yükler.</span><span data-l="en">The browser shows the text first and loads the images afterwards.</span></span></li>
+            <li><span><span data-l="ru">Без размеров он не знает, сколько места оставить, — и текст «прыгает» вниз, когда картинка загрузилась.</span><span data-l="tm">Ölçegsiz ol näçe ýer goýmalydygyny bilmeýär — we surat ýüklenende tekst aşak «bökýär».</span><span data-l="tr">Boyutlar olmadan ne kadar yer bırakacağını bilmez — ve resim yüklenince metin aşağı «zıplar».</span><span data-l="en">Without sizes it doesn't know how much room to leave — so the text «jumps» down when the image loads.</span></span></li>
+            <li><span><span data-l="ru">С <code>width</code> и <code>height</code> место оставлено заранее — ничего не прыгает.</span><span data-l="tm"><code>width</code> we <code>height</code> bilen ýer öňünden goýulýar — hiç zat bökmeýär.</span><span data-l="tr"><code>width</code> ve <code>height</code> ile yer önceden ayrılır — hiçbir şey zıplamaz.</span><span data-l="en">With <code>width</code> and <code>height</code> the room is reserved in advance — nothing jumps.</span></span></li>
+        </ol>
+        <div class="box tip"><span data-l="ru">Как узнать размеры картинки: откройте файл в VS Code — размер виден внизу в строке состояния (например, <code>800x500</code>). Или в Windows: правый клик по файлу → <b>Свойства → Подробно</b>.</span><span data-l="tm">Suratyň ölçeglerini nädip bilmeli: faýly VS Code-da açyň — ölçegi aşakda ýagdaý setirinde görünýär (meselem, <code>800x500</code>). Ýa-da Windows-da: faýlda sag düwme → <b>Properties → Details</b>.</span><span data-l="tr">Bir resmin boyutları nasıl öğrenilir: dosyayı VS Code'da açın — boyut alttaki durum çubuğunda görünür (örneğin <code>800x500</code>). Ya da Windows'ta: dosyaya sağ tık → <b>Özellikler → Ayrıntılar</b>.</span><span data-l="en">How to find an image's size: open the file in VS Code — the size shows in the status bar at the bottom (for example, <code>800x500</code>). Or in Windows: right-click the file → <b>Properties → Details</b>.</span></div>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide section">
+        <div class="kicker"><span data-l="ru">Форматы</span><span data-l="tm">Formatlar</span><span data-l="tr">Biçimler</span><span data-l="en">Formats</span></div>
+        <h2><span data-l="ru">JPEG, PNG, SVG, WebP, GIF</span><span data-l="tm">JPEG, PNG, SVG, WebP, GIF</span><span data-l="tr">JPEG, PNG, SVG, WebP, GIF</span><span data-l="en">JPEG, PNG, SVG, WebP, GIF</span></h2>
+        <p data-l="ru">Окончание имени файла — его формат. От формата зависит, сколько весит картинка и есть ли у неё прозрачный фон.</p>
+        <p data-l="tm">Faýlyň adynyň soňy — onuň formaty. Suratyň agramy we onuň dury fonunyň bardygy formata bagly.</p>
+        <p data-l="tr">Dosya adının sonu onun biçimidir. Resmin ne kadar yer kapladığı ve saydam arka planı olup olmadığı biçime bağlıdır.</p>
+        <p data-l="en">The end of the file name is its format. The format decides how much the image weighs and whether it can have a transparent background.</p>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Форматы</span><span data-l="tm">Formatlar</span><span data-l="tr">Biçimler</span><span data-l="en">Formats</span></div>
+        <h2><span data-l="ru">Какой формат для чего</span><span data-l="tm">Haýsy format näme üçin</span><span data-l="tr">Hangi biçim ne için</span><span data-l="en">Which format for what</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Формат</span><span data-l="tm">Format</span><span data-l="tr">Biçim</span><span data-l="en">Format</span></th><th><span data-l="ru">Для чего</span><span data-l="tm">Näme üçin</span><span data-l="tr">Ne için</span><span data-l="en">What for</span></th><th><span data-l="ru">Особенность</span><span data-l="tm">Aýratynlygy</span><span data-l="tr">Özellik</span><span data-l="en">Feature</span></th></tr>
+            <tr><td><b>JPEG</b> <code>.jpg</code></td><td><span data-l="ru">фотографии</span><span data-l="tm">fotosuratlar</span><span data-l="tr">fotoğraflar</span><span data-l="en">photos</span></td><td><span data-l="ru">лёгкий; сжатие с потерей качества; прозрачности нет</span><span data-l="tm">ýeňil; hiliň ýitmegi bilen gysylýar; durulygy ýok</span><span data-l="tr">hafif; kayıplı sıkıştırma; saydamlık yok</span><span data-l="en">light; lossy compression; no transparency</span></td></tr>
+            <tr><td><b>PNG</b> <code>.png</code></td><td><span data-l="ru">логотипы, скриншоты</span><span data-l="tm">logotipler, skrinşotlar</span><span data-l="tr">logolar, ekran görüntüleri</span><span data-l="en">logos, screenshots</span></td><td><span data-l="ru">без потери качества; есть прозрачность; тяжелее</span><span data-l="tm">hil ýitmeýär; durulyk bar; agyrrak</span><span data-l="tr">kayıpsız; saydamlık var; daha ağır</span><span data-l="en">lossless; has transparency; heavier</span></td></tr>
+            <tr><td><b>SVG</b> <code>.svg</code></td><td><span data-l="ru">иконки, логотипы, схемы</span><span data-l="tm">nyşanlar, logotipler, shemalar</span><span data-l="tr">simgeler, logolar, şemalar</span><span data-l="en">icons, logos, diagrams</span></td><td><span data-l="ru">рисунок из линий: чёткий при любом размере</span><span data-l="tm">çyzyklardan çyzgy: islendik ölçegde aýdyň</span><span data-l="tr">çizgilerden çizim: her boyutta net</span><span data-l="en">a drawing made of lines: sharp at any size</span></td></tr>
+            <tr><td><b>WebP</b> <code>.webp</code></td><td><span data-l="ru">фото и картинки</span><span data-l="tm">fotosuratlar we suratlar</span><span data-l="tr">fotoğraflar ve resimler</span><span data-l="en">photos and images</span></td><td><span data-l="ru">современный: по данным Google, на 25–34% легче JPEG при том же качестве; есть прозрачность и анимация</span><span data-l="tm">häzirki zaman: Google-yň maglumatyna görä, şol bir hilde JPEG-den 25–34% ýeňil; durulyk we animasiýa bar</span><span data-l="tr">modern: Google'a göre aynı kalitede JPEG'den %25–34 daha hafif; saydamlık ve animasyon var</span><span data-l="en">modern: according to Google, 25–34% lighter than JPEG at the same quality; has transparency and animation</span></td></tr>
+            <tr><td><b>GIF</b> <code>.gif</code></td><td><span data-l="ru">простая анимация</span><span data-l="tm">ýönekeý animasiýa</span><span data-l="tr">basit animasyon</span><span data-l="en">simple animation</span></td><td><span data-l="ru">не больше 256 цветов</span><span data-l="tm">256 reňkden köp däl</span><span data-l="tr">en fazla 256 renk</span><span data-l="en">256 colours at most</span></td></tr>
+        </table>
+        <div class="box fact"><span data-l="ru">SVG — это текст, похожий на HTML. Откройте <code>.svg</code> в VS Code — увидите теги, которые рисуют круги и линии.</span><span data-l="tm">SVG — bu HTML-e meňzeş tekst. <code>.svg</code>-ni VS Code-da açyň — tegelekleri we çyzyklary çekýän tegleri görersiňiz.</span><span data-l="tr">SVG, HTML'e benzeyen bir metindir. Bir <code>.svg</code>'yi VS Code'da açın — daireleri ve çizgileri çizen etiketleri görürsünüz.</span><span data-l="en">SVG is text that looks like HTML. Open an <code>.svg</code> in VS Code and you'll see tags that draw circles and lines.</span></div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Форматы</span><span data-l="tm">Formatlar</span><span data-l="tr">Biçimler</span><span data-l="en">Formats</span></div>
+        <h2><span data-l="ru">Прозрачный фон и лёгкие файлы</span><span data-l="tm">Dury fon we ýeňil faýllar</span><span data-l="tr">Saydam arka plan ve hafif dosyalar</span><span data-l="en">Transparent backgrounds and light files</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <div style="display:flex;gap:14px;">
+                    <div style="background:#9333ea;border-radius:14px;padding:14px;"><img src="images/logo.png" alt="" width="110" height="110" style="display:block;"></div>
+                    <div style="background:#fde68a;border-radius:14px;padding:14px;"><img src="images/logo.png" alt="" width="110" height="110" style="display:block;"></div>
+                    <div style="background:#1e1b2e;border-radius:14px;padding:14px;"><img src="images/logo.png" alt="" width="110" height="110" style="display:block;"></div>
+                </div>
+                <p class="small"><span data-l="ru">Один и тот же <code>logo.png</code> на трёх фонах: углы прозрачные. У JPEG вокруг логотипа был бы белый квадрат.</span><span data-l="tm">Şol bir <code>logo.png</code> üç fonda: burçlary dury. JPEG-de logotipiň daşynda ak inedördül bolardy.</span><span data-l="tr">Aynı <code>logo.png</code> üç arka planda: köşeler saydam. JPEG'de logonun çevresinde beyaz bir kare olurdu.</span><span data-l="en">The same <code>logo.png</code> on three backgrounds: the corners are transparent. A JPEG would have a white square around the logo.</span></p>
+            </div>
+            <div class="stack">
+                <ul>
+                    <li><span data-l="ru">Фото с телефона весит несколько мегабайт. Для сайта хватит 100–300 КБ.</span><span data-l="tm">Telefondan surat birnäçe megabaýt agramda bolýar. Saýt üçin 100–300 KB ýeterlik.</span><span data-l="tr">Telefonla çekilen bir fotoğraf birkaç megabayttır. Bir site için 100–300 KB yeter.</span><span data-l="en">A phone photo weighs several megabytes. 100–300 KB is enough for a website.</span></li>
+                    <li><span data-l="ru">Уменьшите размер: <b>Paint → Изменить размер</b>, или онлайн-сервис Squoosh (от Google).</span><span data-l="tm">Ölçegini kiçeldiň: <b>Paint → Resize</b> ýa-da Squoosh onlaýn hyzmaty (Google-dan).</span><span data-l="tr">Boyutu küçültün: <b>Paint → Yeniden boyutlandır</b> ya da çevrim içi Squoosh (Google'dan).</span><span data-l="en">Make it smaller: <b>Paint → Resize</b>, or the online tool Squoosh (by Google).</span></li>
+                    <li><span data-l="ru">Наши картинки для практики — 800 × 500 и весят 12–17 КБ каждая.</span><span data-l="tm">Amaly iş üçin suratlarymyz — 800 × 500, her biri 12–17 KB.</span><span data-l="tr">Uygulama resimlerimiz 800 × 500 ve her biri 12–17 KB.</span><span data-l="en">Our practice images are 800 × 500 and weigh 12–17 KB each.</span></li>
+                </ul>
+                <div class="box analogy"><span data-l="ru">Чемодан в самолёт: берём только нужное. Не грузите на сайт фото 4000 × 3000, если на странице оно шириной 400.</span><span data-l="tm">Uçara çemodan: diňe gerekli zady alýarys. Sahypada ini 400 bolsa, saýta 4000 × 3000 suraty ýüklemäň.</span><span data-l="tr">Uçak için bavul: sadece gerekeni alırız. Sayfada 400 genişliğindeyse siteye 4000 × 3000'lik fotoğraf yüklemeyin.</span><span data-l="en">A suitcase for a flight: take only what you need. Don't upload a 4000 × 3000 photo if it's 400 wide on the page.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Подпись</span><span data-l="tm">Ýazgy</span><span data-l="tr">Açıklama</span><span data-l="en">Caption</span></div>
+        <h2><span data-l="ru">Картинка с подписью: <code>figure</code> и <code>figcaption</code></span><span data-l="tm">Ýazgyly surat: <code>figure</code> we <code>figcaption</code></span><span data-l="tr">Açıklamalı resim: <code>figure</code> ve <code>figcaption</code></span><span data-l="en">An image with a caption: <code>figure</code> and <code>figcaption</code></span></h2>
+        <div class="cols mid" style="grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);">
+            <div class="stack">
+                <pre data-lang="html" class="xs" data-l="ru">
+&lt;figure&gt;
+  &lt;img src="images/sea.jpg" alt="Закат над морем"
+       width="320" height="200"&gt;
+  &lt;figcaption&gt;Каспийское море на закате&lt;/figcaption&gt;
+&lt;/figure&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tm">
+&lt;figure&gt;
+  &lt;img src="images/sea.jpg" alt="Deňziň üstünde gün ýaşmasy"
+       width="320" height="200"&gt;
+  &lt;figcaption&gt;Gün ýaşanda Hazar deňzi&lt;/figcaption&gt;
+&lt;/figure&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tr">
+&lt;figure&gt;
+  &lt;img src="images/sea.jpg" alt="Deniz üzerinde gün batımı"
+       width="320" height="200"&gt;
+  &lt;figcaption&gt;Gün batımında Hazar Denizi&lt;/figcaption&gt;
+&lt;/figure&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="en">
+&lt;figure&gt;
+  &lt;img src="images/sea.jpg" alt="Sunset over the sea"
+       width="320" height="200"&gt;
+  &lt;figcaption&gt;The Caspian Sea at sunset&lt;/figcaption&gt;
+&lt;/figure&gt;</pre>
+                <ul class="taglist">
+                    <li><code>figure</code> — <span data-l="ru">картинка и её подпись вместе</span><span data-l="tm">surat we onuň ýazgysy bilelikde</span><span data-l="tr">resim ve açıklaması birlikte</span><span data-l="en">an image and its caption together</span></li>
+                    <li><code>figcaption</code> — <span data-l="ru">подпись, её видят все</span><span data-l="tm">ýazgy, ony hemme görýär</span><span data-l="tr">açıklama, herkes görür</span><span data-l="en">the caption, visible to everyone</span></li>
+                    <li><code>alt</code> — <span data-l="ru">для тех, кто картинку не видит</span><span data-l="tm">suraty görmeýänler üçin</span><span data-l="tr">resmi göremeyenler için</span><span data-l="en">for those who can't see the image</span></li>
+                </ul>
+            </div>
+            <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                <div class="page raw"><figure style="margin:12px 40px;"><img src="images/sea.jpg" alt="" width="208" height="130" style="display:block;"><figcaption><span data-l="ru">Каспийское море на закате</span><span data-l="tm">Gün ýaşanda Hazar deňzi</span><span data-l="tr">Gün batımında Hazar Denizi</span><span data-l="en">The Caspian Sea at sunset</span></figcaption></figure></div></div>
+        </div>
+        <p class="small muted"><span data-l="ru">Заметили отступ слева? У <code>figure</code> браузер сам ставит поля по 40 px слева и справа — уберём их в CSS.</span><span data-l="tm">Çepdäki aralygy gördüňizmi? <code>figure</code>-e brauzer çepde we sagda 40 px meýdan goýýar — olary CSS-de aýyrarys.</span><span data-l="tr">Soldaki boşluğu fark ettiniz mi? Tarayıcı <code>figure</code>'a solda ve sağda 40 px boşluk koyar — onları CSS'te kaldıracağız.</span><span data-l="en">Notice the gap on the left? The browser gives <code>figure</code> 40 px margins on the left and right — we'll remove them with CSS.</span></p>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Картинка-ссылка</span><span data-l="tm">Surat-baglanyşyk</span><span data-l="tr">Resim bağlantısı</span><span data-l="en">Image link</span></div>
+        <h2><span data-l="ru">Картинка внутри ссылки</span><span data-l="tm">Baglanyşygyň içindäki surat</span><span data-l="tr">Bağlantı içinde resim</span><span data-l="en">An image inside a link</span></h2>
+        <div class="cols mid" style="grid-template-columns: 1.4fr 1fr;">
+            <div class="stack">
+                <pre data-lang="html" data-l="ru">
+&lt;a href="index.html"&gt;
+  &lt;img src="images/logo.png" alt="На главную" width="80" height="80"&gt;
+&lt;/a&gt;</pre>
+                <pre data-lang="html" data-l="tm">
+&lt;a href="index.html"&gt;
+  &lt;img src="images/logo.png" alt="Baş sahypa" width="80" height="80"&gt;
+&lt;/a&gt;</pre>
+                <pre data-lang="html" data-l="tr">
+&lt;a href="index.html"&gt;
+  &lt;img src="images/logo.png" alt="Ana sayfaya" width="80" height="80"&gt;
+&lt;/a&gt;</pre>
+                <pre data-lang="html" data-l="en">
+&lt;a href="index.html"&gt;
+  &lt;img src="images/logo.png" alt="Home" width="80" height="80"&gt;
+&lt;/a&gt;</pre>
+                <p class="small"><span data-l="ru">Теперь нажимается сама картинка. У такой картинки <code>alt</code> говорит, <b>куда ведёт ссылка</b>, а не что нарисовано.</span><span data-l="tm">Indi suratyň özüne basyp bolýar. Beýle suratyň <code>alt</code>-y näme çekilendigini däl-de, <b>baglanyşygyň nirä alyp barýandygyny</b> aýdýar.</span><span data-l="tr">Artık resmin kendisi tıklanır. Böyle bir resimde <code>alt</code>, ne çizildiğini değil <b>bağlantının nereye gittiğini</b> söyler.</span><span data-l="en">Now the image itself is clickable. For such an image, <code>alt</code> says <b>where the link goes</b>, not what's drawn.</span></p>
+            </div>
+            <div class="stack" style="align-items:center;">
+                <img src="images/logo.png" alt="" width="150" height="150">
+            </div>
+        </div>
+        <div class="box real"><span data-l="ru">На большинстве сайтов логотип вверху ведёт на главную страницу — люди к этому привыкли.</span><span data-l="tm">Saýtlaryň köpüsinde ýokardaky logotip baş sahypa alyp barýar — adamlar muňa öwrenişipdirler.</span><span data-l="tr">Sitelerin çoğunda üstteki logo ana sayfaya götürür — insanlar buna alışkındır.</span><span data-l="en">On most websites the logo at the top leads to the home page — people are used to it.</span></div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Ответьте устно</span><span data-l="tm">✅ Dilden jogap beriň</span><span data-l="tr">✅ Sözlü cevaplayın</span><span data-l="en">✅ Answer out loud</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Что покажет Chrome, если картинки нет, а <code>alt</code> есть?</span><span data-l="tm">Surat ýok, <code>alt</code> bar bolsa, Chrome näme görkezer?</span><span data-l="tr">Resim yoksa ama <code>alt</code> varsa Chrome ne gösterir?</span><span data-l="en">What does Chrome show if the image is missing but <code>alt</code> is there?</span></div><div class="ans step"><span data-l="ru">Значок и текст из <code>alt</code>.</span><span data-l="tm">Nyşan we <code>alt</code>-daky tekst.</span><span data-l="tr">Bir simge ve <code>alt</code> metni.</span><span data-l="en">An icon and the <code>alt</code> text.</span></div></li>
+            <li><div class="q"><span data-l="ru">Когда <code>alt=""</code> — правильно?</span><span data-l="tm"><code>alt=""</code> haçan dogry?</span><span data-l="tr"><code>alt=""</code> ne zaman doğrudur?</span><span data-l="en">When is <code>alt=""</code> correct?</span></div><div class="ans step"><span data-l="ru">Для украшений без смысла.</span><span data-l="tm">Manysyz bezegler üçin.</span><span data-l="tr">Anlamsız süslemeler için.</span><span data-l="en">For decorations with no meaning.</span></div></li>
+            <li><div class="q"><span data-l="ru">Картинка 800 × 500. Что будет с <code>width="200" height="200"</code>?</span><span data-l="tm">Surat 800 × 500. <code>width="200" height="200"</code> bilen näme bolar?</span><span data-l="tr">Resim 800 × 500. <code>width="200" height="200"</code> ile ne olur?</span><span data-l="en">An 800 × 500 image. What happens with <code>width="200" height="200"</code>?</span></div><div class="ans step"><span data-l="ru">Растянется. Правильно — <code>200 × 125</code> или только <code>width</code>.</span><span data-l="tm">Uzalar. Dogrusy — <code>200 × 125</code> ýa-da diňe <code>width</code>.</span><span data-l="tr">Gerilir. Doğrusu <code>200 × 125</code> ya da sadece <code>width</code>.</span><span data-l="en">It stretches. Correct: <code>200 × 125</code>, or just <code>width</code>.</span></div></li>
+            <li><div class="q"><span data-l="ru">Какой формат для логотипа с прозрачным фоном?</span><span data-l="tm">Dury fonly logotip üçin haýsy format?</span><span data-l="tr">Saydam arka planlı bir logo için hangi biçim?</span><span data-l="en">Which format for a logo with a transparent background?</span></div><div class="ans step">PNG <span data-l="ru">или</span><span data-l="tm">ýa-da</span><span data-l="tr">veya</span><span data-l="en">or</span> SVG</div></li>
+            <li><div class="q"><span data-l="ru">Чем <code>figcaption</code> отличается от <code>alt</code>?</span><span data-l="tm"><code>figcaption</code>-yň <code>alt</code>-dan tapawudy näme?</span><span data-l="tr"><code>figcaption</code> ile <code>alt</code> arasındaki fark ne?</span><span data-l="en">How is <code>figcaption</code> different from <code>alt</code>?</span></div><div class="ans step"><span data-l="ru">Подпись видят все; <code>alt</code> — для тех, кто картинку не видит.</span><span data-l="tm">Ýazgyny hemme görýär; <code>alt</code> — suraty görmeýänler üçin.</span><span data-l="tr">Açıklamayı herkes görür; <code>alt</code> resmi göremeyenler içindir.</span><span data-l="en">Everyone sees the caption; <code>alt</code> is for those who can't see the image.</span></div></li>
+        </ol>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Итоги урока 4.2</span><span data-l="tm">4.2-nji bölümiň jemi</span><span data-l="tr">Bölüm 4.2 özeti</span><span data-l="en">Summary of part 4.2</span></div>
+        <h2><span data-l="ru">📋 Что мы узнали</span><span data-l="tm">📋 Nämeleri öwrendik</span><span data-l="tr">📋 Neler öğrendik</span><span data-l="en">📋 What we learned</span></h2>
+        <div class="cols">
+            <ul class="sum">
+                <li><span data-l="ru"><code>&lt;img src="…" alt="…"&gt;</code> — одиночный тег.</span><span data-l="tm"><code>&lt;img src="…" alt="…"&gt;</code> — ýeke teg.</span><span data-l="tr"><code>&lt;img src="…" alt="…"&gt;</code> tekil etikettir.</span><span data-l="en"><code>&lt;img src="…" alt="…"&gt;</code> is a single tag.</span></li>
+                <li><span data-l="ru"><code>alt</code> — что на картинке, коротко; <code>alt=""</code> — только для украшений.</span><span data-l="tm"><code>alt</code> — suratda näme bar, gysga; <code>alt=""</code> — diňe bezegler üçin.</span><span data-l="tr"><code>alt</code> resimde ne olduğu, kısaca; <code>alt=""</code> sadece süslemeler için.</span><span data-l="en"><code>alt</code> — what's in the image, briefly; <code>alt=""</code> — only for decorations.</span></li>
+                <li><span data-l="ru"><code>width</code> и <code>height</code> — числа без <code>px</code>, в пропорции картинки.</span><span data-l="tm"><code>width</code> we <code>height</code> — <code>px</code>-siz sanlar, suratyň proporsiýasynda.</span><span data-l="tr"><code>width</code> ve <code>height</code> — <code>px</code> olmadan sayılar, resmin oranında.</span><span data-l="en"><code>width</code> and <code>height</code> — numbers without <code>px</code>, in the image's proportions.</span></li>
+            </ul>
+            <ul class="sum">
+                <li><span data-l="ru">Фото — JPEG/WebP, логотип — PNG/SVG, анимация — GIF/WebP.</span><span data-l="tm">Fotosurat — JPEG/WebP, logotip — PNG/SVG, animasiýa — GIF/WebP.</span><span data-l="tr">Fotoğraf — JPEG/WebP, logo — PNG/SVG, animasyon — GIF/WebP.</span><span data-l="en">Photo — JPEG/WebP, logo — PNG/SVG, animation — GIF/WebP.</span></li>
+                <li><span data-l="ru">Лёгкие картинки: для сайта хватит 100–300 КБ.</span><span data-l="tm">Ýeňil suratlar: saýt üçin 100–300 KB ýeterlik.</span><span data-l="tr">Hafif resimler: bir site için 100–300 KB yeter.</span><span data-l="en">Light images: 100–300 KB is enough for a site.</span></li>
+                <li><span data-l="ru"><code>figure</code> + <code>figcaption</code> — подпись; <code>&lt;a&gt;&lt;img&gt;&lt;/a&gt;</code> — картинка-ссылка.</span><span data-l="tm"><code>figure</code> + <code>figcaption</code> — ýazgy; <code>&lt;a&gt;&lt;img&gt;&lt;/a&gt;</code> — surat-baglanyşyk.</span><span data-l="tr"><code>figure</code> + <code>figcaption</code> — açıklama; <code>&lt;a&gt;&lt;img&gt;&lt;/a&gt;</code> — resim bağlantısı.</span><span data-l="en"><code>figure</code> + <code>figcaption</code> — a caption; <code>&lt;a&gt;&lt;img&gt;&lt;/a&gt;</code> — an image link.</span></li>
+            </ul>
+        </div>
+        <div class="next-up"><span data-l="ru">Дальше, урок 4.3 → практика: <b>фотогалерея из двух страниц</b></span><span data-l="tm">Indiki, 4.3-nji bölüm → amaly iş: <b>iki sahypaly fotogalereýa</b></span><span data-l="tr">Sırada Bölüm 4.3 → uygulama: <b>iki sayfalık fotoğraf galerisi</b></span><span data-l="en">Next, part 4.3 → practice: <b>a two-page photo gallery</b></span></div>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

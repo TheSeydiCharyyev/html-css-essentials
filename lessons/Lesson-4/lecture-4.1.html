@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 4.1 — Ссылки и пути к файлам</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body class="l-ru"
+      data-title-ru="Урок 4.1 — Ссылки и пути к файлам"
+      data-title-tm="Bölüm 4.1 — Baglanyşyklar we faýllara ýollar"
+      data-title-tr="Bölüm 4.1 — Bağlantılar ve dosya yolları"
+      data-title-en="Part 4.1 — Links and file paths">
+
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 4 · Ссылки, изображения, пути</span><span data-l="tm">Sapak 4 · Baglanyşyklar, suratlar, ýollar</span><span data-l="tr">Ders 4 · Bağlantılar, resimler, yollar</span><span data-l="en">Lesson 4 · Links, images, paths</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-4.1.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 4.1</a>
+        <a href="lecture-4.2.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 4.2</a>
+        <a href="lecture-4.3.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 4.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
+</header>
+
+<main class="viewport">
+<div class="deck"
+     data-label-ru="Занятие 4 · Урок 4.1 — Ссылки, target, якоря, пути к файлам"
+     data-label-tm="Sapak 4 · Bölüm 4.1 — Baglanyşyklar, target, labyrlar, faýllara ýollar"
+     data-label-tr="Ders 4 · Bölüm 4.1 — Bağlantılar, target, çapalar, dosya yolları"
+     data-label-en="Lesson 4 · Part 4.1 — Links, target, anchors, file paths">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">4.1</div>
+        <div class="cover-main">
+            <div class="kicker"><span data-l="ru">Занятие 4 · Урок 1 из 3</span><span data-l="tm">Sapak 4 · 3 bölümiň 1-njisi</span><span data-l="tr">Ders 4 · Bölüm 1 / 3</span><span data-l="en">Lesson 4 · Part 1 of 3</span></div>
+            <h1><span data-l="ru">Ссылки и пути к файлам</span><span data-l="tm">Baglanyşyklar we faýllara ýollar</span><span data-l="tr">Bağlantılar ve dosya yolları</span><span data-l="en">Links and file paths</span></h1>
+            <p class="lead" data-l="ru">Без ссылок веб был бы кучей отдельных страниц. Учимся связывать страницы и правильно писать адреса файлов.</p>
+            <p class="lead" data-l="tm">Baglanyşyklar bolmasa, web aýry-aýry sahypalaryň üýşmegi bolardy. Sahypalary baglamagy we faýllaryň salgysyny dogry ýazmagy öwrenýäris.</p>
+            <p class="lead" data-l="tr">Bağlantılar olmasaydı web ayrı ayrı sayfalardan oluşan bir yığın olurdu. Sayfaları bağlamayı ve dosya adreslerini doğru yazmayı öğreniyoruz.</p>
+            <p class="lead" data-l="en">Without links the web would be a pile of separate pages. We learn to connect pages and write file addresses correctly.</p>
+            <div class="goals">
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
+                <ul>
+                    <li><span data-l="ru">делать ссылки на сайты и на свои страницы;</span><span data-l="tm">saýtlara we öz sahypalaryňyza baglanyşyk ýasamak;</span><span data-l="tr">sitelere ve kendi sayfalarınıza bağlantı yapmak;</span><span data-l="en">make links to websites and to your own pages;</span></li>
+                    <li><span data-l="ru">выбирать, где откроется ссылка;</span><span data-l="tm">baglanyşygyň nirede açyljakdygyny saýlamak;</span><span data-l="tr">bağlantının nerede açılacağını seçmek;</span><span data-l="en">choose where a link opens;</span></li>
+                    <li><span data-l="ru">делать переходы внутри страницы — якоря;</span><span data-l="tm">sahypanyň içinde geçişler — labyrlar ýasamak;</span><span data-l="tr">sayfa içinde geçişler — çapalar yapmak;</span><span data-l="en">make jumps inside a page — anchors;</span></li>
+                    <li><span data-l="ru">писать абсолютные и относительные пути.</span><span data-l="tm">absolýut we otnositel ýollary ýazmak.</span><span data-l="tr">mutlak ve göreli yollar yazmak.</span><span data-l="en">write absolute and relative paths.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Вспомним занятие 3</span><span data-l="tm">3-nji sapagy ýatlalyň</span><span data-l="tr">Ders 3'ü hatırlayalım</span><span data-l="en">Remember lesson 3</span></div>
+        <h2><span data-l="ru">🤔 Три быстрых вопроса</span><span data-l="tm">🤔 Üç çalt sorag</span><span data-l="tr">🤔 Üç hızlı soru</span><span data-l="en">🤔 Three quick questions</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Где пишут атрибуты?</span><span data-l="tm">Atributlar nirede ýazylýar?</span><span data-l="tr">Öznitelikler nereye yazılır?</span><span data-l="en">Where do attributes go?</span></div><div class="ans step"><span data-l="ru">В открывающем теге: <code>имя="значение"</code>.</span><span data-l="tm">Açyjy tegde: <code>at="baha"</code>.</span><span data-l="tr">Açılış etiketine: <code>ad="değer"</code>.</span><span data-l="en">In the opening tag: <code>name="value"</code>.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что будет, если «закрыть» одиночный тег: <code>&lt;br&gt;&lt;/br&gt;</code>?</span><span data-l="tm">Ýeke tegi «ýapsaň», näme bolar: <code>&lt;br&gt;&lt;/br&gt;</code>?</span><span data-l="tr">Tekil bir etiketi «kapatırsanız» ne olur: <code>&lt;br&gt;&lt;/br&gt;</code>?</span><span data-l="en">What happens if you «close» a single tag: <code>&lt;br&gt;&lt;/br&gt;</code>?</span></div><div class="ans step"><span data-l="ru">Два переноса строки вместо одного.</span><span data-l="tm">Bir däl-de, iki setir geçirmesi.</span><span data-l="tr">Bir yerine iki satır sonu.</span><span data-l="en">Two line breaks instead of one.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как проверить, что страница в современном режиме?</span><span data-l="tm">Sahypanyň häzirki zaman tertibindedigini nädip barlamaly?</span><span data-l="tr">Sayfanın modern modda olduğu nasıl kontrol edilir?</span><span data-l="en">How do you check that a page is in modern mode?</span></div><div class="ans step">Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code></div></li>
+        </ol>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Ссылки</span><span data-l="tm">Baglanyşyklar</span><span data-l="tr">Bağlantılar</span><span data-l="en">Links</span></div>
+        <h2><span data-l="ru">Ссылка — тег <code>&lt;a&gt;</code></span><span data-l="tm">Baglanyşyk — <code>&lt;a&gt;</code> tegi</span><span data-l="tr">Bağlantı — <code>&lt;a&gt;</code> etiketi</span><span data-l="en">A link is the <code>&lt;a&gt;</code> tag</span></h2>
+        <div class="rule" data-l="ru">&lt;<span class="r-sel">a</span> <span class="r-prop">href</span>=<span class="r-val">"https://wikipedia.org"</span>&gt;Википедия&lt;/<span class="r-sel">a</span>&gt;</div>
+        <div class="rule" data-l="tm">&lt;<span class="r-sel">a</span> <span class="r-prop">href</span>=<span class="r-val">"https://wikipedia.org"</span>&gt;Wikipedia&lt;/<span class="r-sel">a</span>&gt;</div>
+        <div class="rule" data-l="tr">&lt;<span class="r-sel">a</span> <span class="r-prop">href</span>=<span class="r-val">"https://wikipedia.org"</span>&gt;Vikipedi&lt;/<span class="r-sel">a</span>&gt;</div>
+        <div class="rule" data-l="en">&lt;<span class="r-sel">a</span> <span class="r-prop">href</span>=<span class="r-val">"https://wikipedia.org"</span>&gt;Wikipedia&lt;/<span class="r-sel">a</span>&gt;</div>
+        <ul class="rule-legend">
+            <li><span class="mono r-sel">a</span> — <span data-l="ru">от слова <i>anchor</i>, «якорь»</span><span data-l="tm"><i>anchor</i> sözünden, «labyr»</span><span data-l="tr"><i>anchor</i> kelimesinden, «çapa»</span><span data-l="en">from the word <i>anchor</i></span></li>
+            <li><span class="mono r-prop">href</span> — <span data-l="ru">куда ведёт ссылка: адрес (<i>Hypertext REFerence</i>)</span><span data-l="tm">baglanyşyk nirä alyp barýar: salgy (<i>Hypertext REFerence</i>)</span><span data-l="tr">bağlantının nereye gittiği: adres (<i>Hypertext REFerence</i>)</span><span data-l="en">where the link leads: the address (<i>Hypertext REFerence</i>)</span></li>
+            <li><span class="mono">…</span> — <span data-l="ru">текст между тегами — то, на что нажимают</span><span data-l="tm">tegleriň arasyndaky tekst — basylýan zat</span><span data-l="tr">etiketler arasındaki metin — tıklanan kısım</span><span data-l="en">the text between the tags — what people click</span></li>
+        </ul>
+        <div class="box fact"><span data-l="ru">Слово <b>hypertext</b> — «гипертекст», текст со ссылками — придумал Тед Нельсон в 1965 году. Веб появился позже: Тим Бернерс-Ли предложил его в 1989-м. Само слово <i>web</i> — «паутина» ссылок.</span><span data-l="tm"><b>Hypertext</b> sözüni — «gipertekst», baglanyşykly tekst — 1965-nji ýylda Ted Nelson oýlap tapdy. Web soňra peýda boldy: Tim Berners-Li ony 1989-njy ýylda teklip etdi. <i>Web</i> sözüniň özi — baglanyşyklaryň «örümçek tory».</span><span data-l="tr"><b>Hypertext</b> kelimesini — «hipermetin», bağlantılı metin — 1965'te Ted Nelson uydurdu. Web daha sonra geldi: Tim Berners-Lee onu 1989'da önerdi. <i>Web</i> kelimesi bağlantılardan oluşan bir «örümcek ağı» demektir.</span><span data-l="en">The word <b>hypertext</b> — text with links — was coined by Ted Nelson in 1965. The web came later: Tim Berners-Lee proposed it in 1989. The word <i>web</i> itself means a «spider's web» of links.</span></div>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Ссылки</span><span data-l="tm">Baglanyşyklar</span><span data-l="tr">Bağlantılar</span><span data-l="en">Links</span></div>
+        <h2><span data-l="ru">Три ошибки, из-за которых ссылка не работает</span><span data-l="tm">Baglanyşygy işletmeýän üç ýalňyşlyk</span><span data-l="tr">Bağlantıyı bozan üç hata</span><span data-l="en">Three mistakes that break a link</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Код</span><span data-l="tm">Kod</span><span data-l="tr">Kod</span><span data-l="en">Code</span></th><th><span data-l="ru">Что увидите</span><span data-l="tm">Näme görersiňiz</span><span data-l="tr">Ne görürsünüz</span><span data-l="en">What you'll see</span></th></tr>
+            <tr><td><code>&lt;a&gt;…&lt;/a&gt;</code></td><td><span data-l="ru">чёрный текст, не подчёркнут, не нажимается — нет <code>href</code></span><span data-l="tm">gara tekst, aşagy çyzylmadyk, basylmaýar — <code>href</code> ýok</span><span data-l="tr">siyah metin, altı çizili değil, tıklanmaz — <code>href</code> yok</span><span data-l="en">black text, not underlined, not clickable — no <code>href</code></span></td></tr>
+            <tr><td><code>&lt;a hrf="about.html"&gt;</code></td><td><span data-l="ru">то же самое: <code>hrf</code> браузер не знает, а <code>href</code> нет</span><span data-l="tm">şol bir zat: brauzer <code>hrf</code>-i tanamaýar, <code>href</code> bolsa ýok</span><span data-l="tr">aynısı: tarayıcı <code>hrf</code>'yi tanımaz, <code>href</code> ise yok</span><span data-l="en">the same: the browser doesn't know <code>hrf</code>, and there's no <code>href</code></span></td></tr>
+            <tr><td><code>&lt;a href="wikipedia.org"&gt;</code></td><td><span data-l="ru">без <code>https://</code> браузер ищет <b>файл</b> <code>wikipedia.org</code> рядом со страницей: Live Server ответит «Cannot GET /wikipedia.org»</span><span data-l="tm"><code>https://</code>-siz brauzer sahypanyň ýanynda <code>wikipedia.org</code> <b>faýlyny</b> gözleýär: Live Server «Cannot GET /wikipedia.org» diýip jogap berer</span><span data-l="tr"><code>https://</code> olmadan tarayıcı sayfanın yanında <code>wikipedia.org</code> adlı bir <b>dosya</b> arar: Live Server «Cannot GET /wikipedia.org» der</span><span data-l="en">without <code>https://</code> the browser looks for a <b>file</b> called <code>wikipedia.org</code> next to the page: Live Server answers «Cannot GET /wikipedia.org»</span></td></tr>
+        </table>
+        <div class="box important"><span data-l="ru">Адрес чужого сайта всегда пишем целиком, с <code>https://</code>.</span><span data-l="tm">Başga saýtyň salgysyny hemişe doly, <code>https://</code> bilen ýazýarys.</span><span data-l="tr">Başka bir sitenin adresini her zaman tam olarak, <code>https://</code> ile yazarız.</span><span data-l="en">Always write another site's address in full, with <code>https://</code>.</span></div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Ссылки</span><span data-l="tm">Baglanyşyklar</span><span data-l="tr">Bağlantılar</span><span data-l="en">Links</span></div>
+        <h2><span data-l="ru">Где откроется ссылка: <code>target</code></span><span data-l="tm">Baglanyşyk nirede açylar: <code>target</code></span><span data-l="tr">Bağlantı nerede açılır: <code>target</code></span><span data-l="en">Where a link opens: <code>target</code></span></h2>
+        <table>
+            <tr><th><span data-l="ru">Значение</span><span data-l="tm">Baha</span><span data-l="tr">Değer</span><span data-l="en">Value</span></th><th><span data-l="ru">Что делает</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What it does</span></th></tr>
+            <tr><td><span data-l="ru">без <code>target</code> или <code>_self</code></span><span data-l="tm"><code>target</code>-siz ýa-da <code>_self</code></span><span data-l="tr"><code>target</code> olmadan ya da <code>_self</code></span><span data-l="en">no <code>target</code>, or <code>_self</code></span></td><td><span data-l="ru">в той же вкладке — так по умолчанию</span><span data-l="tm">şol goýmada — adatça şeýle</span><span data-l="tr">aynı sekmede — varsayılan budur</span><span data-l="en">in the same tab — the default</span></td></tr>
+            <tr><td><code>_blank</code></td><td><span data-l="ru">в новой вкладке</span><span data-l="tm">täze goýmada</span><span data-l="tr">yeni sekmede</span><span data-l="en">in a new tab</span></td></tr>
+        </table>
+        <pre data-lang="html" data-l="ru">
+&lt;a href="about.html"&gt;О нас&lt;/a&gt;
+&lt;a href="https://wikipedia.org" target="_blank"&gt;Википедия&lt;/a&gt;</pre>
+        <pre data-lang="html" data-l="tm">
+&lt;a href="about.html"&gt;Biz barada&lt;/a&gt;
+&lt;a href="https://wikipedia.org" target="_blank"&gt;Wikipedia&lt;/a&gt;</pre>
+        <pre data-lang="html" data-l="tr">
+&lt;a href="about.html"&gt;Hakkımızda&lt;/a&gt;
+&lt;a href="https://wikipedia.org" target="_blank"&gt;Vikipedi&lt;/a&gt;</pre>
+        <pre data-lang="html" data-l="en">
+&lt;a href="about.html"&gt;About us&lt;/a&gt;
+&lt;a href="https://wikipedia.org" target="_blank"&gt;Wikipedia&lt;/a&gt;</pre>
+        <div class="box note"><span data-l="ru">Новая вкладка — выбор автора сайта, а не правило. Часто так открывают чужие сайты, но многие сайты этого не делают: человек сам решает, где открыть ссылку (колёсико мыши или <kbd>Ctrl</kbd> + клик — новая вкладка).</span><span data-l="tm">Täze goýma — düzgün däl-de, saýt awtorynyň saýlawy. Başga saýtlary köplenç şeýle açýarlar, ýöne köp saýt beýle etmeýär: adam baglanyşygy nirede açmalydygyny özi çözýär (siçanyň tigirjigi ýa-da <kbd>Ctrl</kbd> + basmak — täze goýma).</span><span data-l="tr">Yeni sekme bir kural değil, site sahibinin tercihidir. Başka siteler çoğu zaman böyle açılır, ama birçok site bunu yapmaz: kişi bağlantıyı nerede açacağına kendisi karar verir (fare tekerleği ya da <kbd>Ctrl</kbd> + tık — yeni sekme).</span><span data-l="en">A new tab is the site author's choice, not a rule. Other sites are often opened that way, but many sites don't do it: people decide for themselves (mouse wheel or <kbd>Ctrl</kbd> + click opens a new tab).</span></div>
+        <p class="small muted"><span data-l="ru">Атрибут <code>title="…"</code> показывает подсказку, если навести мышку на ссылку и подождать.</span><span data-l="tm"><code>title="…"</code> atributy, siçany baglanyşygyň üstüne getirip garaşsaň, kömekçi ýazgy görkezýär.</span><span data-l="tr"><code>title="…"</code> özniteliği, fareyle bağlantının üzerine gelip beklerseniz bir ipucu gösterir.</span><span data-l="en">The <code>title="…"</code> attribute shows a tooltip when you hover over the link and wait.</span></p>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Ссылки</span><span data-l="tm">Baglanyşyklar</span><span data-l="tr">Bağlantılar</span><span data-l="en">Links</span></div>
+        <h2><span data-l="ru">Куда может вести ссылка</span><span data-l="tm">Baglanyşyk nirä alyp baryp biler</span><span data-l="tr">Bir bağlantı nereye gidebilir</span><span data-l="en">Where a link can lead</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Куда</span><span data-l="tm">Nirä</span><span data-l="tr">Nereye</span><span data-l="en">Where</span></th><th><code>href</code></th><th><span data-l="ru">Что произойдёт</span><span data-l="tm">Näme bolar</span><span data-l="tr">Ne olur</span><span data-l="en">What happens</span></th></tr>
+            <tr><td><span data-l="ru">Другой сайт</span><span data-l="tm">Başga saýt</span><span data-l="tr">Başka site</span><span data-l="en">Another site</span></td><td><code>https://google.com</code></td><td><span data-l="ru">откроется сайт</span><span data-l="tm">saýt açylar</span><span data-l="tr">site açılır</span><span data-l="en">the site opens</span></td></tr>
+            <tr><td><span data-l="ru">Своя страница</span><span data-l="tm">Öz sahypaňyz</span><span data-l="tr">Kendi sayfanız</span><span data-l="en">Your own page</span></td><td><code>about.html</code></td><td><span data-l="ru">откроется файл из вашей папки</span><span data-l="tm">bukjaňyzdaky faýl açylar</span><span data-l="tr">klasörünüzdeki dosya açılır</span><span data-l="en">a file from your folder opens</span></td></tr>
+            <tr><td><span data-l="ru">Почта</span><span data-l="tm">Poçta</span><span data-l="tr">E-posta</span><span data-l="en">Email</span></td><td><code>mailto:info@example.com</code></td><td><span data-l="ru">откроется почтовая программа</span><span data-l="tm">poçta programmasy açylar</span><span data-l="tr">e-posta programı açılır</span><span data-l="en">the email app opens</span></td></tr>
+            <tr><td><span data-l="ru">Телефон</span><span data-l="tm">Telefon</span><span data-l="tr">Telefon</span><span data-l="en">Phone</span></td><td><code>tel:+99312000000</code></td><td><span data-l="ru">на телефоне — звонок</span><span data-l="tm">telefonda — jaň</span><span data-l="tr">telefonda arama başlar</span><span data-l="en">on a phone — a call</span></td></tr>
+            <tr><td><span data-l="ru">Скачать файл</span><span data-l="tm">Faýly ýüklemek</span><span data-l="tr">Dosya indirme</span><span data-l="en">Download a file</span></td><td><code>price.pdf</code> + <code>download</code></td><td><span data-l="ru">файл скачается (только файлы своего сайта)</span><span data-l="tm">faýl ýüklener (diňe öz saýtyňyzyň faýllary)</span><span data-l="tr">dosya iner (sadece kendi sitenizin dosyaları)</span><span data-l="en">the file downloads (only your own site's files)</span></td></tr>
+            <tr><td><span data-l="ru">Место на странице</span><span data-l="tm">Sahypadaky ýer</span><span data-l="tr">Sayfada bir yer</span><span data-l="en">A place on the page</span></td><td><code>#contacts</code></td><td><span data-l="ru">страница прокрутится к нему</span><span data-l="tm">sahypa şol ýere süýşer</span><span data-l="tr">sayfa oraya kayar</span><span data-l="en">the page scrolls to it</span></td></tr>
+        </table>
+        <p class="small muted"><span data-l="ru">Все эти ссылки выглядят одинаково — синий подчёркнутый текст. Разница только в <code>href</code>. Домен <code>example.com</code> зарезервирован специально для примеров.</span><span data-l="tm">Bu baglanyşyklaryň hemmesi birmeňzeş görünýär — gök, aşagy çyzylan tekst. Tapawut diňe <code>href</code>-de. <code>example.com</code> domeni ýörite mysallar üçin saklanylýar.</span><span data-l="tr">Bu bağlantıların hepsi aynı görünür — mavi, altı çizili metin. Fark sadece <code>href</code>'tedir. <code>example.com</code> alan adı özellikle örnekler için ayrılmıştır.</span><span data-l="en">All these links look the same — blue underlined text. The only difference is the <code>href</code>. The <code>example.com</code> domain is reserved specially for examples.</span></p>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide section">
+        <div class="kicker"><span data-l="ru">Якоря</span><span data-l="tm">Labyrlar</span><span data-l="tr">Çapalar</span><span data-l="en">Anchors</span></div>
+        <h2><span data-l="ru">Переходы внутри страницы</span><span data-l="tm">Sahypanyň içindäki geçişler</span><span data-l="tr">Sayfa içi geçişler</span><span data-l="en">Jumps inside a page</span></h2>
+        <p data-l="ru">Длинная страница? Сделайте оглавление: клик — и вы у нужного раздела.</p>
+        <p data-l="tm">Uzyn sahypamy? Mazmun sanawyny ýasaň: basdyňyz — we siz gerekli bölümde.</p>
+        <p data-l="tr">Uzun bir sayfa mı? İçindekiler yapın: tıklayın ve istediğiniz bölüme gelin.</p>
+        <p data-l="en">A long page? Make a table of contents: one click and you're at the right section.</p>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Якоря</span><span data-l="tm">Labyrlar</span><span data-l="tr">Çapalar</span><span data-l="en">Anchors</span></div>
+        <h2><span data-l="ru">Якорь в два шага</span><span data-l="tm">Iki ädimde labyr</span><span data-l="tr">İki adımda çapa</span><span data-l="en">An anchor in two steps</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <div class="small"><b>1.</b> <span data-l="ru">Дайте элементу <code>id</code> — имя закладки:</span><span data-l="tm">Elemente <code>id</code> beriň — belligiň ady:</span><span data-l="tr">Öğeye bir <code>id</code> verin — yer iminin adı:</span><span data-l="en">Give the element an <code>id</code> — the bookmark's name:</span></div>
+                <pre data-lang="html" data-l="ru">&lt;h2 id="contacts"&gt;Контакты&lt;/h2&gt;</pre>
+                <pre data-lang="html" data-l="tm">&lt;h2 id="contacts"&gt;Habarlaşmak üçin&lt;/h2&gt;</pre>
+                <pre data-lang="html" data-l="tr">&lt;h2 id="contacts"&gt;İletişim&lt;/h2&gt;</pre>
+                <pre data-lang="html" data-l="en">&lt;h2 id="contacts"&gt;Contacts&lt;/h2&gt;</pre>
+                <div class="small"><b>2.</b> <span data-l="ru">Ссылка: <code>#</code> и то же имя:</span><span data-l="tm">Baglanyşyk: <code>#</code> we şol at:</span><span data-l="tr">Bağlantı: <code>#</code> ve aynı ad:</span><span data-l="en">The link: <code>#</code> and the same name:</span></div>
+                <pre data-lang="html" data-l="ru">&lt;a href="#contacts"&gt;К контактам&lt;/a&gt;</pre>
+                <pre data-lang="html" data-l="tm">&lt;a href="#contacts"&gt;Habarlaşmak üçin&lt;/a&gt;</pre>
+                <pre data-lang="html" data-l="tr">&lt;a href="#contacts"&gt;İletişime git&lt;/a&gt;</pre>
+                <pre data-lang="html" data-l="en">&lt;a href="#contacts"&gt;Go to contacts&lt;/a&gt;</pre>
+            </div>
+            <div class="stack">
+                <div class="box analogy"><span data-l="ru">Закладка в книге: <code>id</code> — сама закладка на нужной странице, а ссылка с <code>#</code> — палец, который сразу открывает книгу на ней.</span><span data-l="tm">Kitapdaky bellik: <code>id</code> — gerekli sahypadaky belligiň özi, <code>#</code> bilen baglanyşyk bolsa kitaby derrew şol ýerden açýan barmak.</span><span data-l="tr">Kitaptaki ayraç: <code>id</code> doğru sayfadaki ayracın kendisidir, <code>#</code> ile bağlantı ise kitabı hemen orada açan parmaktır.</span><span data-l="en">A bookmark in a book: the <code>id</code> is the bookmark on the right page, and the link with <code>#</code> is the finger that opens the book there at once.</span></div>
+                <div class="box important"><span data-l="ru">Прокрутка <b>мгновенная</b>, без плавности. Плавной её делает CSS — это позже. <code>href="#"</code> и <code>href="#top"</code> ведут наверх страницы, даже если элемента <code>id="top"</code> нет.</span><span data-l="tm">Süýşmek <b>derrew</b>, ýuwaşlyksyz bolýar. Ony CSS ýuwaş edýär — bu soňrak. <code>href="#"</code> we <code>href="#top"</code> sahypanyň ýokarsyna alyp barýar, hatda <code>id="top"</code> elementi bolmasa-da.</span><span data-l="tr">Kaydırma <b>anında</b> olur, yumuşak değildir. Yumuşak yapan CSS'tir — o daha sonra. <code>href="#"</code> ve <code>href="#top"</code>, <code>id="top"</code> olan bir öğe olmasa bile sayfanın başına götürür.</span><span data-l="en">The jump is <b>instant</b>, not smooth. CSS makes it smooth — that's later. <code>href="#"</code> and <code>href="#top"</code> go to the top of the page even if there's no element with <code>id="top"</code>.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Якоря</span><span data-l="tm">Labyrlar</span><span data-l="tr">Çapalar</span><span data-l="en">Anchors</span></div>
+        <h2><span data-l="ru">Оглавление длинной страницы</span><span data-l="tm">Uzyn sahypanyň mazmun sanawy</span><span data-l="tr">Uzun bir sayfanın içindekiler tablosu</span><span data-l="en">A table of contents for a long page</span></h2>
+        <div class="cols mid" style="grid-template-columns: 1.3fr 1fr;">
+            <div>
+                <pre data-lang="html" class="sm" data-marks="2-4:a,6:b,9:b,12:b" data-l="ru">
+&lt;p&gt;
+  &lt;a href="#about"&gt;О нас&lt;/a&gt; |
+  &lt;a href="#prices"&gt;Цены&lt;/a&gt; |
+  &lt;a href="#contacts"&gt;Контакты&lt;/a&gt;
+&lt;/p&gt;
+&lt;h2 id="about"&gt;О нас&lt;/h2&gt;
+&lt;p&gt;Мы делаем сайты.&lt;/p&gt;
+…
+&lt;h2 id="prices"&gt;Цены&lt;/h2&gt;
+&lt;p&gt;Страница-визитка — 500 манат.&lt;/p&gt;
+…
+&lt;h2 id="contacts"&gt;Контакты&lt;/h2&gt;</pre>
+                <pre data-lang="html" class="sm" data-marks="2-4:a,6:b,9:b,12:b" data-l="tm">
+&lt;p&gt;
+  &lt;a href="#about"&gt;Biz barada&lt;/a&gt; |
+  &lt;a href="#prices"&gt;Bahalar&lt;/a&gt; |
+  &lt;a href="#contacts"&gt;Habarlaşmak üçin&lt;/a&gt;
+&lt;/p&gt;
+&lt;h2 id="about"&gt;Biz barada&lt;/h2&gt;
+&lt;p&gt;Biz saýt ýasaýarys.&lt;/p&gt;
+…
+&lt;h2 id="prices"&gt;Bahalar&lt;/h2&gt;
+&lt;p&gt;Wizitka sahypasy — 500 manat.&lt;/p&gt;
+…
+&lt;h2 id="contacts"&gt;Habarlaşmak üçin&lt;/h2&gt;</pre>
+                <pre data-lang="html" class="sm" data-marks="2-4:a,6:b,9:b,12:b" data-l="tr">
+&lt;p&gt;
+  &lt;a href="#about"&gt;Hakkımızda&lt;/a&gt; |
+  &lt;a href="#prices"&gt;Fiyatlar&lt;/a&gt; |
+  &lt;a href="#contacts"&gt;İletişim&lt;/a&gt;
+&lt;/p&gt;
+&lt;h2 id="about"&gt;Hakkımızda&lt;/h2&gt;
+&lt;p&gt;Web siteleri yapıyoruz.&lt;/p&gt;
+…
+&lt;h2 id="prices"&gt;Fiyatlar&lt;/h2&gt;
+&lt;p&gt;Kartvizit sayfası — 500 manat.&lt;/p&gt;
+…
+&lt;h2 id="contacts"&gt;İletişim&lt;/h2&gt;</pre>
+                <pre data-lang="html" class="sm" data-marks="2-4:a,6:b,9:b,12:b" data-l="en">
+&lt;p&gt;
+  &lt;a href="#about"&gt;About us&lt;/a&gt; |
+  &lt;a href="#prices"&gt;Prices&lt;/a&gt; |
+  &lt;a href="#contacts"&gt;Contacts&lt;/a&gt;
+&lt;/p&gt;
+&lt;h2 id="about"&gt;About us&lt;/h2&gt;
+&lt;p&gt;We make websites.&lt;/p&gt;
+…
+&lt;h2 id="prices"&gt;Prices&lt;/h2&gt;
+&lt;p&gt;A business card page — 500 manat.&lt;/p&gt;
+…
+&lt;h2 id="contacts"&gt;Contacts&lt;/h2&gt;</pre>
+            </div>
+            <div class="stack">
+                <ul class="taglist">
+                    <li><span class="mk-key a">a href="#…"</span> — <span data-l="ru">ссылки оглавления</span><span data-l="tm">mazmun sanawynyň baglanyşyklary</span><span data-l="tr">içindekiler bağlantıları</span><span data-l="en">the contents links</span></li>
+                    <li><span class="mk-key b">id="…"</span> — <span data-l="ru">куда они ведут</span><span data-l="tm">olaryň alyp barýan ýeri</span><span data-l="tr">gittikleri yer</span><span data-l="en">where they lead</span></li>
+                </ul>
+                <div class="box mistake"><span data-l="ru">Имя в <code>href</code> и в <code>id</code> должно совпадать буква в букву: <code>#Contacts</code> не найдёт <code>id="contacts"</code>. Ничего не происходит при клике — проверьте написание.</span><span data-l="tm"><code>href</code>-däki we <code>id</code>-däki at harpma-harp gabat gelmeli: <code>#Contacts</code> <code>id="contacts"</code>-y tapmaz. Basanyňyzda hiç zat bolmaýarmy — ýazylyşyny barlaň.</span><span data-l="tr"><code>href</code> ve <code>id</code>'deki ad harfi harfine aynı olmalı: <code>#Contacts</code>, <code>id="contacts"</code>'u bulmaz. Tıklayınca bir şey olmuyorsa yazımı kontrol edin.</span><span data-l="en">The name in <code>href</code> and in <code>id</code> must match letter for letter: <code>#Contacts</code> won't find <code>id="contacts"</code>. Nothing happens on click? Check the spelling.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide section">
+        <div class="kicker"><span data-l="ru">Пути к файлам</span><span data-l="tm">Faýllara ýollar</span><span data-l="tr">Dosya yolları</span><span data-l="en">File paths</span></div>
+        <h2><span data-l="ru">Где лежит файл?</span><span data-l="tm">Faýl nirede ýatyr?</span><span data-l="tr">Dosya nerede?</span><span data-l="en">Where is the file?</span></h2>
+        <p data-l="ru">В <code>href</code> и <code>src</code> мы пишем путь — адрес файла. Ошибка в одной букве, и картинка не покажется, а ссылка не откроется.</p>
+        <p data-l="tm"><code>href</code> we <code>src</code>-de biz ýol — faýlyň salgysyny ýazýarys. Bir harpda ýalňyşlyk — we surat görünmez, baglanyşyk açylmaz.</p>
+        <p data-l="tr"><code>href</code> ve <code>src</code> içine bir yol — dosyanın adresini — yazarız. Tek harflik bir hata ve resim görünmez, bağlantı açılmaz.</p>
+        <p data-l="en">In <code>href</code> and <code>src</code> we write a path — the file's address. One wrong letter and the image won't show, the link won't open.</p>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Пути к файлам</span><span data-l="tm">Faýllara ýollar</span><span data-l="tr">Dosya yolları</span><span data-l="en">File paths</span></div>
+        <h2><span data-l="ru">Абсолютный и относительный путь</span><span data-l="tm">Absolýut we otnositel ýol</span><span data-l="tr">Mutlak ve göreli yol</span><span data-l="en">Absolute and relative paths</span></h2>
+        <div class="cols">
+            <div class="card blue">
+                <h3><span data-l="ru">🌍 Абсолютный</span><span data-l="tm">🌍 Absolýut</span><span data-l="tr">🌍 Mutlak</span><span data-l="en">🌍 Absolute</span></h3>
+                <span data-l="ru">Полный адрес с <code>https://</code>. Работает откуда угодно. Для <b>чужих сайтов</b>.</span><span data-l="tm"><code>https://</code> bilen doly salgy. Islendik ýerden işleýär. <b>Başga saýtlar</b> üçin.</span><span data-l="tr"><code>https://</code> ile tam adres. Her yerden çalışır. <b>Başka siteler</b> için.</span><span data-l="en">The full address with <code>https://</code>. Works from anywhere. For <b>other sites</b>.</span>
+                <pre data-lang="html" class="sm" style="margin-top:10px;">&lt;a href="https://google.com"&gt;</pre>
+            </div>
+            <div class="card green">
+                <h3><span data-l="ru">📁 Относительный</span><span data-l="tm">📁 Otnositel</span><span data-l="tr">📁 Göreli</span><span data-l="en">📁 Relative</span></h3>
+                <span data-l="ru">Путь <b>от текущего файла</b>. Для файлов <b>своего проекта</b>.</span><span data-l="tm"><b>Häzirki faýldan</b> ýol. <b>Öz taslamaňyzyň</b> faýllary üçin.</span><span data-l="tr"><b>Mevcut dosyadan</b> yol. <b>Kendi projenizin</b> dosyaları için.</span><span data-l="en">A path <b>from the current file</b>. For <b>your own project's</b> files.</span>
+                <pre data-lang="html" class="sm" style="margin-top:10px;">
+&lt;a href="about.html"&gt;
+&lt;img src="images/cat.jpg" alt=""&gt;</pre>
+            </div>
+        </div>
+        <div class="box analogy"><span data-l="ru">Абсолютный путь — полный адрес: «Туркменистан, Ашхабад, проспект Махтумкули, дом 25». Относительный — «соседний дом справа»: понятно, только если знаешь, где стоишь. А <code>../</code> — «выйти из подъезда».</span><span data-l="tm">Absolýut ýol — doly salgy: «Türkmenistan, Aşgabat, Magtymguly şaýoly, 25-nji jaý». Otnositel ýol — «sagdaky goňşy jaý»: diňe nirede durandygyňy bilseň düşnükli. <code>../</code> bolsa — «podýezdden çykmak».</span><span data-l="tr">Mutlak yol tam bir adrestir: «Türkmenistan, Aşkabat, Mahtumkulu Caddesi, No: 25». Göreli yol ise «sağdaki komşu ev»dir: ancak nerede durduğunuzu biliyorsanız anlaşılır. <code>../</code> ise «apartmandan dışarı çıkmak»tır.</span><span data-l="en">An absolute path is a full address: «Turkmenistan, Ashgabat, Magtymguly Avenue, building 25». A relative one is «the house next door on the right»: it only makes sense if you know where you're standing. And <code>../</code> means «step out of the building».</span></div>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Пути к файлам</span><span data-l="tm">Faýllara ýollar</span><span data-l="tr">Dosya yolları</span><span data-l="en">File paths</span></div>
+        <h2><span data-l="ru">Пути из <code>index.html</code></span><span data-l="tm"><code>index.html</code>-den ýollar</span><span data-l="tr"><code>index.html</code>'den yollar</span><span data-l="en">Paths from <code>index.html</code></span></h2>
+        <div class="cols mid" style="grid-template-columns: 0.8fr 1.2fr;">
+            <div class="tree">
+                <div class="h">EXPLORER</div>
+                <div>▾ MY-SITE</div>
+                <div class="on">&nbsp;&nbsp;<span class="ic">&lt;&gt;</span>index.html</div>
+                <div>&nbsp;&nbsp;<span class="ic">&lt;&gt;</span>about.html</div>
+                <div>&nbsp;&nbsp;▾ images</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🖼 logo.png</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🖼 cat.jpg</div>
+                <div>&nbsp;&nbsp;▾ pages</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="ic">&lt;&gt;</span>contacts.html</div>
+            </div>
+            <table>
+                <tr><th><span data-l="ru">Куда</span><span data-l="tm">Nirä</span><span data-l="tr">Nereye</span><span data-l="en">Target</span></th><th><span data-l="ru">Путь</span><span data-l="tm">Ýol</span><span data-l="tr">Yol</span><span data-l="en">Path</span></th></tr>
+                <tr><td><span data-l="ru">about.html — та же папка</span><span data-l="tm">about.html — şol bukja</span><span data-l="tr">about.html — aynı klasör</span><span data-l="en">about.html — same folder</span></td><td><code>about.html</code></td></tr>
+                <tr><td><span data-l="ru">logo.png — в папке images</span><span data-l="tm">logo.png — images bukjasynda</span><span data-l="tr">logo.png — images klasöründe</span><span data-l="en">logo.png — in the images folder</span></td><td><code>images/logo.png</code></td></tr>
+                <tr><td><span data-l="ru">contacts.html — в папке pages</span><span data-l="tm">contacts.html — pages bukjasynda</span><span data-l="tr">contacts.html — pages klasöründe</span><span data-l="en">contacts.html — in the pages folder</span></td><td><code>pages/contacts.html</code></td></tr>
+            </table>
+        </div>
+        <div class="box note"><span data-l="ru">Папки в пути разделяет косая черта <code>/</code> — как в адресе сайта, а не <code>\</code>, как в Windows.</span><span data-l="tm">Ýoldaky bukjalary saýtyň salgysyndaky ýaly <code>/</code> çyzyk aýyrýar, Windows-daky ýaly <code>\</code> däl.</span><span data-l="tr">Yoldaki klasörleri bir site adresindeki gibi <code>/</code> ayırır, Windows'taki gibi <code>\</code> değil.</span><span data-l="en">Folders in a path are separated by a forward slash <code>/</code>, like in a web address — not by <code>\</code> as in Windows.</span></div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Пути к файлам</span><span data-l="tm">Faýllara ýollar</span><span data-l="tr">Dosya yolları</span><span data-l="en">File paths</span></div>
+        <h2><span data-l="ru">Из подпапки: <code>../</code> — на уровень выше</span><span data-l="tm">Kiçi bukjadan: <code>../</code> — bir dereje ýokary</span><span data-l="tr">Alt klasörden: <code>../</code> — bir üst seviye</span><span data-l="en">From a subfolder: <code>../</code> goes one level up</span></h2>
+        <p class="small"><span data-l="ru">Теперь мы в <code>pages/contacts.html</code>. Тот же проект, другие пути:</span><span data-l="tm">Indi biz <code>pages/contacts.html</code>-de. Şol bir taslama, başga ýollar:</span><span data-l="tr">Şimdi <code>pages/contacts.html</code> içindeyiz. Aynı proje, farklı yollar:</span><span data-l="en">Now we're in <code>pages/contacts.html</code>. Same project, different paths:</span></p>
+        <table>
+            <tr><th><span data-l="ru">Куда</span><span data-l="tm">Nirä</span><span data-l="tr">Nereye</span><span data-l="en">Target</span></th><th><span data-l="ru">Путь</span><span data-l="tm">Ýol</span><span data-l="tr">Yol</span><span data-l="en">Path</span></th><th><span data-l="ru">Как читать</span><span data-l="tm">Nädip okamaly</span><span data-l="tr">Nasıl okunur</span><span data-l="en">How to read it</span></th></tr>
+            <tr><td>index.html</td><td><code>../index.html</code></td><td><span data-l="ru">выйти из pages → index.html</span><span data-l="tm">pages-den çyk → index.html</span><span data-l="tr">pages'ten çık → index.html</span><span data-l="en">leave pages → index.html</span></td></tr>
+            <tr><td>logo.png</td><td><code>../images/logo.png</code></td><td><span data-l="ru">выйти из pages → зайти в images → logo.png</span><span data-l="tm">pages-den çyk → images-e gir → logo.png</span><span data-l="tr">pages'ten çık → images'a gir → logo.png</span><span data-l="en">leave pages → go into images → logo.png</span></td></tr>
+        </table>
+        <div class="cols">
+            <div>
+                <div class="lab bad"><span data-l="ru">Ошибка</span><span data-l="tm">Ýalňyş</span><span data-l="tr">Hata</span><span data-l="en">Mistake</span></div>
+                <pre data-lang="html" class="sm">&lt;img src="images/logo.png" alt="…"&gt;</pre>
+                <p class="small"><span data-l="ru">Браузер ищет <code>pages/images/logo.png</code> — такой папки нет. Вместо картинки — значок «битой» картинки.</span><span data-l="tm">Brauzer <code>pages/images/logo.png</code>-i gözleýär — beýle bukja ýok. Suratyň ýerine — «döwük» suratyň nyşany.</span><span data-l="tr">Tarayıcı <code>pages/images/logo.png</code>'yi arar — böyle bir klasör yok. Resim yerine «bozuk» resim simgesi çıkar.</span><span data-l="en">The browser looks for <code>pages/images/logo.png</code> — there's no such folder. You get a «broken image» icon instead.</span></p>
+            </div>
+            <div>
+                <div class="lab good"><span data-l="ru">Правильно</span><span data-l="tm">Dogry</span><span data-l="tr">Doğru</span><span data-l="en">Correct</span></div>
+                <pre data-lang="html" class="sm">&lt;img src="../images/logo.png" alt="…"&gt;</pre>
+                <p class="small"><span data-l="ru">Сначала <code>../</code> выводит из <code>pages</code>, потом заходим в <code>images</code>.</span><span data-l="tm">Ilki <code>../</code> <code>pages</code>-den çykarýar, soň <code>images</code>-e girýäris.</span><span data-l="tr">Önce <code>../</code> <code>pages</code>'ten çıkarır, sonra <code>images</code>'a gireriz.</span><span data-l="en">First <code>../</code> takes us out of <code>pages</code>, then we go into <code>images</code>.</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Пути к файлам</span><span data-l="tm">Faýllara ýollar</span><span data-l="tr">Dosya yolları</span><span data-l="en">File paths</span></div>
+        <h2><span data-l="ru">Имена файлов: латиница, строчные, без пробелов</span><span data-l="tm">Faýl atlary: latyn harplary, kiçi harplar, boşluksyz</span><span data-l="tr">Dosya adları: Latin harfler, küçük harf, boşluksuz</span><span data-l="en">File names: Latin letters, lowercase, no spaces</span></h2>
+        <div class="diff">
+            <div class="dh"><span data-l="ru">Плохо</span><span data-l="tm">Erbet</span><span data-l="tr">Kötü</span><span data-l="en">Bad</span></div><div></div><div class="dh"><span data-l="ru">Хорошо</span><span data-l="tm">Gowy</span><span data-l="tr">İyi</span><span data-l="en">Good</span></div>
+            <pre class="old" data-l="ru">Моё Фото 1.JPG</pre><pre class="old" data-l="tm">Meniň Suratym 1.JPG</pre><pre class="old" data-l="tr">Fotoğrafım 1.JPG</pre><pre class="old" data-l="en">My Photo 1.JPG</pre><div class="to">→</div><pre class="new">my-photo-1.jpg</pre>
+        </div>
+        <div class="box important"><span data-l="ru">Windows не различает большие и маленькие буквы: <code>src="Cat.JPG"</code> откроет <code>cat.jpg</code>, и у вас всё работает. А на хостинге (например, GitHub Pages) это уже разные файлы — и картинка пропадёт. Пишите имена строчными буквами — и в папке, и в коде.</span><span data-l="tm">Windows uly we kiçi harplary tapawutlandyrmaýar: <code>src="Cat.JPG"</code> <code>cat.jpg</code>-ni açar we sizde hemme zat işleýär. Hostingde (meselem, GitHub Pages) bolsa bular eýýäm başga faýllar — we surat ýiter. Atlary kiçi harplar bilen ýazyň — bukjada hem, kodda hem.</span><span data-l="tr">Windows büyük ve küçük harfleri ayırt etmez: <code>src="Cat.JPG"</code>, <code>cat.jpg</code>'yi açar ve sizde her şey çalışır. Ama barındırmada (örneğin GitHub Pages) bunlar farklı dosyalardır — ve resim kaybolur. Adları küçük harfle yazın — hem klasörde hem kodda.</span><span data-l="en">Windows doesn't tell capital and small letters apart: <code>src="Cat.JPG"</code> opens <code>cat.jpg</code>, and everything works for you. But on hosting (for example, GitHub Pages) those are different files — and the image disappears. Write names in lowercase — both in the folder and in the code.</span></div>
+        <p class="small muted"><span data-l="ru">Пробелы и буквы не латиницей в адресе превращаются в коды вроде <code>%20</code> — такие адреса трудно читать и легко сломать. Вместо пробела — дефис.</span><span data-l="tm">Salgydaky boşluklar we latyn däl harplar <code>%20</code> ýaly kodlara öwrülýär — beýle salgylary okamak kyn, döwmek aňsat. Boşlugyň ýerine — defis.</span><span data-l="tr">Adresteki boşluklar ve Latin olmayan harfler <code>%20</code> gibi kodlara dönüşür — böyle adresler zor okunur, kolay bozulur. Boşluk yerine tire kullanın.</span><span data-l="en">Spaces and non-Latin letters in an address turn into codes like <code>%20</code> — such addresses are hard to read and easy to break. Use a hyphen instead of a space.</span></p>
+    </section>
+
+    <!-- 15 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Попробуйте</span><span data-l="tm">Synap görüň</span><span data-l="tr">Deneyin</span><span data-l="en">Try it</span></div>
+        <h2><span data-l="ru">Две страницы, которые ссылаются друг на друга</span><span data-l="tm">Biri-birine salgylanýan iki sahypa</span><span data-l="tr">Birbirine bağlanan iki sayfa</span><span data-l="en">Two pages that link to each other</span></h2>
+        <ol class="chain">
+            <li><span><span data-l="ru">Папка <code>my-site</code>: файлы <code>index.html</code> и <code>about.html</code> (<code>!</code> + <kbd>Tab</kbd> в каждом).</span><span data-l="tm"><code>my-site</code> bukjasy: <code>index.html</code> we <code>about.html</code> faýllary (her birinde <code>!</code> + <kbd>Tab</kbd>).</span><span data-l="tr"><code>my-site</code> klasörü: <code>index.html</code> ve <code>about.html</code> dosyaları (her birinde <code>!</code> + <kbd>Tab</kbd>).</span><span data-l="en">A <code>my-site</code> folder with <code>index.html</code> and <code>about.html</code> (<code>!</code> + <kbd>Tab</kbd> in each).</span></span></li>
+            <li><span><span data-l="ru">На главной — ссылка на <code>about.html</code>, на «О нас» — ссылка обратно на <code>index.html</code>.</span><span data-l="tm">Baş sahypada — <code>about.html</code>-e baglanyşyk, «Biz barada» sahypasynda — yzyna <code>index.html</code>-e baglanyşyk.</span><span data-l="tr">Ana sayfada <code>about.html</code>'ye, «Hakkımızda»da geri <code>index.html</code>'ye bağlantı.</span><span data-l="en">On the home page, a link to <code>about.html</code>; on «About us», a link back to <code>index.html</code>.</span></span></li>
+            <li><span><span data-l="ru">Добавьте ссылку на Википедию, которая открывается в новой вкладке.</span><span data-l="tm">Täze goýmada açylýan Wikipedia baglanyşygyny goşuň.</span><span data-l="tr">Yeni sekmede açılan bir Vikipedi bağlantısı ekleyin.</span><span data-l="en">Add a link to Wikipedia that opens in a new tab.</span></span></li>
+            <li><span><span data-l="ru">Внизу главной — <code>&lt;h2 id="contacts"&gt;</code>, вверху — ссылка к нему и ссылка «Наверх» (<code>#top</code>) внизу.</span><span data-l="tm">Baş sahypanyň aşagynda — <code>&lt;h2 id="contacts"&gt;</code>, ýokarda — oňa baglanyşyk, aşakda bolsa «Ýokaryk» (<code>#top</code>) baglanyşygy.</span><span data-l="tr">Ana sayfanın altında <code>&lt;h2 id="contacts"&gt;</code>, üstte ona bir bağlantı, altta da «Yukarı» (<code>#top</code>) bağlantısı.</span><span data-l="en">At the bottom of the home page, an <code>&lt;h2 id="contacts"&gt;</code>; at the top, a link to it; and a «Back to top» link (<code>#top</code>) at the bottom.</span></span></li>
+        </ol>
+        <p class="small muted"><span data-l="ru">Чтобы якорю было куда прокручивать, сделайте страницу длинной: <code>p*10&gt;lorem</code> + <kbd>Tab</kbd>.</span><span data-l="tm">Labyryň süýşüp biljek ýeri bolar ýaly, sahypany uzyn ediň: <code>p*10&gt;lorem</code> + <kbd>Tab</kbd>.</span><span data-l="tr">Çapanın kaydıracağı bir yer olsun diye sayfayı uzun yapın: <code>p*10&gt;lorem</code> + <kbd>Tab</kbd>.</span><span data-l="en">So the anchor has somewhere to scroll, make the page long: <code>p*10&gt;lorem</code> + <kbd>Tab</kbd>.</span></p>
+    </section>
+
+    <!-- 16 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Ответьте устно</span><span data-l="tm">✅ Dilden jogap beriň</span><span data-l="tr">✅ Sözlü cevaplayın</span><span data-l="en">✅ Answer out loud</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Почему ссылка <code>href="wikipedia.org"</code> не открывает Википедию?</span><span data-l="tm"><code>href="wikipedia.org"</code> baglanyşygy näme üçin Wikipedia-ny açmaýar?</span><span data-l="tr"><code>href="wikipedia.org"</code> bağlantısı neden Vikipedi'yi açmaz?</span><span data-l="en">Why doesn't <code>href="wikipedia.org"</code> open Wikipedia?</span></div><div class="ans step"><span data-l="ru">Нет <code>https://</code> — браузер ищет файл рядом со страницей.</span><span data-l="tm"><code>https://</code> ýok — brauzer sahypanyň ýanynda faýl gözleýär.</span><span data-l="tr"><code>https://</code> yok — tarayıcı sayfanın yanında bir dosya arar.</span><span data-l="en">No <code>https://</code> — the browser looks for a file next to the page.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как открыть ссылку в новой вкладке?</span><span data-l="tm">Baglanyşygy täze goýmada nädip açmaly?</span><span data-l="tr">Bir bağlantı yeni sekmede nasıl açılır?</span><span data-l="en">How do you open a link in a new tab?</span></div><div class="ans step"><code>target="_blank"</code></div></li>
+            <li><div class="q"><span data-l="ru">Как сделать ссылку к разделу <code>&lt;h2 id="prices"&gt;</code>?</span><span data-l="tm"><code>&lt;h2 id="prices"&gt;</code> bölümine nädip baglanyşyk ýasamaly?</span><span data-l="tr"><code>&lt;h2 id="prices"&gt;</code> bölümüne nasıl bağlantı yapılır?</span><span data-l="en">How do you link to the section <code>&lt;h2 id="prices"&gt;</code>?</span></div><div class="ans step"><code>&lt;a href="#prices"&gt;</code></div></li>
+            <li><div class="q"><span data-l="ru">Что значит <code>../</code> в пути?</span><span data-l="tm">Ýoldaky <code>../</code> näme aňladýar?</span><span data-l="tr">Yoldaki <code>../</code> ne demek?</span><span data-l="en">What does <code>../</code> mean in a path?</span></div><div class="ans step"><span data-l="ru">Подняться на одну папку выше.</span><span data-l="tm">Bir bukja ýokary galmak.</span><span data-l="tr">Bir klasör yukarı çıkmak.</span><span data-l="en">Go up one folder.</span></div></li>
+            <li><div class="q"><span data-l="ru">Почему имена файлов лучше писать строчными?</span><span data-l="tm">Faýl atlaryny näme üçin kiçi harplar bilen ýazmak gowy?</span><span data-l="tr">Dosya adlarını neden küçük harfle yazmak daha iyi?</span><span data-l="en">Why is it better to write file names in lowercase?</span></div><div class="ans step"><span data-l="ru">На хостинге <code>Cat.jpg</code> и <code>cat.jpg</code> — разные файлы.</span><span data-l="tm">Hostingde <code>Cat.jpg</code> we <code>cat.jpg</code> — başga faýllar.</span><span data-l="tr">Barındırmada <code>Cat.jpg</code> ile <code>cat.jpg</code> farklı dosyalardır.</span><span data-l="en">On hosting, <code>Cat.jpg</code> and <code>cat.jpg</code> are different files.</span></div></li>
+        </ol>
+    </section>
+
+    <!-- 17 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Итоги урока 4.1</span><span data-l="tm">4.1-nji bölümiň jemi</span><span data-l="tr">Bölüm 4.1 özeti</span><span data-l="en">Summary of part 4.1</span></div>
+        <h2><span data-l="ru">📋 Что мы узнали</span><span data-l="tm">📋 Nämeleri öwrendik</span><span data-l="tr">📋 Neler öğrendik</span><span data-l="en">📋 What we learned</span></h2>
+        <div class="cols">
+            <ul class="sum">
+                <li><span data-l="ru"><code>&lt;a href="…"&gt;</code> — ссылка; без <code>href</code> она не работает.</span><span data-l="tm"><code>&lt;a href="…"&gt;</code> — baglanyşyk; <code>href</code>-siz ol işlemeýär.</span><span data-l="tr"><code>&lt;a href="…"&gt;</code> bağlantıdır; <code>href</code> olmadan çalışmaz.</span><span data-l="en"><code>&lt;a href="…"&gt;</code> is a link; without <code>href</code> it doesn't work.</span></li>
+                <li><span data-l="ru">Чужой сайт — целиком, с <code>https://</code>.</span><span data-l="tm">Başga saýt — doly, <code>https://</code> bilen.</span><span data-l="tr">Başka site — tam olarak, <code>https://</code> ile.</span><span data-l="en">Another site — in full, with <code>https://</code>.</span></li>
+                <li><span data-l="ru"><code>target="_blank"</code> — новая вкладка, по желанию автора.</span><span data-l="tm"><code>target="_blank"</code> — täze goýma, awtoryň islegine görä.</span><span data-l="tr"><code>target="_blank"</code> — yeni sekme, sahibinin tercihine göre.</span><span data-l="en"><code>target="_blank"</code> — a new tab, at the author's choice.</span></li>
+                <li><span data-l="ru"><code>mailto:</code>, <code>tel:</code>, <code>download</code> — почта, звонок, скачивание.</span><span data-l="tm"><code>mailto:</code>, <code>tel:</code>, <code>download</code> — poçta, jaň, ýüklemek.</span><span data-l="tr"><code>mailto:</code>, <code>tel:</code>, <code>download</code> — e-posta, arama, indirme.</span><span data-l="en"><code>mailto:</code>, <code>tel:</code>, <code>download</code> — email, call, download.</span></li>
+            </ul>
+            <ul class="sum">
+                <li><span data-l="ru">Якорь: <code>id="name"</code> + <code>href="#name"</code>; прокрутка мгновенная.</span><span data-l="tm">Labyr: <code>id="name"</code> + <code>href="#name"</code>; süýşmek derrew.</span><span data-l="tr">Çapa: <code>id="name"</code> + <code>href="#name"</code>; kaydırma anında.</span><span data-l="en">Anchor: <code>id="name"</code> + <code>href="#name"</code>; the jump is instant.</span></li>
+                <li><span data-l="ru">Свои файлы — относительный путь: <code>images/cat.jpg</code>, <code>../index.html</code>.</span><span data-l="tm">Öz faýllaryňyz — otnositel ýol: <code>images/cat.jpg</code>, <code>../index.html</code>.</span><span data-l="tr">Kendi dosyalarınız — göreli yol: <code>images/cat.jpg</code>, <code>../index.html</code>.</span><span data-l="en">Your own files — a relative path: <code>images/cat.jpg</code>, <code>../index.html</code>.</span></li>
+                <li><span data-l="ru">Имена файлов — латиница, строчные, без пробелов.</span><span data-l="tm">Faýl atlary — latyn harplary, kiçi harplar, boşluksyz.</span><span data-l="tr">Dosya adları — Latin harfler, küçük harf, boşluksuz.</span><span data-l="en">File names — Latin letters, lowercase, no spaces.</span></li>
+            </ul>
+        </div>
+        <div class="next-up"><span data-l="ru">Дальше, урок 4.2 → <b>картинки: src, alt, размеры, форматы</b></span><span data-l="tm">Indiki, 4.2-nji bölüm → <b>suratlar: src, alt, ölçegler, formatlar</b></span><span data-l="tr">Sırada Bölüm 4.2 → <b>resimler: src, alt, boyutlar, biçimler</b></span><span data-l="en">Next, part 4.2 → <b>images: src, alt, sizes, formats</b></span></div>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>
