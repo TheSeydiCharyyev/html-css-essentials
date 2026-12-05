@@ -3,585 +3,564 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Занятие 3 — Практические задания</title>
-    <link rel="stylesheet" href="../../css/common.css">
-    <link rel="stylesheet" href="../../css/tasks.css">
-    <script src="../../js/lang.js" defer></script>
+    <title>Задания — Занятие 3. Структура HTML-документа</title>
+    <link rel="stylesheet" href="../../css/notes.css">
 </head>
-<body>
+<body class="l-ru"
+      data-title-ru="Задания — Занятие 3. Структура HTML-документа"
+      data-title-tm="Tabşyryklar — Sapak 3. HTML resminamasynyň gurluşy"
+      data-title-tr="Görevler — Ders 3. HTML belgesinin yapısı"
+      data-title-en="Tasks — Lesson 3. HTML document structure">
 
-<div class="lesson-nav">
-    <a href="../../index.html" class="nav-home" data-lang="ru">&#8592; Главная</a>
-    <a href="../../index.html" class="nav-home" data-lang="en">&#8592; Home</a>
-    <span class="nav-sep">|</span>
-    <span class="nav-title" data-lang="ru">Занятие 3: Структура HTML-документа</span>
-    <span class="nav-title" data-lang="en">Lesson 3: HTML Document Structure</span>
-    <span class="nav-sep">|</span>
-    <a href="lecture-3.1.html" class="nav-link" data-lang="ru">&#x1F468;&#x200D;&#x1F3EB; Лекция</a>
-    <a href="lecture-3.1.html" class="nav-link" data-lang="en">&#x1F468;&#x200D;&#x1F3EB; Lecture</a>
-    <a href="student.html" class="nav-link" data-lang="ru">&#x1F468;&#x200D;&#x1F393; Конспект</a>
-    <a href="student.html" class="nav-link" data-lang="en">&#x1F468;&#x200D;&#x1F393; Notes</a>
-    <span class="nav-active" data-lang="ru">&#x1F4CB; Задания</span>
-    <span class="nav-active" data-lang="en">&#x1F4CB; Tasks</span>
-    <button class="lang-btn" id="lang-btn" onclick="toggleLang()">EN</button>
-</div>
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 3 · Структура HTML-документа</span><span data-l="tm">Sapak 3 · HTML resminamasynyň gurluşy</span><span data-l="tr">Ders 3 · HTML belgesinin yapısı</span><span data-l="en">Lesson 3 · HTML document structure</span></span>
+    <span class="tb-label"><span data-l="ru">Лекция:</span><span data-l="tm">Leksiýa:</span><span data-l="tr">Anlatım:</span><span data-l="en">Lecture:</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-3.1.html">3.1</a>
+        <a href="lecture-3.2.html">3.2</a>
+        <a href="lecture-3.3.html">3.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html" class="on">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="hints" title="Показать / спрятать подсказки — и на экране, и при печати">💡 <span data-l="ru">Подсказки</span><span data-l="tm">Maslahatlar</span><span data-l="tr">İpuçları</span><span data-l="en">Hints</span></button>
+    <button type="button" onclick="window.print()">🖨 <span data-l="ru">Печать</span><span data-l="tm">Çap etmek</span><span data-l="tr">Yazdır</span><span data-l="en">Print</span></button>
+</header>
 
-<div class="container">
+<main class="sheet">
 
-    <h1 data-lang="ru">&#x1F4DD; ПРАКТИЧЕСКИЕ ЗАДАНИЯ</h1>
-    <h1 data-lang="en">&#x1F4DD; PRACTICAL TASKS</h1>
-    <p class="subtitle" data-lang="ru">Занятие 3: Структура HTML-документа</p>
-    <p class="subtitle" data-lang="en">Lesson 3: HTML Document Structure</p>
-
-    <hr>
-
-    <!-- ==================== УРОК 3.1 ==================== -->
-    <h2 data-lang="ru">&#x1F3AF; УРОК 3.1: ТЕГИ, АТРИБУТЫ, ВЛОЖЕННОСТЬ</h2>
-    <h2 data-lang="en">&#x1F3AF; LESSON 3.1: TAGS, ATTRIBUTES, NESTING</h2>
-
-    <!-- ЗАДАНИЕ 3.1 / TASK 3.1 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title" data-lang="ru">Задание 3.1: Найди ошибки</span>
-            <span class="task-title" data-lang="en">Task 3.1: Find the Errors</span>
-            <div class="task-meta">
-                <span class="badge badge-easy" data-lang="ru">Лёгкое</span>
-                <span class="badge badge-easy" data-lang="en">Easy</span>
-                <span class="badge badge-time" data-lang="ru">5 минут</span>
-                <span class="badge badge-time" data-lang="en">5 min</span>
-            </div>
-        </div>
-
-        <div class="task-goal" data-lang="ru">Научиться находить ошибки в HTML-коде</div>
-        <div class="task-goal" data-lang="en">Learn to find errors in HTML code</div>
-
-        <h3 data-lang="ru">Условие:</h3>
-        <h3 data-lang="en">Instructions:</h3>
-        <p data-lang="ru">В каждом примере есть ошибка. Найдите её и запишите правильный вариант:</p>
-        <p data-lang="en">Each example contains an error. Find it and write the correct version:</p>
-
-<pre><code>&lt;!-- Пример 1 --&gt;
-&lt;p&gt;Это &lt;strong&gt;жирный текст&lt;/p&gt;&lt;/strong&gt;
-
-&lt;!-- Пример 2 --&gt;
-&lt;h1&gt;Заголовок&lt;h1&gt;
-
-&lt;!-- Пример 3 --&gt;
-&lt;img src="photo.jpg"&gt;&lt;/img&gt;
-
-&lt;!-- Пример 4 --&gt;
-&lt;a href="google.com" Ссылка на Google&lt;/a&gt;
-
-&lt;!-- Пример 5 --&gt;
-&lt;h1&gt;Главный&lt;/h1&gt;
-&lt;h3&gt;Раздел&lt;/h3&gt;
-&lt;h2&gt;Подраздел&lt;/h2&gt;</code></pre>
-
-        <div class="write-box" data-lang="ru">
-            Ошибка 1: ________________________________<br>
-            Правильно: ________________________________<br><br>
-            Ошибка 2: ________________________________<br>
-            Правильно: ________________________________<br><br>
-            Ошибка 3: ________________________________<br>
-            Правильно: ________________________________<br><br>
-            Ошибка 4: ________________________________<br>
-            Правильно: ________________________________<br><br>
-            Ошибка 5: ________________________________<br>
-            Правильно: ________________________________
-        </div>
-        <div class="write-box" data-lang="en">
-            Error 1: ________________________________<br>
-            Correct: ________________________________<br><br>
-            Error 2: ________________________________<br>
-            Correct: ________________________________<br><br>
-            Error 3: ________________________________<br>
-            Correct: ________________________________<br><br>
-            Error 4: ________________________________<br>
-            Correct: ________________________________<br><br>
-            Error 5: ________________________________<br>
-            Correct: ________________________________
-        </div>
-
-        <div class="example">
-            <ol data-lang="ru">
-                <li>Теги пересекаются → <code>&lt;p&gt;&lt;strong&gt;жирный текст&lt;/strong&gt;&lt;/p&gt;</code></li>
-                <li>Нет <code>/</code> в закрывающем теге → <code>&lt;/h1&gt;</code></li>
-                <li><code>&lt;img&gt;</code> — одиночный тег, не нужен <code>&lt;/img&gt;</code></li>
-                <li>Нет закрывающей <code>&gt;</code> и кавычки → <code>&lt;a href="https://google.com"&gt;Ссылка&lt;/a&gt;</code></li>
-                <li>Нарушена иерархия: после h1 должен идти h2, потом h3</li>
-            </ol>
-            <ol data-lang="en">
-                <li>Tags overlap → <code>&lt;p&gt;&lt;strong&gt;жирный текст&lt;/strong&gt;&lt;/p&gt;</code></li>
-                <li>Missing <code>/</code> in closing tag → <code>&lt;/h1&gt;</code></li>
-                <li><code>&lt;img&gt;</code> is a self-closing tag, no need for <code>&lt;/img&gt;</code></li>
-                <li>Missing closing <code>&gt;</code> and quote → <code>&lt;a href="https://google.com"&gt;Ссылка&lt;/a&gt;</code></li>
-                <li>Hierarchy violated: after h1 should come h2, then h3</li>
-            </ol>
-        </div>
-
-        <div class="criteria">
-            <ul data-lang="ru">
-                <li>Найдены все 5 ошибок</li>
-                <li>Записаны правильные варианты</li>
-            </ul>
-            <ul data-lang="en">
-                <li>All 5 errors found</li>
-                <li>Correct versions written down</li>
-            </ul>
-        </div>
+    <div class="doc-head">
+        <div class="kicker"><span data-l="ru">📋 Задания · Занятие 3</span><span data-l="tm">📋 Tabşyryklar · Sapak 3</span><span data-l="tr">📋 Görevler · Ders 3</span><span data-l="en">📋 Tasks · Lesson 3</span></div>
+        <h1><span data-l="ru">Структура HTML-документа</span><span data-l="tm">HTML resminamasynyň gurluşy</span><span data-l="tr">HTML belgesinin yapısı</span><span data-l="en">HTML document structure</span></h1>
+        <div class="fill"><span data-l="ru">Имя:</span><span data-l="tm">Ady:</span><span data-l="tr">Ad:</span><span data-l="en">Name:</span><span class="line"></span><span data-l="ru">Дата:</span><span data-l="tm">Senesi:</span><span data-l="tr">Tarih:</span><span data-l="en">Date:</span><span class="line"></span></div>
     </div>
+    <nav class="toc">
+        <span class="muted"><span data-l="ru">Перейти:</span><span data-l="tm">Geçmek:</span><span data-l="tr">Git:</span><span data-l="en">Go to:</span></span>
+        <a href="#u1">3.1 · <span data-l="ru">Документ</span><span data-l="tm">Resminama</span><span data-l="tr">Belge</span><span data-l="en">The document</span></a>
+        <a href="#u2">3.2 · <span data-l="ru">Текст</span><span data-l="tm">Tekst</span><span data-l="tr">Metin</span><span data-l="en">Text</span></a>
+        <a href="#u3">3.3 · <span data-l="ru">Практика</span><span data-l="tm">Amaly iş</span><span data-l="tr">Uygulama</span><span data-l="en">Practice</span></a>
+        <a href="#hw">🏠 <span data-l="ru">Домашнее задание</span><span data-l="tm">Öý işi</span><span data-l="tr">Ev ödevi</span><span data-l="en">Homework</span></a>
+    </nav>
 
-    <!-- ЗАДАНИЕ 3.2 / TASK 3.2 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title" data-lang="ru">Задание 3.2: Атрибуты — заполни пропуски</span>
-            <span class="task-title" data-lang="en">Task 3.2: Attributes — Fill in the Blanks</span>
-            <div class="task-meta">
-                <span class="badge badge-easy" data-lang="ru">Лёгкое</span>
-                <span class="badge badge-easy" data-lang="en">Easy</span>
-                <span class="badge badge-time" data-lang="ru">5 минут</span>
-                <span class="badge badge-time" data-lang="en">5 min</span>
-            </div>
+    <section class="lesson" id="u1">
+        <div class="lesson-head">
+            <div class="lesson-num">3.1</div>
+            <div><h2><span data-l="ru">Задания к уроку 3.1</span><span data-l="tm">3.1-nji bölümiň tabşyryklary</span><span data-l="tr">Bölüm 3.1 görevleri</span><span data-l="en">Tasks for part 3.1</span></h2><div class="sub"><span data-l="ru">Теги, атрибуты, вложенность, скелет страницы</span><span data-l="tm">Tegler, atributlar, içine salmak, sahypanyň karkasy</span><span data-l="tr">Etiketler, öznitelikler, iç içe yerleştirme, sayfa iskeleti</span><span data-l="en">Tags, attributes, nesting, the page skeleton</span></div></div>
         </div>
 
-        <div class="task-goal" data-lang="ru">Закрепить знание атрибутов</div>
-        <div class="task-goal" data-lang="en">Reinforce knowledge of attributes</div>
+        <!-- 1 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 1</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 7 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Найди ошибку в каждой строке</span><span data-l="tm">Her setirde ýalňyşy tap</span><span data-l="tr">Her satırdaki hatayı bul</span><span data-l="en">Find the mistake in each line</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>В каждой строке одна ошибка. Запишите в таблицу, что не так и как правильно. Потом перепишите строки в файл <code>errors.html</code>, откройте через Live Server и посмотрите, что показал браузер.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Her setirde bir ýalňyşlyk bar. Nämäniň nädogrudygyny we nädip dogry bolmalydygyny tablisa ýazyň. Soňra setirleri <code>errors.html</code> faýlyna göçürip ýazyň, Live Server arkaly açyň we brauzeriň näme görkezendigine serediň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Her satırda bir hata var. Neyin yanlış olduğunu ve doğrusunun ne olduğunu tabloya yazın. Sonra satırları <code>errors.html</code> dosyasına yazın, Live Server ile açın ve tarayıcının ne gösterdiğine bakın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Each line has one mistake. Write in the table what's wrong and what's correct. Then copy the lines into a file <code>errors.html</code>, open it with Live Server and see what the browser shows.</p></div>
+            <div class="result">
+                <pre data-lang="html" class="numbered" data-l="ru">
+&lt;p&gt;Это &lt;strong&gt;важно&lt;/p&gt;&lt;/strong&gt;
+&lt;h1&gt;Мой блог&lt;h1&gt;
+&lt;p&gt;Раз&lt;br&gt;&lt;/br&gt;два&lt;/p&gt;
+&lt;a href="https://wikipedia.org" Википедия&lt;/a&gt;
+&lt;img src="cat.jpg" alt="Кот"&gt;&lt;/img&gt;
+&lt;a&gt;Википедия&lt;/a&gt;</pre>
+                <pre data-lang="html" class="numbered" data-l="tm">
+&lt;p&gt;Bu &lt;strong&gt;möhüm&lt;/p&gt;&lt;/strong&gt;
+&lt;h1&gt;Meniň blogym&lt;h1&gt;
+&lt;p&gt;Bir&lt;br&gt;&lt;/br&gt;iki&lt;/p&gt;
+&lt;a href="https://wikipedia.org" Wikipedia&lt;/a&gt;
+&lt;img src="cat.jpg" alt="Pişik"&gt;&lt;/img&gt;
+&lt;a&gt;Wikipedia&lt;/a&gt;</pre>
+                <pre data-lang="html" class="numbered" data-l="tr">
+&lt;p&gt;Bu &lt;strong&gt;önemli&lt;/p&gt;&lt;/strong&gt;
+&lt;h1&gt;Blogum&lt;h1&gt;
+&lt;p&gt;Bir&lt;br&gt;&lt;/br&gt;iki&lt;/p&gt;
+&lt;a href="https://wikipedia.org" Vikipedi&lt;/a&gt;
+&lt;img src="cat.jpg" alt="Kedi"&gt;&lt;/img&gt;
+&lt;a&gt;Vikipedi&lt;/a&gt;</pre>
+                <pre data-lang="html" class="numbered" data-l="en">
+&lt;p&gt;This is &lt;strong&gt;important&lt;/p&gt;&lt;/strong&gt;
+&lt;h1&gt;My blog&lt;h1&gt;
+&lt;p&gt;One&lt;br&gt;&lt;/br&gt;two&lt;/p&gt;
+&lt;a href="https://wikipedia.org" Wikipedia&lt;/a&gt;
+&lt;img src="cat.jpg" alt="Cat"&gt;&lt;/img&gt;
+&lt;a&gt;Wikipedia&lt;/a&gt;</pre>
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th>№</th><th><span data-l="ru">Что не так</span><span data-l="tm">Näme nädogry</span><span data-l="tr">Ne yanlış</span><span data-l="en">What's wrong</span></th><th><span data-l="ru">Как правильно</span><span data-l="tm">Nädip dogry</span><span data-l="tr">Doğrusu</span><span data-l="en">What's correct</span></th></tr>
+                    <tr><td class="n">1</td><td></td><td></td></tr>
+                    <tr><td class="n">2</td><td></td><td></td></tr>
+                    <tr><td class="n">3</td><td></td><td></td></tr>
+                    <tr><td class="n">4</td><td></td><td></td></tr>
+                    <tr><td class="n">5</td><td></td><td></td></tr>
+                    <tr><td class="n">6</td><td></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Не всякую ошибку видно на экране: в двух строках браузер всё покажет «почти нормально». Смотрите на скобки <code>&lt; &gt;</code>, косые черты <code>/</code> и порядок закрывающих тегов.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Her ýalňyşlyk ekranda görünmeýär: iki setirde brauzer hemme zady «takmynan adaty» görkezer. <code>&lt; &gt;</code> ýaýlaryna, <code>/</code> çyzyklaryna we ýapyjy tegleriň tertibine serediň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Her hata ekranda görünmez: iki satırda tarayıcı her şeyi «neredeyse normal» gösterir. <code>&lt; &gt;</code> işaretlerine, <code>/</code> çizgilerine ve kapanış etiketlerinin sırasına bakın.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Not every mistake shows on screen: in two lines the browser displays things «almost normally». Look at the brackets <code>&lt; &gt;</code>, the slashes <code>/</code> and the order of the closing tags.</p></div>
+            </div>
+        </article>
 
-        <h3 data-lang="ru">Условие:</h3>
-        <h3 data-lang="en">Instructions:</h3>
-        <p data-lang="ru">Допишите недостающие атрибуты:</p>
-        <p data-lang="en">Fill in the missing attributes:</p>
-
-<pre><code>&lt;!-- 1. Ссылка, которая открывается в новой вкладке --&gt;
-&lt;a ___="https://youtube.com" ___="___"&gt;YouTube&lt;/a&gt;
-
-&lt;!-- 2. Картинка с описанием и шириной 400px --&gt;
-&lt;img ___="cat.jpg" ___="Фото кота" ___="400"&gt;
-
-&lt;!-- 3. HTML-документ на русском языке --&gt;
-&lt;html ___="___"&gt;
-
+        <!-- 2 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 2</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 5 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Атрибуты: заполни пропуски</span><span data-l="tm">Atributlar: boşluklary dolduryň</span><span data-l="tr">Öznitelikler: boşlukları doldur</span><span data-l="en">Attributes: fill in the blanks</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Вместо <code>___</code> впишите имя атрибута. Над каждой строкой — комментарий: что должно получиться.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p><code>___</code> ýerine atributyň adyny ýazyň. Her setiriň üstünde teswir bar: näme bolmaly.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p><code>___</code> yerine özniteliğin adını yazın. Her satırın üstünde ne olması gerektiğini anlatan bir yorum var.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Replace each <code>___</code> with an attribute name. The comment above each line says what it should do.</p></div>
+            <div class="result">
+                <pre data-lang="html" data-l="ru">
+&lt;!-- 1. Ссылка на Википедию --&gt;
+&lt;a ___="https://wikipedia.org"&gt;Википедия&lt;/a&gt;
+&lt;!-- 2. Картинка cat.jpg и её описание словами --&gt;
+&lt;img ___="cat.jpg" ___="Рыжий кот"&gt;
+&lt;!-- 3. Страница на туркменском языке --&gt;
+&lt;html ___="tk"&gt;
 &lt;!-- 4. Кодировка UTF-8 --&gt;
-&lt;meta ___="___"&gt;</code></pre>
-
-        <div class="write-box" data-lang="ru">
-            1. <code>href</code>, <code>target</code>, <code>_blank</code><br>
-            2. ________________________________<br>
-            3. ________________________________<br>
-            4. ________________________________
-        </div>
-        <div class="write-box" data-lang="en">
-            1. <code>href</code>, <code>target</code>, <code>_blank</code><br>
-            2. ________________________________<br>
-            3. ________________________________<br>
-            4. ________________________________
-        </div>
-
-        <div class="criteria">
-            <ul data-lang="ru">
-                <li>Все пропуски заполнены правильно</li>
-            </ul>
-            <ul data-lang="en">
-                <li>All blanks filled in correctly</li>
-            </ul>
-        </div>
-    </div>
-
-    <hr>
-
-    <!-- ==================== УРОК 3.2 ==================== -->
-    <h2 data-lang="ru">&#x1F3AF; УРОК 3.2: ЗАГОЛОВКИ И ФОРМАТИРОВАНИЕ</h2>
-    <h2 data-lang="en">&#x1F3AF; LESSON 3.2: HEADINGS AND FORMATTING</h2>
-
-    <!-- ЗАДАНИЕ 3.3 / TASK 3.3 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title" data-lang="ru">Задание 3.3: Иерархия заголовков</span>
-            <span class="task-title" data-lang="en">Task 3.3: Heading Hierarchy</span>
-            <div class="task-meta">
-                <span class="badge badge-easy" data-lang="ru">Лёгкое</span>
-                <span class="badge badge-easy" data-lang="en">Easy</span>
-                <span class="badge badge-time" data-lang="ru">5 минут</span>
-                <span class="badge badge-time" data-lang="en">5 min</span>
+&lt;meta ___="UTF-8"&gt;
+&lt;!-- 5. Имя card, по которому CSS найдёт блок --&gt;
+&lt;div ___="card"&gt;…&lt;/div&gt;
+&lt;!-- 6. Уникальное имя news: одно на всю страницу --&gt;
+&lt;h2 ___="news"&gt;Новости&lt;/h2&gt;</pre>
+                <pre data-lang="html" data-l="tm">
+&lt;!-- 1. Wikipedia-a baglanyşyk --&gt;
+&lt;a ___="https://wikipedia.org"&gt;Wikipedia&lt;/a&gt;
+&lt;!-- 2. cat.jpg suraty we onuň sözler bilen düşündirilişi --&gt;
+&lt;img ___="cat.jpg" ___="Sary pişik"&gt;
+&lt;!-- 3. Türkmen dilindäki sahypa --&gt;
+&lt;html ___="tk"&gt;
+&lt;!-- 4. UTF-8 kodlamasy --&gt;
+&lt;meta ___="UTF-8"&gt;
+&lt;!-- 5. CSS-iň blogy tapjak card ady --&gt;
+&lt;div ___="card"&gt;…&lt;/div&gt;
+&lt;!-- 6. Gaýtalanmaýan news ady: tutuş sahypada bir sany --&gt;
+&lt;h2 ___="news"&gt;Täzelikler&lt;/h2&gt;</pre>
+                <pre data-lang="html" data-l="tr">
+&lt;!-- 1. Vikipedi'ye bağlantı --&gt;
+&lt;a ___="https://wikipedia.org"&gt;Vikipedi&lt;/a&gt;
+&lt;!-- 2. cat.jpg resmi ve sözlü açıklaması --&gt;
+&lt;img ___="cat.jpg" ___="Turuncu kedi"&gt;
+&lt;!-- 3. Türkmence bir sayfa --&gt;
+&lt;html ___="tk"&gt;
+&lt;!-- 4. UTF-8 kodlaması --&gt;
+&lt;meta ___="UTF-8"&gt;
+&lt;!-- 5. CSS'in bloğu bulacağı card adı --&gt;
+&lt;div ___="card"&gt;…&lt;/div&gt;
+&lt;!-- 6. Benzersiz news adı: tüm sayfada bir tane --&gt;
+&lt;h2 ___="news"&gt;Haberler&lt;/h2&gt;</pre>
+                <pre data-lang="html" data-l="en">
+&lt;!-- 1. A link to Wikipedia --&gt;
+&lt;a ___="https://wikipedia.org"&gt;Wikipedia&lt;/a&gt;
+&lt;!-- 2. The image cat.jpg and its description in words --&gt;
+&lt;img ___="cat.jpg" ___="Ginger cat"&gt;
+&lt;!-- 3. A page in Turkmen --&gt;
+&lt;html ___="tk"&gt;
+&lt;!-- 4. The UTF-8 encoding --&gt;
+&lt;meta ___="UTF-8"&gt;
+&lt;!-- 5. The name card that CSS uses to find the block --&gt;
+&lt;div ___="card"&gt;…&lt;/div&gt;
+&lt;!-- 6. The unique name news: only one on the whole page --&gt;
+&lt;h2 ___="news"&gt;News&lt;/h2&gt;</pre>
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th>№</th><th><span data-l="ru">Атрибут</span><span data-l="tm">Atribut</span><span data-l="tr">Öznitelik</span><span data-l="en">Attribute</span></th><th>№</th><th><span data-l="ru">Атрибут</span><span data-l="tm">Atribut</span><span data-l="tr">Öznitelik</span><span data-l="en">Attribute</span></th></tr>
+                    <tr><td class="n">1</td><td></td><td class="n">4</td><td></td></tr>
+                    <tr><td class="n">2</td><td></td><td class="n">5</td><td></td></tr>
+                    <tr><td class="n">3</td><td></td><td class="n">6</td><td></td></tr>
+                </table>
             </div>
-        </div>
-
-        <div class="task-goal" data-lang="ru">Научиться строить правильную иерархию заголовков</div>
-        <div class="task-goal" data-lang="en">Learn to build a correct heading hierarchy</div>
-
-        <h3 data-lang="ru">Условие:</h3>
-        <h3 data-lang="en">Instructions:</h3>
-        <p data-lang="ru">Превратите это оглавление в HTML-код с правильными заголовками:</p>
-        <p data-lang="en">Convert this table of contents into HTML code with correct headings:</p>
-
-        <div class="example">
-<pre><code>Рецепты (главное название)
-├── Завтраки
-│   ├── Омлет
-│   └── Блинчики
-├── Обеды
-│   ├── Суп
-│   └── Салат
-└── Десерты
-    ├── Торт
-    └── Мороженое</code></pre>
-        </div>
-
-        <div class="hint" data-lang="ru">
-            «Рецепты» — h1, «Завтраки/Обеды/Десерты» — h2, конкретные блюда — h3.
-        </div>
-        <div class="hint" data-lang="en">
-            "Рецепты" — h1, "Завтраки/Обеды/Десерты" — h2, specific dishes — h3.
-        </div>
-
-        <div class="criteria">
-            <ul data-lang="ru">
-                <li>h1 используется один раз</li>
-                <li>Иерархия: h1 → h2 → h3 (без пропусков)</li>
-                <li>Каждому блюду добавлен параграф <code>&lt;p&gt;</code> с описанием</li>
-            </ul>
-            <ul data-lang="en">
-                <li>h1 is used only once</li>
-                <li>Hierarchy: h1 → h2 → h3 (no gaps)</li>
-                <li>Each dish has a paragraph <code>&lt;p&gt;</code> with a description</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- ЗАДАНИЕ 3.4 / TASK 3.4 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title" data-lang="ru">Задание 3.4: Форматирование текста</span>
-            <span class="task-title" data-lang="en">Task 3.4: Text Formatting</span>
-            <div class="task-meta">
-                <span class="badge badge-medium" data-lang="ru">Среднее</span>
-                <span class="badge badge-medium" data-lang="en">Medium</span>
-                <span class="badge badge-time" data-lang="ru">10 минут</span>
-                <span class="badge badge-time" data-lang="en">10 min</span>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>В строке 2 два разных атрибута: один — откуда взять файл, другой — что на нём. Строки 5 и 6 легко перепутать: подумайте, что из них может повторяться на странице.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>2-nji setirde iki dürli atribut bar: biri — faýly nireden almaly, beýlekisi — onda näme bar. 5-nji we 6-njy setirleri bulaşdyrmak aňsat: olaryň haýsysynyň sahypada gaýtalanyp biljekdigi barada pikirleniň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>2. satırda iki farklı öznitelik var: biri dosyanın nereden alınacağı, diğeri üzerinde ne olduğu. 5. ve 6. satırlar kolayca karışır: hangisinin sayfada tekrar edebileceğini düşünün.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Line 2 has two different attributes: one says where to get the file, the other what's in it. Lines 5 and 6 are easy to mix up: think about which of them can repeat on a page.</p></div>
             </div>
-        </div>
+        </article>
 
-        <div class="task-goal" data-lang="ru">Отработать все теги форматирования</div>
-        <div class="task-goal" data-lang="en">Practice all formatting tags</div>
-
-        <h3 data-lang="ru">Условие:</h3>
-        <h3 data-lang="en">Instructions:</h3>
-        <p data-lang="ru">Создайте HTML-страницу с карточкой товара, используя теги форматирования:</p>
-        <p data-lang="en">Create an HTML page with a product card using formatting tags:</p>
-
-<pre><code>&lt;h1&gt;Интернет-магазин&lt;/h1&gt;
-
-&lt;h2&gt;Наушники SuperSound Pro&lt;/h2&gt;
-
-&lt;p&gt;Цена: &lt;s&gt;5000 руб.&lt;/s&gt; &lt;strong&gt;3500 руб.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;mark&gt;СКИДКА 30%!&lt;/mark&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;Лучшие наушники&lt;/em&gt; для любителей музыки.
-Частотный диапазон: 20&lt;sub&gt;Гц&lt;/sub&gt; — 20000&lt;sub&gt;Гц&lt;/sub&gt;.&lt;/p&gt;
-
-&lt;p&gt;&lt;small&gt;* предложение действует до конца месяца&lt;/small&gt;&lt;/p&gt;</code></pre>
-
-        <p data-lang="ru"><strong>Ваша задача:</strong> Создайте свою карточку товара (телефон, игра, одежда, еда — что угодно) используя ВСЕ теги: <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;s&gt;</code>, <code>&lt;mark&gt;</code>, <code>&lt;small&gt;</code>, <code>&lt;sub&gt;</code> или <code>&lt;sup&gt;</code>.</p>
-        <p data-lang="en"><strong>Your task:</strong> Create your own product card (phone, game, clothing, food — anything) using ALL tags: <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;s&gt;</code>, <code>&lt;mark&gt;</code>, <code>&lt;small&gt;</code>, <code>&lt;sub&gt;</code> or <code>&lt;sup&gt;</code>.</p>
-
-        <div class="criteria">
-            <ul data-lang="ru">
-                <li>Создана карточка товара с уникальным содержимым</li>
-                <li>Использованы минимум 5 разных тегов форматирования</li>
-                <li>Есть старая цена (зачёркнутая) и новая (жирная)</li>
-            </ul>
-            <ul data-lang="en">
-                <li>Product card created with unique content</li>
-                <li>At least 5 different formatting tags used</li>
-                <li>Old price (strikethrough) and new price (bold) are present</li>
-            </ul>
-        </div>
-    </div>
-
-    <hr>
-
-    <!-- ==================== УРОК 3.3 ==================== -->
-    <h2 data-lang="ru">&#x1F3AF; УРОК 3.3: ПРАКТИЧЕСКИЙ ПРОЕКТ</h2>
-    <h2 data-lang="en">&#x1F3AF; LESSON 3.3: PRACTICAL PROJECT</h2>
-
-    <!-- ЗАДАНИЕ 3.5 / TASK 3.5 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title" data-lang="ru">Задание 3.5: Страница-статья</span>
-            <span class="task-title" data-lang="en">Task 3.5: Article Page</span>
-            <div class="task-meta">
-                <span class="badge badge-medium" data-lang="ru">Среднее</span>
-                <span class="badge badge-medium" data-lang="en">Medium</span>
-                <span class="badge badge-time" data-lang="ru">20 минут</span>
-                <span class="badge badge-time" data-lang="en">20 min</span>
+        <!-- 3 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 3</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 10 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Скелет по памяти и три опыта</span><span data-l="tm">Ýatdan karkas we üç synag</span><span data-l="tr">Ezberden iskelet ve üç deney</span><span data-l="en">The skeleton from memory and three experiments</span></div>
+            <div class="lang"><span class="lchip">RU</span><div><b>Часть А.</b> В файле <code>skeleton.html</code> напишите скелет страницы <b>без Emmet</b>, по памяти. Потом в новом файле наберите <code>!</code> + <kbd>Tab</kbd> и сравните: запишите, чего у вас не хватало.<br><b>Часть Б.</b> Сделайте три опыта и запишите, что увидели: <ol class="inl"><li>Уберите из <code>skeleton.html</code> строку <code>&lt;!DOCTYPE html&gt;</code>, обновите страницу и наберите в Console <code>document.compatMode</code>.</li><li>Создайте <code>one.html</code> с одной строкой <code>&lt;h1&gt;Привет&lt;/h1&gt;</code> и посмотрите в Elements, какие теги там есть.</li><li>Верните DOCTYPE, уберите строку <code>viewport</code> и посмотрите страницу в режиме устройства как на iPhone.</li></ol></div></div>
+            <div class="lang"><span class="lchip">TM</span><div><b>A bölüm.</b> <code>skeleton.html</code> faýlynda sahypanyň karkasyny <b>Emmet-siz</b>, ýatdan ýazyň. Soňra täze faýlda <code>!</code> + <kbd>Tab</kbd> ýazyň we deňeşdiriň: sizde nämäniň ýetmändigini ýazyň.<br><b>B bölüm.</b> Üç synag geçiriň we näme görendigiňizi ýazyň: <ol class="inl"><li><code>skeleton.html</code>-den <code>&lt;!DOCTYPE html&gt;</code> setirini aýyryň, sahypany täzeläň we Console-da <code>document.compatMode</code> ýazyň.</li><li>Bir setirli <code>one.html</code> dörediň: <code>&lt;h1&gt;Salam&lt;/h1&gt;</code> we Elements-de haýsy tegleriň bardygyna serediň.</li><li>DOCTYPE-y yzyna goýuň, <code>viewport</code> setirini aýyryň we sahypa enjam režiminde iPhone-daky ýaly serediň.</li></ol></div></div>
+            <div class="lang"><span class="lchip">TR</span><div><b>A bölümü.</b> <code>skeleton.html</code> dosyasına sayfa iskeletini <b>Emmet olmadan</b>, ezberden yazın. Sonra yeni bir dosyada <code>!</code> + <kbd>Tab</kbd> yazın ve karşılaştırın: nelerin eksik olduğunu yazın.<br><b>B bölümü.</b> Üç deney yapın ve ne gördüğünüzü yazın: <ol class="inl"><li><code>skeleton.html</code>'den <code>&lt;!DOCTYPE html&gt;</code> satırını silin, sayfayı yenileyin ve Console'a <code>document.compatMode</code> yazın.</li><li>Tek satırlık bir <code>one.html</code> oluşturun: <code>&lt;h1&gt;Merhaba&lt;/h1&gt;</code> ve Elements'te hangi etiketlerin olduğuna bakın.</li><li>DOCTYPE'ı geri koyun, <code>viewport</code> satırını silin ve sayfaya cihaz modunda iPhone'daki gibi bakın.</li></ol></div></div>
+            <div class="lang"><span class="lchip">EN</span><div><b>Part A.</b> In a file <code>skeleton.html</code>, write the page skeleton <b>without Emmet</b>, from memory. Then type <code>!</code> + <kbd>Tab</kbd> in a new file and compare: write down what you were missing.<br><b>Part B.</b> Do three experiments and write down what you saw: <ol class="inl"><li>Remove the <code>&lt;!DOCTYPE html&gt;</code> line from <code>skeleton.html</code>, refresh the page and type <code>document.compatMode</code> in the Console.</li><li>Create <code>one.html</code> with a single line, <code>&lt;h1&gt;Hello&lt;/h1&gt;</code>, and see which tags are in Elements.</li><li>Put the DOCTYPE back, remove the <code>viewport</code> line and view the page in device mode as an iPhone.</li></ol></div></div>
+            <div class="result">
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th style="width:12rem;"></th><th><span data-l="ru">Что увидели</span><span data-l="tm">Näme gördüňiz</span><span data-l="tr">Ne gördünüz</span><span data-l="en">What you saw</span></th></tr>
+                    <tr><td><span data-l="ru">А. Чего не хватало</span><span data-l="tm">A. Näme ýetmedi</span><span data-l="tr">A. Ne eksikti</span><span data-l="en">A. What was missing</span></td><td></td></tr>
+                    <tr><td><span data-l="ru">Б1. <code>compatMode</code> без DOCTYPE</span><span data-l="tm">B1. DOCTYPE-syz <code>compatMode</code></span><span data-l="tr">B1. DOCTYPE olmadan <code>compatMode</code></span><span data-l="en">B1. <code>compatMode</code> without DOCTYPE</span></td><td></td></tr>
+                    <tr><td><span data-l="ru">Б2. Теги в Elements</span><span data-l="tm">B2. Elements-däki tegler</span><span data-l="tr">B2. Elements'teki etiketler</span><span data-l="en">B2. Tags in Elements</span></td><td></td></tr>
+                    <tr><td><span data-l="ru">Б3. Текст без <code>viewport</code></span><span data-l="tm">B3. <code>viewport</code>-syz tekst</span><span data-l="tr">B3. <code>viewport</code> olmadan metin</span><span data-l="en">B3. Text without <code>viewport</code></span></td><td></td></tr>
+                </table>
             </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>В файле без <code>&lt;/body&gt;</code> Live Server не обновляет страницу сам — нажмите <kbd>F5</kbd>. В опыте 3 смотрите не на рамку телефона, а на размер букв.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p><code>&lt;/body&gt;</code>-siz faýlda Live Server sahypany özi täzelemeýär — <kbd>F5</kbd> basyň. 3-nji synagda telefonyň çarçuwasyna däl-de, harplaryň ölçegine serediň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p><code>&lt;/body&gt;</code> olmayan bir dosyada Live Server sayfayı kendisi yenilemez — <kbd>F5</kbd>'e basın. 3. deneyde telefon çerçevesine değil, harflerin boyutuna bakın.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>In a file without <code>&lt;/body&gt;</code>, Live Server doesn't refresh the page by itself — press <kbd>F5</kbd>. In experiment 3, look at the size of the letters, not the phone frame.</p></div>
+            </div>
+        </article>
+    </section>
+
+    <section class="lesson" id="u2">
+        <div class="lesson-head">
+            <div class="lesson-num">3.2</div>
+            <div><h2><span data-l="ru">Задания к уроку 3.2</span><span data-l="tm">3.2-nji bölümiň tabşyryklary</span><span data-l="tr">Bölüm 3.2 görevleri</span><span data-l="en">Tasks for part 3.2</span></h2><div class="sub"><span data-l="ru">Заголовки, абзацы, выделение текста</span><span data-l="tm">Sözbaşylar, abzaslar, teksti bellemek</span><span data-l="tr">Başlıklar, paragraflar, metin vurgulama</span><span data-l="en">Headings, paragraphs, emphasis</span></div></div>
         </div>
 
-        <div class="task-goal" data-lang="ru">Создать полноценную HTML-страницу с правильной структурой</div>
-        <div class="task-goal" data-lang="en">Create a complete HTML page with proper structure</div>
+        <!-- 4 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 4</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 7 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Оглавление → HTML</span><span data-l="tm">Mazmun sanawy → HTML</span><span data-l="tr">İçindekiler → HTML</span><span data-l="en">Table of contents → HTML</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Вот оглавление школьной газеты. Сделайте из него страницу <code>newspaper.html</code>: выберите для каждой строки уровень заголовка, а под каждым заголовком без подразделов напишите одно своё предложение в <code>&lt;p&gt;</code>.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Ine, mekdep gazetiniň mazmun sanawy. Ondan <code>newspaper.html</code> sahypasyny ýasaň: her setir üçin sözbaşynyň derejesini saýlaň, kiçi bölümi bolmadyk her sözbaşynyň aşagynda <code>&lt;p&gt;</code>-de öz bir sözlemiňizi ýazyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>İşte okul gazetesinin içindekiler tablosu. Ondan <code>newspaper.html</code> sayfasını yapın: her satır için bir başlık seviyesi seçin ve alt bölümü olmayan her başlığın altına <code>&lt;p&gt;</code> içinde kendi cümlenizi yazın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Here's a school newspaper's table of contents. Turn it into a page <code>newspaper.html</code>: pick a heading level for each line, and under every heading that has no subsections write one sentence of your own in a <code>&lt;p&gt;</code>.</p></div>
+            <div class="result">
+<div class="result-title"><span data-l="ru">Оглавление</span><span data-l="tm">Mazmun sanawy</span><span data-l="tr">İçindekiler</span><span data-l="en">Contents</span></div>
+                <ul class="outline">
+                    <li><span data-l="ru">Школьная газета</span><span data-l="tm">Mekdep gazeti</span><span data-l="tr">Okul gazetesi</span><span data-l="en">School newspaper</span></li>
+                    <li class="l2"><span data-l="ru">Новости</span><span data-l="tm">Täzelikler</span><span data-l="tr">Haberler</span><span data-l="en">News</span></li>
+                    <li class="l3"><span data-l="ru">Спорт</span><span data-l="tm">Sport</span><span data-l="tr">Spor</span><span data-l="en">Sport</span></li>
+                    <li class="l3"><span data-l="ru">Олимпиады</span><span data-l="tm">Olimpiadalar</span><span data-l="tr">Olimpiyatlar</span><span data-l="en">Competitions</span></li>
+                    <li class="l2"><span data-l="ru">Творчество</span><span data-l="tm">Döredijilik</span><span data-l="tr">Yaratıcılık</span><span data-l="en">Creative corner</span></li>
+                    <li class="l3"><span data-l="ru">Стихи</span><span data-l="tm">Goşgular</span><span data-l="tr">Şiirler</span><span data-l="en">Poems</span></li>
+                    <li class="l3"><span data-l="ru">Рисунки</span><span data-l="tm">Suratlar</span><span data-l="tr">Resimler</span><span data-l="en">Drawings</span></li>
+                    <li class="l2"><span data-l="ru">Объявления</span><span data-l="tm">Bildirişler</span><span data-l="tr">Duyurular</span><span data-l="en">Announcements</span></li>
+                </ul>
+<div class="result-title" style="margin-top:.6rem;"><span data-l="ru">Проверьте себя</span><span data-l="tm">Özüňizi barlaň</span><span data-l="tr">Kendinizi kontrol edin</span><span data-l="en">Check yourself</span></div>
+                <ul class="check">
+                    <li><span data-l="ru">один <code>&lt;h1&gt;</code></span><span data-l="tm">bir <code>&lt;h1&gt;</code></span><span data-l="tr">bir <code>&lt;h1&gt;</code></span><span data-l="en">one <code>&lt;h1&gt;</code></span></li>
+                    <li><span data-l="ru">уровни не перескакивают</span><span data-l="tm">derejeler böküp geçmeýär</span><span data-l="tr">seviyeler atlanmıyor</span><span data-l="en">no skipped levels</span></li>
+                    <li><span data-l="ru">5 абзацев <code>&lt;p&gt;</code> своими словами</span><span data-l="tm">öz sözleriňiz bilen 5 <code>&lt;p&gt;</code> abzas</span><span data-l="tr">kendi sözlerinizle 5 <code>&lt;p&gt;</code> paragraf</span><span data-l="en">5 <code>&lt;p&gt;</code> paragraphs in your own words</span></li>
+                    <li><span data-l="ru">после <kbd>Ctrl</kbd>+<kbd>S</kbd> у заголовков нет отступов</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>S</kbd>-den soň sözbaşylaryň aralygy ýok</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>S</kbd>'den sonra başlıkların girintisi yok</span><span data-l="en">after <kbd>Ctrl</kbd>+<kbd>S</kbd> the headings have no indent</span></li>
+                </ul>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Отступы в оглавлении показывают уровень, а не то, как писать код. Абзацы нужны не везде: где есть подразделы, текст пишется под ними.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Mazmun sanawyndaky aralyklar kody nädip ýazmalydygyny däl-de, derejäni görkezýär. Abzaslar hemme ýerde gerek däl: kiçi bölümler bar bolsa, tekst olaryň aşagynda ýazylýar.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>İçindekilerdeki girintiler kodun nasıl yazılacağını değil, seviyeyi gösterir. Paragraflar her yerde gerekmez: alt bölümler varsa metin onların altına yazılır.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>The indents in the contents show the level, not how to write the code. Paragraphs aren't needed everywhere: where there are subsections, the text goes under them.</p></div>
+            </div>
+        </article>
 
-        <h3 data-lang="ru">Условие:</h3>
-        <h3 data-lang="en">Instructions:</h3>
-        <p data-lang="ru">Создайте страницу-статью на <strong>свою тему</strong>. Идеи:</p>
-        <p data-lang="en">Create an article page on <strong>your own topic</strong>. Ideas:</p>
-        <ul data-lang="ru">
-            <li>«10 фактов о [ваша тема]»</li>
-            <li>«Руководство по [ваше хобби]»</li>
-            <li>«Обзор [игра/фильм/альбом]»</li>
-            <li>«Биография [известная личность]»</li>
-            <li>«Мой город — путеводитель»</li>
-        </ul>
-        <ul data-lang="en">
-            <li>"10 Facts About [your topic]"</li>
-            <li>"Guide to [your hobby]"</li>
-            <li>"Review of [game/movie/album]"</li>
-            <li>"Biography of [famous person]"</li>
-            <li>"My City — Travel Guide"</li>
-        </ul>
+        <!-- 5 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 5</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 5 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Что покажет браузер?</span><span data-l="tm">Brauzer näme görkezer?</span><span data-l="tr">Tarayıcı ne gösterir?</span><span data-l="en">What will the browser show?</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Сначала, не открывая браузер, запишите для каждого фрагмента: сколько строк текста будет на экране и будет ли между ними пустое место. Потом проверьте в браузере и запишите, что получилось.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Ilki brauzeri açmazdan her bölek üçin ýazyň: ekranda tekstiň näçe setiri bolar we olaryň arasynda boş ýer bolarmy. Soňra brauzerde barlaň we näme bolandygyny ýazyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Önce tarayıcıyı açmadan her parça için yazın: ekranda kaç satır metin olacak ve aralarında boşluk olacak mı. Sonra tarayıcıda kontrol edin ve sonucu yazın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>First, without opening the browser, write for each fragment how many lines of text will appear and whether there will be empty space between them. Then check in the browser and write what you got.</p></div>
+            <div class="result">
+                <div class="emq">
+                    <div class="q"><div class="qn">A</div>
+                        <pre data-lang="html" data-l="ru">
+&lt;p&gt;Утро.
+Солнце     встаёт.&lt;/p&gt;</pre>
+                        <pre data-lang="html" data-l="tm">
+&lt;p&gt;Säher.
+Gün     dogýar.&lt;/p&gt;</pre>
+                        <pre data-lang="html" data-l="tr">
+&lt;p&gt;Sabah.
+Güneş     doğuyor.&lt;/p&gt;</pre>
+                        <pre data-lang="html" data-l="en">
+&lt;p&gt;Morning.
+The sun     is rising.&lt;/p&gt;</pre></div>
+                    <div class="q"><div class="qn">B</div>
+                        <pre data-lang="html" data-l="ru">&lt;p&gt;Утро.&lt;br&gt;Солнце встаёт.&lt;/p&gt;</pre>
+                        <pre data-lang="html" data-l="tm">&lt;p&gt;Säher.&lt;br&gt;Gün dogýar.&lt;/p&gt;</pre>
+                        <pre data-lang="html" data-l="tr">&lt;p&gt;Sabah.&lt;br&gt;Güneş doğuyor.&lt;/p&gt;</pre>
+                        <pre data-lang="html" data-l="en">&lt;p&gt;Morning.&lt;br&gt;The sun is rising.&lt;/p&gt;</pre></div>
+                    <div class="q"><div class="qn">C</div>
+                        <pre data-lang="html" data-l="ru">
+&lt;p&gt;Утро.&lt;/p&gt;
+&lt;p&gt;Солнце встаёт.&lt;/p&gt;</pre>
+                        <pre data-lang="html" data-l="tm">
+&lt;p&gt;Säher.&lt;/p&gt;
+&lt;p&gt;Gün dogýar.&lt;/p&gt;</pre>
+                        <pre data-lang="html" data-l="tr">
+&lt;p&gt;Sabah.&lt;/p&gt;
+&lt;p&gt;Güneş doğuyor.&lt;/p&gt;</pre>
+                        <pre data-lang="html" data-l="en">
+&lt;p&gt;Morning.&lt;/p&gt;
+&lt;p&gt;The sun is rising.&lt;/p&gt;</pre></div>
+                </div>
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th></th><th><span data-l="ru">Угадал(а): строк · есть ли промежуток</span><span data-l="tm">Çaklama: setir · boş ýer barmy</span><span data-l="tr">Tahmin: satır · boşluk var mı</span><span data-l="en">Guess: lines · any gap</span></th><th><span data-l="ru">В браузере</span><span data-l="tm">Brauzerde</span><span data-l="tr">Tarayıcıda</span><span data-l="en">In the browser</span></th></tr>
+                    <tr><td class="n">A</td><td></td><td></td></tr>
+                    <tr><td class="n">B</td><td></td><td></td></tr>
+                    <tr><td class="n">C</td><td></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Как код выглядит в редакторе, браузеру не важно. Важно только, какие теги стоят. B и C на экране похожи — найдите, чем они отличаются.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Kodyň redaktorda nähili görünýändigi brauzer üçin möhüm däl. Diňe haýsy tegleriň durýandygy möhüm. B we C ekranda meňzeş — olaryň tapawudyny tapyň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Kodun editörde nasıl göründüğü tarayıcı için önemli değil. Sadece hangi etiketlerin olduğu önemli. B ve C ekranda benzer — farklarını bulun.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>The browser doesn't care how the code looks in the editor. Only the tags matter. B and C look similar on screen — find the difference.</p></div>
+            </div>
+        </article>
 
-        <h3 data-lang="ru">Требования:</h3>
-        <h3 data-lang="en">Requirements:</h3>
-        <table data-lang="ru">
-            <tr><th>Элемент</th><th>Минимум</th></tr>
-            <tr><td><code>&lt;!DOCTYPE html&gt;</code> + полная структура</td><td>Обязательно</td></tr>
-            <tr><td><code>&lt;title&gt;</code> с осмысленным названием</td><td>Обязательно</td></tr>
-            <tr><td><code>&lt;h1&gt;</code> — название статьи</td><td>1</td></tr>
-            <tr><td><code>&lt;h2&gt;</code> — разделы</td><td>3+</td></tr>
-            <tr><td><code>&lt;h3&gt;</code> — подразделы</td><td>2+</td></tr>
-            <tr><td><code>&lt;p&gt;</code> — параграфы</td><td>5+</td></tr>
-            <tr><td><code>&lt;br&gt;</code> — переносы строк</td><td>2+</td></tr>
-            <tr><td><code>&lt;hr&gt;</code> — разделительные линии</td><td>2+</td></tr>
-            <tr><td><code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code></td><td>По 3+</td></tr>
-            <tr><td><code>&lt;mark&gt;</code>, <code>&lt;s&gt;</code> или <code>&lt;small&gt;</code></td><td>По 1+</td></tr>
-            <tr><td><code>&lt;!-- комментарии --&gt;</code></td><td>3+ (для разделов)</td></tr>
-        </table>
-        <table data-lang="en">
-            <tr><th>Element</th><th>Minimum</th></tr>
-            <tr><td><code>&lt;!DOCTYPE html&gt;</code> + full structure</td><td>Required</td></tr>
-            <tr><td><code>&lt;title&gt;</code> with a meaningful name</td><td>Required</td></tr>
-            <tr><td><code>&lt;h1&gt;</code> — article title</td><td>1</td></tr>
-            <tr><td><code>&lt;h2&gt;</code> — sections</td><td>3+</td></tr>
-            <tr><td><code>&lt;h3&gt;</code> — subsections</td><td>2+</td></tr>
-            <tr><td><code>&lt;p&gt;</code> — paragraphs</td><td>5+</td></tr>
-            <tr><td><code>&lt;br&gt;</code> — line breaks</td><td>2+</td></tr>
-            <tr><td><code>&lt;hr&gt;</code> — horizontal rules</td><td>2+</td></tr>
-            <tr><td><code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code></td><td>3+ each</td></tr>
-            <tr><td><code>&lt;mark&gt;</code>, <code>&lt;s&gt;</code> or <code>&lt;small&gt;</code></td><td>1+ each</td></tr>
-            <tr><td><code>&lt;!-- comments --&gt;</code></td><td>3+ (for sections)</td></tr>
-        </table>
+        <!-- 6 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 6</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 10 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Карточка товара</span><span data-l="tm">Haryt kartoçkasy</span><span data-l="tr">Ürün kartı</span><span data-l="en">A product card</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>В файле <code>card.html</code> сделайте карточку своего товара: телефон, игра, одежда, еда — что угодно. Название — в <code>&lt;h2&gt;</code>, остальное — в абзацах. Используйте <b>каждый</b> тег хотя бы раз, и по смыслу: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code> и <code>sub</code> или <code>sup</code>. Цены — в манатах.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p><code>card.html</code> faýlynda öz harydyňyzyň kartoçkasyny ýasaň: telefon, oýun, egin-eşik, iýmit — islendik zat. Ady — <code>&lt;h2&gt;</code>-de, galany — abzaslarda. <b>Her</b> tegi iň bolmanda bir gezek we manysyna görä ulanyň: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code> we <code>sub</code> ýa-da <code>sup</code>. Bahalar — manatda.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p><code>card.html</code> dosyasında kendi ürününüzün kartını yapın: telefon, oyun, kıyafet, yemek — ne olursa. Ad <code>&lt;h2&gt;</code> içinde, gerisi paragraflarda. <b>Her</b> etiketi en az bir kez ve anlamına uygun kullanın: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code> ve <code>sub</code> ya da <code>sup</code>. Fiyatlar manat olarak.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>In a file <code>card.html</code>, make a card for a product of your choice: a phone, a game, clothes, food — anything. The name goes in an <code>&lt;h2&gt;</code>, the rest in paragraphs. Use <b>every</b> tag at least once, by its meaning: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code> and <code>sub</code> or <code>sup</code>. Prices in manats.</p></div>
+            <div class="result">
+<div class="result-title"><span data-l="ru">Что должно получиться (пример)</span><span data-l="tm">Şeýle bolmaly (mysal)</span><span data-l="tr">Sonuç böyle olmalı (örnek)</span><span data-l="en">What you should get (example)</span></div>
+                <div class="browser">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/card.html</span></div>
+                    <div class="page" data-l="ru"><h2 style="margin-top:0;">Туркменский ковёр</h2><p><mark>Ручная работа</mark> Шерсть и <em>натуральные</em> краски.</p><p>Площадь: 6 м<sup>2</sup> (2 × 3 м)</p><p>Цена: <s>9000 манат</s> <strong>7500 манат</strong></p><p><small>Доставка по Ашхабаду — бесплатно</small></p></div>
+                    <div class="page" data-l="tm"><h2 style="margin-top:0;">Türkmen halysy</h2><p><mark>El işi</mark> Ýüň we <em>tebigy</em> boýaglar.</p><p>Meýdany: 6 m<sup>2</sup> (2 × 3 m)</p><p>Bahasy: <s>9000 manat</s> <strong>7500 manat</strong></p><p><small>Aşgabat boýunça eltip bermek — mugt</small></p></div>
+                    <div class="page" data-l="tr"><h2 style="margin-top:0;">Türkmen halısı</h2><p><mark>El yapımı</mark> Yün ve <em>doğal</em> boyalar.</p><p>Alan: 6 m<sup>2</sup> (2 × 3 m)</p><p>Fiyat: <s>9000 manat</s> <strong>7500 manat</strong></p><p><small>Aşkabat içi teslimat ücretsiz</small></p></div>
+                    <div class="page" data-l="en"><h2 style="margin-top:0;">Turkmen carpet</h2><p><mark>Handmade</mark> Wool and <em>natural</em> dyes.</p><p>Area: 6 m<sup>2</sup> (2 × 3 m)</p><p>Price: <s>9000 manat</s> <strong>7500 manat</strong></p><p><small>Free delivery in Ashgabat</small></p></div>
+                </div>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Труднее всего найти место для <code>sub</code> или <code>sup</code>: подойдут только настоящие индексы — степень, м², химическая формула. Единицы вроде «ГБ» или «Гц» индексом не пишут.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Iň kyny <code>sub</code> ýa-da <code>sup</code> üçin ýer tapmak: diňe hakyky indeksler laýyk — dereje, m², himiki formula. «GB» ýa-da «Gs» ýaly birlikler indeks bilen ýazylmaýar.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>En zoru <code>sub</code> ya da <code>sup</code> için yer bulmak: sadece gerçek simgeler uygun — üs, m², kimyasal formül. «GB» veya «Hz» gibi birimler simge olarak yazılmaz.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>The hardest part is finding a place for <code>sub</code> or <code>sup</code>: only real indices fit — a power, m², a chemical formula. Units like «GB» or «Hz» aren't written as indices.</p></div>
+            </div>
+        </article>
+    </section>
 
-        <div class="example">
-            <p data-lang="ru"><strong>Структура (пример):</strong></p>
-            <p data-lang="en"><strong>Structure (example):</strong></p>
-<pre><code>&lt;!DOCTYPE html&gt;
+    <section class="lesson" id="u3">
+        <div class="lesson-head">
+            <div class="lesson-num">3.3</div>
+            <div><h2><span data-l="ru">Задания к уроку 3.3</span><span data-l="tm">3.3-nji bölümiň tabşyryklary</span><span data-l="tr">Bölüm 3.3 görevleri</span><span data-l="en">Tasks for part 3.3</span></h2><div class="sub"><span data-l="ru">Практика: страница-статья</span><span data-l="tm">Amaly iş: makala sahypasy</span><span data-l="tr">Uygulama: makale sayfası</span><span data-l="en">Practice: an article page</span></div></div>
+        </div>
+
+        <!-- 7 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 7</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 25 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Своя статья</span><span data-l="tm">Öz makalaňyz</span><span data-l="tr">Kendi makaleniz</span><span data-l="en">Your own article</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Сделайте страницу-статью на свою тему: спорт, музыка, игры, кухня, родной город, любимое животное… Папка — латиницей (например, <code>my-topic</code>), файл <code>index.html</code>. Сначала напишите все заголовки и проверьте, читается ли статья по ним одним, потом — текст и выделение. CSS не нужен.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Öz temaňyzda makala sahypasyny ýasaň: sport, aýdym-saz, oýunlar, aşhana, dogduk şäheriňiz, halaýan haýwanyňyz… Bukja — iňlis harplary bilen (mysal üçin, <code>my-topic</code>), faýl — <code>index.html</code>. Ilki ähli sözbaşylary ýazyň we makalanyň diňe olar boýunça okalýandygyny barlaň, soňra — tekst we bellemek. CSS gerek däl.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Kendi konunuzda bir makale sayfası yapın: spor, müzik, oyunlar, mutfak, memleketiniz, sevdiğiniz hayvan… Klasör İngilizce harflerle (örneğin <code>my-topic</code>), dosya <code>index.html</code>. Önce tüm başlıkları yazın ve makalenin sadece onlarla okunup okunmadığını kontrol edin, sonra metin ve vurgulama. CSS gerekmez.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Make an article page on your own topic: sport, music, games, food, your home town, your favourite animal… Folder in English letters (for example <code>my-topic</code>), file <code>index.html</code>. First write all the headings and check whether the article makes sense from them alone, then add the text and emphasis. No CSS needed.</p></div>
+            <div class="result">
+<div class="result-title"><span data-l="ru">Что должно получиться (пример)</span><span data-l="tm">Şeýle bolmaly (mysal)</span><span data-l="tr">Sonuç böyle olmalı (örnek)</span><span data-l="en">What you should get (example)</span></div>
+                <div class="browser">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/index.html</span></div>
+                    <div class="page" style="font-size:.85rem;" data-l="ru"><h1 style="font-size:1.4rem;">Вода — удивительное вещество</h1><p>Без воды нет жизни. Вот что о ней <strong>стоит знать</strong>.</p><hr><h2 style="font-size:1.1rem;">Что такое вода</h2><p>Формула воды — H<sub>2</sub>O: два атома водорода и один атом кислорода.</p><h3>Простое или сложное?</h3><p>В древности воду считали <s>простым элементом</s>. Теперь мы знаем: это <mark>сложное вещество</mark>.</p><h3>Три состояния</h3><p>Лёд — твёрдая вода.<br>Вода в стакане — жидкая.<br>Пар — газ.</p><hr><h2 style="font-size:1.1rem;">Вода на Земле</h2><p>Вода покрывает около <strong>71 %</strong> поверхности Земли.</p><p>Всего воды на планете — около 1,4 × 10<sup>9</sup> км<sup>3</sup>. Пресной из неё — <em>очень мало</em>.</p><p><small>Автор: Ваше имя · Числа округлены</small></p></div>
+                    <div class="page" style="font-size:.85rem;" data-l="tm"><h1 style="font-size:1.4rem;">Suw — täsin madda</h1><p>Suwsuz durmuş ýok. Ine, ol barada <strong>bilmeli zatlar</strong>.</p><hr><h2 style="font-size:1.1rem;">Suw näme</h2><p>Suwuň formulasy — H<sub>2</sub>O: iki wodorod we bir kislorod atomy.</p><h3>Ýönekeými ýa-da çylşyrymly?</h3><p>Gadymy döwürde suwy <s>ýönekeý element</s> hasaplapdyrlar. Indi bilýäris: bu <mark>çylşyrymly madda</mark>.</p><h3>Üç ýagdaý</h3><p>Buz — gaty suw.<br>Bulgurdaky suw — suwuk.<br>Bug — gaz.</p><hr><h2 style="font-size:1.1rem;">Ýer ýüzündäki suw</h2><p>Suw Ýeriň ýüzüniň takmynan <strong>71 %</strong>-ini örtýär.</p><p>Planetadaky ähli suw — takmynan 1,4 × 10<sup>9</sup> km<sup>3</sup>. Onuň süýji suwy <em>gaty az</em>.</p><p><small>Awtor: Adyňyz · Sanlar tegeleklenen</small></p></div>
+                    <div class="page" style="font-size:.85rem;" data-l="tr"><h1 style="font-size:1.4rem;">Su — şaşırtıcı bir madde</h1><p>Su olmadan yaşam olmaz. İşte onun hakkında <strong>bilinmesi gerekenler</strong>.</p><hr><h2 style="font-size:1.1rem;">Su nedir</h2><p>Suyun formülü H<sub>2</sub>O'dur: iki hidrojen ve bir oksijen atomu.</p><h3>Basit mi, bileşik mi?</h3><p>Eskiden su <s>basit bir element</s> sanılırdı. Artık biliyoruz: o bir <mark>bileşiktir</mark>.</p><h3>Üç hâl</h3><p>Buz — katı su.<br>Bardaktaki su — sıvı.<br>Buhar — gaz.</p><hr><h2 style="font-size:1.1rem;">Dünya'daki su</h2><p>Su, Dünya yüzeyinin yaklaşık <strong>%71</strong>'ini kaplar.</p><p>Gezegendeki tüm su yaklaşık 1,4 × 10<sup>9</sup> km<sup>3</sup>'tür. Bunun tatlı su olanı <em>çok azdır</em>.</p><p><small>Yazar: Adınız · Sayılar yuvarlanmıştır</small></p></div>
+                    <div class="page" style="font-size:.85rem;" data-l="en"><h1 style="font-size:1.4rem;">Water — an amazing substance</h1><p>There is no life without water. Here is what's <strong>worth knowing</strong> about it.</p><hr><h2 style="font-size:1.1rem;">What water is</h2><p>The formula of water is H<sub>2</sub>O: two hydrogen atoms and one oxygen atom.</p><h3>Simple or compound?</h3><p>In ancient times water was thought to be <s>a simple element</s>. Now we know it is a <mark>compound</mark>.</p><h3>Three states</h3><p>Ice is solid water.<br>Water in a glass is liquid.<br>Steam is a gas.</p><hr><h2 style="font-size:1.1rem;">Water on Earth</h2><p>Water covers about <strong>71%</strong> of the Earth's surface.</p><p>All the water on the planet is about 1.4 × 10<sup>9</sup> km<sup>3</sup>. Only a <em>tiny</em> part of it is fresh.</p><p><small>Author: Your name · Numbers are rounded</small></p></div>
+                </div>
+<div class="result-title" style="margin-top:.6rem;"><span data-l="ru">Проверьте себя</span><span data-l="tm">Özüňizi barlaň</span><span data-l="tr">Kendinizi kontrol edin</span><span data-l="en">Check yourself</span></div>
+                <ul class="check">
+                    <li><span data-l="ru">папка латиницей, <code>index.html</code>, Live Server</span><span data-l="tm">bukja iňlis harplary bilen, <code>index.html</code>, Live Server</span><span data-l="tr">klasör İngilizce harflerle, <code>index.html</code>, Live Server</span><span data-l="en">folder in English letters, <code>index.html</code>, Live Server</span></li>
+                    <li><span data-l="ru">свой <code>lang</code> и <code>&lt;title&gt;</code></span><span data-l="tm">öz <code>lang</code>-yňyz we <code>&lt;title&gt;</code></span><span data-l="tr">kendi <code>lang</code> ve <code>&lt;title&gt;</code> değeriniz</span><span data-l="en">your own <code>lang</code> and <code>&lt;title&gt;</code></span></li>
+                    <li><span data-l="ru">один <code>h1</code>, два <code>h2</code>, в одном разделе два <code>h3</code></span><span data-l="tm">bir <code>h1</code>, iki <code>h2</code>, bir bölümde iki <code>h3</code></span><span data-l="tr">bir <code>h1</code>, iki <code>h2</code>, bir bölümde iki <code>h3</code></span><span data-l="en">one <code>h1</code>, two <code>h2</code>, two <code>h3</code> in one section</span></li>
+                    <li><span data-l="ru">4+ абзаца, есть <code>&lt;br&gt;</code> и <code>&lt;hr&gt;</code></span><span data-l="tm">4+ abzas, <code>&lt;br&gt;</code> we <code>&lt;hr&gt;</code> bar</span><span data-l="tr">4+ paragraf, <code>&lt;br&gt;</code> ve <code>&lt;hr&gt;</code> var</span><span data-l="en">4+ paragraphs, a <code>&lt;br&gt;</code> and an <code>&lt;hr&gt;</code></span></li>
+                    <li><span data-l="ru"><code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>/<code>sup</code> — по смыслу</span><span data-l="tm"><code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>/<code>sup</code> — manysyna görä</span><span data-l="tr"><code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>/<code>sup</code> — anlamına göre</span><span data-l="en"><code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>/<code>sup</code> — by meaning</span></li>
+                    <li><span data-l="ru">комментарий перед каждым разделом</span><span data-l="tm">her bölümden öň teswir</span><span data-l="tr">her bölümden önce yorum</span><span data-l="en">a comment before each section</span></li>
+                    <li><span data-l="ru"><kbd>Ctrl</kbd>+<kbd>S</kbd> выровнял код</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>S</kbd> kody tertipledi</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>S</kbd> kodu düzenledi</span><span data-l="en"><kbd>Ctrl</kbd>+<kbd>S</kbd> tidied the code</span></li>
+                    <li><span data-l="ru">Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code></span><span data-l="tm">Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code></span><span data-l="tr">Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code></span><span data-l="en">Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code></span></li>
+                </ul>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Если после <kbd>Ctrl</kbd>+<kbd>S</kbd> код не выровнялся — где-то ошибка в тегах. Ищите её по одному разделу: закомментируйте раздел (<kbd>Ctrl</kbd>+<kbd>/</kbd>) и сохраните снова.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p><kbd>Ctrl</kbd>+<kbd>S</kbd>-den soň kod tertiplenmese — teglerde bir ýerde ýalňyşlyk bar. Ony bölüm-bölüm gözläň: bölümi teswire öwüriň (<kbd>Ctrl</kbd>+<kbd>/</kbd>) we ýene ýatda saklaň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p><kbd>Ctrl</kbd>+<kbd>S</kbd>'den sonra kod düzenlenmediyse etiketlerde bir yerde hata vardır. Onu bölüm bölüm arayın: bir bölümü yoruma alın (<kbd>Ctrl</kbd>+<kbd>/</kbd>) ve tekrar kaydedin.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>If the code isn't tidied after <kbd>Ctrl</kbd>+<kbd>S</kbd>, there's a tag mistake somewhere. Hunt for it one section at a time: comment a section out (<kbd>Ctrl</kbd>+<kbd>/</kbd>) and save again.</p></div>
+            </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 8</span><span class="chip bonus">★ <span data-l="ru">бонус</span><span data-l="tm">bonus</span><span data-l="tr">bonus</span><span data-l="en">bonus</span></span><span class="chip">⏱ 10 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Найди и исправь 3 ошибки</span><span data-l="tm">3 ýalňyşy tap we düzet</span><span data-l="tr">3 hatayı bul ve düzelt</span><span data-l="en">Find and fix 3 bugs</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Перепишите код в файл <code>football.html</code> и откройте через Live Server. В коде три ошибки. Найдите их с помощью Elements и Console, исправьте и запишите, что было не так.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Kody <code>football.html</code> faýlyna göçürip ýazyň we Live Server arkaly açyň. Kodda üç ýalňyşlyk bar. Olary Elements we Console arkaly tapyň, düzediň we nämäniň nädogrudygyny ýazyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Kodu <code>football.html</code> dosyasına yazın ve Live Server ile açın. Kodda üç hata var. Onları Elements ve Console ile bulun, düzeltin ve neyin yanlış olduğunu yazın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Copy the code into a file <code>football.html</code> and open it with Live Server. There are three bugs in it. Find them with Elements and Console, fix them and write down what was wrong.</p></div>
+            <div class="result">
+                <pre data-lang="html" class="sm numbered" data-l="ru">
 &lt;html lang="ru"&gt;
 &lt;head&gt;
-    &lt;meta charset="UTF-8"&gt;
-    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
-    &lt;title&gt;10 фактов о футболе&lt;/title&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Футбол&lt;/title&gt;
 &lt;/head&gt;
 &lt;body&gt;
-
-    &lt;!-- Заголовок статьи --&gt;
-    &lt;h1&gt;10 удивительных фактов о футболе&lt;/h1&gt;
-    &lt;p&gt;Футбол — &lt;strong&gt;самый популярный спорт&lt;/strong&gt; в мире...&lt;/p&gt;
-
-    &lt;hr&gt;
-
-    &lt;!-- Раздел 1 --&gt;
-    &lt;h2&gt;История&lt;/h2&gt;
-    &lt;p&gt;...&lt;/p&gt;
-
-    &lt;h3&gt;Древний футбол&lt;/h3&gt;
-    &lt;p&gt;...&lt;/p&gt;
-
-    &lt;h3&gt;Современные правила&lt;/h3&gt;
-    &lt;p&gt;...&lt;/p&gt;
-
-    &lt;hr&gt;
-
-    &lt;!-- Раздел 2 --&gt;
-    &lt;h2&gt;Рекорды&lt;/h2&gt;
-    &lt;p&gt;...&lt;/p&gt;
-
-    ...
-
-    &lt;!-- Подвал --&gt;
-    &lt;hr&gt;
-    &lt;p&gt;&lt;small&gt;Автор: [Имя] | 2026&lt;/small&gt;&lt;/p&gt;
-
+  &lt;h1&gt;Футбол — игра миллионов&lt;/h1&gt;
+  &lt;p&gt;В футбол играют &lt;strong&gt;почти в каждой стране&lt;/strong&gt;.&lt;/p&gt;
+  &lt;h2&gt;Правила&lt;/h2&gt;
+  &lt;p&gt;В команде &lt;strong&gt;11 игроков.&lt;br&gt;
+  Матч длится 90 минут: два тайма по 45 минут.&lt;/p&gt;
+  &lt;h2&gt;Чемпионат мира&lt;/h2&gt;
+  &lt;p&gt;Он проходит раз в 4 года.&lt;br&gt;&lt;/br&gt;
+  Первый чемпионат прошёл в 1930 году в Уругвае.&lt;/p&gt;
+  &lt;p&gt;&lt;small&gt;Автор: Ваше имя&lt;/small&gt;&lt;/p&gt;
 &lt;/body&gt;
-&lt;/html&gt;</code></pre>
-        </div>
-
-        <div class="criteria">
-            <ul data-lang="ru">
-                <li>Правильная структура HTML-документа (DOCTYPE, html, head, body)</li>
-                <li>Осмысленный <code>&lt;title&gt;</code></li>
-                <li>Правильная иерархия заголовков (h1 → h2 → h3, без пропусков)</li>
-                <li>Все обязательные элементы из таблицы</li>
-                <li>Правильная вложенность (теги не пересекаются)</li>
-                <li>Аккуратные отступы (форматирование Prettier)</li>
-                <li>Тема — уникальная, текст — свой</li>
-            </ul>
-            <ul data-lang="en">
-                <li>Correct HTML document structure (DOCTYPE, html, head, body)</li>
-                <li>Meaningful <code>&lt;title&gt;</code></li>
-                <li>Correct heading hierarchy (h1 → h2 → h3, no gaps)</li>
-                <li>All required elements from the table</li>
-                <li>Proper nesting (tags do not overlap)</li>
-                <li>Clean indentation (Prettier formatting)</li>
-                <li>Topic is unique, text is original</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- ЗАДАНИЕ 3.6 / TASK 3.6 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title" data-lang="ru">Задание 3.6: Инспекция в DevTools (бонусное)</span>
-            <span class="task-title" data-lang="en">Task 3.6: DevTools Inspection (bonus)</span>
-            <div class="task-meta">
-                <span class="badge badge-easy" data-lang="ru">Лёгкое</span>
-                <span class="badge badge-easy" data-lang="en">Easy</span>
-                <span class="badge badge-time" data-lang="ru">5 минут</span>
-                <span class="badge badge-time" data-lang="en">5 min</span>
+&lt;/html&gt;</pre>
+                <pre data-lang="html" class="sm numbered" data-l="tm">
+&lt;html lang="tk"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Futbol&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Futbol — millionlaryň oýny&lt;/h1&gt;
+  &lt;p&gt;Futbol &lt;strong&gt;dünýäniň ýurtlarynyň köpüsinde&lt;/strong&gt; oýnalýar.&lt;/p&gt;
+  &lt;h2&gt;Düzgünler&lt;/h2&gt;
+  &lt;p&gt;Toparda &lt;strong&gt;11 oýunçy bar.&lt;br&gt;
+  Duşuşyk 90 minut dowam edýär: 45 minutlyk iki taým.&lt;/p&gt;
+  &lt;h2&gt;Dünýä çempionaty&lt;/h2&gt;
+  &lt;p&gt;Ol 4 ýylda bir gezek geçirilýär.&lt;br&gt;&lt;/br&gt;
+  Ilkinji çempionat 1930-njy ýylda Urugwaýda geçirildi.&lt;/p&gt;
+  &lt;p&gt;&lt;small&gt;Awtor: Adyňyz&lt;/small&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                <pre data-lang="html" class="sm numbered" data-l="tr">
+&lt;html lang="tr"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Futbol&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Futbol — milyonların oyunu&lt;/h1&gt;
+  &lt;p&gt;Futbol &lt;strong&gt;neredeyse her ülkede&lt;/strong&gt; oynanır.&lt;/p&gt;
+  &lt;h2&gt;Kurallar&lt;/h2&gt;
+  &lt;p&gt;Bir takımda &lt;strong&gt;11 oyuncu vardır.&lt;br&gt;
+  Maç 90 dakika sürer: 45'er dakikalık iki devre.&lt;/p&gt;
+  &lt;h2&gt;Dünya Kupası&lt;/h2&gt;
+  &lt;p&gt;4 yılda bir düzenlenir.&lt;br&gt;&lt;/br&gt;
+  İlk turnuva 1930'da Uruguay'da yapıldı.&lt;/p&gt;
+  &lt;p&gt;&lt;small&gt;Yazar: Adınız&lt;/small&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                <pre data-lang="html" class="sm numbered" data-l="en">
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Football&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Football — the game of millions&lt;/h1&gt;
+  &lt;p&gt;Football is played in &lt;strong&gt;almost every country&lt;/strong&gt;.&lt;/p&gt;
+  &lt;h2&gt;Rules&lt;/h2&gt;
+  &lt;p&gt;A team has &lt;strong&gt;11 players.&lt;br&gt;
+  A match lasts 90 minutes: two halves of 45 minutes.&lt;/p&gt;
+  &lt;h2&gt;The World Cup&lt;/h2&gt;
+  &lt;p&gt;It takes place every 4 years.&lt;br&gt;&lt;/br&gt;
+  The first one was held in 1930 in Uruguay.&lt;/p&gt;
+  &lt;p&gt;&lt;small&gt;Author: Your name&lt;/small&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th>№</th><th style="width:6rem;"><span data-l="ru">Строка</span><span data-l="tm">Setir</span><span data-l="tr">Satır</span><span data-l="en">Line</span></th><th><span data-l="ru">Что было не так и как исправили</span><span data-l="tm">Näme nädogrydy we nädip düzedildi</span><span data-l="tr">Ne yanlıştı ve nasıl düzeltildi</span><span data-l="en">What was wrong and how you fixed it</span></th></tr>
+                    <tr><td class="n">1</td><td></td><td></td></tr>
+                    <tr><td class="n">2</td><td></td><td></td></tr>
+                    <tr><td class="n">3</td><td></td><td></td></tr>
+                </table>
             </div>
-        </div>
-
-        <div class="task-goal" data-lang="ru">Проверить свою страницу через DevTools</div>
-        <div class="task-goal" data-lang="en">Check your page using DevTools</div>
-
-        <h3 data-lang="ru">Условие:</h3>
-        <h3 data-lang="en">Instructions:</h3>
-        <ol data-lang="ru">
-            <li>Откройте свою статью через Live Server</li>
-            <li>Откройте DevTools (F12)</li>
-            <li>Проверьте структуру в Elements:
-                <ul>
-                    <li>Есть ли <code>&lt;!DOCTYPE html&gt;</code>?</li>
-                    <li>Правильная ли вложенность?</li>
-                    <li>Все ли теги закрыты?</li>
-                </ul>
-            </li>
-            <li>Наведите на разные элементы — посмотрите, как они подсвечиваются</li>
-            <li>Измените текст заголовка через DevTools</li>
-        </ol>
-        <ol data-lang="en">
-            <li>Open your article via Live Server</li>
-            <li>Open DevTools (F12)</li>
-            <li>Check the structure in Elements:
-                <ul>
-                    <li>Is <code>&lt;!DOCTYPE html&gt;</code> present?</li>
-                    <li>Is the nesting correct?</li>
-                    <li>Are all tags closed?</li>
-                </ul>
-            </li>
-            <li>Hover over different elements — see how they get highlighted</li>
-            <li>Change the heading text using DevTools</li>
-        </ol>
-
-        <div class="criteria">
-            <ul data-lang="ru">
-                <li>Страница проверена в DevTools</li>
-                <li>Ошибки вложенности исправлены (если были)</li>
-            </ul>
-            <ul data-lang="en">
-                <li>Page checked in DevTools</li>
-                <li>Nesting errors fixed (if any)</li>
-            </ul>
-        </div>
-    </div>
-
-    <hr>
-
-    <!-- ==================== ДОМАШНЕЕ ЗАДАНИЕ ==================== -->
-    <h2 data-lang="ru">&#x1F4DA; ДОМАШНЕЕ ЗАДАНИЕ</h2>
-    <h2 data-lang="en">&#x1F4DA; HOMEWORK</h2>
-
-    <!-- ДЗ 3 / HW 3 -->
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title" data-lang="ru">ДЗ 3: Расширенная статья + анализ сайта</span>
-            <span class="task-title" data-lang="en">HW 3: Extended Article + Website Analysis</span>
-            <div class="task-meta">
-                <span class="badge badge-medium" data-lang="ru">Среднее</span>
-                <span class="badge badge-medium" data-lang="en">Medium</span>
-                <span class="badge badge-time" data-lang="ru">25 минут</span>
-                <span class="badge badge-time" data-lang="en">25 min</span>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Две ошибки видно на экране. Третью — нет: её покажет только команда в Console из урока 3.1.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Iki ýalňyşlyk ekranda görünýär. Üçünjisi görünmeýär: ony diňe 3.1-nji bölümdäki Console buýrugy görkezer.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>İki hata ekranda görünür. Üçüncüsü görünmez: onu sadece Bölüm 3.1'deki Console komutu gösterir.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Two bugs are visible on screen. The third isn't: only the Console command from part 3.1 will show it.</p></div>
             </div>
+        </article>
+    </section>
+
+    <section class="lesson" id="hw">
+        <div class="lesson-head">
+            <div class="lesson-num">🏠</div>
+            <div><h2><span data-l="ru">Домашнее задание</span><span data-l="tm">Öý işi</span><span data-l="tr">Ev ödevi</span><span data-l="en">Homework</span></h2><div class="sub"><span data-l="ru">Две части · около 35 минут</span><span data-l="tm">Iki bölüm · takmynan 35 minut</span><span data-l="tr">İki bölüm · yaklaşık 35 dakika</span><span data-l="en">Two parts · about 35 minutes</span></div></div>
         </div>
 
-        <div class="task-goal" data-lang="ru">Закрепить структуру HTML-документа и теги форматирования</div>
-        <div class="task-goal" data-lang="en">Reinforce HTML document structure and formatting tags</div>
+        <!-- ДЗ 1 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Часть</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 20 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Расширь свою статью</span><span data-l="tm">Makalaňyzy giňeldiň</span><span data-l="tr">Makaleni genişlet</span><span data-l="en">Expand your article</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Добавьте в статью из задания 7 ещё один раздел <code>&lt;h2&gt;</code> с двумя подразделами <code>&lt;h3&gt;</code> и комментарием перед ним. В новом разделе — хотя бы три абзаца и один <code>&lt;sub&gt;</code> или <code>&lt;sup&gt;</code> по смыслу. Если брали факты из интернета, в конце в <code>&lt;small&gt;</code> напишите, с каких сайтов.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>7-nji tabşyrykdaky makalaňyza iki <code>&lt;h3&gt;</code> kiçi bölümli we öňünde teswirli ýene bir <code>&lt;h2&gt;</code> bölümini goşuň. Täze bölümde — iň bolmanda üç abzas we manysyna görä bir <code>&lt;sub&gt;</code> ýa-da <code>&lt;sup&gt;</code>. Maglumatlary internetden alan bolsaňyz, ahyrynda <code>&lt;small&gt;</code>-da haýsy saýtlardan alandygyňyzy ýazyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>7. görevdeki makalenize iki <code>&lt;h3&gt;</code> alt bölümlü ve önünde yorum olan bir <code>&lt;h2&gt;</code> bölümü daha ekleyin. Yeni bölümde en az üç paragraf ve anlamına uygun bir <code>&lt;sub&gt;</code> ya da <code>&lt;sup&gt;</code> olsun. Bilgileri internetten aldıysanız, sonda <code>&lt;small&gt;</code> içinde hangi sitelerden aldığınızı yazın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Add one more <code>&lt;h2&gt;</code> section to your article from task 7, with two <code>&lt;h3&gt;</code> subsections and a comment before it. The new section needs at least three paragraphs and one <code>&lt;sub&gt;</code> or <code>&lt;sup&gt;</code> used by meaning. If you took facts from the internet, list the websites at the end in a <code>&lt;small&gt;</code>.</p></div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Новый раздел — тоже часть оглавления: проверьте, что его <code>h2</code> и <code>h3</code> стоят на тех же уровнях, что и в старых разделах.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Täze bölüm hem mazmun sanawynyň bir bölegi: onuň <code>h2</code> we <code>h3</code>-iniň köne bölümlerdäki ýaly derejelerde durýandygyny barlaň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Yeni bölüm de içindekilerin bir parçası: <code>h2</code> ve <code>h3</code>'ünün eski bölümlerdeki seviyelerde olduğunu kontrol edin.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>The new section is part of the contents too: check that its <code>h2</code> and <code>h3</code> are on the same levels as in the old sections.</p></div>
+            </div>
+        </article>
 
-        <h3 data-lang="ru">Часть 1: Расширь статью</h3>
-        <h3 data-lang="en">Part 1: Expand your article</h3>
-        <p data-lang="ru">Добавь в свою статью из задания 3.5:</p>
-        <p data-lang="en">Add the following to your article from task 3.5:</p>
-        <ul data-lang="ru">
-            <li>Ещё 2 раздела (<code>&lt;h2&gt;</code>) с подразделами (<code>&lt;h3&gt;</code>)</li>
-            <li>Использование <code>&lt;sub&gt;</code> или <code>&lt;sup&gt;</code> (формулы, сноски, степени)</li>
-            <li>Блок «Источники» в конце с тегом <code>&lt;small&gt;</code></li>
-            <li>Минимум 10 параграфов <code>&lt;p&gt;</code> с развёрнутым текстом</li>
-        </ul>
-        <ul data-lang="en">
-            <li>2 more sections (<code>&lt;h2&gt;</code>) with subsections (<code>&lt;h3&gt;</code>)</li>
-            <li>Use of <code>&lt;sub&gt;</code> or <code>&lt;sup&gt;</code> (formulas, footnotes, exponents)</li>
-            <li>A "Sources" block at the end using the <code>&lt;small&gt;</code> tag</li>
-            <li>At least 10 paragraphs <code>&lt;p&gt;</code> with detailed text</li>
-        </ul>
+        <!-- ДЗ 2 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Часть</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 2</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 15 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Исследуй два сайта через Console</span><span data-l="tm">Iki saýty Console arkaly öwreniň</span><span data-l="tr">İki siteyi Console ile incele</span><span data-l="en">Explore two websites with the Console</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Откройте два настоящих сайта (например, новостной и спортивный). На каждом откройте Console (<kbd>F12</kbd>) и наберите команды по одной — ответ появится строкой ниже. Три команды новые: <code>document.title</code> показывает текст вкладки, <code>document.characterSet</code> — кодировку страницы, а <code>document.documentElement.lang</code> — язык из <code>&lt;html lang&gt;</code>. Заполните таблицу.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Iki hakyky saýty açyň (mysal üçin, täzelikler we sport saýty). Her birinde Console-y açyň (<kbd>F12</kbd>) we buýruklary bir-birden ýazyň — jogap bir setir aşakda peýda bolar. Täze buýruklar: <code>document.title</code> goýmanyň tekstini, <code>document.characterSet</code> sahypanyň kodlamasyny, <code>document.documentElement.lang</code> bolsa <code>&lt;html lang&gt;</code>-daky dili görkezýär. Tablisany dolduryň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>İki gerçek site açın (örneğin bir haber ve bir spor sitesi). Her birinde Console'u açın (<kbd>F12</kbd>) ve komutları tek tek yazın — cevap bir alt satırda çıkar. Yeni komutlar: <code>document.title</code> sekme metnini, <code>document.characterSet</code> sayfanın kodlamasını, <code>document.documentElement.lang</code> ise <code>&lt;html lang&gt;</code>'daki dili gösterir. Tabloyu doldurun.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Open two real websites (for example, a news site and a sports site). On each one, open the Console (<kbd>F12</kbd>) and type the commands one at a time — the answer appears on the line below. New commands: <code>document.title</code> shows the tab text, <code>document.characterSet</code> the page's encoding, and <code>document.documentElement.lang</code> the language from <code>&lt;html lang&gt;</code>. Fill in the table.</p></div>
+            <div class="result">
+                <pre data-lang="js">
+document.title
+document.querySelectorAll('h1').length
+document.querySelectorAll('h2').length
+document.compatMode
+document.characterSet
+document.documentElement.lang</pre>
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th style="width:13rem;"><span data-l="ru">Команда</span><span data-l="tm">Buýruk</span><span data-l="tr">Komut</span><span data-l="en">Command</span></th><th><span data-l="ru">Сайт 1:</span><span data-l="tm">Saýt 1:</span><span data-l="tr">Site 1:</span><span data-l="en">Site 1:</span></th><th><span data-l="ru">Сайт 2:</span><span data-l="tm">Saýt 2:</span><span data-l="tr">Site 2:</span><span data-l="en">Site 2:</span></th></tr>
+                    <tr><td><code>title</code></td><td></td><td></td></tr>
+                    <tr><td><span data-l="ru">сколько <code>h1</code></span><span data-l="tm">näçe <code>h1</code></span><span data-l="tr">kaç <code>h1</code></span><span data-l="en">how many <code>h1</code></span></td><td></td><td></td></tr>
+                    <tr><td><span data-l="ru">сколько <code>h2</code></span><span data-l="tm">näçe <code>h2</code></span><span data-l="tr">kaç <code>h2</code></span><span data-l="en">how many <code>h2</code></span></td><td></td><td></td></tr>
+                    <tr><td><code>compatMode</code></td><td></td><td></td></tr>
+                    <tr><td><code>characterSet</code></td><td></td><td></td></tr>
+                    <tr><td><code>lang</code></td><td></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>При первой вставке в Console Chrome просит ввести фразу — проще набирать команды руками. Пустой ответ <code>''</code> у <code>lang</code> — тоже ответ: значит, язык на сайте не указан.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Console-a ilkinji gezek goýanyňyzda Chrome bir söz düzümini ýazmagy soraýar — buýruklary el bilen ýazmak has aňsat. <code>lang</code>-da boş jogap <code>''</code> hem jogap: diýmek, saýtda dil görkezilmändir.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Console'a ilk yapıştırmada Chrome bir ifade yazmanızı ister — komutları elle yazmak daha kolay. <code>lang</code> için boş cevap <code>''</code> da bir cevaptır: sitede dil belirtilmemiş demektir.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>The first time you paste into the Console, Chrome asks you to type a phrase — it's easier to type the commands by hand. An empty answer <code>''</code> for <code>lang</code> is an answer too: the site doesn't set a language.</p></div>
+            </div>
+        </article>
 
-        <h3 data-lang="ru">Часть 2: Анализ структуры реального сайта</h3>
-        <h3 data-lang="en">Part 2: Analyze a real website's structure</h3>
-        <p data-lang="ru">Откройте любой новостной сайт и через DevTools найдите:</p>
-        <p data-lang="en">Open any news website and use DevTools to find:</p>
+    </section>
 
-        <div class="write-box" data-lang="ru">
-            Сайт: ________________________________<br><br>
+</main>
 
-            1. Есть ли &lt;h1&gt; на странице? Текст: ________________________________<br>
-            2. Сколько &lt;h2&gt; на странице? ________<br>
-            3. Есть ли &lt;h3&gt;? Сколько? ________<br>
-            4. Правильная ли иерархия (h1 → h2 → h3)? Да / Нет<br>
-            5. Какой &lt;title&gt; у страницы? ________________________________<br>
-            6. Какая кодировка (charset)? ________________________________<br>
-            7. Есть ли &lt;meta description&gt;? Текст: ________________________________
-        </div>
-        <div class="write-box" data-lang="en">
-            Website: ________________________________<br><br>
-
-            1. Is there an &lt;h1&gt; on the page? Text: ________________________________<br>
-            2. How many &lt;h2&gt; on the page? ________<br>
-            3. Are there &lt;h3&gt;? How many? ________<br>
-            4. Is the hierarchy correct (h1 → h2 → h3)? Yes / No<br>
-            5. What is the page &lt;title&gt;? ________________________________<br>
-            6. What is the encoding (charset)? ________________________________<br>
-            7. Is there a &lt;meta description&gt;? Text: ________________________________
-        </div>
-
-        <div class="hint" data-lang="ru">
-            Для поиска тегов на странице: в DevTools нажмите <code>Ctrl + F</code> в панели Elements и введите название тега (например, <code>h1</code>).
-        </div>
-        <div class="hint" data-lang="en">
-            To search for tags on the page: in DevTools press <code>Ctrl + F</code> in the Elements panel and type the tag name (e.g., <code>h1</code>).
-        </div>
-
-        <div class="criteria">
-            <ul data-lang="ru">
-                <li>Статья расширена до 5+ разделов и 10+ параграфов</li>
-                <li>Использованы sub/sup и small</li>
-                <li>Заполнен анализ реального сайта</li>
-            </ul>
-            <ul data-lang="en">
-                <li>Article expanded to 5+ sections and 10+ paragraphs</li>
-                <li>sub/sup and small tags used</li>
-                <li>Real website analysis completed</li>
-            </ul>
-        </div>
-    </div>
-
-</div>
+<script src="../../js/slides.js"></script>
+<script>
+    // 💡 Подсказки: спрятать / показать (влияет и на печать)
+    document.querySelector('[data-action="hints"]').addEventListener('click', function () {
+        var off = document.body.classList.toggle('no-hints');
+        this.classList.toggle('off', off);
+        this.blur();
+    });
+</script>
 </body>
 </html>
