@@ -564,3 +564,29 @@ pre .caret { display: inline-block; width: 2px; height: 1.1em; background: #fff;
 /* подсветка строк в коде мелким шрифтом: у .sm и .xs поля меньше, выступ должен совпадать с ними */
 pre.sm .ln.mk-a, pre.sm .ln.mk-b { margin: 0 -22px; padding: 0 22px; }
 pre.xs .ln.mk-a, pre.xs .ln.mk-b { margin: 0 -20px; padding: 0 20px; }
+
+/* ==========================================================
+   Занятие 3: страница без CSS в размерах Chrome, оглавление, ключ к подсветке строк
+   ========================================================== */
+.page.raw { font-size: 16px; line-height: 1.2; }
+.page.raw h1 { font-size: 32px; margin: 0 0 6px; }
+.page.raw h2 { font-size: 24px; margin: 6px 0 4px; }
+.page.raw h3 { font-size: 18.72px; line-height: 1.2; color: #000; margin: 6px 0 4px; letter-spacing: 0; }
+.page.raw h4 { font-size: 16px; margin: 4px 0; }
+.page.raw h5 { font-size: 13.28px; margin: 4px 0; }
+.page.raw h6 { font-size: 10.72px; margin: 4px 0; }
+.page.raw p { margin: 0 0 6px; }
+.page hr { border: 0; border-top: 1px solid #a0a0a0; border-bottom: 1px solid #e5e5e5; margin: 6px 0; }
+.page mark { background: #ff0; color: #000; }
+
+.outline { list-style: none; padding: 0 !important; display: flex; flex-direction: column; gap: 6px; font-size: 21px; line-height: 1.3; }
+.outline li { margin: 0; display: flex; gap: 10px; align-items: baseline; }
+.outline .lv { flex: 0 0 auto; font: 700 15px var(--mono); padding: 2px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-dark); }
+.outline .l2 { padding-left: 36px; }
+.outline .l3 { padding-left: 72px; }
+.outline .bad .lv { background: #fee2e2; color: #b91c1c; }
+
+.mk-key { display: inline-block; padding: 0 8px; border-radius: 6px; font-family: var(--mono); font-variant-ligatures: none; font-weight: 700; }
+.mk-key.a { background: rgba(251, 191, 36, .35); }
+.mk-key.b { background: rgba(96, 165, 250, .35); }
+.dt-c { color: #8bc48a; }

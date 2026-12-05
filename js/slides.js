@@ -32,7 +32,8 @@
             out += esc(src.slice(last, m.index));
             var tok = m[0];
             if (tok.indexOf('<!--') === 0) {
-                out += '<span class="c">' + esc(tok) + '</span>';
+                // каждую строку отдельно: код потом режется на строки, и один span на несколько строк порвётся
+                out += tok.split('\n').map(function (l) { return '<span class="c">' + esc(l) + '</span>'; }).join('\n');
             } else {
                 var p = /^(<\/?)([A-Za-z!][\w-]*)([\s\S]*?)(\/?>)$/.exec(tok);
                 var attrs = esc(p[3]).replace(/([\w-]+)(=)("[^"]*")/g, '<span class="a">$1</span>$2<span class="v">$3</span>');

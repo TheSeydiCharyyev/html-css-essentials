@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 3.2 — Текст на странице</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body class="l-ru"
+      data-title-ru="Урок 3.2 — Текст на странице"
+      data-title-tm="Bölüm 3.2 — Sahypadaky tekst"
+      data-title-tr="Bölüm 3.2 — Sayfadaki metin"
+      data-title-en="Part 3.2 — Text on the page">
+
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 3 · Структура HTML-документа</span><span data-l="tm">Sapak 3 · HTML resminamasynyň gurluşy</span><span data-l="tr">Ders 3 · HTML belgesinin yapısı</span><span data-l="en">Lesson 3 · HTML document structure</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-3.1.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 3.1</a>
+        <a href="lecture-3.2.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 3.2</a>
+        <a href="lecture-3.3.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 3.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
+</header>
+
+<main class="viewport">
+<div class="deck"
+     data-label-ru="Занятие 3 · Урок 3.2 — Заголовки, абзацы, переносы, выделение, комментарии"
+     data-label-tm="Sapak 3 · Bölüm 3.2 — Sözbaşylar, abzaslar, setir geçirmek, bellemek, teswirler"
+     data-label-tr="Ders 3 · Bölüm 3.2 — Başlıklar, paragraflar, satır sonları, vurgulama, yorumlar"
+     data-label-en="Lesson 3 · Part 3.2 — Headings, paragraphs, line breaks, emphasis, comments">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">3.2</div>
+        <div class="cover-main">
+            <div class="kicker"><span data-l="ru">Занятие 3 · Урок 2 из 3</span><span data-l="tm">Sapak 3 · 3 bölümiň 2-njisi</span><span data-l="tr">Ders 3 · Bölüm 2 / 3</span><span data-l="en">Lesson 3 · Part 2 of 3</span></div>
+            <h1><span data-l="ru">Текст на странице</span><span data-l="tm">Sahypadaky tekst</span><span data-l="tr">Sayfadaki metin</span><span data-l="en">Text on the page</span></h1>
+            <p class="lead" data-l="ru">Заголовки, абзацы и выделение: из сплошного текста — понятная статья.</p>
+            <p class="lead" data-l="tm">Sözbaşylar, abzaslar we bellemek: tutuş tekstden — düşnükli makala.</p>
+            <p class="lead" data-l="tr">Başlıklar, paragraflar ve vurgulama: düz bir metinden anlaşılır bir makaleye.</p>
+            <p class="lead" data-l="en">Headings, paragraphs and emphasis: from a wall of text to a clear article.</p>
+            <div class="goals">
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
+                <ul>
+                    <li><span data-l="ru">выстраивать заголовки <code>h1</code>–<code>h6</code> по порядку;</span><span data-l="tm"><code>h1</code>–<code>h6</code> sözbaşylaryny tertip bilen ýerleşdirmek;</span><span data-l="tr"><code>h1</code>–<code>h6</code> başlıklarını sırayla dizmek;</span><span data-l="en">arrange <code>h1</code>–<code>h6</code> headings in order;</span></li>
+                    <li><span data-l="ru">понимать, что браузер делает с пробелами и переносами;</span><span data-l="tm">brauzeriň boşluklar we setir geçirmeler bilen näme edýändigine düşünmek;</span><span data-l="tr">tarayıcının boşluklar ve satır sonlarıyla ne yaptığını anlamak;</span><span data-l="en">understand what the browser does with spaces and line breaks;</span></li>
+                    <li><span data-l="ru">выделять текст по смыслу;</span><span data-l="tm">teksti manysyna görä bellemek;</span><span data-l="tr">metni anlamına göre vurgulamak;</span><span data-l="en">mark up text by its meaning;</span></li>
+                    <li><span data-l="ru">оставлять комментарии в коде.</span><span data-l="tm">kodda teswir ýazmak.</span><span data-l="tr">koda yorum bırakmak.</span><span data-l="en">leave comments in code.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Вспомним урок 3.1</span><span data-l="tm">3.1-nji bölümi ýatlalyň</span><span data-l="tr">Bölüm 3.1'i hatırlayalım</span><span data-l="en">Remember part 3.1</span></div>
+        <h2><span data-l="ru">🤔 Три быстрых вопроса</span><span data-l="tm">🤔 Üç çalt sorag</span><span data-l="tr">🤔 Üç hızlı soru</span><span data-l="en">🤔 Three quick questions</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Где пишут атрибуты?</span><span data-l="tm">Atributlar nirede ýazylýar?</span><span data-l="tr">Öznitelikler nereye yazılır?</span><span data-l="en">Where do attributes go?</span></div><div class="ans step"><span data-l="ru">В открывающем теге: <code>имя="значение"</code>.</span><span data-l="tm">Açyjy tegde: <code>at="baha"</code>.</span><span data-l="tr">Açılış etiketine: <code>ad="değer"</code>.</span><span data-l="en">In the opening tag: <code>name="value"</code>.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что лежит в <code>&lt;head&gt;</code>, а что — в <code>&lt;body&gt;</code>?</span><span data-l="tm"><code>&lt;head&gt;</code>-de näme bar, <code>&lt;body&gt;</code>-de näme?</span><span data-l="tr"><code>&lt;head&gt;</code>'de ne var, <code>&lt;body&gt;</code>'de ne var?</span><span data-l="en">What goes in <code>&lt;head&gt;</code>, and what goes in <code>&lt;body&gt;</code>?</span></div><div class="ans step"><span data-l="ru"><code>head</code> — сведения для браузера, <code>body</code> — всё видимое.</span><span data-l="tm"><code>head</code> — brauzer üçin maglumatlar, <code>body</code> — ähli görünýän zat.</span><span data-l="tr"><code>head</code> tarayıcı için bilgiler, <code>body</code> görünen her şey.</span><span data-l="en"><code>head</code> is information for the browser, <code>body</code> is everything visible.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что Prettier сделает с <code>&lt;br&gt;</code> при <kbd>Ctrl</kbd>+<kbd>S</kbd>?</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>S</kbd> basylanda Prettier <code>&lt;br&gt;</code> bilen näme eder?</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>S</kbd>'de Prettier <code>&lt;br&gt;</code> ile ne yapar?</span><span data-l="en">What will Prettier do to <code>&lt;br&gt;</code> on <kbd>Ctrl</kbd>+<kbd>S</kbd>?</span></div><div class="ans step"><span data-l="ru">Напишет <code>&lt;br /&gt;</code> — это то же самое.</span><span data-l="tm"><code>&lt;br /&gt;</code> ýazar — bu şol bir zat.</span><span data-l="tr"><code>&lt;br /&gt;</code> yazar — bu aynı şeydir.</span><span data-l="en">It writes <code>&lt;br /&gt;</code> — the same thing.</span></div></li>
+        </ol>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Заголовки</span><span data-l="tm">Sözbaşylar</span><span data-l="tr">Başlıklar</span><span data-l="en">Headings</span></div>
+        <h2><span data-l="ru">Шесть уровней заголовков</span><span data-l="tm">Sözbaşylaryň alty derejesi</span><span data-l="tr">Altı başlık seviyesi</span><span data-l="en">Six levels of headings</span></h2>
+        <div class="cols mid">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;h1&gt;Заголовок 1&lt;/h1&gt;
+&lt;h2&gt;Заголовок 2&lt;/h2&gt;
+&lt;h3&gt;Заголовок 3&lt;/h3&gt;
+&lt;h4&gt;Заголовок 4&lt;/h4&gt;
+&lt;h5&gt;Заголовок 5&lt;/h5&gt;
+&lt;h6&gt;Заголовок 6&lt;/h6&gt;
+&lt;p&gt;Обычный текст&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;h1&gt;Sözbaşy 1&lt;/h1&gt;
+&lt;h2&gt;Sözbaşy 2&lt;/h2&gt;
+&lt;h3&gt;Sözbaşy 3&lt;/h3&gt;
+&lt;h4&gt;Sözbaşy 4&lt;/h4&gt;
+&lt;h5&gt;Sözbaşy 5&lt;/h5&gt;
+&lt;h6&gt;Sözbaşy 6&lt;/h6&gt;
+&lt;p&gt;Adaty tekst&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;h1&gt;Başlık 1&lt;/h1&gt;
+&lt;h2&gt;Başlık 2&lt;/h2&gt;
+&lt;h3&gt;Başlık 3&lt;/h3&gt;
+&lt;h4&gt;Başlık 4&lt;/h4&gt;
+&lt;h5&gt;Başlık 5&lt;/h5&gt;
+&lt;h6&gt;Başlık 6&lt;/h6&gt;
+&lt;p&gt;Normal metin&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;
+&lt;h4&gt;Heading 4&lt;/h4&gt;
+&lt;h5&gt;Heading 5&lt;/h5&gt;
+&lt;h6&gt;Heading 6&lt;/h6&gt;
+&lt;p&gt;Normal text&lt;/p&gt;</pre>
+            </div>
+            <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                <div class="page raw" data-l="ru"><h1>Заголовок 1 · 32 px</h1><h2>Заголовок 2 · 24 px</h2><h3>Заголовок 3 · 18,7 px</h3><h4>Заголовок 4 · 16 px</h4><h5>Заголовок 5 · 13,3 px</h5><h6>Заголовок 6 · 10,7 px</h6><p>Обычный текст · 16 px</p></div>
+                <div class="page raw" data-l="tm"><h1>Sözbaşy 1 · 32 px</h1><h2>Sözbaşy 2 · 24 px</h2><h3>Sözbaşy 3 · 18,7 px</h3><h4>Sözbaşy 4 · 16 px</h4><h5>Sözbaşy 5 · 13,3 px</h5><h6>Sözbaşy 6 · 10,7 px</h6><p>Adaty tekst · 16 px</p></div>
+                <div class="page raw" data-l="tr"><h1>Başlık 1 · 32 px</h1><h2>Başlık 2 · 24 px</h2><h3>Başlık 3 · 18,7 px</h3><h4>Başlık 4 · 16 px</h4><h5>Başlık 5 · 13,3 px</h5><h6>Başlık 6 · 10,7 px</h6><p>Normal metin · 16 px</p></div>
+                <div class="page raw" data-l="en"><h1>Heading 1 · 32 px</h1><h2>Heading 2 · 24 px</h2><h3>Heading 3 · 18.7 px</h3><h4>Heading 4 · 16 px</h4><h5>Heading 5 · 13.3 px</h5><h6>Heading 6 · 10.7 px</h6><p>Normal text · 16 px</p></div>
+            </div>
+        </div>
+        <div class="box important"><span data-l="ru">Посмотрите на размеры в Chrome: <code>h5</code> и <code>h6</code> <b>мельче</b> обычного текста. Значит, уровень заголовка — это не размер, а место в оглавлении. Размер зададим в CSS.</span><span data-l="tm">Chrome-daky ölçeglere serediň: <code>h5</code> we <code>h6</code> adaty tekstden <b>kiçi</b>. Diýmek, sözbaşynyň derejesi — ölçeg däl-de, mazmun sanawyndaky orny. Ölçegi CSS-de bereris.</span><span data-l="tr">Chrome'daki boyutlara bakın: <code>h5</code> ve <code>h6</code> normal metinden <b>küçük</b>. Yani başlık seviyesi bir boyut değil, içindekiler tablosundaki yerdir. Boyutu CSS'te vereceğiz.</span><span data-l="en">Look at the sizes in Chrome: <code>h5</code> and <code>h6</code> are <b>smaller</b> than normal text. So a heading level isn't a size — it's a place in the table of contents. We'll set sizes in CSS.</span></div>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Заголовки</span><span data-l="tm">Sözbaşylar</span><span data-l="tr">Başlıklar</span><span data-l="en">Headings</span></div>
+        <h2><span data-l="ru">Заголовки — это оглавление страницы</span><span data-l="tm">Sözbaşylar — sahypanyň mazmun sanawy</span><span data-l="tr">Başlıklar sayfanın içindekiler tablosudur</span><span data-l="en">Headings are the page's table of contents</span></h2>
+        <div class="box analogy"><span data-l="ru">Книга: <code>h1</code> — название книги, <code>h2</code> — главы, <code>h3</code> — разделы внутри главы. Название главы не пишут мельче, чем раздел.</span><span data-l="tm">Kitap: <code>h1</code> — kitabyň ady, <code>h2</code> — baplar, <code>h3</code> — bapyň içindäki bölümler. Bapyň adyny bölümden kiçi ýazmaýarlar.</span><span data-l="tr">Kitap: <code>h1</code> kitabın adı, <code>h2</code> bölümler, <code>h3</code> bölümlerin içindeki kısımlar. Bölüm adı, kısımdan küçük yazılmaz.</span><span data-l="en">A book: <code>h1</code> is the book title, <code>h2</code> are the chapters, <code>h3</code> are sections inside a chapter. Nobody prints a chapter title smaller than a section.</span></div>
+        <ol class="chain">
+            <li><span><span data-l="ru"><code>&lt;h1&gt;</code> — главный заголовок страницы. Обычно он один — так принято.</span><span data-l="tm"><code>&lt;h1&gt;</code> — sahypanyň esasy sözbaşysy. Adatça ol bir sany — şeýle kabul edilen.</span><span data-l="tr"><code>&lt;h1&gt;</code> sayfanın ana başlığıdır. Genelde bir tanedir — gelenek böyle.</span><span data-l="en"><code>&lt;h1&gt;</code> is the page's main heading. Usually there's just one — that's the convention.</span></span></li>
+            <li><span><span data-l="ru">Вниз — по одной ступеньке: после <code>h2</code> идёт <code>h3</code>, а не <code>h4</code>.</span><span data-l="tm">Aşak — bir basgançakdan: <code>h2</code>-den soň <code>h4</code> däl-de, <code>h3</code> gelýär.</span><span data-l="tr">Aşağıya birer basamak: <code>h2</code>'den sonra <code>h4</code> değil, <code>h3</code> gelir.</span><span data-l="en">Go down one step at a time: after <code>h2</code> comes <code>h3</code>, not <code>h4</code>.</span></span></li>
+            <li><span><span data-l="ru">Уровень выбираем по смыслу, а не по размеру.</span><span data-l="tm">Derejäni ölçege görä däl-de, manysyna görä saýlaýarys.</span><span data-l="tr">Seviyeyi boyuta göre değil, anlama göre seçeriz.</span><span data-l="en">Pick the level by meaning, not by size.</span></span></li>
+        </ol>
+        <div class="box real"><span data-l="ru">Незрячие люди слушают сайты через программы чтения с экрана и перескакивают по заголовкам, как по оглавлению. Если уровни перепутаны, оглавление ломается.</span><span data-l="tm">Görmeýän adamlar saýtlary ekrandan okaýan programmalar arkaly diňleýärler we sözbaşylar boýunça, mazmun sanawy ýaly, böküp geçýärler. Derejeler bulaşsa, mazmun sanawy bozulýar.</span><span data-l="tr">Görme engelli insanlar siteleri ekran okuyucu programlarla dinler ve başlıklar arasında içindekiler tablosundaki gibi atlar. Seviyeler karışırsa içindekiler tablosu bozulur.</span><span data-l="en">Blind people listen to websites through screen readers and jump between headings like a table of contents. If the levels are mixed up, the table of contents breaks.</span></div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Заголовки</span><span data-l="tm">Sözbaşylar</span><span data-l="tr">Başlıklar</span><span data-l="en">Headings</span></div>
+        <h2><span data-l="ru">Порядок заголовков: так и не так</span><span data-l="tm">Sözbaşylaryň tertibi: şeýle we beýle däl</span><span data-l="tr">Başlık sırası: doğru ve yanlış</span><span data-l="en">Heading order: right and wrong</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <div><span class="lab good"><span data-l="ru">Правильно</span><span data-l="tm">Dogry</span><span data-l="tr">Doğru</span><span data-l="en">Correct</span></span></div>
+                <pre data-lang="html" class="xs" data-l="ru">
+&lt;h1&gt;Блюда туркменской кухни&lt;/h1&gt;
+&lt;h2&gt;Плов&lt;/h2&gt;
+&lt;h3&gt;Продукты&lt;/h3&gt;
+&lt;h3&gt;Как готовить&lt;/h3&gt;
+&lt;h2&gt;Дограма&lt;/h2&gt;
+&lt;h3&gt;Продукты&lt;/h3&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tm">
+&lt;h1&gt;Türkmen aşhanasynyň tagamlary&lt;/h1&gt;
+&lt;h2&gt;Palaw&lt;/h2&gt;
+&lt;h3&gt;Önümler&lt;/h3&gt;
+&lt;h3&gt;Nädip bişirmeli&lt;/h3&gt;
+&lt;h2&gt;Dograma&lt;/h2&gt;
+&lt;h3&gt;Önümler&lt;/h3&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tr">
+&lt;h1&gt;Türkmen mutfağından yemekler&lt;/h1&gt;
+&lt;h2&gt;Pilav&lt;/h2&gt;
+&lt;h3&gt;Malzemeler&lt;/h3&gt;
+&lt;h3&gt;Nasıl yapılır&lt;/h3&gt;
+&lt;h2&gt;Dograma&lt;/h2&gt;
+&lt;h3&gt;Malzemeler&lt;/h3&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="en">
+&lt;h1&gt;Turkmen dishes&lt;/h1&gt;
+&lt;h2&gt;Plov&lt;/h2&gt;
+&lt;h3&gt;Ingredients&lt;/h3&gt;
+&lt;h3&gt;How to cook&lt;/h3&gt;
+&lt;h2&gt;Dograma&lt;/h2&gt;
+&lt;h3&gt;Ingredients&lt;/h3&gt;</pre>
+                <p class="small"><span data-l="ru">Оглавление читается: блюдо → его разделы.</span><span data-l="tm">Mazmun sanawy okalýar: tagam → onuň bölümleri.</span><span data-l="tr">İçindekiler okunuyor: yemek → bölümleri.</span><span data-l="en">The contents make sense: dish → its sections.</span></p>
+            </div>
+            <div class="stack">
+                <div><span class="lab bad"><span data-l="ru">Ошибка</span><span data-l="tm">Ýalňyş</span><span data-l="tr">Hata</span><span data-l="en">Mistake</span></span></div>
+                <pre data-lang="html" class="xs" data-l="ru">
+&lt;h1&gt;Блюда туркменской кухни&lt;/h1&gt;
+&lt;h3&gt;Плов&lt;/h3&gt;
+&lt;h2&gt;Продукты&lt;/h2&gt;
+&lt;h4&gt;Дограма&lt;/h4&gt;
+&lt;h1&gt;Как готовить&lt;/h1&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tm">
+&lt;h1&gt;Türkmen aşhanasynyň tagamlary&lt;/h1&gt;
+&lt;h3&gt;Palaw&lt;/h3&gt;
+&lt;h2&gt;Önümler&lt;/h2&gt;
+&lt;h4&gt;Dograma&lt;/h4&gt;
+&lt;h1&gt;Nädip bişirmeli&lt;/h1&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tr">
+&lt;h1&gt;Türkmen mutfağından yemekler&lt;/h1&gt;
+&lt;h3&gt;Pilav&lt;/h3&gt;
+&lt;h2&gt;Malzemeler&lt;/h2&gt;
+&lt;h4&gt;Dograma&lt;/h4&gt;
+&lt;h1&gt;Nasıl yapılır&lt;/h1&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="en">
+&lt;h1&gt;Turkmen dishes&lt;/h1&gt;
+&lt;h3&gt;Plov&lt;/h3&gt;
+&lt;h2&gt;Ingredients&lt;/h2&gt;
+&lt;h4&gt;Dograma&lt;/h4&gt;
+&lt;h1&gt;How to cook&lt;/h1&gt;</pre>
+                <p class="small"><span data-l="ru">Блюдо мельче своих продуктов, второй <code>h1</code> посреди страницы — оглавление сломано.</span><span data-l="tm">Tagam öz önümlerinden kiçi, sahypanyň ortasynda ikinji <code>h1</code> — mazmun sanawy bozuk.</span><span data-l="tr">Yemek kendi malzemelerinden küçük, sayfanın ortasında ikinci bir <code>h1</code> — içindekiler bozuk.</span><span data-l="en">The dish is smaller than its ingredients, a second <code>h1</code> in the middle — the contents are broken.</span></p>
+            </div>
+        </div>
+        <div class="box note"><span data-l="ru">Заголовки не вкладываются друг в друга: <code>h2</code> — не внутри <code>h1</code>, они стоят рядом. Поэтому отступов у них нет — Prettier выровняет их по левому краю.</span><span data-l="tm">Sözbaşylar biri-biriniň içine salynmaýar: <code>h2</code> <code>h1</code>-iň içinde däl, olar ýanaşyk dur. Şonuň üçin olaryň aralygy ýok — Prettier olary çep gyra deňlär.</span><span data-l="tr">Başlıklar iç içe yerleştirilmez: <code>h2</code>, <code>h1</code>'in içinde değil, yan yanadır. Bu yüzden girintileri yoktur — Prettier onları sola hizalar.</span><span data-l="en">Headings don't nest: <code>h2</code> is not inside <code>h1</code>, they sit side by side. That's why they have no indentation — Prettier lines them up on the left.</span></div>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Абзацы</span><span data-l="tm">Abzaslar</span><span data-l="tr">Paragraflar</span><span data-l="en">Paragraphs</span></div>
+        <h2><span data-l="ru">Пробелы и переносы в коде не видны</span><span data-l="tm">Koddaky boşluklar we setir geçirmeler görünmeýär</span><span data-l="tr">Koddaki boşluklar ve satır sonları görünmez</span><span data-l="en">Spaces and line breaks in code don't show</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <div><span class="lab bad"><span data-l="ru">Вы пишете</span><span data-l="tm">Siz ýazýarsyňyz</span><span data-l="tr">Siz yazarsınız</span><span data-l="en">You type</span></span></div>
+                <pre data-lang="html" data-l="ru">
+&lt;p&gt;Первая строка
+Вторая строка
+
+Третья     строка&lt;/p&gt;</pre>
+                <pre data-lang="html" data-l="tm">
+&lt;p&gt;Birinji setir
+Ikinji setir
+
+Üçünji     setir&lt;/p&gt;</pre>
+                <pre data-lang="html" data-l="tr">
+&lt;p&gt;Birinci satır
+İkinci satır
+
+Üçüncü     satır&lt;/p&gt;</pre>
+                <pre data-lang="html" data-l="en">
+&lt;p&gt;First line
+Second line
+
+Third     line&lt;/p&gt;</pre>
+            </div>
+            <div class="stack">
+                <div><span class="lab good"><span data-l="ru">Браузер показывает</span><span data-l="tm">Brauzer görkezýär</span><span data-l="tr">Tarayıcı gösterir</span><span data-l="en">The browser shows</span></span></div>
+                <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page raw" style="font-size:19px;"><p data-l="ru">Первая строка Вторая строка Третья строка</p><p data-l="tm">Birinji setir Ikinji setir Üçünji setir</p><p data-l="tr">Birinci satır İkinci satır Üçüncü satır</p><p data-l="en">First line Second line Third line</p></div></div>
+                <p class="small muted"><span data-l="ru">Prettier при <kbd>Ctrl</kbd>+<kbd>S</kbd> тоже склеит эти строки: он знает, что браузер их всё равно не покажет.</span><span data-l="tm">Prettier <kbd>Ctrl</kbd>+<kbd>S</kbd>-de bu setirleri hem birleşdirer: brauzeriň olary barybir görkezmejekdigini ol bilýär.</span><span data-l="tr">Prettier de <kbd>Ctrl</kbd>+<kbd>S</kbd>'de bu satırları birleştirir: tarayıcının onları zaten göstermeyeceğini bilir.</span><span data-l="en">Prettier will also join these lines on <kbd>Ctrl</kbd>+<kbd>S</kbd>: it knows the browser won't show them anyway.</span></p>
+            </div>
+        </div>
+        <div class="box important"><span data-l="ru">Браузер склеивает любые пробелы и переносы строк в один пробел. Новый абзац — новый <code>&lt;p&gt;</code> (между абзацами браузер сам делает отступ). Перенос внутри абзаца — <code>&lt;br&gt;</code>.</span><span data-l="tm">Brauzer islendik boşluklary we setir geçirmeleri bir boşluga birleşdirýär. Täze abzas — täze <code>&lt;p&gt;</code> (abzaslaryň arasynda brauzer özi aralyk goýýar). Abzasyň içinde setir geçirmek — <code>&lt;br&gt;</code>.</span><span data-l="tr">Tarayıcı her türlü boşluğu ve satır sonunu tek bir boşluğa indirir. Yeni paragraf, yeni bir <code>&lt;p&gt;</code>'dir (paragraflar arasında tarayıcı kendisi boşluk bırakır). Paragraf içinde satır sonu: <code>&lt;br&gt;</code>.</span><span data-l="en">The browser squashes any spaces and line breaks into a single space. A new paragraph is a new <code>&lt;p&gt;</code> (the browser adds space between paragraphs by itself). A line break inside a paragraph is <code>&lt;br&gt;</code>.</span></div>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Абзацы</span><span data-l="tm">Abzaslar</span><span data-l="tr">Paragraflar</span><span data-l="en">Paragraphs</span></div>
+        <h2><code>&lt;br&gt;</code> <span data-l="ru">и</span><span data-l="tm">we</span><span data-l="tr">ve</span><span data-l="en">and</span> <code>&lt;hr&gt;</code></h2>
+        <div class="cols">
+            <div class="stack">
+                <p class="small"><span data-l="ru"><code>&lt;br&gt;</code> (break) — перенос строки внутри абзаца: адрес, стихи, короткие строки одной мысли.</span><span data-l="tm"><code>&lt;br&gt;</code> (break) — abzasyň içinde setir geçirmek: salgy, goşgy, bir pikiriň gysga setirleri.</span><span data-l="tr"><code>&lt;br&gt;</code> (break) — paragraf içinde satır sonu: adres, şiir, aynı düşüncenin kısa satırları.</span><span data-l="en"><code>&lt;br&gt;</code> (break) is a line break inside a paragraph: an address, a poem, short lines of one idea.</span></p>
+                <pre data-lang="html" class="xs" data-l="ru">
+&lt;p&gt;Мары, ул. Магтымгулы, 25&lt;br&gt;
+Телефон: 12-34-56&lt;br&gt;
+Открыто с 9:00 до 18:00&lt;/p&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tm">
+&lt;p&gt;Mary, Magtymguly köçesi, 25&lt;br&gt;
+Telefon: 12-34-56&lt;br&gt;
+Iş wagty: 9:00–18:00&lt;/p&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tr">
+&lt;p&gt;Mary, Magtımkulu Caddesi, 25&lt;br&gt;
+Telefon: 12-34-56&lt;br&gt;
+Açık: 9:00–18:00&lt;/p&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="en">
+&lt;p&gt;Mary, Magtymguly Street, 25&lt;br&gt;
+Phone: 12-34-56&lt;br&gt;
+Open 9:00–18:00&lt;/p&gt;</pre>
+                <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page raw" style="font-size:18px;"><p data-l="ru">Мары, ул. Магтымгулы, 25<br>Телефон: 12-34-56<br>Открыто с 9:00 до 18:00</p><p data-l="tm">Mary, Magtymguly köçesi, 25<br>Telefon: 12-34-56<br>Iş wagty: 9:00–18:00</p><p data-l="tr">Mary, Magtımkulu Caddesi, 25<br>Telefon: 12-34-56<br>Açık: 9:00–18:00</p><p data-l="en">Mary, Magtymguly Street, 25<br>Phone: 12-34-56<br>Open 9:00–18:00</p></div></div>
+            </div>
+            <div class="stack">
+                <p class="small"><span data-l="ru"><code>&lt;hr&gt;</code> — смена темы. Браузер рисует горизонтальную линию.</span><span data-l="tm"><code>&lt;hr&gt;</code> — temanyň çalyşmagy. Brauzer keseligine çyzyk çekýär.</span><span data-l="tr"><code>&lt;hr&gt;</code> — konu değişikliği. Tarayıcı yatay bir çizgi çizer.</span><span data-l="en"><code>&lt;hr&gt;</code> marks a change of topic. The browser draws a horizontal line.</span></p>
+                <pre data-lang="html" class="xs" data-l="ru">
+&lt;h2&gt;Новости&lt;/h2&gt;
+&lt;p&gt;Открылся новый парк.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Контакты&lt;/h2&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tm">
+&lt;h2&gt;Täzelikler&lt;/h2&gt;
+&lt;p&gt;Täze seýilgäh açyldy.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Habarlaşmak üçin&lt;/h2&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="tr">
+&lt;h2&gt;Haberler&lt;/h2&gt;
+&lt;p&gt;Yeni bir park açıldı.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;İletişim&lt;/h2&gt;</pre>
+                <pre data-lang="html" class="xs" data-l="en">
+&lt;h2&gt;News&lt;/h2&gt;
+&lt;p&gt;A new park has opened.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Contacts&lt;/h2&gt;</pre>
+                <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page raw" data-l="ru"><h2>Новости</h2><p>Открылся новый парк.</p><hr><h2>Контакты</h2></div>
+                    <div class="page raw" data-l="tm"><h2>Täzelikler</h2><p>Täze seýilgäh açyldy.</p><hr><h2>Habarlaşmak üçin</h2></div>
+                    <div class="page raw" data-l="tr"><h2>Haberler</h2><p>Yeni bir park açıldı.</p><hr><h2>İletişim</h2></div>
+                    <div class="page raw" data-l="en"><h2>News</h2><p>A new park has opened.</p><hr><h2>Contacts</h2></div>
+                </div>
+            </div>
+        </div>
+        <div class="box tip"><span data-l="ru">Не делайте отступы через <code>&lt;br&gt;&lt;br&gt;&lt;br&gt;</code>. Расстояния между блоками задают в CSS — это занятие 7.</span><span data-l="tm">Aralyklary <code>&lt;br&gt;&lt;br&gt;&lt;br&gt;</code> bilen etmäň. Bloklaryň arasyndaky aralyklar CSS-de berilýär — bu 7-nji sapak.</span><span data-l="tr">Boşlukları <code>&lt;br&gt;&lt;br&gt;&lt;br&gt;</code> ile yapmayın. Bloklar arasındaki mesafeler CSS'te verilir — bu 7. ders.</span><span data-l="en">Don't make gaps with <code>&lt;br&gt;&lt;br&gt;&lt;br&gt;</code>. Spacing between blocks is set in CSS — that's lesson 7.</span></div>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Попробуйте</span><span data-l="tm">Synap görüň</span><span data-l="tr">Deneyin</span><span data-l="en">Try it</span></div>
+        <h2><span data-l="ru">Три быстрых опыта</span><span data-l="tm">Üç çalt synag</span><span data-l="tr">Üç hızlı deney</span><span data-l="en">Three quick experiments</span></h2>
+        <ol class="chain">
+            <li><span><span data-l="ru">Напишите <code>h1</code>–<code>h6</code> и абзац. В DevTools → <b>Computed</b> найдите <code>font-size</code> каждого — совпадает с нашей таблицей?</span><span data-l="tm"><code>h1</code>–<code>h6</code> we bir abzas ýazyň. DevTools → <b>Computed</b>-de olaryň her biriniň <code>font-size</code>-yny tapyň — biziň tablisamyz bilen gabat gelýärmi?</span><span data-l="tr"><code>h1</code>–<code>h6</code> ve bir paragraf yazın. DevTools → <b>Computed</b>'da her birinin <code>font-size</code> değerini bulun — tablomuzla uyuşuyor mu?</span><span data-l="en">Write <code>h1</code>–<code>h6</code> and a paragraph. In DevTools → <b>Computed</b>, find each one's <code>font-size</code> — does it match our table?</span></span></li>
+            <li><span><span data-l="ru">Напишите абзац в три строки с лишними пробелами. Посмотрите в браузере, потом нажмите <kbd>Ctrl</kbd>+<kbd>S</kbd> — что сделал Prettier?</span><span data-l="tm">Artykmaç boşlukly üç setirli abzas ýazyň. Brauzerde serediň, soňra <kbd>Ctrl</kbd>+<kbd>S</kbd> basyň — Prettier näme etdi?</span><span data-l="tr">Fazla boşluklu, üç satırlık bir paragraf yazın. Tarayıcıda bakın, sonra <kbd>Ctrl</kbd>+<kbd>S</kbd>'ye basın — Prettier ne yaptı?</span><span data-l="en">Write a three-line paragraph with extra spaces. Look at it in the browser, then press <kbd>Ctrl</kbd>+<kbd>S</kbd> — what did Prettier do?</span></span></li>
+            <li><span><span data-l="ru">Сделайте адрес своей школы в три строки через <code>&lt;br&gt;</code> и отделите его от текста линией <code>&lt;hr&gt;</code>.</span><span data-l="tm">Mekdebiňiziň salgysyny <code>&lt;br&gt;</code> bilen üç setirde ýazyň we ony tekstden <code>&lt;hr&gt;</code> çyzygy bilen aýyryň.</span><span data-l="tr">Okulunuzun adresini <code>&lt;br&gt;</code> ile üç satırda yazın ve metinden <code>&lt;hr&gt;</code> çizgisiyle ayırın.</span><span data-l="en">Write your school's address in three lines with <code>&lt;br&gt;</code> and separate it from the text with an <code>&lt;hr&gt;</code> line.</span></span></li>
+        </ol>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide section">
+        <div class="kicker"><span data-l="ru">Форматирование</span><span data-l="tm">Formatlamak</span><span data-l="tr">Biçimlendirme</span><span data-l="en">Formatting</span></div>
+        <h2><span data-l="ru">Выделяем слова в тексте</span><span data-l="tm">Tekstdäki sözleri belleýäris</span><span data-l="tr">Metindeki kelimeleri vurguluyoruz</span><span data-l="en">Emphasising words in text</span></h2>
+        <p data-l="ru">Несколько тегов меняют вид слов внутри абзаца. Выбираем их по смыслу: что важно, что устарело, что отмечено.</p>
+        <p data-l="tm">Birnäçe teg abzasyň içindäki sözleriň görnüşini üýtgedýär. Olary manysyna görä saýlaýarys: näme möhüm, näme köne, näme bellenen.</p>
+        <p data-l="tr">Birkaç etiket paragraf içindeki kelimelerin görünüşünü değiştirir. Onları anlama göre seçeriz: ne önemli, ne eskidi, ne işaretlendi.</p>
+        <p data-l="en">A few tags change how words look inside a paragraph. We choose them by meaning: what's important, what's out of date, what's highlighted.</p>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Форматирование</span><span data-l="tm">Formatlamak</span><span data-l="tr">Biçimlendirme</span><span data-l="en">Formatting</span></div>
+        <h2><span data-l="ru">Теги выделения</span><span data-l="tm">Bellemek üçin tegler</span><span data-l="tr">Vurgulama etiketleri</span><span data-l="en">Emphasis tags</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Тег</span><span data-l="tm">Teg</span><span data-l="tr">Etiket</span><span data-l="en">Tag</span></th><th><span data-l="ru">Смысл</span><span data-l="tm">Manysy</span><span data-l="tr">Anlamı</span><span data-l="en">Meaning</span></th><th><span data-l="ru">Как выглядит</span><span data-l="tm">Nähili görünýär</span><span data-l="tr">Nasıl görünür</span><span data-l="en">How it looks</span></th></tr>
+            <tr><td><code>&lt;strong&gt;</code></td><td><span data-l="ru">важное</span><span data-l="tm">möhüm</span><span data-l="tr">önemli</span><span data-l="en">important</span></td><td><strong><span data-l="ru">не трогать</span><span data-l="tm">degmeli däl</span><span data-l="tr">dokunmayın</span><span data-l="en">do not touch</span></strong></td></tr>
+            <tr><td><code>&lt;em&gt;</code></td><td><span data-l="ru">ударение, акцент</span><span data-l="tm">basym, üns</span><span data-l="tr">vurgu</span><span data-l="en">stress, emphasis</span></td><td><span data-l="ru">это <em>очень</em> просто</span><span data-l="tm">bu <em>gaty</em> aňsat</span><span data-l="tr">bu <em>çok</em> kolay</span><span data-l="en">it's <em>really</em> easy</span></td></tr>
+            <tr><td><code>&lt;mark&gt;</code></td><td><span data-l="ru">отмечено, как маркером</span><span data-l="tm">marker bilen bellenen ýaly</span><span data-l="tr">fosforlu kalemle işaretlenmiş gibi</span><span data-l="en">highlighted, like with a marker</span></td><td><mark><span data-l="ru">новинка</span><span data-l="tm">täze</span><span data-l="tr">yeni</span><span data-l="en">new</span></mark></td></tr>
+            <tr><td><code>&lt;s&gt;</code></td><td><span data-l="ru">уже неверно, устарело</span><span data-l="tm">eýýäm dogry däl, könelişen</span><span data-l="tr">artık doğru değil, eskimiş</span><span data-l="en">no longer true, out of date</span></td><td><s><span data-l="ru">450 манат</span><span data-l="tm">450 manat</span><span data-l="tr">450 manat</span><span data-l="en">450 manat</span></s></td></tr>
+            <tr><td><code>&lt;small&gt;</code></td><td><span data-l="ru">мелкие пометки, условия</span><span data-l="tm">ownuk bellikler, şertler</span><span data-l="tr">küçük notlar, koşullar</span><span data-l="en">side notes, small print</span></td><td><small><span data-l="ru">доставка — 2 дня</span><span data-l="tm">eltip bermek — 2 gün</span><span data-l="tr">teslimat — 2 gün</span><span data-l="en">delivery — 2 days</span></small></td></tr>
+            <tr><td><code>&lt;sub&gt;</code></td><td><span data-l="ru">нижний индекс</span><span data-l="tm">aşaky indeks</span><span data-l="tr">alt simge</span><span data-l="en">subscript</span></td><td>H<sub>2</sub>O</td></tr>
+            <tr><td><code>&lt;sup&gt;</code></td><td><span data-l="ru">верхний индекс</span><span data-l="tm">ýokarky indeks</span><span data-l="tr">üst simge</span><span data-l="en">superscript</span></td><td><span data-l="ru">50 м<sup>2</sup></span><span data-l="tm">50 m<sup>2</sup></span><span data-l="tr">50 m<sup>2</sup></span><span data-l="en">50 m<sup>2</sup></span>, 2<sup>10</sup></td></tr>
+        </table>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Форматирование</span><span data-l="tm">Formatlamak</span><span data-l="tr">Biçimlendirme</span><span data-l="en">Formatting</span></div>
+        <h2><span data-l="ru"><code>&lt;strong&gt;</code> или <code>&lt;b&gt;</code>? <code>&lt;em&gt;</code> или <code>&lt;i&gt;</code>?</span><span data-l="tm"><code>&lt;strong&gt;</code> ýa-da <code>&lt;b&gt;</code>? <code>&lt;em&gt;</code> ýa-da <code>&lt;i&gt;</code>?</span><span data-l="tr"><code>&lt;strong&gt;</code> mı, <code>&lt;b&gt;</code> mi? <code>&lt;em&gt;</code> mi, <code>&lt;i&gt;</code> mi?</span><span data-l="en"><code>&lt;strong&gt;</code> or <code>&lt;b&gt;</code>? <code>&lt;em&gt;</code> or <code>&lt;i&gt;</code>?</span></h2>
+        <div class="cols">
+            <div class="card purple">
+                <h3><b>strong</b> · b</h3>
+                <span data-l="ru"><code>&lt;strong&gt;</code> — важно по смыслу: <strong>Не трогать — горячо!</strong><br><code>&lt;b&gt;</code> — просто выделить, без важности: ключевое слово, название товара в тексте.</span><span data-l="tm"><code>&lt;strong&gt;</code> — manysy boýunça möhüm: <strong>Degme — gyzgyn!</strong><br><code>&lt;b&gt;</code> — möhümsiz, diňe bellemek: açar söz, tekstdäki harydyň ady.</span><span data-l="tr"><code>&lt;strong&gt;</code> anlamca önemli: <strong>Dokunmayın — sıcak!</strong><br><code>&lt;b&gt;</code> önem taşımadan sadece öne çıkarır: anahtar kelime, metindeki ürün adı.</span><span data-l="en"><code>&lt;strong&gt;</code> is important in meaning: <strong>Don't touch — it's hot!</strong><br><code>&lt;b&gt;</code> just makes something stand out, without importance: a keyword, a product name in text.</span>
+            </div>
+            <div class="card blue">
+                <h3><em>em</em> · i</h3>
+                <span data-l="ru"><code>&lt;em&gt;</code> — ударение, от него меняется смысл: «<em>Я</em> не брал» и «Я не <em>брал</em>».<br><code>&lt;i&gt;</code> — термин, слово на другом языке: <i>lorem ipsum</i>.</span><span data-l="tm"><code>&lt;em&gt;</code> — basym, ol manyny üýtgedýär: «<em>Men</em> almadym» we «Men <em>almadym</em>».<br><code>&lt;i&gt;</code> — termin, başga dildäki söz: <i>lorem ipsum</i>.</span><span data-l="tr"><code>&lt;em&gt;</code> vurgudur, anlamı değiştirir: «<em>Ben</em> almadım» ve «Ben <em>almadım</em>».<br><code>&lt;i&gt;</code> terim, başka dilde bir kelime: <i>lorem ipsum</i>.</span><span data-l="en"><code>&lt;em&gt;</code> is stress that changes the meaning: «<em>I</em> didn't take it» vs «I didn't <em>take</em> it».<br><code>&lt;i&gt;</code> is a term or a word from another language: <i>lorem ipsum</i>.</span>
+            </div>
+        </div>
+        <div class="box note"><span data-l="ru">В браузере пары выглядят одинаково. Выбираем по смыслу; чаще всего нужны <code>&lt;strong&gt;</code> и <code>&lt;em&gt;</code>.</span><span data-l="tm">Brauzerde jübütler birmeňzeş görünýär. Manysyna görä saýlaýarys; köplenç <code>&lt;strong&gt;</code> we <code>&lt;em&gt;</code> gerek bolýar.</span><span data-l="tr">Tarayıcıda çiftler aynı görünür. Anlama göre seçeriz; çoğu zaman <code>&lt;strong&gt;</code> ve <code>&lt;em&gt;</code> gerekir.</span><span data-l="en">In the browser each pair looks the same. We choose by meaning; most often you need <code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code>.</span></div>
+        <p class="small muted"><span data-l="ru"><code>&lt;u&gt;</code> подчёркивает текст — для особых случаев, например слово с ошибкой. На сайтах его избегают: подчёркнутое принимают за ссылку.</span><span data-l="tm"><code>&lt;u&gt;</code> teksti aşagyndan çyzýar — ýörite ýagdaýlar üçin, meselem, ýalňyş ýazylan söz. Saýtlarda ondan gaça durýarlar: aşagy çyzylany baglanyşyk hasaplaýarlar.</span><span data-l="tr"><code>&lt;u&gt;</code> metnin altını çizer — özel durumlar için, örneğin yanlış yazılmış bir kelime. Sitelerde kullanılmaz: altı çizili metin bağlantı sanılır.</span><span data-l="en"><code>&lt;u&gt;</code> underlines text — for special cases, such as a misspelled word. Websites avoid it: people take underlined text for a link.</span></p>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Форматирование</span><span data-l="tm">Formatlamak</span><span data-l="tr">Biçimlendirme</span><span data-l="en">Formatting</span></div>
+        <h2><span data-l="ru">Теги вместе: карточка товара</span><span data-l="tm">Tegler bilelikde: haryt kartoçkasy</span><span data-l="tr">Etiketler bir arada: ürün kartı</span><span data-l="en">Tags together: a product card</span></h2>
+        <div class="cols mid" style="grid-template-columns: 1.3fr 1fr;">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;p&gt;&lt;mark&gt;Хит&lt;/mark&gt; Беспроводные наушники&lt;/p&gt;
+&lt;p&gt;Цена: &lt;s&gt;450 манат&lt;/s&gt; &lt;strong&gt;360 манат&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Доставка по Мары — бесплатно&lt;/small&gt;&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;p&gt;&lt;mark&gt;Hit&lt;/mark&gt; Simsiz gulaklyk&lt;/p&gt;
+&lt;p&gt;Bahasy: &lt;s&gt;450 manat&lt;/s&gt; &lt;strong&gt;360 manat&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Mary boýunça eltip bermek — mugt&lt;/small&gt;&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;p&gt;&lt;mark&gt;Çok satan&lt;/mark&gt; Kablosuz kulaklık&lt;/p&gt;
+&lt;p&gt;Fiyat: &lt;s&gt;450 manat&lt;/s&gt; &lt;strong&gt;360 manat&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Mary içi teslimat ücretsiz&lt;/small&gt;&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;p&gt;&lt;mark&gt;Bestseller&lt;/mark&gt; Wireless headphones&lt;/p&gt;
+&lt;p&gt;Price: &lt;s&gt;450 manat&lt;/s&gt; &lt;strong&gt;360 manat&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Free delivery in Mary&lt;/small&gt;&lt;/p&gt;</pre>
+            </div>
+            <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                <div class="page raw" style="font-size:20px;" data-l="ru"><p><mark>Хит</mark> Беспроводные наушники</p><p>Цена: <s>450 манат</s> <strong>360 манат</strong></p><p><small>Доставка по Мары — бесплатно</small></p></div>
+                <div class="page raw" style="font-size:20px;" data-l="tm"><p><mark>Hit</mark> Simsiz gulaklyk</p><p>Bahasy: <s>450 manat</s> <strong>360 manat</strong></p><p><small>Mary boýunça eltip bermek — mugt</small></p></div>
+                <div class="page raw" style="font-size:20px;" data-l="tr"><p><mark>Çok satan</mark> Kablosuz kulaklık</p><p>Fiyat: <s>450 manat</s> <strong>360 manat</strong></p><p><small>Mary içi teslimat ücretsiz</small></p></div>
+                <div class="page raw" style="font-size:20px;" data-l="en"><p><mark>Bestseller</mark> Wireless headphones</p><p>Price: <s>450 manat</s> <strong>360 manat</strong></p><p><small>Free delivery in Mary</small></p></div>
+            </div>
+        </div>
+        <div class="box real"><span data-l="ru">В интернет-магазинах так и делают: <code>&lt;s&gt;</code> — старая цена, <code>&lt;strong&gt;</code> — новая, <code>&lt;mark&gt;</code> — «Хит» и «Акция», <code>&lt;small&gt;</code> — условия доставки.</span><span data-l="tm">Internet-dükanlarda hut şeýle edýärler: <code>&lt;s&gt;</code> — köne baha, <code>&lt;strong&gt;</code> — täze baha, <code>&lt;mark&gt;</code> — «Hit» we «Arzanladyş», <code>&lt;small&gt;</code> — eltip bermegiň şertleri.</span><span data-l="tr">Çevrim içi mağazalarda tam olarak böyle yapılır: <code>&lt;s&gt;</code> eski fiyat, <code>&lt;strong&gt;</code> yeni fiyat, <code>&lt;mark&gt;</code> «Çok satan» ve «İndirim», <code>&lt;small&gt;</code> teslimat koşulları.</span><span data-l="en">Online shops do exactly this: <code>&lt;s&gt;</code> for the old price, <code>&lt;strong&gt;</code> for the new one, <code>&lt;mark&gt;</code> for «Bestseller» and «Sale», <code>&lt;small&gt;</code> for delivery terms.</span></div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Комментарии</span><span data-l="tm">Teswirler</span><span data-l="tr">Yorumlar</span><span data-l="en">Comments</span></div>
+        <h2><span data-l="ru">Комментарии: заметки в коде</span><span data-l="tm">Teswirler: koddaky bellikler</span><span data-l="tr">Yorumlar: koddaki notlar</span><span data-l="en">Comments: notes in the code</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;!-- Шапка --&gt;
+&lt;h1&gt;Мой блог&lt;/h1&gt;
+
+&lt;!-- Временно выключено:
+&lt;p&gt;Скоро здесь будет новость&lt;/p&gt;
+--&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;!-- Ýokarky bölüm --&gt;
+&lt;h1&gt;Meniň blogym&lt;/h1&gt;
+
+&lt;!-- Wagtlaýyn öçürildi:
+&lt;p&gt;Basym bu ýerde täzelik bolar&lt;/p&gt;
+--&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;!-- Üst kısım --&gt;
+&lt;h1&gt;Blogum&lt;/h1&gt;
+
+&lt;!-- Geçici olarak kapatıldı:
+&lt;p&gt;Yakında burada bir haber olacak&lt;/p&gt;
+--&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;!-- Header --&gt;
+&lt;h1&gt;My blog&lt;/h1&gt;
+
+&lt;!-- Temporarily turned off:
+&lt;p&gt;News coming soon&lt;/p&gt;
+--&gt;</pre>
+                <ul class="taglist">
+                    <li>🏷️ <span data-l="ru">подписать разделы кода;</span><span data-l="tm">kodyň bölümlerine at goýmak;</span><span data-l="tr">kod bölümlerini etiketlemek;</span><span data-l="en">label sections of code;</span></li>
+                    <li>⏸️ <span data-l="ru">временно выключить кусок HTML;</span><span data-l="tm">HTML-iň bir bölegini wagtlaýyn öçürmek;</span><span data-l="tr">HTML'in bir parçasını geçici olarak kapatmak;</span><span data-l="en">temporarily turn off a piece of HTML;</span></li>
+                    <li>⌨️ <kbd>Ctrl</kbd>+<kbd>/</kbd> — <span data-l="ru">закомментировать строку и обратно.</span><span data-l="tm">setiri teswire öwürmek we yzyna.</span><span data-l="tr">satırı yoruma almak ve geri almak.</span><span data-l="en">comment a line out and back in.</span></li>
+                </ul>
+            </div>
+            <div class="stack">
+                <div class="dt-wide" style="grid-template-columns: 1fr;">
+                    <div class="tabs"><span class="on">Elements</span><span>Console</span></div>
+                    <div class="tree" style="border-right:0;">
+                        <div>▼ &lt;<span class="dt-t">body</span>&gt;</div>
+                        <div class="i1 dt-c" data-l="ru">&lt;!-- Шапка --&gt;</div><div class="i1 dt-c" data-l="tm">&lt;!-- Ýokarky bölüm --&gt;</div><div class="i1 dt-c" data-l="tr">&lt;!-- Üst kısım --&gt;</div><div class="i1 dt-c" data-l="en">&lt;!-- Header --&gt;</div>
+                        <div class="i1">&lt;<span class="dt-t">h1</span>&gt;…&lt;/<span class="dt-t">h1</span>&gt;</div>
+                        <div class="i1 dt-c">&lt;!-- … --&gt;</div>
+                        <div>&lt;/<span class="dt-t">body</span>&gt;</div>
+                    </div>
+                </div>
+                <div class="box important"><span data-l="ru">Посетитель не видит комментарий на странице. Но его видно в Elements и в исходном коде — <kbd>Ctrl</kbd>+<kbd>U</kbd>. Паролей и секретов в комментариях не пишем.</span><span data-l="tm">Gelýän adam teswiri sahypada görmeýär. Ýöne ol Elements-de we çeşme kodunda görünýär — <kbd>Ctrl</kbd>+<kbd>U</kbd>. Teswirlerde parol we gizlin zat ýazmaýarys.</span><span data-l="tr">Ziyaretçi yorumu sayfada görmez. Ama Elements'te ve kaynak kodunda görünür — <kbd>Ctrl</kbd>+<kbd>U</kbd>. Yorumlara şifre ve gizli bilgi yazmayız.</span><span data-l="en">Visitors don't see a comment on the page. But it's visible in Elements and in the page source — <kbd>Ctrl</kbd>+<kbd>U</kbd>. Never put passwords or secrets in comments.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Ответьте устно</span><span data-l="tm">✅ Dilden jogap beriň</span><span data-l="tr">✅ Sözlü cevaplayın</span><span data-l="en">✅ Answer out loud</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Сколько уровней заголовков? Какой главный?</span><span data-l="tm">Sözbaşylaryň näçe derejesi bar? Haýsysy esasy?</span><span data-l="tr">Kaç başlık seviyesi var? Hangisi ana başlık?</span><span data-l="en">How many heading levels are there? Which is the main one?</span></div><div class="ans step"><span data-l="ru">Шесть, от <code>h1</code> до <code>h6</code>; главный — <code>h1</code>.</span><span data-l="tm">Alty, <code>h1</code>-den <code>h6</code>-a çenli; esasysy — <code>h1</code>.</span><span data-l="tr">Altı, <code>h1</code>'den <code>h6</code>'ya; ana başlık <code>h1</code>.</span><span data-l="en">Six, from <code>h1</code> to <code>h6</code>; the main one is <code>h1</code>.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что крупнее в Chrome: <code>h5</code> или обычный абзац?</span><span data-l="tm">Chrome-da haýsysy uly: <code>h5</code> ýa-da adaty abzas?</span><span data-l="tr">Chrome'da hangisi daha büyük: <code>h5</code> mi, normal paragraf mı?</span><span data-l="en">Which is bigger in Chrome: <code>h5</code> or a normal paragraph?</span></div><div class="ans step"><span data-l="ru">Абзац: 16 px против 13,3 px.</span><span data-l="tm">Abzas: 16 px, <code>h5</code> bolsa 13,3 px.</span><span data-l="tr">Paragraf: 16 px'e karşı 13,3 px.</span><span data-l="en">The paragraph: 16 px versus 13.3 px.</span></div></li>
+            <li><div class="q"><span data-l="ru">Вы написали текст в три строки внутри одного <code>&lt;p&gt;</code>. Сколько строк покажет браузер?</span><span data-l="tm">Bir <code>&lt;p&gt;</code>-iň içinde üç setir tekst ýazdyňyz. Brauzer näçe setir görkezer?</span><span data-l="tr">Tek bir <code>&lt;p&gt;</code> içine üç satır metin yazdınız. Tarayıcı kaç satır gösterir?</span><span data-l="en">You wrote three lines of text inside one <code>&lt;p&gt;</code>. How many lines will the browser show?</span></div><div class="ans step"><span data-l="ru">Одну. Перенос внутри абзаца — <code>&lt;br&gt;</code>.</span><span data-l="tm">Bir. Abzasyň içinde setir geçirmek — <code>&lt;br&gt;</code>.</span><span data-l="tr">Bir. Paragraf içinde satır sonu: <code>&lt;br&gt;</code>.</span><span data-l="en">One. A line break inside a paragraph is <code>&lt;br&gt;</code>.</span></div></li>
+            <li><div class="q"><span data-l="ru">Чем <code>&lt;strong&gt;</code> отличается от <code>&lt;b&gt;</code>?</span><span data-l="tm"><code>&lt;strong&gt;</code>-yň <code>&lt;b&gt;</code>-den tapawudy näme?</span><span data-l="tr"><code>&lt;strong&gt;</code> ile <code>&lt;b&gt;</code> arasındaki fark ne?</span><span data-l="en">How is <code>&lt;strong&gt;</code> different from <code>&lt;b&gt;</code>?</span></div><div class="ans step"><span data-l="ru">Выглядят одинаково; <code>strong</code> — важно по смыслу, <code>b</code> — просто выделение.</span><span data-l="tm">Birmeňzeş görünýär; <code>strong</code> — manysy boýunça möhüm, <code>b</code> — diňe bellemek.</span><span data-l="tr">Aynı görünürler; <code>strong</code> anlamca önemli, <code>b</code> sadece öne çıkarma.</span><span data-l="en">They look the same; <code>strong</code> means important, <code>b</code> just stands out.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как зачеркнуть старую цену?</span><span data-l="tm">Köne bahany nädip üstüni çyzmaly?</span><span data-l="tr">Eski fiyatın üstü nasıl çizilir?</span><span data-l="en">How do you strike out an old price?</span></div><div class="ans step"><code>&lt;s&gt;450 <span data-l="ru">манат</span><span data-l="tm">manat</span><span data-l="tr">manat</span><span data-l="en">manat</span>&lt;/s&gt;</code></div></li>
+        </ol>
+    </section>
+
+    <!-- 15 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Итоги урока 3.2</span><span data-l="tm">3.2-nji bölümiň jemi</span><span data-l="tr">Bölüm 3.2 özeti</span><span data-l="en">Summary of part 3.2</span></div>
+        <h2><span data-l="ru">📋 Что мы узнали</span><span data-l="tm">📋 Nämeleri öwrendik</span><span data-l="tr">📋 Neler öğrendik</span><span data-l="en">📋 What we learned</span></h2>
+        <div class="cols">
+            <ul class="sum">
+                <li><span data-l="ru"><code>h1</code>–<code>h6</code> — оглавление: <code>h1</code> обычно один, вниз по одной ступеньке.</span><span data-l="tm"><code>h1</code>–<code>h6</code> — mazmun sanawy: <code>h1</code> adatça bir sany, aşak bir basgançakdan.</span><span data-l="tr"><code>h1</code>–<code>h6</code> içindekiler tablosudur: <code>h1</code> genelde bir tane, aşağıya birer basamak.</span><span data-l="en"><code>h1</code>–<code>h6</code> are the contents: usually one <code>h1</code>, down one step at a time.</span></li>
+                <li><span data-l="ru">Уровень — это смысл, а не размер: <code>h5</code> и <code>h6</code> мельче текста.</span><span data-l="tm">Dereje — bu ölçeg däl-de, many: <code>h5</code> we <code>h6</code> tekstden kiçi.</span><span data-l="tr">Seviye boyut değil, anlamdır: <code>h5</code> ve <code>h6</code> metinden küçük.</span><span data-l="en">A level is meaning, not size: <code>h5</code> and <code>h6</code> are smaller than text.</span></li>
+                <li><span data-l="ru">Пробелы и переносы в коде склеиваются. Абзац — <code>&lt;p&gt;</code>, перенос — <code>&lt;br&gt;</code>, смена темы — <code>&lt;hr&gt;</code>.</span><span data-l="tm">Koddaky boşluklar we setir geçirmeler birleşýär. Abzas — <code>&lt;p&gt;</code>, setir geçirmek — <code>&lt;br&gt;</code>, temanyň çalyşmagy — <code>&lt;hr&gt;</code>.</span><span data-l="tr">Koddaki boşluklar ve satır sonları birleşir. Paragraf <code>&lt;p&gt;</code>, satır sonu <code>&lt;br&gt;</code>, konu değişimi <code>&lt;hr&gt;</code>.</span><span data-l="en">Spaces and line breaks in code get squashed. Paragraph — <code>&lt;p&gt;</code>, line break — <code>&lt;br&gt;</code>, change of topic — <code>&lt;hr&gt;</code>.</span></li>
+            </ul>
+            <ul class="sum">
+                <li><span data-l="ru">Выделение по смыслу: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>, <code>sup</code>.</span><span data-l="tm">Manysyna görä bellemek: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>, <code>sup</code>.</span><span data-l="tr">Anlama göre vurgulama: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>, <code>sup</code>.</span><span data-l="en">Emphasis by meaning: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>, <code>sup</code>.</span></li>
+                <li><span data-l="ru"><code>b</code> и <code>i</code> выглядят как <code>strong</code> и <code>em</code>, но без смысла важности.</span><span data-l="tm"><code>b</code> we <code>i</code> <code>strong</code> we <code>em</code> ýaly görünýär, ýöne möhümlik manysy ýok.</span><span data-l="tr"><code>b</code> ve <code>i</code>, <code>strong</code> ve <code>em</code> gibi görünür ama önem anlamı taşımaz.</span><span data-l="en"><code>b</code> and <code>i</code> look like <code>strong</code> and <code>em</code>, but carry no importance.</span></li>
+                <li><span data-l="ru"><code>&lt;!-- … --&gt;</code> — комментарий: на странице не виден, в Elements и <kbd>Ctrl</kbd>+<kbd>U</kbd> — виден.</span><span data-l="tm"><code>&lt;!-- … --&gt;</code> — teswir: sahypada görünmeýär, Elements-de we <kbd>Ctrl</kbd>+<kbd>U</kbd>-da görünýär.</span><span data-l="tr"><code>&lt;!-- … --&gt;</code> yorumdur: sayfada görünmez, Elements'te ve <kbd>Ctrl</kbd>+<kbd>U</kbd>'da görünür.</span><span data-l="en"><code>&lt;!-- … --&gt;</code> is a comment: hidden on the page, visible in Elements and <kbd>Ctrl</kbd>+<kbd>U</kbd>.</span></li>
+            </ul>
+        </div>
+        <div class="next-up"><span data-l="ru">Дальше, урок 3.3 → практика: <b>страница-статья</b></span><span data-l="tm">Indiki, 3.3-nji bölüm → amaly iş: <b>makala sahypasy</b></span><span data-l="tr">Sırada Bölüm 3.3 → uygulama: <b>makale sayfası</b></span><span data-l="en">Next, part 3.3 → practice: <b>an article page</b></span></div>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

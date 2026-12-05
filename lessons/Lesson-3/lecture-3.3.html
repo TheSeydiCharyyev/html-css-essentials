@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 3.3 — Практика: страница-статья</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body class="l-ru"
+      data-title-ru="Урок 3.3 — Практика: страница-статья"
+      data-title-tm="Bölüm 3.3 — Amaly iş: makala sahypasy"
+      data-title-tr="Bölüm 3.3 — Uygulama: makale sayfası"
+      data-title-en="Part 3.3 — Practice: an article page">
+
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 3 · Структура HTML-документа</span><span data-l="tm">Sapak 3 · HTML resminamasynyň gurluşy</span><span data-l="tr">Ders 3 · HTML belgesinin yapısı</span><span data-l="en">Lesson 3 · HTML document structure</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-3.1.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 3.1</a>
+        <a href="lecture-3.2.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 3.2</a>
+        <a href="lecture-3.3.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 3.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
+</header>
+
+<main class="viewport">
+<div class="deck"
+     data-label-ru="Занятие 3 · Урок 3.3 — Практика: страница-статья"
+     data-label-tm="Sapak 3 · Bölüm 3.3 — Amaly iş: makala sahypasy"
+     data-label-tr="Ders 3 · Bölüm 3.3 — Uygulama: makale sayfası"
+     data-label-en="Lesson 3 · Part 3.3 — Practice: an article page">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">3.3</div>
+        <div class="cover-main">
+            <div class="kicker"><span data-l="ru">Занятие 3 · Урок 3 из 3</span><span data-l="tm">Sapak 3 · 3 bölümiň 3-njisi</span><span data-l="tr">Ders 3 · Bölüm 3 / 3</span><span data-l="en">Lesson 3 · Part 3 of 3</span></div>
+            <h1><span data-l="ru">Практика: страница-статья</span><span data-l="tm">Amaly iş: makala sahypasy</span><span data-l="tr">Uygulama: makale sayfası</span><span data-l="en">Practice: an article page</span></h1>
+            <p class="lead" data-l="ru">Собираем статью «Удивительные факты о космосе» — от скелета до проверки в DevTools.</p>
+            <p class="lead" data-l="tm">«Kosmos barada täsin maglumatlar» makalasyny ýygnaýarys — karkasdan başlap DevTools-da barlamaga çenli.</p>
+            <p class="lead" data-l="tr">«Uzay hakkında şaşırtıcı gerçekler» makalesini kuruyoruz — iskeletten DevTools'ta kontrole kadar.</p>
+            <p class="lead" data-l="en">We build the article «Amazing facts about space» — from the skeleton to checking it in DevTools.</p>
+            <div class="goals">
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
+                <ul>
+                    <li><span data-l="ru">собрать страницу с правильным скелетом;</span><span data-l="tm">dogry karkasly sahypa ýygnamak;</span><span data-l="tr">doğru iskeletli bir sayfa kurmak;</span><span data-l="en">build a page with a correct skeleton;</span></li>
+                    <li><span data-l="ru">выстроить заголовки статьи по порядку;</span><span data-l="tm">makalanyň sözbaşylaryny tertip bilen düzmek;</span><span data-l="tr">makalenin başlıklarını sırayla dizmek;</span><span data-l="en">put the article's headings in order;</span></li>
+                    <li><span data-l="ru">выделить в тексте главное;</span><span data-l="tm">tekstde esasy zady bellemek;</span><span data-l="tr">metinde önemli olanı vurgulamak;</span><span data-l="en">emphasise what matters in the text;</span></li>
+                    <li><span data-l="ru">проверить страницу в Elements и Console.</span><span data-l="tm">sahypany Elements-de we Console-da barlamak.</span><span data-l="tr">sayfayı Elements ve Console'da kontrol etmek.</span><span data-l="en">check the page in Elements and Console.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide section">
+        <div class="kicker"><span data-l="ru">Практика</span><span data-l="tm">Amaly iş</span><span data-l="tr">Uygulama</span><span data-l="en">Practice</span></div>
+        <h2><span data-l="ru">Статья «Удивительные факты о космосе»</span><span data-l="tm">«Kosmos barada täsin maglumatlar» makalasy</span><span data-l="tr">«Uzay hakkında şaşırtıcı gerçekler» makalesi</span><span data-l="en">The article «Amazing facts about space»</span></h2>
+        <div class="road">
+            <span><span data-l="ru">1. Скелет</span><span data-l="tm">1. Karkas</span><span data-l="tr">1. İskelet</span><span data-l="en">1. Skeleton</span></span><i>→</i>
+            <span><span data-l="ru">2. Заголовки</span><span data-l="tm">2. Sözbaşylar</span><span data-l="tr">2. Başlıklar</span><span data-l="en">2. Headings</span></span><i>→</i>
+            <span><span data-l="ru">3. Текст</span><span data-l="tm">3. Tekst</span><span data-l="tr">3. Metin</span><span data-l="en">3. Text</span></span><i>→</i>
+            <span><span data-l="ru">4. Выделение</span><span data-l="tm">4. Bellemek</span><span data-l="tr">4. Vurgulama</span><span data-l="en">4. Emphasis</span></span><i>→</i>
+            <span><span data-l="ru">5. Проверка</span><span data-l="tm">5. Barlamak</span><span data-l="tr">5. Kontrol</span><span data-l="en">5. Check</span></span>
+        </div>
+        <p data-l="ru">Делайте каждый шаг вместе со мной на своём компьютере. CSS сегодня нет — только HTML.</p>
+        <p data-l="tm">Her ädimi meniň bilen bilelikde öz kompýuteriňizde ediň. Şu gün CSS ýok — diňe HTML.</p>
+        <p data-l="tr">Her adımı benimle birlikte kendi bilgisayarınızda yapın. Bugün CSS yok — sadece HTML.</p>
+        <p data-l="en">Do every step together with me on your own computer. No CSS today — just HTML.</p>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 1 из 5</span><span data-l="tm">5 ädimiň 1-njisi</span><span data-l="tr">Adım 1 / 5</span><span data-l="en">Step 1 of 5</span></div>
+        <h2><span data-l="ru">Папка и скелет</span><span data-l="tm">Bukja we karkas</span><span data-l="tr">Klasör ve iskelet</span><span data-l="en">Folder and skeleton</span></h2>
+        <ol class="chain">
+            <li><span><span data-l="ru">Создайте папку <code>my-article</code> и откройте её в VS Code (<b>File → Open Folder</b>).</span><span data-l="tm"><code>my-article</code> bukjasyny dörediň we ony VS Code-da açyň (<b>File → Open Folder</b>).</span><span data-l="tr"><code>my-article</code> klasörünü oluşturun ve VS Code'da açın (<b>File → Open Folder</b>).</span><span data-l="en">Create a <code>my-article</code> folder and open it in VS Code (<b>File → Open Folder</b>).</span></span></li>
+            <li><span><span data-l="ru">Создайте файл <code>index.html</code> и напишите <code>!</code> + <kbd>Tab</kbd>.</span><span data-l="tm"><code>index.html</code> faýlyny dörediň we <code>!</code> + <kbd>Tab</kbd> ýazyň.</span><span data-l="tr"><code>index.html</code> dosyasını oluşturun ve <code>!</code> + <kbd>Tab</kbd> yazın.</span><span data-l="en">Create <code>index.html</code> and type <code>!</code> + <kbd>Tab</kbd>.</span></span></li>
+            <li><span><span data-l="ru">Поменяйте <code>lang</code> на свой язык и напишите заголовок вкладки:</span><span data-l="tm"><code>lang</code>-y öz diliňize üýtgediň we goýmanyň adyny ýazyň:</span><span data-l="tr"><code>lang</code>'ı kendi dilinize çevirin ve sekme başlığını yazın:</span><span data-l="en">Set <code>lang</code> to your language and write the tab title:</span></span></li>
+        </ol>
+        <pre data-lang="html" data-l="ru">
+&lt;html lang="ru"&gt;
+&lt;title&gt;Удивительные факты о космосе&lt;/title&gt;</pre>
+        <pre data-lang="html" data-l="tm">
+&lt;html lang="tk"&gt;
+&lt;title&gt;Kosmos barada täsin maglumatlar&lt;/title&gt;</pre>
+        <pre data-lang="html" data-l="tr">
+&lt;html lang="tr"&gt;
+&lt;title&gt;Uzay hakkında şaşırtıcı gerçekler&lt;/title&gt;</pre>
+        <pre data-lang="html" data-l="en">
+&lt;html lang="en"&gt;
+&lt;title&gt;Amazing facts about space&lt;/title&gt;</pre>
+        <div class="box note"><span data-l="ru">Остальные строки шаблона не трогаем — теперь вы знаете, зачем нужна каждая. Запустите <b>Go Live</b> и держите браузер рядом с VS Code.</span><span data-l="tm">Şablonyň galan setirlerine degmeýäris — indi siz olaryň her biriniň näme üçin gerekdigini bilýärsiňiz. <b>Go Live</b>-y işlediň we brauzeri VS Code-yň ýanynda saklaň.</span><span data-l="tr">Şablonun diğer satırlarına dokunmuyoruz — artık her birinin ne işe yaradığını biliyorsunuz. <b>Go Live</b>'ı başlatın ve tarayıcıyı VS Code'un yanında tutun.</span><span data-l="en">Leave the other template lines alone — now you know what each one is for. Start <b>Go Live</b> and keep the browser next to VS Code.</span></div>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 2 из 5</span><span data-l="tm">5 ädimiň 2-njisi</span><span data-l="tr">Adım 2 / 5</span><span data-l="en">Step 2 of 5</span></div>
+        <h2><span data-l="ru">Заголовки — оглавление статьи</span><span data-l="tm">Sözbaşylar — makalanyň mazmun sanawy</span><span data-l="tr">Başlıklar — makalenin içindekiler tablosu</span><span data-l="en">Headings — the article's table of contents</span></h2>
+        <p class="small"><span data-l="ru">Внутри <code>&lt;body&gt;</code> напишите и нажмите <kbd>Tab</kbd>:</span><span data-l="tm"><code>&lt;body&gt;</code>-niň içinde ýazyň we <kbd>Tab</kbd> basyň:</span><span data-l="tr"><code>&lt;body&gt;</code>'nin içine yazıp <kbd>Tab</kbd>'a basın:</span><span data-l="en">Inside <code>&lt;body&gt;</code>, type this and press <kbd>Tab</kbd>:</span></p>
+        <pre data-lang="html">h1+p+hr+h2+p+h3+p+h3+p+hr+h2+p</pre>
+        <div class="cols mid" style="grid-template-columns: 1fr 1.3fr;">
+            <pre data-lang="html" class="xs">
+&lt;h1&gt;&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;/p&gt;</pre>
+            <div class="stack">
+                <p class="small"><span data-l="ru">Впишите в заголовки текст — получится оглавление:</span><span data-l="tm">Sözbaşylara tekst ýazyň — mazmun sanawy emele geler:</span><span data-l="tr">Başlıklara metni yazın — içindekiler tablosu oluşur:</span><span data-l="en">Fill in the headings — you get a table of contents:</span></p>
+                <ul class="outline">
+                    <li><span class="lv">h1</span><span data-l="ru">Удивительные факты о космосе</span><span data-l="tm">Kosmos barada täsin maglumatlar</span><span data-l="tr">Uzay hakkında şaşırtıcı gerçekler</span><span data-l="en">Amazing facts about space</span></li>
+                    <li class="l2"><span class="lv">h2</span><span data-l="ru">Солнечная система</span><span data-l="tm">Gün ulgamy</span><span data-l="tr">Güneş Sistemi</span><span data-l="en">The Solar System</span></li>
+                    <li class="l3"><span class="lv">h3</span><span data-l="ru">Интересные числа</span><span data-l="tm">Gyzykly sanlar</span><span data-l="tr">İlginç sayılar</span><span data-l="en">Interesting numbers</span></li>
+                    <li class="l3"><span class="lv">h3</span><span data-l="ru">Плутон</span><span data-l="tm">Pluton</span><span data-l="tr">Plüton</span><span data-l="en">Pluto</span></li>
+                    <li class="l2"><span class="lv">h2</span><span data-l="ru">Чёрные дыры</span><span data-l="tm">Gara deşikler</span><span data-l="tr">Kara delikler</span><span data-l="en">Black holes</span></li>
+                </ul>
+                <p class="small muted"><span data-l="ru">Отступы здесь — только в оглавлении. В коде заголовки стоят рядом, без отступов.</span><span data-l="tm">Bu ýerdäki aralyklar diňe mazmun sanawynda. Kodda sözbaşylar ýanaşyk, aralyksyz durýar.</span><span data-l="tr">Buradaki girintiler sadece içindekiler tablosunda. Kodda başlıklar yan yana, girintisiz durur.</span><span data-l="en">The indents are only in this table of contents. In the code the headings sit side by side, with no indentation.</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 3 из 5</span><span data-l="tm">5 ädimiň 3-njisi</span><span data-l="tr">Adım 3 / 5</span><span data-l="en">Step 3 of 5</span></div>
+        <h2><span data-l="ru">Абзацы и переносы — свои слова или наши</span><span data-l="tm">Abzaslar we setir geçirmeler — öz sözleriňiz ýa-da biziňkiler</span><span data-l="tr">Paragraflar ve satır sonları — kendi sözleriniz ya da bizimkiler</span><span data-l="en">Paragraphs and line breaks — your words or ours</span></h2>
+        <pre data-lang="html" class="xs" data-l="ru">
+&lt;h1&gt;Удивительные факты о космосе&lt;/h1&gt;
+&lt;p&gt;Космос полон загадок. Вот несколько фактов, которые поражают воображение.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Солнечная система&lt;/h2&gt;
+&lt;p&gt;Это Солнце и 8 планет вокруг него. На Марсе есть лёд из воды — H2O.&lt;/p&gt;
+&lt;h3&gt;Интересные числа&lt;/h3&gt;
+&lt;p&gt;От Земли до Солнца — 149,6 млн км.&lt;br&gt;
+Свет проходит этот путь примерно за 8 минут 20 секунд.&lt;br&gt;
+Масса Солнца — около 2 × 1030 кг.&lt;/p&gt;
+&lt;h3&gt;Плутон&lt;/h3&gt;
+&lt;p&gt;Плутон — девятая планета карликовая планета: так решили астрономы в 2006 году.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Чёрные дыры&lt;/h2&gt;
+&lt;p&gt;Это место, где притяжение такое сильное, что даже свет не может вырваться.&lt;/p&gt;
+&lt;p&gt;Автор: Ваше имя · Числа округлены&lt;/p&gt;</pre>
+        <pre data-lang="html" class="xs" data-l="tm">
+&lt;h1&gt;Kosmos barada täsin maglumatlar&lt;/h1&gt;
+&lt;p&gt;Kosmos syrlardan doly. Ine, adamy haýran galdyrýan käbir maglumatlar.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Gün ulgamy&lt;/h2&gt;
+&lt;p&gt;Bu Gün we onuň daşynda aýlanýan 8 planeta. Marsda suw buzy bar — H2O.&lt;/p&gt;
+&lt;h3&gt;Gyzykly sanlar&lt;/h3&gt;
+&lt;p&gt;Ýerden Güne çenli — 149,6 mln km.&lt;br&gt;
+Ýagtylyk bu ýoly takmynan 8 minut 20 sekuntda geçýär.&lt;br&gt;
+Günüň massasy — takmynan 2 × 1030 kg.&lt;/p&gt;
+&lt;h3&gt;Pluton&lt;/h3&gt;
+&lt;p&gt;Pluton — dokuzynjy planeta jüjeje planeta: muny astronomlar 2006-njy ýylda karar etdiler.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Gara deşikler&lt;/h2&gt;
+&lt;p&gt;Bu dartyş güýji şeýle bir güýçli ýer welin, hatda ýagtylyk hem ondan çykyp bilmeýär.&lt;/p&gt;
+&lt;p&gt;Awtor: Adyňyz · Sanlar tegeleklenen&lt;/p&gt;</pre>
+        <pre data-lang="html" class="xs" data-l="tr">
+&lt;h1&gt;Uzay hakkında şaşırtıcı gerçekler&lt;/h1&gt;
+&lt;p&gt;Uzay gizemlerle dolu. İşte hayal gücünü zorlayan birkaç gerçek.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Güneş Sistemi&lt;/h2&gt;
+&lt;p&gt;Güneş ve etrafındaki 8 gezegen. Mars'ta su buzu var: H2O.&lt;/p&gt;
+&lt;h3&gt;İlginç sayılar&lt;/h3&gt;
+&lt;p&gt;Dünya'dan Güneş'e: 149,6 milyon km.&lt;br&gt;
+Işık bu yolu yaklaşık 8 dakika 20 saniyede alır.&lt;br&gt;
+Güneş'in kütlesi yaklaşık 2 × 1030 kg.&lt;/p&gt;
+&lt;h3&gt;Plüton&lt;/h3&gt;
+&lt;p&gt;Plüton dokuzuncu gezegen cüce gezegen: gökbilimciler 2006'da böyle karar verdi.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Kara delikler&lt;/h2&gt;
+&lt;p&gt;Çekim gücünün o kadar güçlü olduğu bir yer ki ışık bile kaçamaz.&lt;/p&gt;
+&lt;p&gt;Yazar: Adınız · Sayılar yuvarlanmıştır&lt;/p&gt;</pre>
+        <pre data-lang="html" class="xs" data-l="en">
+&lt;h1&gt;Amazing facts about space&lt;/h1&gt;
+&lt;p&gt;Space is full of mysteries. Here are a few facts that boggle the mind.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;The Solar System&lt;/h2&gt;
+&lt;p&gt;The Sun and the 8 planets around it. Mars has water ice: H2O.&lt;/p&gt;
+&lt;h3&gt;Interesting numbers&lt;/h3&gt;
+&lt;p&gt;From Earth to the Sun: 149.6 million km.&lt;br&gt;
+Light covers that distance in about 8 minutes 20 seconds.&lt;br&gt;
+The Sun's mass is about 2 × 1030 kg.&lt;/p&gt;
+&lt;h3&gt;Pluto&lt;/h3&gt;
+&lt;p&gt;Pluto is the ninth planet a dwarf planet: astronomers decided so in 2006.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Black holes&lt;/h2&gt;
+&lt;p&gt;A place where gravity is so strong that even light can't escape.&lt;/p&gt;
+&lt;p&gt;Author: Your name · Numbers are rounded&lt;/p&gt;</pre>
+        <p class="small muted"><span data-l="ru"><code>H2O</code>, <code>1030</code> и две «планеты» про Плутон пока выглядят странно — исправим в шаге 4. Длинные абзацы Prettier сам разобьёт на строки при <kbd>Ctrl</kbd>+<kbd>S</kbd>.</span><span data-l="tm"><code>H2O</code>, <code>1030</code> we Pluton barada iki «planeta» häzirlikçe geň görünýär — 4-nji ädimde düzederis. Uzyn abzaslary Prettier <kbd>Ctrl</kbd>+<kbd>S</kbd>-de özi setirlere böler.</span><span data-l="tr"><code>H2O</code>, <code>1030</code> ve Plüton'daki iki «gezegen» şimdilik tuhaf görünüyor — 4. adımda düzelteceğiz. Uzun paragrafları Prettier <kbd>Ctrl</kbd>+<kbd>S</kbd>'de kendisi satırlara böler.</span><span data-l="en"><code>H2O</code>, <code>1030</code> and the two «planets» for Pluto look odd for now — we'll fix them in step 4. Prettier will split long paragraphs into lines on <kbd>Ctrl</kbd>+<kbd>S</kbd>.</span></p>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 4 из 5</span><span data-l="tm">5 ädimiň 4-njisi</span><span data-l="tr">Adım 4 / 5</span><span data-l="en">Step 4 of 5</span></div>
+        <h2><span data-l="ru">Выделяем главное</span><span data-l="tm">Esasy zady belleýäris</span><span data-l="tr">Önemli olanı vurguluyoruz</span><span data-l="en">Emphasising what matters</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Что выделить</span><span data-l="tm">Nämäni bellemeli</span><span data-l="tr">Neyi vurgulamalı</span><span data-l="en">What to mark</span></th><th><span data-l="ru">Тег</span><span data-l="tm">Teg</span><span data-l="tr">Etiket</span><span data-l="en">Tag</span></th><th><span data-l="ru">Почему</span><span data-l="tm">Näme üçin</span><span data-l="tr">Neden</span><span data-l="en">Why</span></th></tr>
+            <tr><td><span data-l="ru">«поражают воображение», «8 планет», «149,6 млн км»</span><span data-l="tm">«haýran galdyrýan», «8 planeta», «149,6 mln km»</span><span data-l="tr">«hayal gücünü zorlayan», «8 gezegen», «149,6 milyon km»</span><span data-l="en">«boggle the mind», «8 planets», «149.6 million km»</span></td><td><code>&lt;strong&gt;</code></td><td><span data-l="ru">самое важное</span><span data-l="tm">iň möhümi</span><span data-l="tr">en önemlisi</span><span data-l="en">the most important</span></td></tr>
+            <tr><td><span data-l="ru">«даже свет»</span><span data-l="tm">«hatda ýagtylyk»</span><span data-l="tr">«ışık bile»</span><span data-l="en">«even light»</span></td><td><code>&lt;em&gt;</code></td><td><span data-l="ru">ударение</span><span data-l="tm">basym</span><span data-l="tr">vurgu</span><span data-l="en">stress</span></td></tr>
+            <tr><td><span data-l="ru">«девятая планета»</span><span data-l="tm">«dokuzynjy planeta»</span><span data-l="tr">«dokuzuncu gezegen»</span><span data-l="en">«the ninth planet»</span></td><td><code>&lt;s&gt;</code></td><td><span data-l="ru">уже неверно</span><span data-l="tm">eýýäm dogry däl</span><span data-l="tr">artık doğru değil</span><span data-l="en">no longer true</span></td></tr>
+            <tr><td><span data-l="ru">«карликовая планета»</span><span data-l="tm">«jüjeje planeta»</span><span data-l="tr">«cüce gezegen»</span><span data-l="en">«a dwarf planet»</span></td><td><code>&lt;mark&gt;</code></td><td><span data-l="ru">отмечено для читателя</span><span data-l="tm">okyjy üçin bellenen</span><span data-l="tr">okur için işaretlendi</span><span data-l="en">highlighted for the reader</span></td></tr>
+            <tr><td><span data-l="ru">«2» в H2O · «30» в 1030</span><span data-l="tm">H2O-daky «2» · 1030-daky «30»</span><span data-l="tr">H2O'daki «2» · 1030'daki «30»</span><span data-l="en">«2» in H2O · «30» in 1030</span></td><td><code>&lt;sub&gt;</code> · <code>&lt;sup&gt;</code></td><td>H<sub>2</sub>O · 10<sup>30</sup></td></tr>
+            <tr><td><span data-l="ru">строка «Автор…»</span><span data-l="tm">«Awtor…» setiri</span><span data-l="tr">«Yazar…» satırı</span><span data-l="en">the «Author…» line</span></td><td><code>&lt;small&gt;</code></td><td><span data-l="ru">мелкая пометка</span><span data-l="tm">ownuk bellik</span><span data-l="tr">küçük not</span><span data-l="en">small print</span></td></tr>
+            <tr><td><span data-l="ru">перед каждым <code>&lt;h2&gt;</code></span><span data-l="tm">her <code>&lt;h2&gt;</code>-den öň</span><span data-l="tr">her <code>&lt;h2&gt;</code>'den önce</span><span data-l="en">before each <code>&lt;h2&gt;</code></span></td><td><code>&lt;!-- --&gt;</code></td><td><span data-l="ru">подписать раздел</span><span data-l="tm">bölüme at goýmak</span><span data-l="tr">bölümü etiketlemek</span><span data-l="en">label the section</span></td></tr>
+        </table>
+        <pre data-lang="html" class="xs" data-l="ru">&lt;p&gt;Плутон — &lt;s&gt;девятая планета&lt;/s&gt; &lt;mark&gt;карликовая планета&lt;/mark&gt;: так решили астрономы в 2006 году.&lt;/p&gt;</pre>
+        <pre data-lang="html" class="xs" data-l="tm">&lt;p&gt;Pluton — &lt;s&gt;dokuzynjy planeta&lt;/s&gt; &lt;mark&gt;jüjeje planeta&lt;/mark&gt;: muny astronomlar 2006-njy ýylda karar etdiler.&lt;/p&gt;</pre>
+        <pre data-lang="html" class="xs" data-l="tr">&lt;p&gt;Plüton &lt;s&gt;dokuzuncu gezegen&lt;/s&gt; &lt;mark&gt;cüce gezegen&lt;/mark&gt;: gökbilimciler 2006'da böyle karar verdi.&lt;/p&gt;</pre>
+        <pre data-lang="html" class="xs" data-l="en">&lt;p&gt;Pluto is &lt;s&gt;the ninth planet&lt;/s&gt; &lt;mark&gt;a dwarf planet&lt;/mark&gt;: astronomers decided so in 2006.&lt;/p&gt;</pre>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Результат</span><span data-l="tm">Netije</span><span data-l="tr">Sonuç</span><span data-l="en">Result</span></div>
+        <h2><span data-l="ru">Вот что должно получиться</span><span data-l="tm">Ine, şeýle bolmaly</span><span data-l="tr">Ortaya çıkması gereken bu</span><span data-l="en">This is what you should get</span></h2>
+        <div class="browser">
+            <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="tab"><span data-l="ru">Удивительные факты о космосе</span><span data-l="tm">Kosmos barada täsin maglumatlar</span><span data-l="tr">Uzay hakkında şaşırtıcı gerçekler</span><span data-l="en">Amazing facts about space</span></span><span class="addr">127.0.0.1:5500/index.html</span></div>
+            <div class="page raw" style="zoom:.86;" data-l="ru">
+                <h1>Удивительные факты о космосе</h1>
+                <p>Космос полон загадок. Вот несколько фактов, которые <strong>поражают воображение</strong>.</p>
+                <hr>
+                <h2>Солнечная система</h2>
+                <p>Это Солнце и <strong>8 планет</strong> вокруг него. На Марсе есть лёд из воды — H<sub>2</sub>O.</p>
+                <h3>Интересные числа</h3>
+                <p>От Земли до Солнца — <strong>149,6 млн км</strong>.<br>Свет проходит этот путь примерно за 8 минут 20 секунд.<br>Масса Солнца — около 2 × 10<sup>30</sup> кг.</p>
+                <h3>Плутон</h3>
+                <p>Плутон — <s>девятая планета</s> <mark>карликовая планета</mark>: так решили астрономы в 2006 году.</p>
+                <hr>
+                <h2>Чёрные дыры</h2>
+                <p>Это место, где притяжение такое сильное, что <em>даже свет</em> не может вырваться.</p>
+                <p><small>Автор: Ваше имя · Числа округлены</small></p>
+            </div>
+            <div class="page raw" style="zoom:.86;" data-l="tm">
+                <h1>Kosmos barada täsin maglumatlar</h1>
+                <p>Kosmos syrlardan doly. Ine, adamy <strong>haýran galdyrýan</strong> käbir maglumatlar.</p>
+                <hr>
+                <h2>Gün ulgamy</h2>
+                <p>Bu Gün we onuň daşynda aýlanýan <strong>8 planeta</strong>. Marsda suw buzy bar — H<sub>2</sub>O.</p>
+                <h3>Gyzykly sanlar</h3>
+                <p>Ýerden Güne çenli — <strong>149,6 mln km</strong>.<br>Ýagtylyk bu ýoly takmynan 8 minut 20 sekuntda geçýär.<br>Günüň massasy — takmynan 2 × 10<sup>30</sup> kg.</p>
+                <h3>Pluton</h3>
+                <p>Pluton — <s>dokuzynjy planeta</s> <mark>jüjeje planeta</mark>: muny astronomlar 2006-njy ýylda karar etdiler.</p>
+                <hr>
+                <h2>Gara deşikler</h2>
+                <p>Bu dartyş güýji şeýle bir güýçli ýer welin, <em>hatda ýagtylyk</em> hem ondan çykyp bilmeýär.</p>
+                <p><small>Awtor: Adyňyz · Sanlar tegeleklenen</small></p>
+            </div>
+            <div class="page raw" style="zoom:.86;" data-l="tr">
+                <h1>Uzay hakkında şaşırtıcı gerçekler</h1>
+                <p>Uzay gizemlerle dolu. İşte <strong>hayal gücünü zorlayan</strong> birkaç gerçek.</p>
+                <hr>
+                <h2>Güneş Sistemi</h2>
+                <p>Güneş ve etrafındaki <strong>8 gezegen</strong>. Mars'ta su buzu var: H<sub>2</sub>O.</p>
+                <h3>İlginç sayılar</h3>
+                <p>Dünya'dan Güneş'e: <strong>149,6 milyon km</strong>.<br>Işık bu yolu yaklaşık 8 dakika 20 saniyede alır.<br>Güneş'in kütlesi yaklaşık 2 × 10<sup>30</sup> kg.</p>
+                <h3>Plüton</h3>
+                <p>Plüton <s>dokuzuncu gezegen</s> <mark>cüce gezegen</mark>: gökbilimciler 2006'da böyle karar verdi.</p>
+                <hr>
+                <h2>Kara delikler</h2>
+                <p>Çekim gücünün o kadar güçlü olduğu bir yer ki <em>ışık bile</em> kaçamaz.</p>
+                <p><small>Yazar: Adınız · Sayılar yuvarlanmıştır</small></p>
+            </div>
+            <div class="page raw" style="zoom:.86;" data-l="en">
+                <h1>Amazing facts about space</h1>
+                <p>Space is full of mysteries. Here are a few facts that <strong>boggle the mind</strong>.</p>
+                <hr>
+                <h2>The Solar System</h2>
+                <p>The Sun and the <strong>8 planets</strong> around it. Mars has water ice: H<sub>2</sub>O.</p>
+                <h3>Interesting numbers</h3>
+                <p>From Earth to the Sun: <strong>149.6 million km</strong>.<br>Light covers that distance in about 8 minutes 20 seconds.<br>The Sun's mass is about 2 × 10<sup>30</sup> kg.</p>
+                <h3>Pluto</h3>
+                <p>Pluto is <s>the ninth planet</s> <mark>a dwarf planet</mark>: astronomers decided so in 2006.</p>
+                <hr>
+                <h2>Black holes</h2>
+                <p>A place where gravity is so strong that <em>even light</em> can't escape.</p>
+                <p><small>Author: Your name · Numbers are rounded</small></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шаг 5 из 5</span><span data-l="tm">5 ädimiň 5-njisi</span><span data-l="tr">Adım 5 / 5</span><span data-l="en">Step 5 of 5</span></div>
+        <h2><span data-l="ru">Проверяем себя, как профессионал</span><span data-l="tm">Özümizi hünärmen ýaly barlaýarys</span><span data-l="tr">Kendimizi bir profesyonel gibi kontrol ediyoruz</span><span data-l="en">Check your work like a pro</span></h2>
+        <ol class="chain">
+            <li><span><kbd>Ctrl</kbd>+<kbd>S</kbd> — <span data-l="ru">код выровнялся? Если нет — ищите ошибку в тегах (<b>View → Output → Prettier</b>).</span><span data-l="tm">kod tertiplendimi? Ýok bolsa — teglerde ýalňyşlyk gözläň (<b>View → Output → Prettier</b>).</span><span data-l="tr">kod düzenlendi mi? Düzenlenmediyse etiketlerde hata arayın (<b>View → Output → Prettier</b>).</span><span data-l="en">did the code get tidied? If not, look for a tag mistake (<b>View → Output → Prettier</b>).</span></span></li>
+            <li><span>Elements — <span data-l="ru">дерево как задумано, ничего не «уехало» внутрь чужого тега.</span><span data-l="tm">agaç meýilleşdirilişi ýaly, hiç zat başga tegiň içine «süýşmedi».</span><span data-l="tr">ağaç planlandığı gibi, hiçbir şey başka bir etiketin içine «kaymadı».</span><span data-l="en">the tree is as planned, nothing «slid» inside another tag.</span></span></li>
+            <li><span><span data-l="ru">Заголовки по порядку: один <code>h1</code>, после <code>h2</code> — <code>h3</code>.</span><span data-l="tm">Sözbaşylar tertip bilen: bir <code>h1</code>, <code>h2</code>-den soň — <code>h3</code>.</span><span data-l="tr">Başlıklar sırayla: bir <code>h1</code>, <code>h2</code>'den sonra <code>h3</code>.</span><span data-l="en">Headings in order: one <code>h1</code>, <code>h3</code> after <code>h2</code>.</span></span></li>
+            <li><span>Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code></span></li>
+            <li><span><kbd>Ctrl</kbd>+<kbd>U</kbd> — <span data-l="ru">комментарии видны в исходном коде, на странице их нет.</span><span data-l="tm">teswirler çeşme kodunda görünýär, sahypada ýok.</span><span data-l="tr">yorumlar kaynak kodunda görünür, sayfada yoktur.</span><span data-l="en">comments show in the source, not on the page.</span></span></li>
+            <li><span><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> — <span data-l="ru">на телефоне текст читается без увеличения.</span><span data-l="tm">telefonda tekst ulaltman okalýar.</span><span data-l="tr">telefonda metin büyütmeden okunur.</span><span data-l="en">on a phone the text is readable without zooming.</span></span></li>
+        </ol>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Своя статья</span><span data-l="tm">Öz makalaňyz</span><span data-l="tr">Kendi makaleniz</span><span data-l="en">Your own article</span></div>
+        <h2><span data-l="ru">Теперь — статья на вашу тему</span><span data-l="tm">Indi — siziň temaňyza makala</span><span data-l="tr">Şimdi kendi konunuzda bir makale</span><span data-l="en">Now — an article on your own topic</span></h2>
+        <div class="box try">
+            <span data-l="ru">Скопируйте папку как <code>my-topic</code> и замените текст своим. Темы: спорт, музыка, игры, кухня, родной город…</span><span data-l="tm">Bukjany <code>my-topic</code> edip göçüriň we teksti özüňkä çalyşyň. Temalar: sport, aýdym-saz, oýunlar, aşhana, dogduk şäheriňiz…</span><span data-l="tr">Klasörü <code>my-topic</code> olarak kopyalayın ve metni kendinizinkiyle değiştirin. Konular: spor, müzik, oyunlar, mutfak, memleketiniz…</span><span data-l="en">Copy the folder as <code>my-topic</code> and replace the text with your own. Topics: sport, music, games, food, your home town…</span>
+            <ul>
+                <li><span data-l="ru">один <code>h1</code> и два раздела <code>h2</code>, в одном из них — два <code>h3</code>;</span><span data-l="tm">bir <code>h1</code> we iki <code>h2</code> bölümi, olaryň birinde — iki <code>h3</code>;</span><span data-l="tr">bir <code>h1</code> ve iki <code>h2</code> bölümü, birinde iki <code>h3</code>;</span><span data-l="en">one <code>h1</code> and two <code>h2</code> sections, one of them with two <code>h3</code>;</span></li>
+                <li><span data-l="ru">хотя бы один <code>&lt;br&gt;</code> и одна линия <code>&lt;hr&gt;</code>;</span><span data-l="tm">iň bolmanda bir <code>&lt;br&gt;</code> we bir <code>&lt;hr&gt;</code> çyzygy;</span><span data-l="tr">en az bir <code>&lt;br&gt;</code> ve bir <code>&lt;hr&gt;</code> çizgisi;</span><span data-l="en">at least one <code>&lt;br&gt;</code> and one <code>&lt;hr&gt;</code> line;</span></li>
+                <li><span data-l="ru">каждый тег выделения хотя бы по разу: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code> или <code>sup</code>;</span><span data-l="tm">bellemek üçin her teg iň bolmanda bir gezek: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code> ýa-da <code>sup</code>;</span><span data-l="tr">her vurgulama etiketi en az bir kez: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code> ya da <code>sup</code>;</span><span data-l="en">every emphasis tag at least once: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code> or <code>sup</code>;</span></li>
+                <li><span data-l="ru">комментарий перед каждым разделом и свой заголовок вкладки.</span><span data-l="tm">her bölümden öň teswir we goýmanyň öz ady.</span><span data-l="tr">her bölümden önce bir yorum ve kendi sekme başlığınız.</span><span data-l="en">a comment before each section and your own tab title.</span></li>
+            </ul>
+        </div>
+        <div class="box tip"><span data-l="ru">Сначала оглавление, потом текст: напишите все заголовки и посмотрите, читается ли статья по ним одним.</span><span data-l="tm">Ilki mazmun sanawy, soň tekst: ähli sözbaşylary ýazyň we makalanyň diňe olar boýunça okalýandygyna serediň.</span><span data-l="tr">Önce içindekiler, sonra metin: tüm başlıkları yazın ve makalenin sadece onlarla okunup okunmadığına bakın.</span><span data-l="en">Contents first, text second: write all the headings and see whether the article makes sense from them alone.</span></div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Кто успел — бонус</span><span data-l="tm">Kim ýetişse — bonus</span><span data-l="tr">Bitirenlere bonus</span><span data-l="en">Done early? Bonus</span></div>
+        <h2><span data-l="ru">★ Четыре опыта со своей страницей</span><span data-l="tm">★ Öz sahypaňyz bilen dört synag</span><span data-l="tr">★ Kendi sayfanızla dört deney</span><span data-l="en">★ Four experiments with your page</span></h2>
+        <div class="box try">
+            <ol>
+                <li><span data-l="ru">Уберите один <code>&lt;/strong&gt;</code>. Что стало жирным? Найдите в Elements, куда браузер добавил <code>&lt;strong&gt;</code>.</span><span data-l="tm">Bir <code>&lt;/strong&gt;</code>-y aýyryň. Näme goýy boldy? Brauzeriň <code>&lt;strong&gt;</code>-y nirä goşandygyny Elements-de tapyň.</span><span data-l="tr">Bir <code>&lt;/strong&gt;</code>'u silin. Ne kalın oldu? Tarayıcının <code>&lt;strong&gt;</code>'u nereye eklediğini Elements'te bulun.</span><span data-l="en">Remove one <code>&lt;/strong&gt;</code>. What turned bold? Find in Elements where the browser added <code>&lt;strong&gt;</code>.</span></li>
+                <li><span data-l="ru">Удалите <code>&lt;!DOCTYPE html&gt;</code> и проверьте <code>document.compatMode</code>. Потом верните строку.</span><span data-l="tm"><code>&lt;!DOCTYPE html&gt;</code>-i pozuň we <code>document.compatMode</code>-y barlaň. Soňra setiri yzyna goýuň.</span><span data-l="tr"><code>&lt;!DOCTYPE html&gt;</code>'i silin ve <code>document.compatMode</code>'u kontrol edin. Sonra satırı geri koyun.</span><span data-l="en">Delete <code>&lt;!DOCTYPE html&gt;</code> and check <code>document.compatMode</code>. Then put the line back.</span></li>
+                <li><span data-l="ru">Удалите строку <code>viewport</code> и посмотрите страницу в режиме устройства как на iPhone. Верните строку.</span><span data-l="tm"><code>viewport</code> setirini pozuň we sahypa enjam režiminde iPhone-daky ýaly serediň. Setiri yzyna goýuň.</span><span data-l="tr"><code>viewport</code> satırını silin ve sayfaya cihaz modunda iPhone'daki gibi bakın. Satırı geri koyun.</span><span data-l="en">Delete the <code>viewport</code> line and view the page in device mode as an iPhone. Put the line back.</span></li>
+                <li><span data-l="ru">Добавьте <code>h4</code>, <code>h5</code>, <code>h6</code> и сравните в Computed их <code>font-size</code> с абзацем.</span><span data-l="tm"><code>h4</code>, <code>h5</code>, <code>h6</code> goşuň we Computed-da olaryň <code>font-size</code>-yny abzas bilen deňeşdiriň.</span><span data-l="tr"><code>h4</code>, <code>h5</code>, <code>h6</code> ekleyin ve Computed'da <code>font-size</code> değerlerini paragrafla karşılaştırın.</span><span data-l="en">Add <code>h4</code>, <code>h5</code>, <code>h6</code> and compare their <code>font-size</code> with a paragraph in Computed.</span></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Найди ошибку</span><span data-l="tm">Ýalňyşy tap</span><span data-l="tr">Hatayı bul</span><span data-l="en">Find the bug</span></div>
+        <h2><span data-l="ru">🐞 Почему вся статья ниже стала жирной?</span><span data-l="tm">🐞 Näme üçin aşakdaky tutuş makala goýy boldy?</span><span data-l="tr">🐞 Neden alttaki bütün makale kalın oldu?</span><span data-l="en">🐞 Why did the whole article below turn bold?</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <pre data-lang="html" class="numbered sm" data-l="ru">
+&lt;h3&gt;Интересные числа&lt;/h3&gt;
+&lt;p&gt;От Земли до Солнца — &lt;strong&gt;149,6 млн км.&lt;br&gt;
+Свет летит до нас 8 минут 20 секунд.&lt;/p&gt;
+&lt;h3&gt;Плутон&lt;/h3&gt;
+&lt;p&gt;Плутон — карликовая планета.&lt;/p&gt;</pre>
+                <pre data-lang="html" class="numbered sm" data-l="tm">
+&lt;h3&gt;Gyzykly sanlar&lt;/h3&gt;
+&lt;p&gt;Ýerden Güne çenli — &lt;strong&gt;149,6 mln km.&lt;br&gt;
+Ýagtylyk 8 minut 20 sekuntda gelýär.&lt;/p&gt;
+&lt;h3&gt;Pluton&lt;/h3&gt;
+&lt;p&gt;Pluton — jüjeje planeta.&lt;/p&gt;</pre>
+                <pre data-lang="html" class="numbered sm" data-l="tr">
+&lt;h3&gt;İlginç sayılar&lt;/h3&gt;
+&lt;p&gt;Dünya'dan Güneş'e: &lt;strong&gt;149,6 milyon km.&lt;br&gt;
+Işık bize 8 dakika 20 saniyede gelir.&lt;/p&gt;
+&lt;h3&gt;Plüton&lt;/h3&gt;
+&lt;p&gt;Plüton bir cüce gezegendir.&lt;/p&gt;</pre>
+                <pre data-lang="html" class="numbered sm" data-l="en">
+&lt;h3&gt;Interesting numbers&lt;/h3&gt;
+&lt;p&gt;From Earth to the Sun: &lt;strong&gt;149.6 million km.&lt;br&gt;
+Light reaches us in 8 minutes 20 seconds.&lt;/p&gt;
+&lt;h3&gt;Pluto&lt;/h3&gt;
+&lt;p&gt;Pluto is a dwarf planet.&lt;/p&gt;</pre>
+                <div class="browser step"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page raw" data-l="ru"><h3>Интересные числа</h3><p>От Земли до Солнца — <b>149,6 млн км.<br>Свет летит до нас 8 минут 20 секунд.</b></p><h3>Плутон</h3><p><b>Плутон — карликовая планета.</b></p></div>
+                    <div class="page raw" data-l="tm"><h3>Gyzykly sanlar</h3><p>Ýerden Güne çenli — <b>149,6 mln km.<br>Ýagtylyk 8 minut 20 sekuntda gelýär.</b></p><h3>Pluton</h3><p><b>Pluton — jüjeje planeta.</b></p></div>
+                    <div class="page raw" data-l="tr"><h3>İlginç sayılar</h3><p>Dünya'dan Güneş'e: <b>149,6 milyon km.<br>Işık bize 8 dakika 20 saniyede gelir.</b></p><h3>Plüton</h3><p><b>Plüton bir cüce gezegendir.</b></p></div>
+                    <div class="page raw" data-l="en"><h3>Interesting numbers</h3><p>From Earth to the Sun: <b>149.6 million km.<br>Light reaches us in 8 minutes 20 seconds.</b></p><h3>Pluto</h3><p><b>Pluto is a dwarf planet.</b></p></div>
+                </div>
+            </div>
+            <div class="stack">
+                <div class="box mistake step" data-title-ru="Ошибка · строка 2" data-title-tm="Ýalňyş · 2-nji setir" data-title-tr="Hata · satır 2" data-title-en="Bug · line 2" data-title="Ошибка · строка 2"><span data-l="ru"><code>&lt;strong&gt;</code> открыли, но не закрыли. Браузер «тянет» его дальше: в Elements у каждого блока ниже появился свой <code>&lt;strong&gt;</code>.</span><span data-l="tm"><code>&lt;strong&gt;</code> açyldy, ýöne ýapylmady. Brauzer ony dowam etdirýär: Elements-de aşakdaky her blokda öz <code>&lt;strong&gt;</code>-y peýda boldy.</span><span data-l="tr"><code>&lt;strong&gt;</code> açıldı ama kapatılmadı. Tarayıcı onu devam ettirir: Elements'te alttaki her bloğun kendi <code>&lt;strong&gt;</code>'u belirdi.</span><span data-l="en"><code>&lt;strong&gt;</code> was opened but never closed. The browser carries it on: in Elements every block below got its own <code>&lt;strong&gt;</code>.</span></div>
+                <div class="box tip step"><span data-l="ru">Подсказка была заранее: в таком файле Prettier не выравнивает код при <kbd>Ctrl</kbd>+<kbd>S</kbd>. Исправление — <code>&lt;/strong&gt;</code> перед <code>&lt;br&gt;</code>.</span><span data-l="tm">Kömek öňünden bardy: beýle faýlda Prettier <kbd>Ctrl</kbd>+<kbd>S</kbd>-de kody tertiplemeýär. Düzediş — <code>&lt;br&gt;</code>-den öň <code>&lt;/strong&gt;</code>.</span><span data-l="tr">İpucu önceden vardı: böyle bir dosyada Prettier <kbd>Ctrl</kbd>+<kbd>S</kbd>'de kodu düzenlemez. Düzeltme: <code>&lt;br&gt;</code>'den önce <code>&lt;/strong&gt;</code>.</span><span data-l="en">There was a hint in advance: in a file like this, Prettier doesn't tidy the code on <kbd>Ctrl</kbd>+<kbd>S</kbd>. The fix: <code>&lt;/strong&gt;</code> before <code>&lt;br&gt;</code>.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Итоги занятия 3</span><span data-l="tm">3-nji sapagyň jemi</span><span data-l="tr">Ders 3 özeti</span><span data-l="en">Lesson 3 summary</span></div>
+        <h2><span data-l="ru">📋 Что мы сегодня узнали</span><span data-l="tm">📋 Şu gün nämeleri öwrendik</span><span data-l="tr">📋 Bugün neler öğrendik</span><span data-l="en">📋 What we learned today</span></h2>
+        <div class="cols">
+            <ul class="sum">
+                <li><span data-l="ru">Парные и одиночные теги; <code>&lt;br&gt;</code> = <code>&lt;br /&gt;</code>.</span><span data-l="tm">Jübüt we ýeke tegler; <code>&lt;br&gt;</code> = <code>&lt;br /&gt;</code>.</span><span data-l="tr">Çift ve tekil etiketler; <code>&lt;br&gt;</code> = <code>&lt;br /&gt;</code>.</span><span data-l="en">Paired and single tags; <code>&lt;br&gt;</code> = <code>&lt;br /&gt;</code>.</span></li>
+                <li><span data-l="ru">Атрибуты: <code>имя="значение"</code> в открывающем теге.</span><span data-l="tm">Atributlar: açyjy tegde <code>at="baha"</code>.</span><span data-l="tr">Öznitelikler: açılış etiketinde <code>ad="değer"</code>.</span><span data-l="en">Attributes: <code>name="value"</code> in the opening tag.</span></li>
+                <li><span data-l="ru">Вложенность: закрываем в обратном порядке; ошибки ищем в Elements и по Prettier.</span><span data-l="tm">Içine salmak: ters tertipde ýapýarys; ýalňyşlyklary Elements-de we Prettier arkaly gözleýäris.</span><span data-l="tr">İç içe yerleştirme: ters sırada kapatırız; hataları Elements'te ve Prettier ile ararız.</span><span data-l="en">Nesting: close in reverse order; look for mistakes in Elements and via Prettier.</span></li>
+                <li><span data-l="ru">Скелет: <code>DOCTYPE</code>, <code>html lang</code>, <code>head</code> (charset, viewport, title), <code>body</code>.</span><span data-l="tm">Karkas: <code>DOCTYPE</code>, <code>html lang</code>, <code>head</code> (charset, viewport, title), <code>body</code>.</span><span data-l="tr">İskelet: <code>DOCTYPE</code>, <code>html lang</code>, <code>head</code> (charset, viewport, title), <code>body</code>.</span><span data-l="en">Skeleton: <code>DOCTYPE</code>, <code>html lang</code>, <code>head</code> (charset, viewport, title), <code>body</code>.</span></li>
+            </ul>
+            <ul class="sum">
+                <li><span data-l="ru">Заголовки <code>h1</code>–<code>h6</code> — оглавление, а не размер.</span><span data-l="tm"><code>h1</code>–<code>h6</code> sözbaşylary — ölçeg däl-de, mazmun sanawy.</span><span data-l="tr"><code>h1</code>–<code>h6</code> başlıkları boyut değil, içindekiler tablosudur.</span><span data-l="en">Headings <code>h1</code>–<code>h6</code> are contents, not sizes.</span></li>
+                <li><span data-l="ru">Пробелы склеиваются: абзац — <code>&lt;p&gt;</code>, перенос — <code>&lt;br&gt;</code>, смена темы — <code>&lt;hr&gt;</code>.</span><span data-l="tm">Boşluklar birleşýär: abzas — <code>&lt;p&gt;</code>, setir geçirmek — <code>&lt;br&gt;</code>, temanyň çalyşmagy — <code>&lt;hr&gt;</code>.</span><span data-l="tr">Boşluklar birleşir: paragraf <code>&lt;p&gt;</code>, satır sonu <code>&lt;br&gt;</code>, konu değişimi <code>&lt;hr&gt;</code>.</span><span data-l="en">Spaces get squashed: paragraph — <code>&lt;p&gt;</code>, line break — <code>&lt;br&gt;</code>, change of topic — <code>&lt;hr&gt;</code>.</span></li>
+                <li><span data-l="ru">Выделение по смыслу: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>, <code>sup</code>.</span><span data-l="tm">Manysyna görä bellemek: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>, <code>sup</code>.</span><span data-l="tr">Anlama göre vurgulama: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>, <code>sup</code>.</span><span data-l="en">Emphasis by meaning: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>small</code>, <code>sub</code>, <code>sup</code>.</span></li>
+                <li><span data-l="ru">Комментарии <code>&lt;!-- --&gt;</code> видны в коде, но не на странице.</span><span data-l="tm"><code>&lt;!-- --&gt;</code> teswirleri kodda görünýär, sahypada görünmeýär.</span><span data-l="tr"><code>&lt;!-- --&gt;</code> yorumları kodda görünür, sayfada görünmez.</span><span data-l="en">Comments <code>&lt;!-- --&gt;</code> show in the code but not on the page.</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Десять вопросов по занятию 3</span><span data-l="tm">✅ 3-nji sapak boýunça on sorag</span><span data-l="tr">✅ Ders 3 için on soru</span><span data-l="en">✅ Ten questions on lesson 3</span></h2>
+        <ol class="quiz two">
+            <li><div class="q"><span data-l="ru">Чем одиночный тег отличается от парного?</span><span data-l="tm">Ýeke tegiň jübüt tegden tapawudy näme?</span><span data-l="tr">Tekil etiketin çift etiketten farkı ne?</span><span data-l="en">How is a single tag different from a paired one?</span></div><div class="ans step"><span data-l="ru">Нет содержимого и закрывающего тега.</span><span data-l="tm">Mazmuny we ýapyjy tegi ýok.</span><span data-l="tr">İçeriği ve kapanış etiketi yok.</span><span data-l="en">No content and no closing tag.</span></div></li>
+            <li><div class="q"><span data-l="ru">Где пишут атрибуты?</span><span data-l="tm">Atributlar nirede ýazylýar?</span><span data-l="tr">Öznitelikler nereye yazılır?</span><span data-l="en">Where do attributes go?</span></div><div class="ans step"><span data-l="ru">В открывающем теге.</span><span data-l="tm">Açyjy tegde.</span><span data-l="tr">Açılış etiketine.</span><span data-l="en">In the opening tag.</span></div></li>
+            <li><div class="q"><span data-l="ru">В каком порядке закрывают теги?</span><span data-l="tm">Tegler haýsy tertipde ýapylýar?</span><span data-l="tr">Etiketler hangi sırayla kapatılır?</span><span data-l="en">In what order are tags closed?</span></div><div class="ans step"><span data-l="ru">В обратном: последний открытый — первым.</span><span data-l="tm">Ters tertipde: iň soňky açylany — birinji.</span><span data-l="tr">Ters sırada: en son açılan ilk kapanır.</span><span data-l="en">In reverse: the last opened is closed first.</span></div></li>
+            <li><div class="q"><span data-l="ru">Зачем <code>&lt;!DOCTYPE html&gt;</code>?</span><span data-l="tm"><code>&lt;!DOCTYPE html&gt;</code> näme üçin gerek?</span><span data-l="tr"><code>&lt;!DOCTYPE html&gt;</code> ne işe yarar?</span><span data-l="en">What is <code>&lt;!DOCTYPE html&gt;</code> for?</span></div><div class="ans step"><span data-l="ru">Современный режим браузера.</span><span data-l="tm">Brauzeriň häzirki zaman tertibi üçin.</span><span data-l="tr">Tarayıcının modern modu için.</span><span data-l="en">The browser's modern mode.</span></div></li>
+            <li><div class="q"><span data-l="ru">Что лежит в <code>&lt;head&gt;</code>, а что в <code>&lt;body&gt;</code>?</span><span data-l="tm"><code>&lt;head&gt;</code>-de näme bar, <code>&lt;body&gt;</code>-de näme?</span><span data-l="tr"><code>&lt;head&gt;</code>'de ne var, <code>&lt;body&gt;</code>'de ne?</span><span data-l="en">What goes in <code>&lt;head&gt;</code>, what goes in <code>&lt;body&gt;</code>?</span></div><div class="ans step"><span data-l="ru">Для браузера / всё видимое.</span><span data-l="tm">Brauzer üçin / ähli görünýän zat.</span><span data-l="tr">Tarayıcı için / görünen her şey.</span><span data-l="en">For the browser / everything visible.</span></div></li>
+            <li><div class="q"><span data-l="ru">Зачем <code>&lt;meta name="viewport"&gt;</code>?</span><span data-l="tm"><code>&lt;meta name="viewport"&gt;</code> näme üçin?</span><span data-l="tr"><code>&lt;meta name="viewport"&gt;</code> ne işe yarar?</span><span data-l="en">What is <code>&lt;meta name="viewport"&gt;</code> for?</span></div><div class="ans step"><span data-l="ru">Ширина страницы под экран телефона.</span><span data-l="tm">Sahypanyň ini telefonyň ekranyna görä bolar ýaly.</span><span data-l="tr">Sayfa genişliğini telefon ekranına uydurmak.</span><span data-l="en">Page width that fits the phone screen.</span></div></li>
+            <li><div class="q"><span data-l="ru">Сколько <code>&lt;h1&gt;</code> обычно на странице?</span><span data-l="tm">Sahypada adatça näçe <code>&lt;h1&gt;</code> bolýar?</span><span data-l="tr">Bir sayfada genelde kaç <code>&lt;h1&gt;</code> olur?</span><span data-l="en">How many <code>&lt;h1&gt;</code> does a page usually have?</span></div><div class="ans step"><span data-l="ru">Один.</span><span data-l="tm">Bir sany.</span><span data-l="tr">Bir tane.</span><span data-l="en">One.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как перенести строку внутри абзаца?</span><span data-l="tm">Abzasyň içinde setiri nädip geçirmeli?</span><span data-l="tr">Paragraf içinde satır nasıl atlanır?</span><span data-l="en">How do you break a line inside a paragraph?</span></div><div class="ans step"><code>&lt;br&gt;</code></div></li>
+            <li><div class="q"><span data-l="ru">Как написать H₂O?</span><span data-l="tm">H₂O nädip ýazylýar?</span><span data-l="tr">H₂O nasıl yazılır?</span><span data-l="en">How do you write H₂O?</span></div><div class="ans step"><code>H&lt;sub&gt;2&lt;/sub&gt;O</code></div></li>
+            <li><div class="q"><span data-l="ru">Видит ли посетитель комментарий?</span><span data-l="tm">Gelýän adam teswiri görýärmi?</span><span data-l="tr">Ziyaretçi yorumu görür mü?</span><span data-l="en">Can a visitor see a comment?</span></div><div class="ans step"><span data-l="ru">На странице — нет, в Elements и <kbd>Ctrl</kbd>+<kbd>U</kbd> — да.</span><span data-l="tm">Sahypada — ýok, Elements-de we <kbd>Ctrl</kbd>+<kbd>U</kbd>-da — hawa.</span><span data-l="tr">Sayfada hayır, Elements'te ve <kbd>Ctrl</kbd>+<kbd>U</kbd>'da evet.</span><span data-l="en">Not on the page; yes in Elements and <kbd>Ctrl</kbd>+<kbd>U</kbd>.</span></div></li>
+        </ol>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>
