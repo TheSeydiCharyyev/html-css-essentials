@@ -3,260 +3,516 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Занятие 3 — Конспект ученика</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; color: #1e293b; background: #fff; padding: 40px 20px; }
-        .container { max-width: 800px; margin: 0 auto; }
-        h1 { font-size: 1.8rem; color: #0f172a; border-bottom: 3px solid #a855f7; padding-bottom: 10px; margin-bottom: 6px; }
-        h2 { font-size: 1.4rem; color: #7e22ce; margin: 36px 0 14px; padding: 8px 14px; background: #faf5ff; border-left: 4px solid #a855f7; border-radius: 0 6px 6px 0; }
-        h3 { font-size: 1.15rem; color: #1e3a5f; margin: 20px 0 10px; }
-        .subtitle { color: #64748b; margin-bottom: 6px; }
-        .date-line { color: #94a3b8; font-style: italic; margin-bottom: 24px; }
-        .key-point { background: #f0fdf4; border-left: 4px solid #22c55e; padding: 14px 18px; margin: 12px 0; border-radius: 0 6px 6px 0; }
-        .definition { background: #faf5ff; border: 1px solid #d8b4fe; padding: 14px 18px; border-radius: 8px; margin: 12px 0; }
-        .definition strong { color: #7e22ce; }
-        .diagram { background: #f8fafc; border: 2px solid #cbd5e1; padding: 16px; border-radius: 8px; font-family: 'Consolas', monospace; white-space: pre; line-height: 1.4; margin: 14px 0; overflow-x: auto; font-size: 0.82rem; }
-        pre { background: #1e293b; color: #e2e8f0; padding: 14px 18px; border-radius: 8px; overflow-x: auto; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6; margin: 12px 0; }
-        code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-family: 'Consolas', monospace; font-size: 0.9rem; }
-        pre code { background: none; padding: 0; }
-        table { width: 100%; border-collapse: collapse; margin: 14px 0; }
-        th, td { padding: 8px 12px; border: 1px solid #e2e8f0; text-align: left; }
-        th { background: #f1f5f9; font-weight: 600; }
-        ul, ol { margin: 8px 0 8px 24px; }
-        li { margin: 4px 0; }
-        hr { border: none; border-top: 2px solid #e2e8f0; margin: 30px 0; }
-        .remember { background: #fef2f2; border: 1px solid #fca5a5; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
-        .remember::before { content: '❗ Запомни:'; display: block; font-weight: 700; color: #dc2626; margin-bottom: 4px; }
-        .homework { background: #fdf4ff; border: 2px solid #d8b4fe; border-radius: 10px; padding: 18px; margin: 20px 0; }
-        .homework::before { content: '📚 ДОМАШНЕЕ ЗАДАНИЕ'; display: block; font-weight: 700; color: #7e22ce; margin-bottom: 8px; }
-        .note-box { background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
-        .note-box::before { content: '📝 Заметка:'; display: block; font-weight: 700; color: #a16207; margin-bottom: 4px; }
-    </style>
+    <title>Конспект — Занятие 3. Структура HTML-документа</title>
+    <link rel="stylesheet" href="../../css/notes.css">
 </head>
-<body>
-<div id="lesson-nav" style="position:sticky;top:0;z-index:999;background:#fff;border-bottom:1px solid #e2e8f0;padding:10px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:Inter,Segoe UI,sans-serif;font-size:0.85rem;"><a href="../../index.html" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#a855f7;font-weight:600;padding:6px 12px;border-radius:8px;background:#faf5ff;">&#8592; Главная</a><span style="color:#cbd5e1;">|</span><span style="color:#64748b;font-weight:500;">Занятие 3: Структура HTML-документа</span><span style="color:#cbd5e1;">|</span><a href="lecture-3.1.html" style="padding:6px 12px;border-radius:8px;text-decoration:none;color:#475569;font-weight:500;background:#f1f5f9;">&#128104;&#8205;&#127979; Лекция</a><span style="padding:6px 12px;border-radius:8px;background:#1e293b;color:#fff;font-weight:600;">&#128104;&#8205;&#127891; Конспект</span><a href="tasks.html" style="padding:6px 12px;border-radius:8px;text-decoration:none;color:#475569;font-weight:500;background:#f1f5f9;">&#128203; Задания</a></div>
-<div class="container">
+<body class="l-ru"
+      data-title-ru="Конспект — Занятие 3. Структура HTML-документа"
+      data-title-tm="Konspekt — Sapak 3. HTML resminamasynyň gurluşy"
+      data-title-tr="Ders notları — Ders 3. HTML belgesinin yapısı"
+      data-title-en="Notes — Lesson 3. HTML document structure">
 
-    <h1>📓 КОНСПЕКТ УЧЕНИКА</h1>
-    <p class="subtitle">Занятие 3: Структура HTML-документа</p>
-    <p class="date-line">Дата: _______________</p>
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 3 · Структура HTML-документа</span><span data-l="tm">Sapak 3 · HTML resminamasynyň gurluşy</span><span data-l="tr">Ders 3 · HTML belgesinin yapısı</span><span data-l="en">Lesson 3 · HTML document structure</span></span>
+    <span class="tb-label"><span data-l="ru">Лекция:</span><span data-l="tm">Leksiýa:</span><span data-l="tr">Anlatım:</span><span data-l="en">Lecture:</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-3.1.html">3.1</a>
+        <a href="lecture-3.2.html">3.2</a>
+        <a href="lecture-3.3.html">3.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html" class="on">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" onclick="window.print()">🖨 <span data-l="ru">Печать</span><span data-l="tm">Çap etmek</span><span data-l="tr">Yazdır</span><span data-l="en">Print</span></button>
+</header>
 
-    <hr>
+<main class="sheet">
 
-    <h2>📚 ТЕГИ</h2>
-
-    <div class="definition">
-        <strong>Тег</strong> — команда для браузера в угловых скобках <code>&lt; &gt;</code>.
+    <div class="doc-head">
+        <div class="kicker"><span data-l="ru">📓 Конспект · Занятие 3</span><span data-l="tm">📓 Konspekt · Sapak 3</span><span data-l="tr">📓 Ders notları · Ders 3</span><span data-l="en">📓 Notes · Lesson 3</span></div>
+        <h1><span data-l="ru">Структура HTML-документа</span><span data-l="tm">HTML resminamasynyň gurluşy</span><span data-l="tr">HTML belgesinin yapısı</span><span data-l="en">HTML document structure</span></h1>
+        <div class="fill"><span data-l="ru">Имя:</span><span data-l="tm">Ady:</span><span data-l="tr">Ad:</span><span data-l="en">Name:</span><span class="line"></span><span data-l="ru">Дата:</span><span data-l="tm">Senesi:</span><span data-l="tr">Tarih:</span><span data-l="en">Date:</span><span class="line"></span></div>
     </div>
+    <nav class="toc">
+        <span class="muted"><span data-l="ru">Перейти:</span><span data-l="tm">Geçmek:</span><span data-l="tr">Git:</span><span data-l="en">Go to:</span></span>
+        <a href="#u1">3.1 · <span data-l="ru">Документ</span><span data-l="tm">Resminama</span><span data-l="tr">Belge</span><span data-l="en">The document</span></a>
+        <a href="#u2">3.2 · <span data-l="ru">Текст</span><span data-l="tm">Tekst</span><span data-l="tr">Metin</span><span data-l="en">Text</span></a>
+        <a href="#u3">3.3 · <span data-l="ru">Практика</span><span data-l="tm">Amaly iş</span><span data-l="tr">Uygulama</span><span data-l="en">Practice</span></a>
+        <a href="#end"><span data-l="ru">Словарик</span><span data-l="tm">Sözlük</span><span data-l="tr">Sözlük</span><span data-l="en">Glossary</span></a>
+    </nav>
 
-    <h3>Парные теги</h3>
-<pre><code>&lt;h1&gt;Содержимое&lt;/h1&gt;
- ↑ открывающий    ↑ закрывающий (с /)</code></pre>
+    <!-- ============ УРОК 3.1 ============ -->
+    <section class="lesson" id="u1">
+        <div class="lesson-head">
+            <div class="lesson-num">3.1</div>
+            <div><h2><span data-l="ru">Как устроен HTML-документ</span><span data-l="tm">HTML resminamasy nähili gurlan</span><span data-l="tr">Bir HTML belgesi nasıl kurulur</span><span data-l="en">How an HTML document is built</span></h2><div class="sub"><span data-l="ru">Теги · атрибуты · вложенность · скелет страницы</span><span data-l="tm">Tegler · atributlar · içine salmak · sahypanyň karkasy</span><span data-l="tr">Etiketler · öznitelikler · iç içe yerleştirme · sayfa iskeleti</span><span data-l="en">Tags · attributes · nesting · the page skeleton</span></div></div>
+        </div>
 
-    <h3>Одиночные теги (без закрывающего)</h3>
+        <h3><span data-l="ru">Парные и одиночные теги</span><span data-l="tm">Jübüt we ýeke tegler</span><span data-l="tr">Çift ve tekil etiketler</span><span data-l="en">Paired and single tags</span></h3>
+        <div class="def">
+            <div><span data-l="ru"><b>Парный тег</b> — открывающий + содержимое + закрывающий с косой чертой: <code>&lt;p&gt;Текст&lt;/p&gt;</code>. Как коробка с крышкой.</span><span data-l="tm"><b>Jübüt teg</b> — açyjy + mazmun + <b>/</b> çyzykly ýapyjy: <code>&lt;p&gt;Tekst&lt;/p&gt;</code>. Gapakly guty ýaly.</span><span data-l="tr"><b>Çift etiket</b> — açılış + içerik + <b>/</b> işaretli kapanış: <code>&lt;p&gt;Metin&lt;/p&gt;</code>. Kapaklı bir kutu gibi.</span><span data-l="en"><b>Paired tag</b> — opening tag + content + closing tag with a slash: <code>&lt;p&gt;Text&lt;/p&gt;</code>. Like a box with a lid.</span></div>
+            <div><span data-l="ru"><b>Одиночный тег</b> — содержимого нет, закрывать нечего: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code>. Как наклейка.</span><span data-l="tm"><b>Ýeke teg</b> — mazmuny ýok, ýapara zat ýok: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code>. Ýelmeşdirilýän bellik ýaly.</span><span data-l="tr"><b>Tekil etiket</b> — içeriği yok, kapatılacak bir şey yok: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code>. Bir etiket çıkartma gibi.</span><span data-l="en"><b>Single tag</b> — no content, nothing to close: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code>. Like a sticker.</span></div>
+        </div>
+        <div class="cols">
+            <div>
+                <p class="small"><span data-l="ru">С Format On Save Prettier дописывает к одиночным тегам <code> /</code>. Обе записи верны; на курсе пишем <code>&lt;br&gt;</code>.</span><span data-l="tm">Format On Save bilen Prettier ýeke teglere <code> /</code> goşýar. Iki ýazgy hem dogry; kursda <code>&lt;br&gt;</code> ýazýarys.</span><span data-l="tr">Format On Save ile Prettier tekil etiketlere <code> /</code> ekler. İki yazım da doğru; kursta <code>&lt;br&gt;</code> yazıyoruz.</span><span data-l="en">With Format On Save, Prettier adds <code> /</code> to single tags. Both forms are correct; in this course we write <code>&lt;br&gt;</code>.</span></p>
+                <div class="pairs">
+                    <span class="h"><span data-l="ru">Вы пишете</span><span data-l="tm">Siz ýazýarsyňyz</span><span data-l="tr">Siz yazarsınız</span><span data-l="en">You type</span></span><span></span><span class="h"><span data-l="ru">После Ctrl+S</span><span data-l="tm">Ctrl+S-den soň</span><span data-l="tr">Ctrl+S'den sonra</span><span data-l="en">After Ctrl+S</span></span>
+                    <code>&lt;br&gt;</code><span class="to">→</span><code>&lt;br /&gt;</code>
+                    <code>&lt;meta charset="UTF-8"&gt;</code><span class="to">→</span><code>&lt;meta charset="UTF-8" /&gt;</code>
+                </div>
+            </div>
+            <div class="box mistake"><span data-l="ru">«Закрыли» одиночный тег: <code>&lt;br&gt;&lt;/br&gt;</code> — Chrome читает <code>&lt;/br&gt;</code> как ещё один <code>&lt;br&gt;</code>, и появляется лишняя пустая строка. <code>&lt;/img&gt;</code> браузер просто выбрасывает. Сообщения об ошибке нет.</span><span data-l="tm">Ýeke tegi «ýapdyňyz»: <code>&lt;br&gt;&lt;/br&gt;</code> — Chrome <code>&lt;/br&gt;</code>-i ýene bir <code>&lt;br&gt;</code> hökmünde okaýar we artykmaç boş setir peýda bolýar. <code>&lt;/img&gt;</code>-i brauzer diňe taşlaýar. Ýalňyşlyk barada habar ýok.</span><span data-l="tr">Tekil etiketi «kapattınız»: <code>&lt;br&gt;&lt;/br&gt;</code> — Chrome <code>&lt;/br&gt;</code>'yi bir <code>&lt;br&gt;</code> daha sayar ve fazladan boş bir satır çıkar. <code>&lt;/img&gt;</code>'yi tarayıcı sadece atar. Hata mesajı yok.</span><span data-l="en">You «closed» a single tag: <code>&lt;br&gt;&lt;/br&gt;</code> — Chrome reads <code>&lt;/br&gt;</code> as one more <code>&lt;br&gt;</code>, so an extra empty line appears. The browser just throws <code>&lt;/img&gt;</code> away. No error message.</span></div>
+        </div>
 
-    <p><code>&lt;br&gt;</code> — перенос строки, <code>&lt;hr&gt;</code> — линия, <code>&lt;img&gt;</code> — картинка, <code>&lt;input&gt;</code> — поле ввода</p>
+        <h3><span data-l="ru">Атрибуты</span><span data-l="tm">Atributlar</span><span data-l="tr">Öznitelikler</span><span data-l="en">Attributes</span></h3>
+        <p data-l="ru"><b>Атрибут</b> — дополнительная информация о теге. Пишется в открывающем теге: <code>имя="значение"</code>.</p>
+        <p data-l="tm"><b>Atribut</b> — teg barada goşmaça maglumat. Açyjy tegde ýazylýar: <code>at="baha"</code>.</p>
+        <p data-l="tr"><b>Öznitelik</b> — etiket hakkında ek bilgi. Açılış etiketine yazılır: <code>ad="değer"</code>.</p>
+        <p data-l="en">An <b>attribute</b> is extra information about a tag. It goes in the opening tag: <code>name="value"</code>.</p>
+        <div class="rule" data-l="ru">&lt;<span class="r-sel">img</span> <span class="r-prop">src</span>=<span class="r-val">"cat.jpg"</span> <span class="r-prop">alt</span>=<span class="r-val">"Рыжий кот"</span>&gt;</div>
+        <div class="rule" data-l="tm">&lt;<span class="r-sel">img</span> <span class="r-prop">src</span>=<span class="r-val">"cat.jpg"</span> <span class="r-prop">alt</span>=<span class="r-val">"Sary pişik"</span>&gt;</div>
+        <div class="rule" data-l="tr">&lt;<span class="r-sel">img</span> <span class="r-prop">src</span>=<span class="r-val">"cat.jpg"</span> <span class="r-prop">alt</span>=<span class="r-val">"Turuncu kedi"</span>&gt;</div>
+        <div class="rule" data-l="en">&lt;<span class="r-sel">img</span> <span class="r-prop">src</span>=<span class="r-val">"cat.jpg"</span> <span class="r-prop">alt</span>=<span class="r-val">"Ginger cat"</span>&gt;</div>
+        <p class="small muted"><span data-l="ru"><code>img</code> — тег · <code>src</code>, <code>alt</code> — имена атрибутов · <code>"cat.jpg"</code> — значение в кавычках</span><span data-l="tm"><code>img</code> — teg · <code>src</code>, <code>alt</code> — atributlaryň atlary · <code>"cat.jpg"</code> — dyrnakdaky baha</span><span data-l="tr"><code>img</code> — etiket · <code>src</code>, <code>alt</code> — öznitelik adları · <code>"cat.jpg"</code> — tırnak içindeki değer</span><span data-l="en"><code>img</code> — the tag · <code>src</code>, <code>alt</code> — attribute names · <code>"cat.jpg"</code> — the value in quotes</span></p>
+        <div class="cols">
+            <table class="keys">
+                <tr><th><span data-l="ru">Атрибут</span><span data-l="tm">Atribut</span><span data-l="tr">Öznitelik</span><span data-l="en">Attribute</span></th><th><span data-l="ru">Что делает</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What it does</span></th></tr>
+                <tr><td><code>href</code> · <code>&lt;a&gt;</code></td><td><span data-l="ru">адрес ссылки</span><span data-l="tm">baglanyşygyň salgysy</span><span data-l="tr">bağlantının adresi</span><span data-l="en">the link's address</span></td></tr>
+                <tr><td><code>src</code> · <code>&lt;img&gt;</code></td><td><span data-l="ru">путь к файлу картинки</span><span data-l="tm">surat faýlyna ýol</span><span data-l="tr">resim dosyasının yolu</span><span data-l="en">the path to the image file</span></td></tr>
+                <tr><td><code>alt</code> · <code>&lt;img&gt;</code></td><td><span data-l="ru">описание картинки словами</span><span data-l="tm">suratyň sözler bilen düşündirilişi</span><span data-l="tr">resmin sözlü açıklaması</span><span data-l="en">a description of the image in words</span></td></tr>
+                <tr><td><code>class</code></td><td><span data-l="ru">имя для CSS (занятие 6)</span><span data-l="tm">CSS üçin at (6-njy sapak)</span><span data-l="tr">CSS için ad (6. ders)</span><span data-l="en">a name for CSS (lesson 6)</span></td></tr>
+                <tr><td><code>id</code></td><td><span data-l="ru">уникальное имя: одно на страницу</span><span data-l="tm">gaýtalanmaýan at: sahypada bir sany</span><span data-l="tr">benzersiz ad: sayfada bir tane</span><span data-l="en">a unique name: one per page</span></td></tr>
+                <tr><td><code>lang</code></td><td><span data-l="ru">язык текста: <code>ru</code>, <code>tk</code>, <code>tr</code>, <code>en</code></span><span data-l="tm">tekstiň dili: <code>ru</code>, <code>tk</code>, <code>tr</code>, <code>en</code></span><span data-l="tr">metnin dili: <code>ru</code>, <code>tk</code>, <code>tr</code>, <code>en</code></span><span data-l="en">the text's language: <code>ru</code>, <code>tk</code>, <code>tr</code>, <code>en</code></span></td></tr>
+            </table>
+            <div>
+                <ul>
+                    <li><span data-l="ru"><b>Правила:</b> только в открывающем теге; между атрибутами — пробел; порядок не важен.</span><span data-l="tm"><b>Düzgünler:</b> diňe açyjy tegde; atributlaryň arasynda — boşluk; tertibi möhüm däl.</span><span data-l="tr"><b>Kurallar:</b> sadece açılış etiketinde; öznitelikler arasında boşluk; sıra önemli değil.</span><span data-l="en"><b>Rules:</b> only in the opening tag; a space between attributes; the order doesn't matter.</span></li>
+                    <li><span data-l="ru"><b>Так принято:</b> без пробелов вокруг <code>=</code>, значение в двойных кавычках. Chrome поймёт и <code>href = 'page.html'</code>, но Prettier перепишет в <code>href="page.html"</code>.</span><span data-l="tm"><b>Şeýle kabul edilen:</b> <code>=</code> belgisiniň daşynda boşluk ýok, baha goşa dyrnakda. Chrome <code>href = 'page.html'</code>-i hem düşüner, ýöne Prettier ony <code>href="page.html"</code> edip täzeden ýazar.</span><span data-l="tr"><b>Gelenek:</b> <code>=</code> etrafında boşluk yok, değer çift tırnak içinde. Chrome <code>href = 'page.html'</code>'i de anlar, ama Prettier onu <code>href="page.html"</code> olarak yeniden yazar.</span><span data-l="en"><b>By convention:</b> no spaces around <code>=</code>, the value in double quotes. Chrome understands <code>href = 'page.html'</code> too, but Prettier rewrites it as <code>href="page.html"</code>.</span></li>
+                    <li><span data-l="ru">Без нужного атрибута тег не работает: <code>&lt;a&gt;</code> без <code>href</code> — чёрный текст, не кликается.</span><span data-l="tm">Gerekli atribut bolmasa, teg işlemeýär: <code>href</code>-siz <code>&lt;a&gt;</code> — gara tekst, oňa basyp bolmaýar.</span><span data-l="tr">Gerekli öznitelik olmadan etiket çalışmaz: <code>href</code> olmayan <code>&lt;a&gt;</code> siyah metindir, tıklanmaz.</span><span data-l="en">Without the attribute it needs, a tag doesn't work: an <code>&lt;a&gt;</code> without <code>href</code> is black text, not clickable.</span></li>
+                    <li><span data-l="ru"><code>alt</code> озвучивают программы чтения с экрана, и его видно, если картинка не загрузилась.</span><span data-l="tm"><code>alt</code>-y ekrandan okaýan programmalar sese öwürýär, surat ýüklenmese, ol görünýär.</span><span data-l="tr"><code>alt</code>'ı ekran okuyucular sesli okur; resim yüklenmezse görünür.</span><span data-l="en">Screen readers read <code>alt</code> aloud, and it shows if the image fails to load.</span></li>
+                </ul>
+            </div>
+        </div>
 
-    <div class="note-box">
-        Парный тег = коробка с крышкой (кладёшь содержимое, закрываешь).<br>
-        Одиночный тег = наклейка (просто есть, ничего внутрь не кладёшь).
-    </div>
+        <h3><span data-l="ru">Вложенность</span><span data-l="tm">Içine salmak</span><span data-l="tr">İç içe yerleştirme</span><span data-l="en">Nesting</span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm numbered" data-marks="2:a,3-4:b,5:a" data-l="ru">
+&lt;body&gt;
+  &lt;div class="card"&gt;
+    &lt;h2&gt;Кот Барсик&lt;/h2&gt;
+    &lt;p&gt;Любит спать на клавиатуре.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/body&gt;</pre>
+                <pre data-lang="html" class="sm numbered" data-marks="2:a,3-4:b,5:a" data-l="tm">
+&lt;body&gt;
+  &lt;div class="card"&gt;
+    &lt;h2&gt;Pişik Barsik&lt;/h2&gt;
+    &lt;p&gt;Klawiaturada ýatmagy halaýar.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/body&gt;</pre>
+                <pre data-lang="html" class="sm numbered" data-marks="2:a,3-4:b,5:a" data-l="tr">
+&lt;body&gt;
+  &lt;div class="card"&gt;
+    &lt;h2&gt;Kedi Pamuk&lt;/h2&gt;
+    &lt;p&gt;Klavyede uyumayı sever.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/body&gt;</pre>
+                <pre data-lang="html" class="sm numbered" data-marks="2:a,3-4:b,5:a" data-l="en">
+&lt;body&gt;
+  &lt;div class="card"&gt;
+    &lt;h2&gt;Whiskers the cat&lt;/h2&gt;
+    &lt;p&gt;Loves sleeping on the keyboard.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/body&gt;</pre>
+            </div>
+            <div>
+                <p class="small"><span data-l="ru"><code>div</code> — <b>родитель</b>: внутри него лежат <code>h2</code> и <code>p</code>, его <b>дочерние элементы</b>. Сам <code>div</code> — ребёнок <code>body</code>. Так получается дерево — его показывает Elements.</span><span data-l="tm"><code>div</code> — <b>ene element</b>: onuň içinde <code>h2</code> we <code>p</code> ýatyr, olar onuň <b>çaga elementleri</b>. <code>div</code>-iň özi <code>body</code>-niň çagasy. Şeýdip agaç emele gelýär — ony Elements görkezýär.</span><span data-l="tr"><code>div</code> <b>üst öğedir</b>: içinde <code>h2</code> ve <code>p</code>, yani <b>alt öğeleri</b> var. <code>div</code>'in kendisi <code>body</code>'nin alt öğesidir. Böylece bir ağaç oluşur — onu Elements gösterir.</span><span data-l="en"><code>div</code> is the <b>parent</b>: inside it are <code>h2</code> and <code>p</code>, its <b>children</b>. The <code>div</code> itself is a child of <code>body</code>. That makes a tree — the one Elements shows.</span></p>
+                <p class="small"><span data-l="ru">Отступ = уровень вложенности. Prettier ставит <b>2 пробела</b> на уровень. Браузеру отступы не нужны — они для людей.</span><span data-l="tm">Aralyk = içine salmagyň derejesi. Prettier her derejä <b>2 boşluk</b> goýýar. Brauzere aralyklar gerek däl — olar adamlar üçin.</span><span data-l="tr">Girinti = iç içelik seviyesi. Prettier her seviyeye <b>2 boşluk</b> koyar. Tarayıcının girintiye ihtiyacı yok — onlar insanlar için.</span><span data-l="en">Indent = nesting level. Prettier uses <b>2 spaces</b> per level. The browser doesn't need indentation — it's for people.</span></p>
+            </div>
+        </div>
+        <div class="box important"><span data-l="ru"><b>Золотое правило:</b> закрываем в обратном порядке — что открыли последним, закрываем первым. ✅ <code>&lt;p&gt;&lt;strong&gt;Важно&lt;/strong&gt;&lt;/p&gt;</code> ❌ <code>&lt;p&gt;&lt;strong&gt;Важно&lt;/p&gt;&lt;/strong&gt;</code></span><span data-l="tm"><b>Altyn düzgün:</b> ters tertipde ýapýarys — iň soňky açylany birinji ýapýarys. ✅ <code>&lt;p&gt;&lt;strong&gt;Möhüm&lt;/strong&gt;&lt;/p&gt;</code> ❌ <code>&lt;p&gt;&lt;strong&gt;Möhüm&lt;/p&gt;&lt;/strong&gt;</code></span><span data-l="tr"><b>Altın kural:</b> ters sırada kapatırız — en son açılanı ilk kapatırız. ✅ <code>&lt;p&gt;&lt;strong&gt;Önemli&lt;/strong&gt;&lt;/p&gt;</code> ❌ <code>&lt;p&gt;&lt;strong&gt;Önemli&lt;/p&gt;&lt;/strong&gt;</code></span><span data-l="en"><b>The golden rule:</b> close in reverse order — the last one opened is the first one closed. ✅ <code>&lt;p&gt;&lt;strong&gt;Important&lt;/strong&gt;&lt;/p&gt;</code> ❌ <code>&lt;p&gt;&lt;strong&gt;Important&lt;/p&gt;&lt;/strong&gt;</code></span></div>
+        <table>
+            <tr><th><span data-l="ru">Ошибка в тегах</span><span data-l="tm">Teglerdäki ýalňyşlyk</span><span data-l="tr">Etiket hatası</span><span data-l="en">Tag mistake</span></th><th><span data-l="ru">Что покажет браузер</span><span data-l="tm">Brauzer näme görkezer</span><span data-l="tr">Tarayıcı ne gösterir</span><span data-l="en">What the browser shows</span></th></tr>
+            <tr><td><span data-l="ru">Теги пересеклись</span><span data-l="tm">Tegler kesişdi</span><span data-l="tr">Etiketler kesişti</span><span data-l="en">Tags overlap</span></td><td><span data-l="ru">выглядит нормально: Chrome молча переставил теги</span><span data-l="tm">adaty görünýär: Chrome tegleri sessizje ýerbe-ýer etdi</span><span data-l="tr">normal görünür: Chrome etiketleri sessizce düzeltti</span><span data-l="en">looks fine: Chrome quietly rearranged the tags</span></td></tr>
+            <tr><td><span data-l="ru">Забыли <code>&lt;/strong&gt;</code></span><span data-l="tm"><code>&lt;/strong&gt;</code> unudyldy</span><span data-l="tr"><code>&lt;/strong&gt;</code> unutuldu</span><span data-l="en">Forgot <code>&lt;/strong&gt;</code></span></td><td><span data-l="ru">жирным становится всё ниже; в Elements у каждого блока свой <code>&lt;strong&gt;</code></span><span data-l="tm">aşakdaky hemme zat goýy bolýar; Elements-de her blokda öz <code>&lt;strong&gt;</code>-y bar</span><span data-l="tr">alttaki her şey kalın olur; Elements'te her bloğun kendi <code>&lt;strong&gt;</code>'u var</span><span data-l="en">everything below turns bold; in Elements every block gets its own <code>&lt;strong&gt;</code></span></td></tr>
+        </table>
+        <div class="box tip"><span data-l="ru">Браузер ошибок не показывает — он угадывает. Подсказка: если после <kbd>Ctrl</kbd>+<kbd>S</kbd> код не выровнялся, Prettier нашёл ошибку в тегах (текст — в <b>View → Output → Prettier</b>).</span><span data-l="tm">Brauzer ýalňyşlyklary görkezmeýär — ol çaklaýar. Kömek: <kbd>Ctrl</kbd>+<kbd>S</kbd>-den soň kod tertiplenmedik bolsa, Prettier teglerde ýalňyşlyk tapdy (teksti — <b>View → Output → Prettier</b>).</span><span data-l="tr">Tarayıcı hataları göstermez — tahmin eder. İpucu: <kbd>Ctrl</kbd>+<kbd>S</kbd>'den sonra kod düzenlenmediyse Prettier etiketlerde bir hata bulmuştur (metni: <b>View → Output → Prettier</b>).</span><span data-l="en">The browser doesn't show errors — it guesses. A hint: if the code isn't tidied after <kbd>Ctrl</kbd>+<kbd>S</kbd>, Prettier found a tag mistake (the text is in <b>View → Output → Prettier</b>).</span></div>
 
-    <hr>
+        <h3><span data-l="ru">Скелет страницы: что даёт <code>!</code> + Tab</span><span data-l="tm">Sahypanyň karkasy: <code>!</code> + Tab näme berýär</span><span data-l="tr">Sayfa iskeleti: <code>!</code> + Tab ne verir</span><span data-l="en">The page skeleton: what <code>!</code> + Tab gives you</span></h3>
+        <pre data-lang="html" class="sm numbered" data-marks="3-7:a,8-10:b">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
 
-    <h2>📚 АТРИБУТЫ</h2>
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p class="small"><span data-l="ru"><code style="background:#fef3c7;color:#1e1b2e;">head</code> — для браузера, на странице не видно (конверт письма). <code style="background:#dbeafe;color:#1e1b2e;">body</code> — всё, что видно (само письмо).</span><span data-l="tm"><code style="background:#fef3c7;color:#1e1b2e;">head</code> — brauzer üçin, sahypada görünmeýär (hatyň konwerti). <code style="background:#dbeafe;color:#1e1b2e;">body</code> — ähli görünýän zat (hatyň özi).</span><span data-l="tr"><code style="background:#fef3c7;color:#1e1b2e;">head</code> — tarayıcı için, sayfada görünmez (mektubun zarfı). <code style="background:#dbeafe;color:#1e1b2e;">body</code> — görünen her şey (mektubun kendisi).</span><span data-l="en"><code style="background:#fef3c7;color:#1e1b2e;">head</code> — for the browser, not visible on the page (the envelope). <code style="background:#dbeafe;color:#1e1b2e;">body</code> — everything you see (the letter itself).</span></p>
+        <table>
+            <tr><th><span data-l="ru">Строка</span><span data-l="tm">Setir</span><span data-l="tr">Satır</span><span data-l="en">Line</span></th><th><span data-l="ru">Зачем</span><span data-l="tm">Näme üçin</span><span data-l="tr">Ne işe yarar</span><span data-l="en">What for</span></th><th><span data-l="ru">Если убрать</span><span data-l="tm">Aýyrsaň</span><span data-l="tr">Silinirse</span><span data-l="en">If you remove it</span></th></tr>
+            <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td><span data-l="ru">современный режим браузера</span><span data-l="tm">brauzeriň häzirki zaman tertibi</span><span data-l="tr">tarayıcının modern modu</span><span data-l="en">the browser's modern mode</span></td><td><span data-l="ru">старый режим (quirks), часть CSS работает иначе. Проверка в Console: <code>document.compatMode</code> → <code>"BackCompat"</code> (с DOCTYPE — <code>"CSS1Compat"</code>)</span><span data-l="tm">köne tertip (quirks), CSS-iň bir bölegi başgaça işleýär. Console-da barlag: <code>document.compatMode</code> → <code>"BackCompat"</code> (DOCTYPE bilen — <code>"CSS1Compat"</code>)</span><span data-l="tr">eski mod (quirks), CSS'in bir kısmı farklı çalışır. Console'da kontrol: <code>document.compatMode</code> → <code>"BackCompat"</code> (DOCTYPE ile <code>"CSS1Compat"</code>)</span><span data-l="en">the old mode (quirks), some CSS works differently. Check in Console: <code>document.compatMode</code> → <code>"BackCompat"</code> (with DOCTYPE: <code>"CSS1Compat"</code>)</span></td></tr>
+            <tr><td><code>&lt;html&gt;</code> <code>&lt;head&gt;</code> <code>&lt;body&gt;</code></td><td><span data-l="ru">порядок в коде</span><span data-l="tm">kodda tertip</span><span data-l="tr">kodda düzen</span><span data-l="en">order in the code</span></td><td><span data-l="ru">браузер достроит их сам — видно в Elements</span><span data-l="tm">brauzer olary özi goşar — Elements-de görünýär</span><span data-l="tr">tarayıcı onları kendisi ekler — Elements'te görünür</span><span data-l="en">the browser adds them itself — you can see it in Elements</span></td></tr>
+            <tr><td><code>lang="…"</code></td><td><span data-l="ru">язык текста — поменяйте <code>en</code> на свой</span><span data-l="tm">tekstiň dili — <code>en</code>-i öz diliňize üýtgediň</span><span data-l="tr">metnin dili — <code>en</code>'i kendi dilinize çevirin</span><span data-l="en">the text's language — change <code>en</code> to yours</span></td><td>—</td></tr>
+            <tr><td><code>&lt;meta charset&gt;</code></td><td><span data-l="ru">кодировка UTF-8: буквы всех языков (ä, ň, ş, ğ, ж, щ)</span><span data-l="tm">UTF-8 kodlamasy: ähli dilleriň harplary (ä, ň, ş, ğ, ж, щ)</span><span data-l="tr">UTF-8 kodlaması: tüm dillerin harfleri (ä, ň, ş, ğ, ж, щ)</span><span data-l="en">UTF-8 encoding: letters of every language (ä, ň, ş, ğ, ж, щ)</span></td><td><span data-l="ru">на Live Server незаметно; на других серверах — «кракозябры». Пишем всегда, первой в <code>&lt;head&gt;</code></span><span data-l="tm">Live Server-de bilinmeýär; başga serwerlerde — düşnüksiz belgiler. Hemişe ýazýarys, <code>&lt;head&gt;</code>-de birinji</span><span data-l="tr">Live Server'da fark edilmez; başka sunucularda anlamsız işaretler. Her zaman, <code>&lt;head&gt;</code>'de ilk satır olarak yazarız</span><span data-l="en">unnoticeable on Live Server; gibberish on other servers. Always write it, first in <code>&lt;head&gt;</code></span></td></tr>
+            <tr><td><code>&lt;meta viewport&gt;</code></td><td><span data-l="ru">ширина страницы под экран телефона</span><span data-l="tm">sahypanyň ini telefonyň ekranyna görä</span><span data-l="tr">sayfa genişliği telefon ekranına göre</span><span data-l="en">page width that fits the phone screen</span></td><td><span data-l="ru">на телефоне ширина 980 px, всё мелкое</span><span data-l="tm">telefonda ini 980 px, hemme zat ownuk</span><span data-l="tr">telefonda genişlik 980 px, her şey küçük</span><span data-l="en">980 px wide on a phone, everything tiny</span></td></tr>
+            <tr><td><code>&lt;title&gt;</code></td><td><span data-l="ru">текст на вкладке, в закладках и в поиске</span><span data-l="tm">goýmadaky, belliklerdäki we gözlegdäki tekst</span><span data-l="tr">sekmede, yer imlerinde ve aramada görünen metin</span><span data-l="en">the text on the tab, in bookmarks and in search</span></td><td><span data-l="ru">на вкладке — адрес или имя файла</span><span data-l="tm">goýmada — salgy ýa-da faýlyň ady</span><span data-l="tr">sekmede adres ya da dosya adı</span><span data-l="en">the tab shows the address or file name</span></td></tr>
+        </table>
 
-    <div class="definition">
-        <strong>Атрибуты</strong> — дополнительная информация о теге. Пишутся в открывающем теге: <code>имя="значение"</code>
-    </div>
+        <div class="notebook">
+            <ol>
+                <li><span data-l="ru">Парный тег: <code>&lt;p&gt;…&lt;/p&gt;</code>. Одиночный — без закрывающего: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code>.</span><span data-l="tm">Jübüt teg: <code>&lt;p&gt;…&lt;/p&gt;</code>. Ýeke teg — ýapyjysyz: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code>.</span><span data-l="tr">Çift etiket: <code>&lt;p&gt;…&lt;/p&gt;</code>. Tekil etiket kapanışsızdır: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code>.</span><span data-l="en">Paired tag: <code>&lt;p&gt;…&lt;/p&gt;</code>. A single tag has no closing tag: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code>.</span></li>
+                <li><span data-l="ru"><code>&lt;br&gt;</code> = <code>&lt;br /&gt;</code>. А <code>&lt;br&gt;&lt;/br&gt;</code> — ошибка: два переноса.</span><span data-l="tm"><code>&lt;br&gt;</code> = <code>&lt;br /&gt;</code>. <code>&lt;br&gt;&lt;/br&gt;</code> bolsa — ýalňyş: iki setir geçirme.</span><span data-l="tr"><code>&lt;br&gt;</code> = <code>&lt;br /&gt;</code>. <code>&lt;br&gt;&lt;/br&gt;</code> ise hatadır: iki satır sonu.</span><span data-l="en"><code>&lt;br&gt;</code> = <code>&lt;br /&gt;</code>. But <code>&lt;br&gt;&lt;/br&gt;</code> is a mistake: two line breaks.</span></li>
+                <li><span data-l="ru">Атрибут: <code>имя="значение"</code>, только в открывающем теге.</span><span data-l="tm">Atribut: <code>at="baha"</code>, diňe açyjy tegde.</span><span data-l="tr">Öznitelik: <code>ad="değer"</code>, sadece açılış etiketinde.</span><span data-l="en">Attribute: <code>name="value"</code>, only in the opening tag.</span></li>
+                <li><span data-l="ru">Закрываем в обратном порядке: <code>&lt;p&gt;&lt;strong&gt;…&lt;/strong&gt;&lt;/p&gt;</code>.</span><span data-l="tm">Ters tertipde ýapýarys: <code>&lt;p&gt;&lt;strong&gt;…&lt;/strong&gt;&lt;/p&gt;</code>.</span><span data-l="tr">Ters sırada kapatırız: <code>&lt;p&gt;&lt;strong&gt;…&lt;/strong&gt;&lt;/p&gt;</code>.</span><span data-l="en">Close in reverse order: <code>&lt;p&gt;&lt;strong&gt;…&lt;/strong&gt;&lt;/p&gt;</code>.</span></li>
+                <li><span data-l="ru">Отступ = уровень вложенности (2 пробела). Не выровнялось после <kbd>Ctrl</kbd>+<kbd>S</kbd> — ищи ошибку в тегах.</span><span data-l="tm">Aralyk = içine salmagyň derejesi (2 boşluk). <kbd>Ctrl</kbd>+<kbd>S</kbd>-den soň tertiplenmedimi — teglerde ýalňyşlyk gözle.</span><span data-l="tr">Girinti = iç içelik seviyesi (2 boşluk). <kbd>Ctrl</kbd>+<kbd>S</kbd>'den sonra düzenlenmediyse etiketlerde hata ara.</span><span data-l="en">Indent = nesting level (2 spaces). Not tidied after <kbd>Ctrl</kbd>+<kbd>S</kbd>? Look for a tag mistake.</span></li>
+                <li><span data-l="ru">Скелет: <code>DOCTYPE</code> → <code>html lang</code> → <code>head</code> (charset, viewport, title) + <code>body</code>.</span><span data-l="tm">Karkas: <code>DOCTYPE</code> → <code>html lang</code> → <code>head</code> (charset, viewport, title) + <code>body</code>.</span><span data-l="tr">İskelet: <code>DOCTYPE</code> → <code>html lang</code> → <code>head</code> (charset, viewport, title) + <code>body</code>.</span><span data-l="en">Skeleton: <code>DOCTYPE</code> → <code>html lang</code> → <code>head</code> (charset, viewport, title) + <code>body</code>.</span></li>
+            </ol>
+        </div>
+    </section>
 
-<pre><code>&lt;a href="https://google.com" target="_blank"&gt;Ссылка&lt;/a&gt;
-&lt;img src="photo.jpg" alt="Описание" width="300"&gt;</code></pre>
+    <!-- ============ УРОК 3.2 ============ -->
+    <section class="lesson new-page" id="u2">
+        <div class="lesson-head">
+            <div class="lesson-num">3.2</div>
+            <div><h2><span data-l="ru">Текст на странице</span><span data-l="tm">Sahypadaky tekst</span><span data-l="tr">Sayfadaki metin</span><span data-l="en">Text on the page</span></h2><div class="sub"><span data-l="ru">Заголовки · абзацы и переносы · выделение · комментарии</span><span data-l="tm">Sözbaşylar · abzaslar we setir geçirmek · bellemek · teswirler</span><span data-l="tr">Başlıklar · paragraflar ve satır sonları · vurgulama · yorumlar</span><span data-l="en">Headings · paragraphs and line breaks · emphasis · comments</span></div></div>
+        </div>
 
-    <table>
-        <tr><th>Атрибут</th><th>Тег</th><th>Что делает</th></tr>
-        <tr><td><code>href</code></td><td><code>&lt;a&gt;</code></td><td>Адрес ссылки</td></tr>
-        <tr><td><code>src</code></td><td><code>&lt;img&gt;</code></td><td>Путь к картинке</td></tr>
-        <tr><td><code>alt</code></td><td><code>&lt;img&gt;</code></td><td>Описание картинки</td></tr>
-        <tr><td><code>class</code></td><td>Любой</td><td>CSS-класс</td></tr>
-        <tr><td><code>id</code></td><td>Любой</td><td>Уникальный идентификатор</td></tr>
-        <tr><td><code>target="_blank"</code></td><td><code>&lt;a&gt;</code></td><td>Открыть в новой вкладке</td></tr>
-    </table>
+        <h3><span data-l="ru">Заголовки h1–h6 — оглавление страницы</span><span data-l="tm">h1–h6 sözbaşylary — sahypanyň mazmun sanawy</span><span data-l="tr">h1–h6 başlıkları — sayfanın içindekiler tablosu</span><span data-l="en">Headings h1–h6 — the page's table of contents</span></h3>
+        <div class="cols">
+            <table class="keys">
+                <tr><th><span data-l="ru">Тег</span><span data-l="tm">Teg</span><span data-l="tr">Etiket</span><span data-l="en">Tag</span></th><th><span data-l="ru">Размер в Chrome</span><span data-l="tm">Chrome-daky ölçegi</span><span data-l="tr">Chrome'daki boyut</span><span data-l="en">Size in Chrome</span></th></tr>
+                <tr><td><code>&lt;h1&gt;</code></td><td><span data-l="ru">32 px — название страницы</span><span data-l="tm">32 px — sahypanyň ady</span><span data-l="tr">32 px — sayfa adı</span><span data-l="en">32 px — the page title</span></td></tr>
+                <tr><td><code>&lt;h2&gt;</code></td><td><span data-l="ru">24 px — разделы</span><span data-l="tm">24 px — bölümler</span><span data-l="tr">24 px — bölümler</span><span data-l="en">24 px — sections</span></td></tr>
+                <tr><td><code>&lt;h3&gt;</code></td><td><span data-l="ru">18,7 px — подразделы</span><span data-l="tm">18,7 px — kiçi bölümler</span><span data-l="tr">18,7 px — alt bölümler</span><span data-l="en">18.7 px — subsections</span></td></tr>
+                <tr><td><code>&lt;h4&gt;</code></td><td>16 px</td></tr>
+                <tr><td><code>&lt;h5&gt;</code> · <code>&lt;h6&gt;</code></td><td><span data-l="ru">13,3 px · 10,7 px — <b>мельче текста!</b></span><span data-l="tm">13,3 px · 10,7 px — <b>tekstden kiçi!</b></span><span data-l="tr">13,3 px · 10,7 px — <b>metinden küçük!</b></span><span data-l="en">13.3 px · 10.7 px — <b>smaller than text!</b></span></td></tr>
+                <tr><td><code>&lt;p&gt;</code></td><td><span data-l="ru">16 px — обычный текст</span><span data-l="tm">16 px — adaty tekst</span><span data-l="tr">16 px — normal metin</span><span data-l="en">16 px — normal text</span></td></tr>
+            </table>
+            <div>
+                <ul>
+                    <li><span data-l="ru"><code>&lt;h1&gt;</code> — главный заголовок. Обычно он один — так принято.</span><span data-l="tm"><code>&lt;h1&gt;</code> — esasy sözbaşy. Adatça ol bir sany — şeýle kabul edilen.</span><span data-l="tr"><code>&lt;h1&gt;</code> ana başlıktır. Genelde bir tanedir — gelenek böyle.</span><span data-l="en"><code>&lt;h1&gt;</code> is the main heading. Usually there's one — that's the convention.</span></li>
+                    <li><span data-l="ru">Вниз — по одной ступеньке: после <code>h2</code> идёт <code>h3</code>, а не <code>h4</code>.</span><span data-l="tm">Aşak — bir basgançakdan: <code>h2</code>-den soň <code>h4</code> däl-de, <code>h3</code>.</span><span data-l="tr">Aşağıya birer basamak: <code>h2</code>'den sonra <code>h4</code> değil, <code>h3</code>.</span><span data-l="en">Down one step at a time: after <code>h2</code> comes <code>h3</code>, not <code>h4</code>.</span></li>
+                    <li><span data-l="ru">Уровень выбираем по смыслу, а не по размеру. Размер зададим в CSS.</span><span data-l="tm">Derejäni ölçege görä däl-de, manysyna görä saýlaýarys. Ölçegi CSS-de bereris.</span><span data-l="tr">Seviyeyi boyuta göre değil, anlama göre seçeriz. Boyutu CSS'te vereceğiz.</span><span data-l="en">Pick the level by meaning, not size. We'll set sizes in CSS.</span></li>
+                    <li><span data-l="ru">Заголовки не вкладываются друг в друга — в коде они стоят рядом, без отступов.</span><span data-l="tm">Sözbaşylar biri-biriniň içine salynmaýar — kodda olar ýanaşyk, aralyksyz durýar.</span><span data-l="tr">Başlıklar iç içe yerleştirilmez — kodda yan yana, girintisiz durur.</span><span data-l="en">Headings don't nest — in the code they sit side by side, with no indentation.</span></li>
+                </ul>
+                <div class="box analogy"><span data-l="ru">Книга: <code>h1</code> — название, <code>h2</code> — главы, <code>h3</code> — разделы глав. Незрячие люди слушают сайт программой чтения с экрана и перескакивают по заголовкам, как по оглавлению.</span><span data-l="tm">Kitap: <code>h1</code> — ady, <code>h2</code> — baplar, <code>h3</code> — baplaryň bölümleri. Görmeýän adamlar saýty ekrandan okaýan programma bilen diňleýärler we sözbaşylar boýunça, mazmun sanawy ýaly, böküp geçýärler.</span><span data-l="tr">Kitap: <code>h1</code> adı, <code>h2</code> bölümler, <code>h3</code> bölüm içindeki kısımlar. Görme engelli insanlar siteyi ekran okuyucuyla dinler ve başlıklar arasında içindekiler tablosundaki gibi atlar.</span><span data-l="en">A book: <code>h1</code> is the title, <code>h2</code> are chapters, <code>h3</code> are sections. Blind people listen to a site with a screen reader and jump between headings like a table of contents.</span></div>
+            </div>
+        </div>
 
-    <hr>
+        <h3><span data-l="ru">Абзацы, переносы, линии</span><span data-l="tm">Abzaslar, setir geçirmek, çyzyklar</span><span data-l="tr">Paragraflar, satır sonları, çizgiler</span><span data-l="en">Paragraphs, line breaks, lines</span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;p&gt;Первая строка
+Вторая строка
 
-    <h2>📚 ВЛОЖЕННОСТЬ</h2>
+Третья     строка&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;p&gt;Birinji setir
+Ikinji setir
 
-    <div class="remember">
-        Теги закрываются в <strong>обратном порядке</strong> открытия!<br>
-        ✅ <code>&lt;p&gt;&lt;strong&gt;текст&lt;/strong&gt;&lt;/p&gt;</code><br>
-        ❌ <code>&lt;p&gt;&lt;strong&gt;текст&lt;/p&gt;&lt;/strong&gt;</code>
-    </div>
+Üçünji     setir&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;p&gt;Birinci satır
+İkinci satır
 
-    <p>Каждый уровень вложенности — отступ в 1 Tab:</p>
-<pre><code>&lt;div&gt;
-    &lt;h1&gt;Заголовок&lt;/h1&gt;
-    &lt;p&gt;Параграф&lt;/p&gt;
-&lt;/div&gt;</code></pre>
+Üçüncü     satır&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;p&gt;First line
+Second line
 
-    <div class="key-point">
-        <strong>Совет:</strong> <code>Shift + Alt + F</code> в VS Code — автоматическое выравнивание отступов.
-    </div>
+Third     line&lt;/p&gt;</pre>
+                <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span></div>
+                    <div class="page"><p data-l="ru">Первая строка Вторая строка Третья строка</p><p data-l="tm">Birinji setir Ikinji setir Üçünji setir</p><p data-l="tr">Birinci satır İkinci satır Üçüncü satır</p><p data-l="en">First line Second line Third line</p></div></div>
+                <p class="small muted"><span data-l="ru">Браузер склеивает пробелы и переносы в один пробел. Prettier при <kbd>Ctrl</kbd>+<kbd>S</kbd> тоже склеит эти строки.</span><span data-l="tm">Brauzer boşluklary we setir geçirmeleri bir boşluga birleşdirýär. Prettier <kbd>Ctrl</kbd>+<kbd>S</kbd>-de bu setirleri hem birleşdirer.</span><span data-l="tr">Tarayıcı boşlukları ve satır sonlarını tek bir boşluğa indirir. Prettier de <kbd>Ctrl</kbd>+<kbd>S</kbd>'de bu satırları birleştirir.</span><span data-l="en">The browser squashes spaces and line breaks into one space. Prettier also joins these lines on <kbd>Ctrl</kbd>+<kbd>S</kbd>.</span></p>
+            </div>
+            <div>
+                <table class="keys">
+                    <tr><th><span data-l="ru">Тег</span><span data-l="tm">Teg</span><span data-l="tr">Etiket</span><span data-l="en">Tag</span></th><th><span data-l="ru">Что делает</span><span data-l="tm">Näme edýär</span><span data-l="tr">Ne yapar</span><span data-l="en">What it does</span></th></tr>
+                    <tr><td><code>&lt;p&gt;…&lt;/p&gt;</code></td><td><span data-l="ru">абзац; между абзацами браузер сам делает отступ (16 px)</span><span data-l="tm">abzas; abzaslaryň arasynda brauzer özi aralyk goýýar (16 px)</span><span data-l="tr">paragraf; paragraflar arasında tarayıcı kendisi boşluk bırakır (16 px)</span><span data-l="en">a paragraph; the browser adds space between paragraphs (16 px)</span></td></tr>
+                    <tr><td><code>&lt;br&gt;</code></td><td><span data-l="ru">перенос внутри абзаца: адрес, стихи</span><span data-l="tm">abzasyň içinde setir geçirmek: salgy, goşgy</span><span data-l="tr">paragraf içinde satır sonu: adres, şiir</span><span data-l="en">a line break inside a paragraph: an address, a poem</span></td></tr>
+                    <tr><td><code>&lt;hr&gt;</code></td><td><span data-l="ru">смена темы; браузер рисует линию</span><span data-l="tm">temanyň çalyşmagy; brauzer çyzyk çekýär</span><span data-l="tr">konu değişimi; tarayıcı bir çizgi çizer</span><span data-l="en">a change of topic; the browser draws a line</span></td></tr>
+                </table>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;p&gt;Мары, ул. Магтымгулы, 25&lt;br&gt;
+Телефон: 12-34-56&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;p&gt;Mary, Magtymguly köçesi, 25&lt;br&gt;
+Telefon: 12-34-56&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;p&gt;Mary, Magtımkulu Caddesi, 25&lt;br&gt;
+Telefon: 12-34-56&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;p&gt;Mary, Magtymguly Street, 25&lt;br&gt;
+Phone: 12-34-56&lt;/p&gt;</pre>
+                <div class="box tip"><span data-l="ru">Не делайте отступы через <code>&lt;br&gt;&lt;br&gt;&lt;br&gt;</code> — расстояния задают в CSS (занятие 7).</span><span data-l="tm">Aralyklary <code>&lt;br&gt;&lt;br&gt;&lt;br&gt;</code> bilen etmäň — aralyklar CSS-de berilýär (7-nji sapak).</span><span data-l="tr">Boşlukları <code>&lt;br&gt;&lt;br&gt;&lt;br&gt;</code> ile yapmayın — mesafeler CSS'te verilir (7. ders).</span><span data-l="en">Don't make gaps with <code>&lt;br&gt;&lt;br&gt;&lt;br&gt;</code> — spacing is set in CSS (lesson 7).</span></div>
+            </div>
+        </div>
 
-    <hr>
+        <h3><span data-l="ru">Выделяем текст по смыслу</span><span data-l="tm">Teksti manysyna görä belleýäris</span><span data-l="tr">Metni anlamına göre vurguluyoruz</span><span data-l="en">Emphasising text by meaning</span></h3>
+        <div class="cols">
+            <table class="keys">
+                <tr><th><span data-l="ru">Тег</span><span data-l="tm">Teg</span><span data-l="tr">Etiket</span><span data-l="en">Tag</span></th><th><span data-l="ru">Смысл</span><span data-l="tm">Manysy</span><span data-l="tr">Anlamı</span><span data-l="en">Meaning</span></th><th><span data-l="ru">Вид</span><span data-l="tm">Görnüşi</span><span data-l="tr">Görünüş</span><span data-l="en">Looks</span></th></tr>
+                <tr><td><code>&lt;strong&gt;</code></td><td><span data-l="ru">важное</span><span data-l="tm">möhüm</span><span data-l="tr">önemli</span><span data-l="en">important</span></td><td><strong><span data-l="ru">не трогать</span><span data-l="tm">degmeli däl</span><span data-l="tr">dokunmayın</span><span data-l="en">don't touch</span></strong></td></tr>
+                <tr><td><code>&lt;em&gt;</code></td><td><span data-l="ru">ударение</span><span data-l="tm">basym</span><span data-l="tr">vurgu</span><span data-l="en">stress</span></td><td><em><span data-l="ru">очень</span><span data-l="tm">gaty</span><span data-l="tr">çok</span><span data-l="en">really</span></em></td></tr>
+                <tr><td><code>&lt;mark&gt;</code></td><td><span data-l="ru">отмечено маркером</span><span data-l="tm">marker bilen bellenen</span><span data-l="tr">fosforlu kalemle işaretli</span><span data-l="en">highlighted</span></td><td><mark style="background:#ff0;color:#000;"><span data-l="ru">новинка</span><span data-l="tm">täze</span><span data-l="tr">yeni</span><span data-l="en">new</span></mark></td></tr>
+                <tr><td><code>&lt;s&gt;</code></td><td><span data-l="ru">уже неверно</span><span data-l="tm">eýýäm dogry däl</span><span data-l="tr">artık doğru değil</span><span data-l="en">no longer true</span></td><td><s><span data-l="ru">450 манат</span><span data-l="tm">450 manat</span><span data-l="tr">450 manat</span><span data-l="en">450 manat</span></s></td></tr>
+                <tr><td><code>&lt;small&gt;</code></td><td><span data-l="ru">мелкая пометка</span><span data-l="tm">ownuk bellik</span><span data-l="tr">küçük not</span><span data-l="en">small print</span></td><td><small><span data-l="ru">доставка — 2 дня</span><span data-l="tm">eltip bermek — 2 gün</span><span data-l="tr">teslimat — 2 gün</span><span data-l="en">delivery — 2 days</span></small></td></tr>
+                <tr><td><code>&lt;sub&gt;</code> · <code>&lt;sup&gt;</code></td><td><span data-l="ru">нижний · верхний индекс</span><span data-l="tm">aşaky · ýokarky indeks</span><span data-l="tr">alt · üst simge</span><span data-l="en">subscript · superscript</span></td><td>H<sub>2</sub>O · 2<sup>10</sup></td></tr>
+            </table>
+            <div>
+                <ul>
+                    <li><span data-l="ru"><code>&lt;strong&gt;</code> и <code>&lt;b&gt;</code>, <code>&lt;em&gt;</code> и <code>&lt;i&gt;</code> выглядят одинаково. <code>strong</code> — важно по смыслу, <code>b</code> — просто выделить (ключевое слово). <code>em</code> — ударение: «<em>Я</em> не брал» и «Я не <em>брал</em>»; <code>i</code> — термин, слово на другом языке.</span><span data-l="tm"><code>&lt;strong&gt;</code> we <code>&lt;b&gt;</code>, <code>&lt;em&gt;</code> we <code>&lt;i&gt;</code> birmeňzeş görünýär. <code>strong</code> — manysy boýunça möhüm, <code>b</code> — diňe bellemek (açar söz). <code>em</code> — basym: «<em>Men</em> almadym» we «Men <em>almadym</em>»; <code>i</code> — termin, başga dildäki söz.</span><span data-l="tr"><code>&lt;strong&gt;</code> ile <code>&lt;b&gt;</code>, <code>&lt;em&gt;</code> ile <code>&lt;i&gt;</code> aynı görünür. <code>strong</code> anlamca önemli, <code>b</code> sadece öne çıkarır (anahtar kelime). <code>em</code> vurgudur: «<em>Ben</em> almadım» ve «Ben <em>almadım</em>»; <code>i</code> terim, başka dilde bir kelime.</span><span data-l="en"><code>&lt;strong&gt;</code> and <code>&lt;b&gt;</code>, <code>&lt;em&gt;</code> and <code>&lt;i&gt;</code> look the same. <code>strong</code> means important, <code>b</code> just stands out (a keyword). <code>em</code> is stress: «<em>I</em> didn't take it» vs «I didn't <em>take</em> it»; <code>i</code> is a term or a word from another language.</span></li>
+                    <li><span data-l="ru"><code>&lt;u&gt;</code> подчёркивает — на сайтах его избегают: подчёркнутое принимают за ссылку.</span><span data-l="tm"><code>&lt;u&gt;</code> aşagyny çyzýar — saýtlarda ondan gaça durýarlar: aşagy çyzylany baglanyşyk hasaplaýarlar.</span><span data-l="tr"><code>&lt;u&gt;</code> altını çizer — sitelerde kullanılmaz: altı çizili metin bağlantı sanılır.</span><span data-l="en"><code>&lt;u&gt;</code> underlines — websites avoid it: people take underlined text for a link.</span></li>
+                </ul>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;p&gt;Цена: &lt;s&gt;450 манат&lt;/s&gt; &lt;strong&gt;360 манат&lt;/strong&gt;&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;p&gt;Bahasy: &lt;s&gt;450 manat&lt;/s&gt; &lt;strong&gt;360 manat&lt;/strong&gt;&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;p&gt;Fiyat: &lt;s&gt;450 manat&lt;/s&gt; &lt;strong&gt;360 manat&lt;/strong&gt;&lt;/p&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;p&gt;Price: &lt;s&gt;450 manat&lt;/s&gt; &lt;strong&gt;360 manat&lt;/strong&gt;&lt;/p&gt;</pre>
+            </div>
+        </div>
 
-    <h2>📚 СТРУКТУРА HTML-ДОКУМЕНТА</h2>
+        <h3><span data-l="ru">Комментарии</span><span data-l="tm">Teswirler</span><span data-l="tr">Yorumlar</span><span data-l="en">Comments</span></h3>
+        <div class="cols">
+            <pre data-lang="html" class="sm" data-l="ru">
+&lt;!-- Шапка --&gt;
+&lt;h1&gt;Мой блог&lt;/h1&gt;
+&lt;!-- Временно выключено:
+&lt;p&gt;Скоро здесь будет новость&lt;/p&gt;
+--&gt;</pre>
+            <pre data-lang="html" class="sm" data-l="tm">
+&lt;!-- Ýokarky bölüm --&gt;
+&lt;h1&gt;Meniň blogym&lt;/h1&gt;
+&lt;!-- Wagtlaýyn öçürildi:
+&lt;p&gt;Basym bu ýerde täzelik bolar&lt;/p&gt;
+--&gt;</pre>
+            <pre data-lang="html" class="sm" data-l="tr">
+&lt;!-- Üst kısım --&gt;
+&lt;h1&gt;Blogum&lt;/h1&gt;
+&lt;!-- Geçici olarak kapatıldı:
+&lt;p&gt;Yakında burada bir haber olacak&lt;/p&gt;
+--&gt;</pre>
+            <pre data-lang="html" class="sm" data-l="en">
+&lt;!-- Header --&gt;
+&lt;h1&gt;My blog&lt;/h1&gt;
+&lt;!-- Temporarily turned off:
+&lt;p&gt;News coming soon&lt;/p&gt;
+--&gt;</pre>
+            <div>
+                <p class="small"><span data-l="ru">Комментарий подписывает разделы кода или временно выключает кусок HTML. <kbd>Ctrl</kbd>+<kbd>/</kbd> — закомментировать строку и обратно.</span><span data-l="tm">Teswir kodyň bölümlerine at goýýar ýa-da HTML-iň bir bölegini wagtlaýyn öçürýär. <kbd>Ctrl</kbd>+<kbd>/</kbd> — setiri teswire öwürmek we yzyna.</span><span data-l="tr">Yorum, kod bölümlerini etiketler ya da HTML'in bir parçasını geçici olarak kapatır. <kbd>Ctrl</kbd>+<kbd>/</kbd> — satırı yoruma alır ve geri alır.</span><span data-l="en">A comment labels sections of code or temporarily turns off a piece of HTML. <kbd>Ctrl</kbd>+<kbd>/</kbd> comments a line out and back in.</span></p>
+                <div class="box important"><span data-l="ru">На странице комментарий не виден, но его видно в Elements и в исходном коде (<kbd>Ctrl</kbd>+<kbd>U</kbd>). Паролей и секретов в комментариях не пишем.</span><span data-l="tm">Sahypada teswir görünmeýär, ýöne ol Elements-de we çeşme kodunda (<kbd>Ctrl</kbd>+<kbd>U</kbd>) görünýär. Teswirlerde parol we gizlin zat ýazmaýarys.</span><span data-l="tr">Yorum sayfada görünmez ama Elements'te ve kaynak kodunda (<kbd>Ctrl</kbd>+<kbd>U</kbd>) görünür. Yorumlara şifre ve gizli bilgi yazmayız.</span><span data-l="en">A comment isn't visible on the page, but it shows in Elements and in the page source (<kbd>Ctrl</kbd>+<kbd>U</kbd>). Never put passwords or secrets in comments.</span></div>
+            </div>
+        </div>
 
-    <div class="diagram">
-&lt;!DOCTYPE html&gt;        ← Тип документа
-&lt;html lang="ru"&gt;        ← Корневой тег
-│
-├── &lt;head&gt;               ← Невидимое (для браузера)
-│   ├── &lt;meta charset&gt;
-│   ├── &lt;meta viewport&gt;
-│   ├── &lt;title&gt;          ← Текст на вкладке
-│   └── &lt;link&gt; / &lt;style&gt;
-│
-└── &lt;body&gt;               ← Видимое (для пользователя)
-    └── Весь контент</div>
+        <div class="notebook">
+            <ol>
+                <li><span data-l="ru"><code>h1</code>–<code>h6</code> — оглавление: <code>h1</code> обычно один, вниз по одной ступеньке.</span><span data-l="tm"><code>h1</code>–<code>h6</code> — mazmun sanawy: <code>h1</code> adatça bir sany, aşak bir basgançakdan.</span><span data-l="tr"><code>h1</code>–<code>h6</code> içindekiler tablosudur: <code>h1</code> genelde bir tane, aşağıya birer basamak.</span><span data-l="en"><code>h1</code>–<code>h6</code> are the contents: usually one <code>h1</code>, down one step at a time.</span></li>
+                <li><span data-l="ru">Уровень — смысл, а не размер: <code>h5</code> и <code>h6</code> мельче обычного текста.</span><span data-l="tm">Dereje — ölçeg däl-de, many: <code>h5</code> we <code>h6</code> adaty tekstden kiçi.</span><span data-l="tr">Seviye boyut değil, anlamdır: <code>h5</code> ve <code>h6</code> normal metinden küçüktür.</span><span data-l="en">A level is meaning, not size: <code>h5</code> and <code>h6</code> are smaller than normal text.</span></li>
+                <li><span data-l="ru">Пробелы и переносы в коде браузер склеивает в один пробел.</span><span data-l="tm">Koddaky boşluklary we setir geçirmeleri brauzer bir boşluga birleşdirýär.</span><span data-l="tr">Koddaki boşlukları ve satır sonlarını tarayıcı tek boşluğa indirir.</span><span data-l="en">The browser squashes spaces and line breaks in code into one space.</span></li>
+                <li><span data-l="ru"><code>&lt;p&gt;</code> — абзац, <code>&lt;br&gt;</code> — перенос внутри абзаца, <code>&lt;hr&gt;</code> — смена темы.</span><span data-l="tm"><code>&lt;p&gt;</code> — abzas, <code>&lt;br&gt;</code> — abzasyň içinde setir geçirmek, <code>&lt;hr&gt;</code> — temanyň çalyşmagy.</span><span data-l="tr"><code>&lt;p&gt;</code> paragraf, <code>&lt;br&gt;</code> paragraf içinde satır sonu, <code>&lt;hr&gt;</code> konu değişimi.</span><span data-l="en"><code>&lt;p&gt;</code> — paragraph, <code>&lt;br&gt;</code> — line break inside a paragraph, <code>&lt;hr&gt;</code> — change of topic.</span></li>
+                <li><span data-l="ru"><code>strong</code> важное, <code>em</code> ударение, <code>mark</code> отмечено, <code>s</code> устарело, <code>small</code> пометка, <code>sub</code>/<code>sup</code> индексы.</span><span data-l="tm"><code>strong</code> möhüm, <code>em</code> basym, <code>mark</code> bellenen, <code>s</code> könelişen, <code>small</code> bellik, <code>sub</code>/<code>sup</code> indeksler.</span><span data-l="tr"><code>strong</code> önemli, <code>em</code> vurgu, <code>mark</code> işaretli, <code>s</code> eskimiş, <code>small</code> not, <code>sub</code>/<code>sup</code> simgeler.</span><span data-l="en"><code>strong</code> important, <code>em</code> stress, <code>mark</code> highlighted, <code>s</code> out of date, <code>small</code> side note, <code>sub</code>/<code>sup</code> indices.</span></li>
+                <li><span data-l="ru"><code>&lt;!-- --&gt;</code> — комментарий (<kbd>Ctrl</kbd>+<kbd>/</kbd>); виден в Elements и <kbd>Ctrl</kbd>+<kbd>U</kbd>.</span><span data-l="tm"><code>&lt;!-- --&gt;</code> — teswir (<kbd>Ctrl</kbd>+<kbd>/</kbd>); Elements-de we <kbd>Ctrl</kbd>+<kbd>U</kbd>-da görünýär.</span><span data-l="tr"><code>&lt;!-- --&gt;</code> yorumdur (<kbd>Ctrl</kbd>+<kbd>/</kbd>); Elements'te ve <kbd>Ctrl</kbd>+<kbd>U</kbd>'da görünür.</span><span data-l="en"><code>&lt;!-- --&gt;</code> is a comment (<kbd>Ctrl</kbd>+<kbd>/</kbd>); visible in Elements and <kbd>Ctrl</kbd>+<kbd>U</kbd>.</span></li>
+            </ol>
+        </div>
+    </section>
 
-    <table>
-        <tr><th>Тег</th><th>Назначение</th></tr>
-        <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Объявление HTML5</td></tr>
-        <tr><td><code>&lt;html lang="ru"&gt;</code></td><td>Корень документа</td></tr>
-        <tr><td><code>&lt;head&gt;</code></td><td>Метаинформация (невидимая)</td></tr>
-        <tr><td><code>&lt;meta charset="UTF-8"&gt;</code></td><td>Кодировка (русские буквы)</td></tr>
-        <tr><td><code>&lt;title&gt;</code></td><td>Заголовок вкладки (и для Google)</td></tr>
-        <tr><td><code>&lt;body&gt;</code></td><td>Всё видимое содержимое</td></tr>
-    </table>
+    <!-- ============ УРОК 3.3 ============ -->
+    <section class="lesson new-page" id="u3">
+        <div class="lesson-head">
+            <div class="lesson-num">3.3</div>
+            <div><h2><span data-l="ru">Практика: статья «Удивительные факты о космосе»</span><span data-l="tm">Amaly iş: «Kosmos barada täsin maglumatlar» makalasy</span><span data-l="tr">Uygulama: «Uzay hakkında şaşırtıcı gerçekler» makalesi</span><span data-l="en">Practice: the article «Amazing facts about space»</span></h2><div class="sub"><span data-l="ru">Скелет · заголовки · текст · выделение · проверка</span><span data-l="tm">Karkas · sözbaşylar · tekst · bellemek · barlamak</span><span data-l="tr">İskelet · başlıklar · metin · vurgulama · kontrol</span><span data-l="en">Skeleton · headings · text · emphasis · check</span></div></div>
+        </div>
 
-    <div class="remember">
-        <code>&lt;head&gt;</code> = конверт (информация для почты).<br>
-        <code>&lt;body&gt;</code> = само письмо (содержимое для читателя).
-    </div>
+        <h3><span data-l="ru">Шаги 1–2 · Скелет и оглавление</span><span data-l="tm">1–2-nji ädimler · Karkas we mazmun sanawy</span><span data-l="tr">Adım 1–2 · İskelet ve içindekiler</span><span data-l="en">Steps 1–2 · Skeleton and contents</span></h3>
+        <div class="cols">
+            <div>
+                <ol class="steps">
+                    <li><span data-l="ru">Папка <code>my-article</code> → <b>File → Open Folder</b>; файл <code>index.html</code> → <code>!</code> + <kbd>Tab</kbd>.</span><span data-l="tm"><code>my-article</code> bukjasy → <b>File → Open Folder</b>; <code>index.html</code> faýly → <code>!</code> + <kbd>Tab</kbd>.</span><span data-l="tr"><code>my-article</code> klasörü → <b>File → Open Folder</b>; <code>index.html</code> dosyası → <code>!</code> + <kbd>Tab</kbd>.</span><span data-l="en">A <code>my-article</code> folder → <b>File → Open Folder</b>; an <code>index.html</code> file → <code>!</code> + <kbd>Tab</kbd>.</span></li>
+                    <li><span data-l="ru">Свой <code>lang</code> и заголовок вкладки; запустите <b>Go Live</b>.</span><span data-l="tm">Öz <code>lang</code>-yňyz we goýmanyň ady; <b>Go Live</b>-y işlediň.</span><span data-l="tr">Kendi <code>lang</code> değeriniz ve sekme başlığı; <b>Go Live</b>'ı başlatın.</span><span data-l="en">Your own <code>lang</code> and the tab title; start <b>Go Live</b>.</span></li>
+                    <li><span data-l="ru">Внутри <code>&lt;body&gt;</code> — сокращение Emmet и <kbd>Tab</kbd>:</span><span data-l="tm"><code>&lt;body&gt;</code>-niň içinde — Emmet gysgaltmasy we <kbd>Tab</kbd>:</span><span data-l="tr"><code>&lt;body&gt;</code>'nin içine Emmet kısaltması ve <kbd>Tab</kbd>:</span><span data-l="en">Inside <code>&lt;body&gt;</code> — an Emmet abbreviation and <kbd>Tab</kbd>:</span></li>
+                </ol>
+                <pre class="sm">h1+p+hr+h2+p+h3+p+h3+p+hr+h2+p</pre>
+                <p class="small muted"><span data-l="ru">Получится 12 строк: заголовки и пустые абзацы, две линии <code>&lt;hr&gt;</code>.</span><span data-l="tm">12 setir alnar: sözbaşylar we boş abzaslar, iki <code>&lt;hr&gt;</code> çyzygy.</span><span data-l="tr">12 satır oluşur: başlıklar ve boş paragraflar, iki <code>&lt;hr&gt;</code> çizgisi.</span><span data-l="en">You get 12 lines: headings, empty paragraphs and two <code>&lt;hr&gt;</code> lines.</span></p>
+            </div>
+            <div>
+                <div class="cap"><span data-l="ru">Впишите заголовки — оглавление статьи</span><span data-l="tm">Sözbaşylary ýazyň — makalanyň mazmun sanawy</span><span data-l="tr">Başlıkları yazın — makalenin içindekiler tablosu</span><span data-l="en">Fill in the headings — the article's contents</span></div>
+                <ul class="outline">
+                    <li><span class="lv">h1</span><span data-l="ru">Удивительные факты о космосе</span><span data-l="tm">Kosmos barada täsin maglumatlar</span><span data-l="tr">Uzay hakkında şaşırtıcı gerçekler</span><span data-l="en">Amazing facts about space</span></li>
+                    <li class="l2"><span class="lv">h2</span><span data-l="ru">Солнечная система</span><span data-l="tm">Gün ulgamy</span><span data-l="tr">Güneş Sistemi</span><span data-l="en">The Solar System</span></li>
+                    <li class="l3"><span class="lv">h3</span><span data-l="ru">Интересные числа</span><span data-l="tm">Gyzykly sanlar</span><span data-l="tr">İlginç sayılar</span><span data-l="en">Interesting numbers</span></li>
+                    <li class="l3"><span class="lv">h3</span><span data-l="ru">Плутон</span><span data-l="tm">Pluton</span><span data-l="tr">Plüton</span><span data-l="en">Pluto</span></li>
+                    <li class="l2"><span class="lv">h2</span><span data-l="ru">Чёрные дыры</span><span data-l="tm">Gara deşikler</span><span data-l="tr">Kara delikler</span><span data-l="en">Black holes</span></li>
+                </ul>
+                <p class="small muted"><span data-l="ru">Отступы — только в оглавлении; в коде заголовки стоят рядом.</span><span data-l="tm">Aralyklar diňe mazmun sanawynda; kodda sözbaşylar ýanaşyk.</span><span data-l="tr">Girintiler sadece içindekilerde; kodda başlıklar yan yanadır.</span><span data-l="en">The indents are only in the contents; in the code the headings sit side by side.</span></p>
+            </div>
+        </div>
 
-    <hr>
+        <h3><span data-l="ru">Шаги 3–4 · Текст и выделение: готовый код</span><span data-l="tm">3–4-nji ädimler · Tekst we bellemek: taýýar kod</span><span data-l="tr">Adım 3–4 · Metin ve vurgulama: hazır kod</span><span data-l="en">Steps 3–4 · Text and emphasis: the finished code</span></h3>
+        <pre data-lang="html" class="sm" data-l="ru">
+&lt;h1&gt;Удивительные факты о космосе&lt;/h1&gt;
+&lt;p&gt;Космос полон загадок.
+Вот несколько фактов, которые &lt;strong&gt;поражают воображение&lt;/strong&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;!-- Раздел 1: Солнечная система --&gt;
+&lt;h2&gt;Солнечная система&lt;/h2&gt;
+&lt;p&gt;Это Солнце и &lt;strong&gt;8 планет&lt;/strong&gt; вокруг него.
+На Марсе есть лёд из воды — H&lt;sub&gt;2&lt;/sub&gt;O.&lt;/p&gt;
+&lt;h3&gt;Интересные числа&lt;/h3&gt;
+&lt;p&gt;От Земли до Солнца — &lt;strong&gt;149,6 млн км&lt;/strong&gt;.&lt;br&gt;
+Свет проходит этот путь примерно за 8 минут 20 секунд.&lt;br&gt;
+Масса Солнца — около 2 × 10&lt;sup&gt;30&lt;/sup&gt; кг.&lt;/p&gt;
+&lt;h3&gt;Плутон&lt;/h3&gt;
+&lt;p&gt;Плутон — &lt;s&gt;девятая планета&lt;/s&gt; &lt;mark&gt;карликовая планета&lt;/mark&gt;:
+так решили астрономы в 2006 году.&lt;/p&gt;
+&lt;hr&gt;
+&lt;!-- Раздел 2: Чёрные дыры --&gt;
+&lt;h2&gt;Чёрные дыры&lt;/h2&gt;
+&lt;p&gt;Это место, где притяжение такое сильное, что &lt;em&gt;даже свет&lt;/em&gt; не может вырваться.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Автор: Ваше имя · Числа округлены&lt;/small&gt;&lt;/p&gt;</pre>
+        <pre data-lang="html" class="sm" data-l="tm">
+&lt;h1&gt;Kosmos barada täsin maglumatlar&lt;/h1&gt;
+&lt;p&gt;Kosmos syrlardan doly.
+Ine, adamy &lt;strong&gt;haýran galdyrýan&lt;/strong&gt; käbir maglumatlar.&lt;/p&gt;
+&lt;hr&gt;
+&lt;!-- 1-nji bölüm: Gün ulgamy --&gt;
+&lt;h2&gt;Gün ulgamy&lt;/h2&gt;
+&lt;p&gt;Bu Gün we onuň daşynda aýlanýan &lt;strong&gt;8 planeta&lt;/strong&gt;.
+Marsda suw buzy bar — H&lt;sub&gt;2&lt;/sub&gt;O.&lt;/p&gt;
+&lt;h3&gt;Gyzykly sanlar&lt;/h3&gt;
+&lt;p&gt;Ýerden Güne çenli — &lt;strong&gt;149,6 mln km&lt;/strong&gt;.&lt;br&gt;
+Ýagtylyk bu ýoly takmynan 8 minut 20 sekuntda geçýär.&lt;br&gt;
+Günüň massasy — takmynan 2 × 10&lt;sup&gt;30&lt;/sup&gt; kg.&lt;/p&gt;
+&lt;h3&gt;Pluton&lt;/h3&gt;
+&lt;p&gt;Pluton — &lt;s&gt;dokuzynjy planeta&lt;/s&gt; &lt;mark&gt;jüjeje planeta&lt;/mark&gt;:
+muny astronomlar 2006-njy ýylda karar etdiler.&lt;/p&gt;
+&lt;hr&gt;
+&lt;!-- 2-nji bölüm: Gara deşikler --&gt;
+&lt;h2&gt;Gara deşikler&lt;/h2&gt;
+&lt;p&gt;Bu dartyş güýji şeýle bir güýçli ýer welin,
+&lt;em&gt;hatda ýagtylyk&lt;/em&gt; hem ondan çykyp bilmeýär.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Awtor: Adyňyz · Sanlar tegeleklenen&lt;/small&gt;&lt;/p&gt;</pre>
+        <pre data-lang="html" class="sm" data-l="tr">
+&lt;h1&gt;Uzay hakkında şaşırtıcı gerçekler&lt;/h1&gt;
+&lt;p&gt;Uzay gizemlerle dolu. İşte &lt;strong&gt;hayal gücünü zorlayan&lt;/strong&gt; birkaç gerçek.&lt;/p&gt;
+&lt;hr&gt;
+&lt;!-- Bölüm 1: Güneş Sistemi --&gt;
+&lt;h2&gt;Güneş Sistemi&lt;/h2&gt;
+&lt;p&gt;Güneş ve etrafındaki &lt;strong&gt;8 gezegen&lt;/strong&gt;. Mars'ta su buzu var: H&lt;sub&gt;2&lt;/sub&gt;O.&lt;/p&gt;
+&lt;h3&gt;İlginç sayılar&lt;/h3&gt;
+&lt;p&gt;Dünya'dan Güneş'e: &lt;strong&gt;149,6 milyon km&lt;/strong&gt;.&lt;br&gt;
+Işık bu yolu yaklaşık 8 dakika 20 saniyede alır.&lt;br&gt;
+Güneş'in kütlesi yaklaşık 2 × 10&lt;sup&gt;30&lt;/sup&gt; kg.&lt;/p&gt;
+&lt;h3&gt;Plüton&lt;/h3&gt;
+&lt;p&gt;Plüton &lt;s&gt;dokuzuncu gezegen&lt;/s&gt; &lt;mark&gt;cüce gezegen&lt;/mark&gt;:
+gökbilimciler 2006'da böyle karar verdi.&lt;/p&gt;
+&lt;hr&gt;
+&lt;!-- Bölüm 2: Kara delikler --&gt;
+&lt;h2&gt;Kara delikler&lt;/h2&gt;
+&lt;p&gt;Çekim gücünün o kadar güçlü olduğu bir yer ki &lt;em&gt;ışık bile&lt;/em&gt; kaçamaz.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Yazar: Adınız · Sayılar yuvarlanmıştır&lt;/small&gt;&lt;/p&gt;</pre>
+        <pre data-lang="html" class="sm" data-l="en">
+&lt;h1&gt;Amazing facts about space&lt;/h1&gt;
+&lt;p&gt;Space is full of mysteries.
+Here are a few facts that &lt;strong&gt;boggle the mind&lt;/strong&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;!-- Section 1: The Solar System --&gt;
+&lt;h2&gt;The Solar System&lt;/h2&gt;
+&lt;p&gt;The Sun and the &lt;strong&gt;8 planets&lt;/strong&gt; around it.
+Mars has water ice: H&lt;sub&gt;2&lt;/sub&gt;O.&lt;/p&gt;
+&lt;h3&gt;Interesting numbers&lt;/h3&gt;
+&lt;p&gt;From Earth to the Sun: &lt;strong&gt;149.6 million km&lt;/strong&gt;.&lt;br&gt;
+Light covers that distance in about 8 minutes 20 seconds.&lt;br&gt;
+The Sun's mass is about 2 × 10&lt;sup&gt;30&lt;/sup&gt; kg.&lt;/p&gt;
+&lt;h3&gt;Pluto&lt;/h3&gt;
+&lt;p&gt;Pluto is &lt;s&gt;the ninth planet&lt;/s&gt; &lt;mark&gt;a dwarf planet&lt;/mark&gt;:
+astronomers decided so in 2006.&lt;/p&gt;
+&lt;hr&gt;
+&lt;!-- Section 2: Black holes --&gt;
+&lt;h2&gt;Black holes&lt;/h2&gt;
+&lt;p&gt;A place where gravity is so strong that &lt;em&gt;even light&lt;/em&gt; can't escape.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Author: Your name · Numbers are rounded&lt;/small&gt;&lt;/p&gt;</pre>
+        <p class="small muted"><span data-l="ru">Длинные строки Prettier при <kbd>Ctrl</kbd>+<kbd>S</kbd> разобьёт сам. Пишите свои слова — тема и текст могут быть ваши.</span><span data-l="tm">Uzyn setirleri Prettier <kbd>Ctrl</kbd>+<kbd>S</kbd>-de özi böler. Öz sözleriňizi ýazyň — tema we tekst siziňki bolup biler.</span><span data-l="tr">Uzun satırları Prettier <kbd>Ctrl</kbd>+<kbd>S</kbd>'de kendisi böler. Kendi sözlerinizi yazın — konu ve metin sizin olabilir.</span><span data-l="en">Prettier splits long lines on <kbd>Ctrl</kbd>+<kbd>S</kbd>. Use your own words — the topic and text can be yours.</span></p>
 
-    <h2>📚 ЗАГОЛОВКИ h1–h6</h2>
+        <h3><span data-l="ru">Что должно получиться · шаг 5 — проверка</span><span data-l="tm">Näme bolmaly · 5-nji ädim — barlamak</span><span data-l="tr">Ne çıkmalı · 5. adım — kontrol</span><span data-l="en">What you should get · step 5 — the check</span></h3>
+        <div class="cols">
+            <div class="browser">
+                <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/index.html</span></div>
+                <div class="page" style="font-size:.78rem;" data-l="ru"><h1 style="font-size:1.35rem;">Удивительные факты о космосе</h1><p>Космос полон загадок. Вот несколько фактов, которые <strong>поражают воображение</strong>.</p><hr><h2 style="font-size:1.05rem;">Солнечная система</h2><p>Это Солнце и <strong>8 планет</strong> вокруг него. На Марсе есть лёд из воды — H<sub>2</sub>O.</p><h3 style="font-size:.9rem;">Интересные числа</h3><p>От Земли до Солнца — <strong>149,6 млн км</strong>.<br>Свет проходит этот путь примерно за 8 минут 20 секунд.<br>Масса Солнца — около 2 × 10<sup>30</sup> кг.</p><h3 style="font-size:.9rem;">Плутон</h3><p>Плутон — <s>девятая планета</s> <mark>карликовая планета</mark>: так решили астрономы в 2006 году.</p><hr><h2 style="font-size:1.05rem;">Чёрные дыры</h2><p>Это место, где притяжение такое сильное, что <em>даже свет</em> не может вырваться.</p><p><small>Автор: Ваше имя · Числа округлены</small></p></div>
+                <div class="page" style="font-size:.78rem;" data-l="tm"><h1 style="font-size:1.35rem;">Kosmos barada täsin maglumatlar</h1><p>Kosmos syrlardan doly. Ine, adamy <strong>haýran galdyrýan</strong> käbir maglumatlar.</p><hr><h2 style="font-size:1.05rem;">Gün ulgamy</h2><p>Bu Gün we onuň daşynda aýlanýan <strong>8 planeta</strong>. Marsda suw buzy bar — H<sub>2</sub>O.</p><h3 style="font-size:.9rem;">Gyzykly sanlar</h3><p>Ýerden Güne çenli — <strong>149,6 mln km</strong>.<br>Ýagtylyk bu ýoly takmynan 8 minut 20 sekuntda geçýär.<br>Günüň massasy — takmynan 2 × 10<sup>30</sup> kg.</p><h3 style="font-size:.9rem;">Pluton</h3><p>Pluton — <s>dokuzynjy planeta</s> <mark>jüjeje planeta</mark>: muny astronomlar 2006-njy ýylda karar etdiler.</p><hr><h2 style="font-size:1.05rem;">Gara deşikler</h2><p>Bu dartyş güýji şeýle bir güýçli ýer welin, <em>hatda ýagtylyk</em> hem ondan çykyp bilmeýär.</p><p><small>Awtor: Adyňyz · Sanlar tegeleklenen</small></p></div>
+                <div class="page" style="font-size:.78rem;" data-l="tr"><h1 style="font-size:1.35rem;">Uzay hakkında şaşırtıcı gerçekler</h1><p>Uzay gizemlerle dolu. İşte <strong>hayal gücünü zorlayan</strong> birkaç gerçek.</p><hr><h2 style="font-size:1.05rem;">Güneş Sistemi</h2><p>Güneş ve etrafındaki <strong>8 gezegen</strong>. Mars'ta su buzu var: H<sub>2</sub>O.</p><h3 style="font-size:.9rem;">İlginç sayılar</h3><p>Dünya'dan Güneş'e: <strong>149,6 milyon km</strong>.<br>Işık bu yolu yaklaşık 8 dakika 20 saniyede alır.<br>Güneş'in kütlesi yaklaşık 2 × 10<sup>30</sup> kg.</p><h3 style="font-size:.9rem;">Plüton</h3><p>Plüton <s>dokuzuncu gezegen</s> <mark>cüce gezegen</mark>: gökbilimciler 2006'da böyle karar verdi.</p><hr><h2 style="font-size:1.05rem;">Kara delikler</h2><p>Çekim gücünün o kadar güçlü olduğu bir yer ki <em>ışık bile</em> kaçamaz.</p><p><small>Yazar: Adınız · Sayılar yuvarlanmıştır</small></p></div>
+                <div class="page" style="font-size:.78rem;" data-l="en"><h1 style="font-size:1.35rem;">Amazing facts about space</h1><p>Space is full of mysteries. Here are a few facts that <strong>boggle the mind</strong>.</p><hr><h2 style="font-size:1.05rem;">The Solar System</h2><p>The Sun and the <strong>8 planets</strong> around it. Mars has water ice: H<sub>2</sub>O.</p><h3 style="font-size:.9rem;">Interesting numbers</h3><p>From Earth to the Sun: <strong>149.6 million km</strong>.<br>Light covers that distance in about 8 minutes 20 seconds.<br>The Sun's mass is about 2 × 10<sup>30</sup> kg.</p><h3 style="font-size:.9rem;">Pluto</h3><p>Pluto is <s>the ninth planet</s> <mark>a dwarf planet</mark>: astronomers decided so in 2006.</p><hr><h2 style="font-size:1.05rem;">Black holes</h2><p>A place where gravity is so strong that <em>even light</em> can't escape.</p><p><small>Author: Your name · Numbers are rounded</small></p></div>
+            </div>
+            <div>
+                <ol class="steps">
+                    <li><span data-l="ru"><kbd>Ctrl</kbd>+<kbd>S</kbd> — код выровнялся? Нет — ищите ошибку в тегах.</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>S</kbd> — kod tertiplendimi? Ýok — teglerde ýalňyşlyk gözläň.</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>S</kbd> — kod düzenlendi mi? Hayır — etiketlerde hata arayın.</span><span data-l="en"><kbd>Ctrl</kbd>+<kbd>S</kbd> — was the code tidied? No — look for a tag mistake.</span></li>
+                    <li><span data-l="ru">Elements: дерево как задумано, ничего не «уехало» внутрь чужого тега.</span><span data-l="tm">Elements: agaç meýilleşdirilişi ýaly, hiç zat başga tegiň içine «süýşmedi».</span><span data-l="tr">Elements: ağaç planlandığı gibi, hiçbir şey başka bir etiketin içine «kaymadı».</span><span data-l="en">Elements: the tree is as planned, nothing «slid» into another tag.</span></li>
+                    <li><span data-l="ru">Один <code>h1</code>; после <code>h2</code> — <code>h3</code>.</span><span data-l="tm">Bir <code>h1</code>; <code>h2</code>-den soň — <code>h3</code>.</span><span data-l="tr">Bir <code>h1</code>; <code>h2</code>'den sonra <code>h3</code>.</span><span data-l="en">One <code>h1</code>; <code>h3</code> after <code>h2</code>.</span></li>
+                    <li><span data-l="ru">Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code>.</span><span data-l="tm">Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code>.</span><span data-l="tr">Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code>.</span><span data-l="en">Console: <code>document.compatMode</code> → <code>"CSS1Compat"</code>.</span></li>
+                    <li><span data-l="ru"><kbd>Ctrl</kbd>+<kbd>U</kbd>: комментарии есть в исходном коде, на странице их нет.</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>U</kbd>: teswirler çeşme kodunda bar, sahypada ýok.</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>U</kbd>: yorumlar kaynak kodunda var, sayfada yok.</span><span data-l="en"><kbd>Ctrl</kbd>+<kbd>U</kbd>: comments are in the source, not on the page.</span></li>
+                    <li><span data-l="ru"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>: на телефоне текст читается.</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>: telefonda tekst okalýar.</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>: telefonda metin okunuyor.</span><span data-l="en"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>: the text is readable on a phone.</span></li>
+                </ol>
+                <div class="box mistake"><span data-l="ru">Вся статья ниже стала жирной → не закрыт <code>&lt;strong&gt;</code>. Prettier в таком файле код не выравнивает, а в Elements у каждого блока ниже свой <code>&lt;strong&gt;</code>.</span><span data-l="tm">Aşakdaky tutuş makala goýy boldy → <code>&lt;strong&gt;</code> ýapylmandyr. Beýle faýlda Prettier kody tertiplemeýär, Elements-de bolsa aşakdaky her blokda öz <code>&lt;strong&gt;</code>-y bar.</span><span data-l="tr">Alttaki bütün makale kalın oldu → <code>&lt;strong&gt;</code> kapatılmamış. Böyle bir dosyada Prettier kodu düzenlemez; Elements'te alttaki her bloğun kendi <code>&lt;strong&gt;</code>'u olur.</span><span data-l="en">The whole article below turned bold → a <code>&lt;strong&gt;</code> isn't closed. Prettier won't tidy such a file, and in Elements every block below has its own <code>&lt;strong&gt;</code>.</span></div>
+            </div>
+        </div>
 
-<pre><code>&lt;h1&gt;Главный заголовок&lt;/h1&gt;  ← только 1 на странице
-&lt;h2&gt;Раздел&lt;/h2&gt;
-&lt;h3&gt;Подраздел&lt;/h3&gt;
-&lt;h4&gt;...&lt;/h4&gt;
-&lt;h5&gt;...&lt;/h5&gt;
-&lt;h6&gt;самый мелкий&lt;/h6&gt;</code></pre>
+        <div class="notebook">
+            <ol>
+                <li><span data-l="ru">Порядок работы: скелет → заголовки → текст → выделение → проверка.</span><span data-l="tm">Iş tertibi: karkas → sözbaşylar → tekst → bellemek → barlamak.</span><span data-l="tr">Çalışma sırası: iskelet → başlıklar → metin → vurgulama → kontrol.</span><span data-l="en">Order of work: skeleton → headings → text → emphasis → check.</span></li>
+                <li><span data-l="ru">Сначала оглавление (заголовки), потом текст.</span><span data-l="tm">Ilki mazmun sanawy (sözbaşylar), soň tekst.</span><span data-l="tr">Önce içindekiler (başlıklar), sonra metin.</span><span data-l="en">Contents (headings) first, text second.</span></li>
+                <li><span data-l="ru">Emmet <code>+</code> ставит теги рядом: <code>h1+p+hr+h2+p</code>.</span><span data-l="tm">Emmet <code>+</code> tegleri ýanaşyk goýýar: <code>h1+p+hr+h2+p</code>.</span><span data-l="tr">Emmet <code>+</code> etiketleri yan yana koyar: <code>h1+p+hr+h2+p</code>.</span><span data-l="en">Emmet <code>+</code> puts tags side by side: <code>h1+p+hr+h2+p</code>.</span></li>
+                <li><span data-l="ru">Проверка: <kbd>Ctrl</kbd>+<kbd>S</kbd> выровнял код, Elements показывает задуманное дерево.</span><span data-l="tm">Barlag: <kbd>Ctrl</kbd>+<kbd>S</kbd> kody tertipledi, Elements meýilleşdirilen agajy görkezýär.</span><span data-l="tr">Kontrol: <kbd>Ctrl</kbd>+<kbd>S</kbd> kodu düzenledi, Elements planlanan ağacı gösteriyor.</span><span data-l="en">Check: <kbd>Ctrl</kbd>+<kbd>S</kbd> tidied the code, Elements shows the planned tree.</span></li>
+                <li><span data-l="ru"><code>document.compatMode</code> → <code>"CSS1Compat"</code> — современный режим.</span><span data-l="tm"><code>document.compatMode</code> → <code>"CSS1Compat"</code> — häzirki zaman tertibi.</span><span data-l="tr"><code>document.compatMode</code> → <code>"CSS1Compat"</code> — modern mod.</span><span data-l="en"><code>document.compatMode</code> → <code>"CSS1Compat"</code> — modern mode.</span></li>
+                <li><span data-l="ru">Всё ниже стало жирным → не закрыт <code>&lt;strong&gt;</code>.</span><span data-l="tm">Aşakdaky hemme zat goýy boldy → <code>&lt;strong&gt;</code> ýapylmandyr.</span><span data-l="tr">Alttaki her şey kalın oldu → <code>&lt;strong&gt;</code> kapatılmamış.</span><span data-l="en">Everything below turned bold → a <code>&lt;strong&gt;</code> isn't closed.</span></li>
+            </ol>
+        </div>
+    </section>
 
-    <div class="remember">
-        <ul>
-            <li><code>&lt;h1&gt;</code> — только <strong>один</strong> на странице</li>
-            <li>Не перескакивать: h1 → h2 → h3 (не h1 → h3)</li>
-            <li>Заголовки = оглавление книги</li>
-        </ul>
-    </div>
+    <!-- ============ СЛОВАРИК ============ -->
+    <section class="lesson after" id="end">
+        <div class="lesson-head">
+            <div class="lesson-num">✓</div>
+            <div><h2><span data-l="ru">Словарик занятия 3</span><span data-l="tm">3-nji sapagyň sözlügi</span><span data-l="tr">Ders 3 sözlüğü</span><span data-l="en">Lesson 3 glossary</span></h2></div>
+        </div>
+        <div class="glossary">
+            <table class="keys">
+                <tr><th><span data-l="ru">Слово</span><span data-l="tm">Söz</span><span data-l="tr">Kelime</span><span data-l="en">Word</span></th><th><span data-l="ru">Что значит</span><span data-l="tm">Manysy</span><span data-l="tr">Anlamı</span><span data-l="en">Meaning</span></th></tr>
+                <tr><td><b><span data-l="ru">Парный тег</span><span data-l="tm">Jübüt teg</span><span data-l="tr">Çift etiket</span><span data-l="en">Paired tag</span></b></td><td><span data-l="ru">Открывающий + закрывающий:</span><span data-l="tm">Açyjy + ýapyjy:</span><span data-l="tr">Açılış + kapanış:</span><span data-l="en">Opening + closing:</span> <code>&lt;p&gt;…&lt;/p&gt;</code></td></tr>
+                <tr><td><b><span data-l="ru">Одиночный тег</span><span data-l="tm">Ýeke teg</span><span data-l="tr">Tekil etiket</span><span data-l="en">Single tag</span></b></td><td><span data-l="ru">Без закрывающего:</span><span data-l="tm">Ýapyjysyz:</span><span data-l="tr">Kapanışsız:</span><span data-l="en">No closing tag:</span> <code>&lt;br&gt;</code></td></tr>
+                <tr><td><b><span data-l="ru">Атрибут</span><span data-l="tm">Atribut</span><span data-l="tr">Öznitelik</span><span data-l="en">Attribute</span></b></td><td><code><span data-l="ru">имя="значение"</span><span data-l="tm">at="baha"</span><span data-l="tr">ad="değer"</span><span data-l="en">name="value"</span></code></td></tr>
+                <tr><td><b><span data-l="ru">Вложенность</span><span data-l="tm">Içine salmak</span><span data-l="tr">İç içe yerleştirme</span><span data-l="en">Nesting</span></b></td><td><span data-l="ru">Теги внутри тегов</span><span data-l="tm">Tegleriň içindäki tegler</span><span data-l="tr">Etiketlerin içinde etiketler</span><span data-l="en">Tags inside tags</span></td></tr>
+                <tr><td><b><span data-l="ru">Родитель / дочерний</span><span data-l="tm">Ene / çaga element</span><span data-l="tr">Üst / alt öğe</span><span data-l="en">Parent / child</span></b></td><td><span data-l="ru">Кто внутри кого</span><span data-l="tm">Kim kimiň içinde</span><span data-l="tr">Kim kimin içinde</span><span data-l="en">What's inside what</span></td></tr>
+                <tr><td><b><code>&lt;!DOCTYPE html&gt;</code></b></td><td><span data-l="ru">«Это современный HTML»</span><span data-l="tm">«Bu häzirki zaman HTML»</span><span data-l="tr">«Bu modern HTML'dir»</span><span data-l="en">«This is modern HTML»</span></td></tr>
+                <tr><td><b><code>head</code> / <code>body</code></b></td><td><span data-l="ru">Для браузера / всё видимое</span><span data-l="tm">Brauzer üçin / ähli görünýän</span><span data-l="tr">Tarayıcı için / görünen her şey</span><span data-l="en">For the browser / everything visible</span></td></tr>
+                <tr><td><b>UTF-8</b></td><td><span data-l="ru">Кодировка: буквы всех языков</span><span data-l="tm">Kodlama: ähli dilleriň harplary</span><span data-l="tr">Kodlama: tüm dillerin harfleri</span><span data-l="en">Encoding: letters of every language</span></td></tr>
+            </table>
+            <table class="keys">
+                <tr><th><span data-l="ru">Слово</span><span data-l="tm">Söz</span><span data-l="tr">Kelime</span><span data-l="en">Word</span></th><th><span data-l="ru">Что значит</span><span data-l="tm">Manysy</span><span data-l="tr">Anlamı</span><span data-l="en">Meaning</span></th></tr>
+                <tr><td><b>viewport</b></td><td><span data-l="ru">Ширина под экран телефона</span><span data-l="tm">Telefonyň ekranyna görä ini</span><span data-l="tr">Telefon ekranına göre genişlik</span><span data-l="en">Width that fits the phone screen</span></td></tr>
+                <tr><td><b><span data-l="ru">Заголовки</span><span data-l="tm">Sözbaşylar</span><span data-l="tr">Başlıklar</span><span data-l="en">Headings</span></b></td><td><code>h1</code>–<code>h6</code>: <span data-l="ru">оглавление страницы</span><span data-l="tm">sahypanyň mazmun sanawy</span><span data-l="tr">sayfanın içindekiler tablosu</span><span data-l="en">the page's contents</span></td></tr>
+                <tr><td><b><span data-l="ru">Абзац</span><span data-l="tm">Abzas</span><span data-l="tr">Paragraf</span><span data-l="en">Paragraph</span></b></td><td><code>&lt;p&gt;</code> — <span data-l="ru">блок текста</span><span data-l="tm">tekst bölegi</span><span data-l="tr">metin bloğu</span><span data-l="en">a block of text</span></td></tr>
+                <tr><td><b><code>&lt;br&gt;</code> / <code>&lt;hr&gt;</code></b></td><td><span data-l="ru">Перенос строки / смена темы</span><span data-l="tm">Setir geçirmek / temanyň çalyşmagy</span><span data-l="tr">Satır sonu / konu değişimi</span><span data-l="en">Line break / change of topic</span></td></tr>
+                <tr><td><b><code>&lt;strong&gt;</code> / <code>&lt;em&gt;</code></b></td><td><span data-l="ru">Важное / ударение</span><span data-l="tm">Möhüm / basym</span><span data-l="tr">Önemli / vurgu</span><span data-l="en">Important / stress</span></td></tr>
+                <tr><td><b><span data-l="ru">Комментарий</span><span data-l="tm">Teswir</span><span data-l="tr">Yorum</span><span data-l="en">Comment</span></b></td><td><code>&lt;!-- --&gt;</code> — <span data-l="ru">заметка, на странице не видна</span><span data-l="tm">bellik, sahypada görünmeýär</span><span data-l="tr">not, sayfada görünmez</span><span data-l="en">a note, hidden on the page</span></td></tr>
+                <tr><td><b><span data-l="ru">Программа чтения с экрана</span><span data-l="tm">Ekrandan okaýan programma</span><span data-l="tr">Ekran okuyucu</span><span data-l="en">Screen reader</span></b></td><td><span data-l="ru">Озвучивает сайт для незрячих</span><span data-l="tm">Saýty görmeýänler üçin sese öwürýär</span><span data-l="tr">Siteyi görme engelliler için seslendirir</span><span data-l="en">Reads a site aloud for blind people</span></td></tr>
+            </table>
+        </div>
+        <div class="box home no-print"><span data-l="ru">Домашнее задание — во вкладке <b>«Задания»</b>.</span><span data-l="tm">Öý işi — <b>«Tabşyryklar»</b> goýmasynda.</span><span data-l="tr">Ev ödevi — <b>«Görevler»</b> sekmesinde.</span><span data-l="en">Homework is in the <b>«Tasks»</b> tab.</span></div>
+    </section>
 
-    <hr>
+</main>
 
-    <h2>📚 ПАРАГРАФЫ И ПЕРЕНОСЫ</h2>
-
-    <table>
-        <tr><th>Тег</th><th>Что делает</th></tr>
-        <tr><td><code>&lt;p&gt;...&lt;/p&gt;</code></td><td>Параграф (абзац) с автоотступами</td></tr>
-        <tr><td><code>&lt;br&gt;</code></td><td>Перенос строки</td></tr>
-        <tr><td><code>&lt;hr&gt;</code></td><td>Горизонтальная линия-разделитель</td></tr>
-    </table>
-
-    <div class="remember">
-        Лишние пробелы и переносы строк в HTML <strong>игнорируются</strong> браузером! Для переноса нужен <code>&lt;br&gt;</code>.
-    </div>
-
-    <div class="note-box">
-        <code>&lt;br&gt;</code> — для стихов, адресов, коротких строк. Не используйте <code>&lt;br&gt;&lt;br&gt;&lt;br&gt;</code> для создания отступов — для этого есть CSS!
-    </div>
-
-    <hr>
-
-    <h2>📚 ФОРМАТИРОВАНИЕ ТЕКСТА</h2>
-
-    <table>
-        <tr><th>Тег</th><th>Результат</th><th>Пример</th></tr>
-        <tr><td><code>&lt;strong&gt;</code></td><td><strong>Жирный (важный)</strong></td><td>Ключевые слова</td></tr>
-        <tr><td><code>&lt;em&gt;</code></td><td><em>Курсив (акцент)</em></td><td>Выделение</td></tr>
-        <tr><td><code>&lt;u&gt;</code></td><td><u>Подчёркнутый</u></td><td>Ссылки, термины</td></tr>
-        <tr><td><code>&lt;s&gt;</code></td><td><s>Зачёркнутый</s></td><td>Старая цена</td></tr>
-        <tr><td><code>&lt;mark&gt;</code></td><td><mark>Выделенный</mark></td><td>Важное</td></tr>
-        <tr><td><code>&lt;small&gt;</code></td><td><small>Мелкий</small></td><td>Сноски</td></tr>
-        <tr><td><code>&lt;sub&gt;</code></td><td>H<sub>2</sub>O</td><td>Формулы</td></tr>
-        <tr><td><code>&lt;sup&gt;</code></td><td>E=mc<sup>2</sup></td><td>Степени</td></tr>
-    </table>
-
-    <div class="remember">
-        <ul>
-            <li><code>&lt;strong&gt;</code> = важный по <strong>смыслу</strong> (Google обращает внимание) → используйте его!</li>
-            <li><code>&lt;b&gt;</code> = просто визуально жирный (без смысла)</li>
-            <li><code>&lt;em&gt;</code> = смысловой <em>акцент</em> → используйте его!</li>
-            <li><code>&lt;i&gt;</code> = просто курсив (для терминов, названий)</li>
-        </ul>
-    </div>
-
-    <div class="key-point">
-        <strong>Запоминалка для реальной жизни:</strong><br>
-        <code>&lt;s&gt;</code> = старая цена (<s>1000 ₽</s>)<br>
-        <code>&lt;strong&gt;</code> = новая цена (<strong>750 ₽</strong>)<br>
-        <code>&lt;mark&gt;</code> = бейдж (<mark>АКЦИЯ</mark>)<br>
-        <code>&lt;small&gt;</code> = мелкий шрифт (<small>условия доставки</small>)<br>
-        <code>&lt;sub&gt;</code>/<code>&lt;sup&gt;</code> = формулы (H<sub>2</sub>O, E=mc<sup>2</sup>)
-    </div>
-
-    <hr>
-
-    <h2>📚 КОММЕНТАРИИ</h2>
-
-<pre><code>&lt;!-- Это комментарий, браузер его не покажет --&gt;
-
-&lt;!-- Шапка сайта --&gt;
-&lt;h1&gt;Заголовок&lt;/h1&gt;</code></pre>
-
-    <p>Горячая клавиша: <code>Ctrl + /</code></p>
-
-    <hr>
-
-    <h2>📝 ИТОГИ ЗАНЯТИЯ 3</h2>
-
-    <div class="key-point">
-        <ul>
-            <li>Теги: парные (<code>&lt;p&gt;...&lt;/p&gt;</code>) и одиночные (<code>&lt;br&gt;</code>)</li>
-            <li>Атрибуты: <code>имя="значение"</code> в открывающем теге</li>
-            <li>Вложенность: закрывай в обратном порядке</li>
-            <li>Структура: <code>DOCTYPE → html → head + body</code></li>
-            <li><code>head</code> = невидимое, <code>body</code> = видимое</li>
-            <li>h1–h6: иерархия заголовков, h1 один раз</li>
-            <li><code>p</code>, <code>br</code>, <code>hr</code> — текст, перенос, линия</li>
-            <li>Форматирование: <code>strong</code>, <code>em</code>, <code>mark</code>, <code>s</code>, <code>sub</code>, <code>sup</code></li>
-            <li><code>&lt;!-- --&gt;</code> — комментарии</li>
-        </ul>
-    </div>
-
-    <table>
-        <tr><th>Концепция</th><th>Запоминалка</th></tr>
-        <tr><td>Парный тег</td><td>Коробка с крышкой — кладёшь содержимое, закрываешь</td></tr>
-        <tr><td>Одиночный тег</td><td>Наклейка — просто есть, ничего внутрь</td></tr>
-        <tr><td>Атрибуты</td><td>Свойства предмета: «какая картинка?», «куда ссылка?»</td></tr>
-        <tr><td>Вложенность</td><td>Матрёшка: что открыл последним — закрывай первым</td></tr>
-        <tr><td><code>&lt;head&gt;</code></td><td>Конверт: информация для почты (браузера)</td></tr>
-        <tr><td><code>&lt;body&gt;</code></td><td>Письмо: содержимое для читателя (пользователя)</td></tr>
-        <tr><td>h1–h6</td><td>Оглавление книги: h1=название, h2=главы, h3=разделы</td></tr>
-    </table>
-
-    <div class="homework">
-        <ol>
-            <li>Создайте страницу-статью на любую тему (минимум 3 раздела h2)</li>
-            <li>Используйте все изученные теги: h1-h3, p, br, hr, strong, em, mark, s, sub/sup</li>
-            <li>Добавьте комментарии к разделам</li>
-            <li>Проверьте вложенность тегов — всё ли закрыто правильно</li>
-        </ol>
-    </div>
-
-</div>
+<script src="../../js/slides.js"></script>
 </body>
 </html>

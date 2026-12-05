@@ -403,6 +403,29 @@ ol.inl li::before { counter-increment: s; content: counter(s) ") "; font-weight:
 .emq .ans { font-size: .85rem; }
 .emq .blank { min-width: 9em; }
 
+/* ==========================================================
+   С занятия 3: h3/hr/mark в макете страницы, оглавление статьи, пары «вы пишете → после Ctrl+S»
+   ========================================================== */
+.page h3 { font-size: 1.02rem; margin: .35rem 0 .15rem; font-weight: 700; color: #000; line-height: 1.25; }
+.page h3::before { content: none; }
+.page hr { border: 0; border-top: 1px solid #a0a0a0; border-bottom: 1px solid #e5e5e5; margin: .35rem 0; }
+.page mark { background: #ff0; color: #000; }
+.page small { font-size: .8em; }
+.dtm .c { color: #8bc48a; }
+.outline { list-style: none; margin: .3rem 0; padding: 0; font-size: .92rem; line-height: 1.35; }
+.outline li { display: flex; gap: .45rem; align-items: baseline; margin: .12rem 0; }
+.outline .lv { flex: 0 0 auto; font: 700 .72rem var(--mono); padding: .02rem .4rem; border-radius: 5px; background: var(--accent-soft); color: var(--accent-dark); }
+.outline .l2 { padding-left: 1.4rem; }
+.outline .l3 { padding-left: 2.8rem; }
+.pairs { display: grid; grid-template-columns: max-content 1.6rem max-content; gap: .25rem .4rem; align-items: center; font-size: .9rem; margin: .4rem 0; }
+.pairs .to { color: var(--accent); font-weight: 800; text-align: center; }
+.pairs .h { font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+
+@media print {
+    .outline, .pairs { break-inside: avoid; }
+    .dtm .c { color: #2f6b2f; }
+}
+
 @media print {
     .vsc, .dtm, .bmodel, .movies, .pins { break-inside: avoid; }
     table.can-break { break-inside: auto; }
