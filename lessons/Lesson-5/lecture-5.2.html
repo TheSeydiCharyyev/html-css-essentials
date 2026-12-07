@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок 5.2 — Семантические теги</title>
+    <link rel="stylesheet" href="../../css/slides.css">
+</head>
+<body class="l-ru"
+      data-title-ru="Урок 5.2 — Семантические теги"
+      data-title-tm="Bölüm 5.2 — Semantik tegler"
+      data-title-tr="Bölüm 5.2 — Anlamsal etiketler"
+      data-title-en="Part 5.2 — Semantic tags">
+
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 5 · Списки и семантика</span><span data-l="tm">Sapak 5 · Sanawlar we semantika</span><span data-l="tr">Ders 5 · Listeler ve anlamsal etiketler</span><span data-l="en">Lesson 5 · Lists and semantics</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-5.1.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 5.1</a>
+        <a href="lecture-5.2.html" class="on"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 5.2</a>
+        <a href="lecture-5.3.html"><span data-l="ru">Урок</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 5.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="fullscreen">⛶ <span data-l="ru">Экран</span><span data-l="tm">Doly ekran</span><span data-l="tr">Tam ekran</span><span data-l="en">Fullscreen</span></button>
+</header>
+
+<main class="viewport">
+<div class="deck"
+     data-label-ru="Занятие 5 · Урок 5.2 — Семантика: header, nav, main, section, article, aside, footer"
+     data-label-tm="Sapak 5 · Bölüm 5.2 — Semantika: header, nav, main, section, article, aside, footer"
+     data-label-tr="Ders 5 · Bölüm 5.2 — Anlamsal etiketler: header, nav, main, section, article, aside, footer"
+     data-label-en="Lesson 5 · Part 5.2 — Semantics: header, nav, main, section, article, aside, footer">
+
+    <!-- 1 -->
+    <section class="slide cover">
+        <div class="cover-num">5.2</div>
+        <div class="cover-main">
+            <div class="kicker"><span data-l="ru">Занятие 5 · Урок 2 из 3</span><span data-l="tm">Sapak 5 · 3 bölümiň 2-njisi</span><span data-l="tr">Ders 5 · Bölüm 2 / 3</span><span data-l="en">Lesson 5 · Part 2 of 3</span></div>
+            <h1><span data-l="ru">Семантические теги</span><span data-l="tm">Semantik tegler</span><span data-l="tr">Anlamsal etiketler</span><span data-l="en">Semantic tags</span></h1>
+            <p class="lead" data-l="ru">Шапка, меню, главное, подвал: подписываем части страницы тегами со смыслом.</p>
+            <p class="lead" data-l="tm">Ýokarky bölek, menýu, esasy bölek, aşaky bölek: sahypanyň böleklerine manyly tegler bilen at goýýarys.</p>
+            <p class="lead" data-l="tr">Üst kısım, menü, ana içerik, alt kısım: sayfanın parçalarını anlamlı etiketlerle adlandırıyoruz.</p>
+            <p class="lead" data-l="en">Header, menu, main content, footer: we label the parts of a page with tags that carry meaning.</p>
+            <div class="goals">
+                <div class="goals-title"><span data-l="ru">После урока вы сможете</span><span data-l="tm">Bu bölümden soň siz şulary başararsyňyz</span><span data-l="tr">Bu bölümden sonra şunları yapabileceksiniz</span><span data-l="en">After this part you will be able to</span></div>
+                <ul>
+                    <li><span data-l="ru">объяснить, зачем нужна семантика;</span><span data-l="tm">semantikanyň näme üçin gerekdigini düşündirmek;</span><span data-l="tr">anlamsal etiketlerin neden gerektiğini açıklamak;</span><span data-l="en">explain why semantics matters;</span></li>
+                    <li><span data-l="ru">собрать страницу из <code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code>;</span><span data-l="tm">sahypany <code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code>-dan ýygnamak;</span><span data-l="tr">sayfayı <code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code> ile kurmak;</span><span data-l="en">build a page from <code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code>;</span></li>
+                    <li><span data-l="ru">выбирать между <code>section</code>, <code>article</code> и <code>aside</code>;</span><span data-l="tm"><code>section</code>, <code>article</code> we <code>aside</code> arasynda saýlamak;</span><span data-l="tr"><code>section</code>, <code>article</code> ve <code>aside</code> arasında seçim yapmak;</span><span data-l="en">choose between <code>section</code>, <code>article</code> and <code>aside</code>;</span></li>
+                    <li><span data-l="ru">понимать, когда всё-таки нужен <code>div</code>.</span><span data-l="tm"><code>div</code>-iň haçan gerekdigine düşünmek.</span><span data-l="tr"><code>div</code>'in ne zaman yine de gerektiğini anlamak.</span><span data-l="en">tell when you still need a <code>div</code>.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Вспомним урок 5.1</span><span data-l="tm">5.1-nji bölümi ýatlalyň</span><span data-l="tr">Bölüm 5.1'i hatırlayalım</span><span data-l="en">Remember part 5.1</span></div>
+        <h2><span data-l="ru">🤔 Три быстрых вопроса</span><span data-l="tm">🤔 Üç çalt sorag</span><span data-l="tr">🤔 Üç hızlı soru</span><span data-l="en">🤔 Three quick questions</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Какой список для шагов рецепта?</span><span data-l="tm">Reseptiň ädimleri üçin haýsy sanaw?</span><span data-l="tr">Tarif adımları için hangi liste?</span><span data-l="en">Which list for recipe steps?</span></div><div class="ans step"><span data-l="ru"><code>&lt;ol&gt;</code> — порядок важен.</span><span data-l="tm"><code>&lt;ol&gt;</code> — tertip möhüm.</span><span data-l="tr"><code>&lt;ol&gt;</code> — sıra önemli.</span><span data-l="en"><code>&lt;ol&gt;</code> — order matters.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как сделать нумерацию A, B, C?</span><span data-l="tm">A, B, C sanlaryny nädip ýasamaly?</span><span data-l="tr">A, B, C numaralandırması nasıl yapılır?</span><span data-l="en">How do you number A, B, C?</span></div><div class="ans step"><code>&lt;ol type="A"&gt;</code></div></li>
+            <li><div class="q"><span data-l="ru">Где стоит вложенный список?</span><span data-l="tm">Içine salnan sanaw nirede durýar?</span><span data-l="tr">İç liste nerede durur?</span><span data-l="en">Where does a nested list go?</span></div><div class="ans step"><span data-l="ru">Внутри <code>li</code>, до его <code>&lt;/li&gt;</code>.</span><span data-l="tm"><code>li</code>-iň içinde, onuň <code>&lt;/li&gt;</code>-inden öň.</span><span data-l="tr"><code>li</code>'nin içinde, <code>&lt;/li&gt;</code>'sinden önce.</span><span data-l="en">Inside the <code>li</code>, before its <code>&lt;/li&gt;</code>.</span></div></li>
+        </ol>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Зачем</span><span data-l="tm">Näme üçin</span><span data-l="tr">Neden</span><span data-l="en">Why</span></div>
+        <h2><span data-l="ru">Коробки без подписей</span><span data-l="tm">Ýazgysyz gutular</span><span data-l="tr">Etiketsiz kutular</span><span data-l="en">Boxes without labels</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <div><span class="lab bad"><span data-l="ru">Только div</span><span data-l="tm">Diňe div</span><span data-l="tr">Sadece div</span><span data-l="en">Only div</span></span></div>
+                <pre data-lang="html">
+&lt;div id="header"&gt;…&lt;/div&gt;
+&lt;div id="menu"&gt;…&lt;/div&gt;
+&lt;div id="content"&gt;…&lt;/div&gt;
+&lt;div id="footer"&gt;…&lt;/div&gt;</pre>
+                <p class="small muted"><span data-l="ru">Все блоки одинаковые. Смысл понятен только из <code>id</code> — и только тому, кто их придумал.</span><span data-l="tm">Ähli bloklar birmeňzeş. Manysy diňe <code>id</code>-den düşnükli — onda-da diňe olary oýlap tapana.</span><span data-l="tr">Bütün bloklar aynı. Anlam sadece <code>id</code>'den anlaşılır — o da sadece onları uyduran kişiye.</span><span data-l="en">All the blocks are the same. The meaning is only in the <code>id</code> — and only clear to whoever made them up.</span></p>
+            </div>
+            <div class="stack">
+                <div><span class="lab good"><span data-l="ru">Семантика</span><span data-l="tm">Semantika</span><span data-l="tr">Anlamsal</span><span data-l="en">Semantic</span></span></div>
+                <pre data-lang="html">
+&lt;header&gt;…&lt;/header&gt;
+&lt;nav&gt;…&lt;/nav&gt;
+&lt;main&gt;…&lt;/main&gt;
+&lt;footer&gt;…&lt;/footer&gt;</pre>
+                <p class="small muted"><span data-l="ru">Сам тег говорит, что внутри: шапка, меню, главное, подвал. Семантика — значит «смысл».</span><span data-l="tm">Tegiň özi içinde näme bardygyny aýdýar: ýokarky bölek, menýu, esasy bölek, aşaky bölek. Semantika — «many» diýmek.</span><span data-l="tr">Etiketin kendisi içinde ne olduğunu söyler: üst kısım, menü, ana içerik, alt kısım. Semantik «anlam» demektir.</span><span data-l="en">The tag itself says what's inside: header, menu, main content, footer. Semantics means «meaning».</span></p>
+            </div>
+        </div>
+        <div class="box analogy"><span data-l="ru">Переезд: вещи в одинаковых коробках без подписей — чтобы найти тарелки, открываешь каждую. На подписанных коробках сразу видно, где что. <code>div</code> — коробка без подписи, <code>header</code> и <code>footer</code> — с подписью.</span><span data-l="tm">Göçmek: zatlar ýazgysyz birmeňzeş gutularda — tabaklary tapmak üçin her birini açýarsyň. Ýazgyly gutularda nämäniň niredediği derrew görünýär. <code>div</code> — ýazgysyz guty, <code>header</code> we <code>footer</code> — ýazgyly.</span><span data-l="tr">Taşınma: eşyalar etiketsiz, aynı kutularda — tabakları bulmak için her birini açarsınız. Etiketli kutularda neyin nerede olduğu hemen görünür. <code>div</code> etiketsiz bir kutudur, <code>header</code> ve <code>footer</code> etiketlidir.</span><span data-l="en">Moving house: things are in identical boxes with no labels — to find the plates you open every one. With labelled boxes you see at once what's where. A <code>div</code> is an unlabelled box; <code>header</code> and <code>footer</code> are labelled.</span></div>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Зачем</span><span data-l="tm">Näme üçin</span><span data-l="tr">Neden</span><span data-l="en">Why</span></div>
+        <h2><span data-l="ru">Кому помогает семантика</span><span data-l="tm">Semantika kime kömek edýär</span><span data-l="tr">Anlamsal etiketler kime yardım eder</span><span data-l="en">Who semantics helps</span></h2>
+        <div class="cols">
+            <div class="card blue">
+                <h3><span data-l="ru">🔊 Тем, кто не видит экран</span><span data-l="tm">🔊 Ekrany görmeýänlere</span><span data-l="tr">🔊 Ekranı göremeyenlere</span><span data-l="en">🔊 People who can't see the screen</span></h3>
+                <span data-l="ru">Незрячий человек слушает страницу. Программа чтения с экрана умеет сразу перейти к меню (<code>nav</code>) или к главному (<code>main</code>) — не нужно слушать всё подряд.</span><span data-l="tm">Görmeýän adam sahypany diňleýär. Ekrandan okaýan programma derrew menýa (<code>nav</code>) ýa-da esasy bölege (<code>main</code>) geçip bilýär — hemme zady yzly-yzyna diňlemek gerek däl.</span><span data-l="tr">Görme engelli kişi sayfayı dinler. Ekran okuyucu doğrudan menüye (<code>nav</code>) ya da ana içeriğe (<code>main</code>) atlayabilir — her şeyi baştan sona dinlemek gerekmez.</span><span data-l="en">A blind person listens to the page. A screen reader can jump straight to the menu (<code>nav</code>) or the main content (<code>main</code>) — no need to listen to everything in order.</span>
+            </div>
+            <div class="card green">
+                <h3><span data-l="ru">👩‍💻 Вам и другим разработчикам</span><span data-l="tm">👩‍💻 Size we beýleki işläp düzüjilere</span><span data-l="tr">👩‍💻 Size ve diğer geliştiricilere</span><span data-l="en">👩‍💻 You and other developers</span></h3>
+                <span data-l="ru">Код читается сам: <code>&lt;/main&gt;</code> понятнее, чем десятый <code>&lt;/div&gt;</code> подряд. Через месяц вы быстро найдёте нужную часть своей страницы.</span><span data-l="tm">Kod özi okalýar: <code>&lt;/main&gt;</code> yzly-yzyna onunjy <code>&lt;/div&gt;</code>-den has düşnükli. Bir aýdan soň hem sahypaňyzyň gerekli bölegini çalt taparsyňyz.</span><span data-l="tr">Kod kendini anlatır: <code>&lt;/main&gt;</code>, arka arkaya onuncu <code>&lt;/div&gt;</code>'den daha anlaşılır. Bir ay sonra da sayfanızın istediğiniz parçasını hızla bulursunuz.</span><span data-l="en">The code explains itself: <code>&lt;/main&gt;</code> is clearer than the tenth <code>&lt;/div&gt;</code> in a row. A month later you'll still find the part you need quickly.</span>
+            </div>
+        </div>
+        <div class="box fact"><span data-l="ru">Эти теги появились в HTML5 — стандарте 2014 года. Раньше страницы собирали из <code>div</code> с <code>id</code>: «header», «menu», «footer».</span><span data-l="tm">Bu tegler HTML5-de — 2014-nji ýylyň standartynda peýda boldy. Öň sahypalary <code>id</code>-li <code>div</code>-lerden ýygnapdyrlar: «header», «menu», «footer».</span><span data-l="tr">Bu etiketler HTML5 ile — 2014 standardıyla — geldi. Önceden sayfalar <code>id</code>'li <code>div</code>'lerden kurulurdu: «header», «menu», «footer».</span><span data-l="en">These tags arrived with HTML5, the 2014 standard. Before that, pages were built from <code>div</code>s with <code>id</code>s: «header», «menu», «footer».</span></div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Семантические теги</span><span data-l="tm">Semantik tegler</span><span data-l="tr">Anlamsal etiketler</span><span data-l="en">Semantic tags</span></div>
+        <h2><span data-l="ru">Из чего состоит страница</span><span data-l="tm">Sahypa nämeden ybarat</span><span data-l="tr">Bir sayfa neyden oluşur</span><span data-l="en">What a page is made of</span></h2>
+        <div class="sem">
+            <div class="b hd full"><span class="tg">&lt;header&gt;</span> <span class="d"><span data-l="ru">логотип, название сайта</span><span data-l="tm">logotip, saýtyň ady</span><span data-l="tr">logo, site adı</span><span data-l="en">logo, site name</span></span>
+                <div class="b nv"><span class="tg">&lt;nav&gt;</span> <span class="d"><span data-l="ru">меню: Главная · Новости · Контакты</span><span data-l="tm">menýu: Baş sahypa · Täzelikler · Habarlaşmak üçin</span><span data-l="tr">menü: Ana sayfa · Haberler · İletişim</span><span data-l="en">menu: Home · News · Contacts</span></span></div>
+            </div>
+            <div class="b mn"><span class="tg">&lt;main&gt;</span> <span class="d"><span data-l="ru">главное на этой странице</span><span data-l="tm">şu sahypadaky esasy zat</span><span data-l="tr">bu sayfanın ana içeriği</span><span data-l="en">the main content of this page</span></span>
+                <div class="b sc"><span class="tg">&lt;section&gt;</span> <span class="d"><span data-l="ru">раздел «Новости»</span><span data-l="tm">«Täzelikler» bölümi</span><span data-l="tr">«Haberler» bölümü</span><span data-l="en">the «News» section</span></span>
+                    <div class="b ar"><span class="tg">&lt;article&gt;</span> <span class="d"><span data-l="ru">новость</span><span data-l="tm">täzelik</span><span data-l="tr">haber</span><span data-l="en">a news item</span></span></div>
+                    <div class="b ar"><span class="tg">&lt;article&gt;</span> <span class="d"><span data-l="ru">новость</span><span data-l="tm">täzelik</span><span data-l="tr">haber</span><span data-l="en">a news item</span></span></div>
+                </div>
+            </div>
+            <div class="b as"><span class="tg">&lt;aside&gt;</span><br><span class="d"><span data-l="ru">дополнение: «Читайте также»</span><span data-l="tm">goşmaça: «Şulary hem okaň»</span><span data-l="tr">ek: «Bunları da okuyun»</span><span data-l="en">extra: «Read also»</span></span></div>
+            <div class="b ft full"><span class="tg">&lt;footer&gt;</span> <span class="d"><span data-l="ru">контакты, ©</span><span data-l="tm">habarlaşmak üçin, ©</span><span data-l="tr">iletişim, ©</span><span data-l="en">contacts, ©</span></span></div>
+        </div>
+        <p class="small muted"><span data-l="ru">Так части стоят, когда есть CSS. Без CSS все блоки идут друг под другом — в том порядке, в котором написаны.</span><span data-l="tm">Bölekler CSS bar wagtynda şeýle durýar. CSS-siz ähli bloklar biri-biriniň aşagynda — ýazylyş tertibinde durýar.</span><span data-l="tr">Parçalar CSS varken böyle durur. CSS olmadan tüm bloklar yazıldıkları sırayla alt alta dizilir.</span><span data-l="en">This is how the parts sit once there's CSS. Without CSS all the blocks go one under another, in the order they're written.</span></p>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Семантические теги</span><span data-l="tm">Semantik tegler</span><span data-l="tr">Anlamsal etiketler</span><span data-l="en">Semantic tags</span></div>
+        <h2><span data-l="ru">Семь тегов и их смысл</span><span data-l="tm">Ýedi teg we olaryň manysy</span><span data-l="tr">Yedi etiket ve anlamları</span><span data-l="en">Seven tags and what they mean</span></h2>
+        <table>
+            <tr><th><span data-l="ru">Тег</span><span data-l="tm">Teg</span><span data-l="tr">Etiket</span><span data-l="en">Tag</span></th><th><span data-l="ru">Что внутри</span><span data-l="tm">Içinde näme bar</span><span data-l="tr">İçinde ne var</span><span data-l="en">What's inside</span></th></tr>
+            <tr><td><code>&lt;header&gt;</code></td><td><span data-l="ru">шапка: логотип, название, часто меню</span><span data-l="tm">ýokarky bölek: logotip, at, köplenç menýu</span><span data-l="tr">üst kısım: logo, ad, çoğu zaman menü</span><span data-l="en">the header: logo, name, often the menu</span></td></tr>
+            <tr><td><code>&lt;nav&gt;</code></td><td><span data-l="ru">главное меню сайта</span><span data-l="tm">saýtyň esasy menýusy</span><span data-l="tr">sitenin ana menüsü</span><span data-l="en">the site's main menu</span></td></tr>
+            <tr><td><code>&lt;main&gt;</code></td><td><span data-l="ru">главное содержание страницы — одно на странице</span><span data-l="tm">sahypanyň esasy mazmuny — sahypada bir sany</span><span data-l="tr">sayfanın ana içeriği — sayfada bir tane</span><span data-l="en">the page's main content — one per page</span></td></tr>
+            <tr><td><code>&lt;section&gt;</code></td><td><span data-l="ru">раздел страницы с заголовком</span><span data-l="tm">sahypanyň sözbaşyly bölümi</span><span data-l="tr">sayfanın başlıklı bir bölümü</span><span data-l="en">a section of the page, with a heading</span></td></tr>
+            <tr><td><code>&lt;article&gt;</code></td><td><span data-l="ru">самостоятельный материал: новость, пост, карточка</span><span data-l="tm">özbaşdak material: täzelik, ýazgy, kartoçka</span><span data-l="tr">bağımsız içerik: haber, yazı, kart</span><span data-l="en">a self-contained piece: a news item, a post, a card</span></td></tr>
+            <tr><td><code>&lt;aside&gt;</code></td><td><span data-l="ru">дополнение: «Читайте также», «Об авторе»</span><span data-l="tm">goşmaça: «Şulary hem okaň», «Awtor barada»</span><span data-l="tr">ek: «Bunları da okuyun», «Yazar hakkında»</span><span data-l="en">extras: «Read also», «About the author»</span></td></tr>
+            <tr><td><code>&lt;footer&gt;</code></td><td><span data-l="ru">подвал: контакты, ©, мелкие ссылки</span><span data-l="tm">aşaky bölek: habarlaşmak üçin maglumat, ©, ownuk baglanyşyklar</span><span data-l="tr">alt kısım: iletişim, ©, küçük bağlantılar</span><span data-l="en">the footer: contacts, ©, small links</span></td></tr>
+        </table>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Шапка и меню</span><span data-l="tm">Ýokarky bölek we menýu</span><span data-l="tr">Üst kısım ve menü</span><span data-l="en">Header and menu</span></div>
+        <h2><span data-l="ru"><code>&lt;header&gt;</code> и <code>&lt;nav&gt;</code></span><span data-l="tm"><code>&lt;header&gt;</code> we <code>&lt;nav&gt;</code></span><span data-l="tr"><code>&lt;header&gt;</code> ve <code>&lt;nav&gt;</code></span><span data-l="en"><code>&lt;header&gt;</code> and <code>&lt;nav&gt;</code></span></h2>
+        <div class="cols" style="grid-template-columns: 1.25fr 1fr;">
+            <div>
+                <pre data-lang="html" class="xs" data-marks="6-12:a" data-l="ru">
+&lt;header&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="На главную" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;Клуб программистов&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Главная&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="news.html"&gt;Новости&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="contacts.html"&gt;Контакты&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <pre data-lang="html" class="xs" data-marks="6-12:a" data-l="tm">
+&lt;header&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="Baş sahypa" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;Programmistler kluby&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Baş sahypa&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="news.html"&gt;Täzelikler&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="contacts.html"&gt;Habarlaşmak üçin&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <pre data-lang="html" class="xs" data-marks="6-12:a" data-l="tr">
+&lt;header&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="Ana sayfaya" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;Programcılar Kulübü&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Ana sayfa&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="news.html"&gt;Haberler&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="contacts.html"&gt;İletişim&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <pre data-lang="html" class="xs" data-marks="6-12:a" data-l="en">
+&lt;header&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="Home" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;Coding Club&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="news.html"&gt;News&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="contacts.html"&gt;Contacts&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+            </div>
+            <div class="stack">
+                <div class="browser"><div class="page raw lists">
+                    <a><img src="../Lesson-4/images/logo.png" alt="" width="56" height="56"></a>
+                    <h1><span data-l="ru">Клуб программистов</span><span data-l="tm">Programmistler kluby</span><span data-l="tr">Programcılar Kulübü</span><span data-l="en">Coding Club</span></h1>
+                    <ul><li><a><span data-l="ru">Главная</span><span data-l="tm">Baş sahypa</span><span data-l="tr">Ana sayfa</span><span data-l="en">Home</span></a></li><li><a><span data-l="ru">Новости</span><span data-l="tm">Täzelikler</span><span data-l="tr">Haberler</span><span data-l="en">News</span></a></li><li><a><span data-l="ru">Контакты</span><span data-l="tm">Habarlaşmak üçin</span><span data-l="tr">İletişim</span><span data-l="en">Contacts</span></a></li></ul>
+                </div></div>
+                <div class="box course"><span data-l="ru">В занятии 4 меню было абзацем со ссылками через <code>|</code>. Обычно меню делают так: список ссылок <code>ul</code> внутри <code>nav</code>.</span><span data-l="tm">4-nji sapakda menýu <code>|</code> bilen aýrylan baglanyşykly abzasdy. Menýuny adatça şeýle ýasaýarlar: <code>nav</code>-yň içinde baglanyşyklaryň <code>ul</code> sanawy.</span><span data-l="tr">Ders 4'te menü, <code>|</code> ile ayrılmış bağlantılardan oluşan bir paragraftı. Menü genelde şöyle yapılır: <code>nav</code> içinde bağlantılardan oluşan bir <code>ul</code> listesi.</span><span data-l="en">In lesson 4 the menu was a paragraph of links separated by <code>|</code>. Menus are usually made like this: a <code>ul</code> list of links inside <code>nav</code>.</span></div>
+                <p class="small muted"><span data-l="ru">Без CSS меню — столбик с точками. В строку его поставит CSS.</span><span data-l="tm">CSS-siz menýu — nokatly sütün. Ony setire CSS goýar.</span><span data-l="tr">CSS olmadan menü, noktalı bir sütundur. Onu yan yana CSS dizecek.</span><span data-l="en">Without CSS the menu is a column with bullets. CSS will put it in a row.</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Главное</span><span data-l="tm">Esasy bölek</span><span data-l="tr">Ana içerik</span><span data-l="en">Main content</span></div>
+        <h2><span data-l="ru"><code>&lt;main&gt;</code> — одно на странице</span><span data-l="tm"><code>&lt;main&gt;</code> — sahypada bir sany</span><span data-l="tr"><code>&lt;main&gt;</code> — sayfada bir tane</span><span data-l="en"><code>&lt;main&gt;</code> — one per page</span></h2>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-marks="3-6:a" data-l="ru">
+&lt;body&gt;
+  &lt;header&gt;…&lt;/header&gt;
+  &lt;main&gt;
+    &lt;h2&gt;Новости клуба&lt;/h2&gt;
+    &lt;p&gt;В субботу — занятие по HTML.&lt;/p&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;…&lt;/footer&gt;
+&lt;/body&gt;</pre>
+                <pre data-lang="html" class="sm" data-marks="3-6:a" data-l="tm">
+&lt;body&gt;
+  &lt;header&gt;…&lt;/header&gt;
+  &lt;main&gt;
+    &lt;h2&gt;Klubyň täzelikleri&lt;/h2&gt;
+    &lt;p&gt;Şenbe güni — HTML sapagy.&lt;/p&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;…&lt;/footer&gt;
+&lt;/body&gt;</pre>
+                <pre data-lang="html" class="sm" data-marks="3-6:a" data-l="tr">
+&lt;body&gt;
+  &lt;header&gt;…&lt;/header&gt;
+  &lt;main&gt;
+    &lt;h2&gt;Kulüp haberleri&lt;/h2&gt;
+    &lt;p&gt;Cumartesi HTML dersi var.&lt;/p&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;…&lt;/footer&gt;
+&lt;/body&gt;</pre>
+                <pre data-lang="html" class="sm" data-marks="3-6:a" data-l="en">
+&lt;body&gt;
+  &lt;header&gt;…&lt;/header&gt;
+  &lt;main&gt;
+    &lt;h2&gt;Club news&lt;/h2&gt;
+    &lt;p&gt;An HTML class on Saturday.&lt;/p&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;…&lt;/footer&gt;
+&lt;/body&gt;</pre>
+            </div>
+            <div class="stack">
+                <div class="box important"><span data-l="ru"><code>main</code> — то, чем эта страница отличается от других. Шапка, меню и подвал повторяются на каждой странице — в <code>main</code> их не кладут.</span><span data-l="tm"><code>main</code> — şu sahypany beýlekilerden tapawutlandyrýan zat. Ýokarky bölek, menýu we aşaky bölek her sahypada gaýtalanýar — olary <code>main</code>-e salmaýarlar.</span><span data-l="tr"><code>main</code>, bu sayfayı diğerlerinden ayıran kısımdır. Üst kısım, menü ve alt kısım her sayfada tekrarlanır — onlar <code>main</code>'e konmaz.</span><span data-l="en"><code>main</code> is what makes this page different from the others. The header, menu and footer repeat on every page — they don't go in <code>main</code>.</span></div>
+                <div class="box note"><span data-l="ru">Видимый <code>main</code> на странице один. Его не кладут внутрь <code>header</code>, <code>footer</code> или <code>article</code>.</span><span data-l="tm">Sahypada görünýän <code>main</code> bir sany. Ony <code>header</code>-iň, <code>footer</code>-iň ýa-da <code>article</code>-iň içine salmaýarlar.</span><span data-l="tr">Sayfada görünen <code>main</code> bir tanedir. <code>header</code>, <code>footer</code> ya da <code>article</code>'ın içine konmaz.</span><span data-l="en">There's one visible <code>main</code> per page. It doesn't go inside <code>header</code>, <code>footer</code> or <code>article</code>.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Подвал</span><span data-l="tm">Aşaky bölek</span><span data-l="tr">Alt kısım</span><span data-l="en">Footer</span></div>
+        <h2><span data-l="ru"><code>&lt;footer&gt;</code> и знак ©</span><span data-l="tm"><code>&lt;footer&gt;</code> we © belgisi</span><span data-l="tr"><code>&lt;footer&gt;</code> ve © işareti</span><span data-l="en"><code>&lt;footer&gt;</code> and the © sign</span></h2>
+        <div class="cols" style="grid-template-columns: 1.3fr 1fr;">
+            <div class="stack">
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;footer&gt;
+  &lt;p&gt;Мары · &lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="mailto:club@example.com"&gt;club@example.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Клуб программистов&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;footer&gt;
+  &lt;p&gt;Mary · &lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="mailto:club@example.com"&gt;club@example.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Programmistler kluby&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;footer&gt;
+  &lt;p&gt;Mary · &lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="mailto:club@example.com"&gt;club@example.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Programcılar Kulübü&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;footer&gt;
+  &lt;p&gt;Mary · &lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="mailto:club@example.com"&gt;club@example.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Coding Club&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <div class="browser"><div class="page raw">
+                    <p><span data-l="ru">Мары</span><span data-l="tm">Mary</span><span data-l="tr">Mary</span><span data-l="en">Mary</span> · <a>+993 522 00000</a></p>
+                    <p><a>club@example.com</a></p>
+                    <p>© 2026 <span data-l="ru">Клуб программистов</span><span data-l="tm">Programmistler kluby</span><span data-l="tr">Programcılar Kulübü</span><span data-l="en">Coding Club</span></p>
+                </div></div>
+            </div>
+            <div class="stack">
+                <table>
+                    <tr><th><span data-l="ru">Пишем</span><span data-l="tm">Ýazýarys</span><span data-l="tr">Yazarız</span><span data-l="en">We write</span></th><th><span data-l="ru">Видим</span><span data-l="tm">Görýäris</span><span data-l="tr">Görürüz</span><span data-l="en">We see</span></th></tr>
+                    <tr><td><code>&amp;copy;</code></td><td>©</td></tr>
+                    <tr><td><code>&amp;lt;</code> <code>&amp;gt;</code></td><td>&lt; &gt;</td></tr>
+                    <tr><td><code>&amp;amp;</code></td><td>&amp;</td></tr>
+                </table>
+                <p class="small"><span data-l="ru">Это <b>HTML-сущности</b>: код вместо знака. <code>&amp;lt;</code> нужен, когда на странице надо показать сам тег, например <code>&lt;p&gt;</code>.</span><span data-l="tm">Bular <b>HTML-belgiler</b>: belginiň ýerine kod. Sahypada tegiň özüni görkezmeli bolanda <code>&amp;lt;</code> gerek, meselem <code>&lt;p&gt;</code>.</span><span data-l="tr">Bunlar <b>HTML varlıklarıdır</b>: işaret yerine bir kod. Sayfada etiketin kendisini göstermek gerektiğinde <code>&amp;lt;</code> kullanılır, örneğin <code>&lt;p&gt;</code>.</span><span data-l="en">These are <b>HTML entities</b>: a code instead of a sign. You need <code>&amp;lt;</code> when the page has to show a tag itself, for example <code>&lt;p&gt;</code>.</span></p>
+                <div class="box note"><span data-l="ru">Мелкие ссылки внизу («Правила», «Контакты») кладут просто в <code>footer</code>. <code>nav</code> — для главного меню.</span><span data-l="tm">Aşakdaky ownuk baglanyşyklary («Düzgünler», «Habarlaşmak üçin») ýönekeý <code>footer</code>-e salýarlar. <code>nav</code> — esasy menýu üçin.</span><span data-l="tr">Alttaki küçük bağlantılar («Kurallar», «İletişim») doğrudan <code>footer</code>'a konur. <code>nav</code> ana menü içindir.</span><span data-l="en">Small links at the bottom («Rules», «Contacts») just go in <code>footer</code>. <code>nav</code> is for the main menu.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Разделы</span><span data-l="tm">Bölümler</span><span data-l="tr">Bölümler</span><span data-l="en">Sections</span></div>
+        <h2><span data-l="ru"><code>&lt;section&gt;</code> или <code>&lt;article&gt;</code>?</span><span data-l="tm"><code>&lt;section&gt;</code> ýa-da <code>&lt;article&gt;</code>?</span><span data-l="tr"><code>&lt;section&gt;</code> mı <code>&lt;article&gt;</code> mı?</span><span data-l="en"><code>&lt;section&gt;</code> or <code>&lt;article&gt;</code>?</span></h2>
+        <div class="cols" style="grid-template-columns: 1.15fr 1fr;">
+            <div>
+                <pre data-lang="html" class="xs" data-marks="2:b,3:b,13:b,14:b,4-7:a,8-11:a" data-l="ru">
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Новости&lt;/h2&gt;
+    &lt;article&gt;
+      &lt;h3&gt;Мы победили в олимпиаде&lt;/h3&gt;
+      &lt;p&gt;Команда клуба заняла первое место.&lt;/p&gt;
+    &lt;/article&gt;
+    &lt;article&gt;
+      &lt;h3&gt;Новый курс по CSS&lt;/h3&gt;
+      &lt;p&gt;Занятия начнутся в сентябре.&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;h2&gt;О клубе&lt;/h2&gt;
+    &lt;p&gt;Мы учимся делать сайты.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+                <pre data-lang="html" class="xs" data-marks="2:b,3:b,13:b,14:b,4-7:a,8-11:a" data-l="tm">
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Täzelikler&lt;/h2&gt;
+    &lt;article&gt;
+      &lt;h3&gt;Biz olimpiadada ýeňdik&lt;/h3&gt;
+      &lt;p&gt;Klubyň topary birinji orny eýeledi.&lt;/p&gt;
+    &lt;/article&gt;
+    &lt;article&gt;
+      &lt;h3&gt;CSS boýunça täze kurs&lt;/h3&gt;
+      &lt;p&gt;Sapaklar sentýabrda başlar.&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Klub barada&lt;/h2&gt;
+    &lt;p&gt;Biz saýt ýasamagy öwrenýäris.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+                <pre data-lang="html" class="xs" data-marks="2:b,3:b,13:b,14:b,4-7:a,8-11:a" data-l="tr">
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Haberler&lt;/h2&gt;
+    &lt;article&gt;
+      &lt;h3&gt;Olimpiyatta kazandık&lt;/h3&gt;
+      &lt;p&gt;Kulüp takımı birinci oldu.&lt;/p&gt;
+    &lt;/article&gt;
+    &lt;article&gt;
+      &lt;h3&gt;Yeni CSS kursu&lt;/h3&gt;
+      &lt;p&gt;Dersler eylülde başlayacak.&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Kulüp hakkında&lt;/h2&gt;
+    &lt;p&gt;Web sitesi yapmayı öğreniyoruz.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+                <pre data-lang="html" class="xs" data-marks="2:b,3:b,13:b,14:b,4-7:a,8-11:a" data-l="en">
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;News&lt;/h2&gt;
+    &lt;article&gt;
+      &lt;h3&gt;We won the olympiad&lt;/h3&gt;
+      &lt;p&gt;The club team took first place.&lt;/p&gt;
+    &lt;/article&gt;
+    &lt;article&gt;
+      &lt;h3&gt;A new CSS course&lt;/h3&gt;
+      &lt;p&gt;Classes start in September.&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;h2&gt;About the club&lt;/h2&gt;
+    &lt;p&gt;We're learning to make websites.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+            </div>
+            <div class="stack">
+                <div class="card amber">
+                    <h3><span class="mk-key a">article</span> — <span data-l="ru">самостоятельный</span><span data-l="tm">özbaşdak</span><span data-l="tr">bağımsız</span><span data-l="en">self-contained</span></h3>
+                    <span data-l="ru">Тест: вырежьте и вставьте на другую страницу — понятно без остального? Значит, <code>article</code>. Новость, пост, карточка блюда, комментарий.</span><span data-l="tm">Synag: kesip, başga sahypa goýuň — galanlarsyz düşnüklimi? Diýmek, <code>article</code>. Täzelik, ýazgy, nahar kartoçkasy, teswir.</span><span data-l="tr">Test: kesip başka bir sayfaya yapıştırın — geri kalanı olmadan anlaşılır mı? O zaman <code>article</code>'dır. Haber, yazı, yemek kartı, yorum.</span><span data-l="en">Test: cut it out and paste it on another page — does it make sense alone? Then it's an <code>article</code>. A news item, a post, a dish card, a comment.</span>
+                </div>
+                <div class="card blue">
+                    <h3><span class="mk-key b">section</span> — <span data-l="ru">раздел</span><span data-l="tm">bölüm</span><span data-l="tr">bölüm</span><span data-l="en">a section</span></h3>
+                    <span data-l="ru">Часть этой страницы со своей темой и заголовком: «Новости», «О клубе». Нет темы и заголовка — это не <code>section</code>.</span><span data-l="tm">Şu sahypanyň öz temasy we sözbaşysy bolan bölegi: «Täzelikler», «Klub barada». Temasy we sözbaşysy ýok bolsa — bu <code>section</code> däl.</span><span data-l="tr">Bu sayfanın kendi konusu ve başlığı olan bir parçası: «Haberler», «Kulüp hakkında». Konu ve başlık yoksa <code>section</code> değildir.</span><span data-l="en">A part of this page with its own topic and heading: «News», «About the club». No topic and heading — it's not a <code>section</code>.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Дополнение</span><span data-l="tm">Goşmaça</span><span data-l="tr">Ek içerik</span><span data-l="en">Extras</span></div>
+        <h2><span data-l="ru"><code>&lt;aside&gt;</code> — то, что дополняет</span><span data-l="tm"><code>&lt;aside&gt;</code> — goşmaça zat</span><span data-l="tr"><code>&lt;aside&gt;</code> — tamamlayan içerik</span><span data-l="en"><code>&lt;aside&gt;</code> — content that adds to the rest</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;aside&gt;
+  &lt;h2&gt;Читайте также&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="olympiad.html"&gt;Как прошла олимпиада&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="photos.html"&gt;Фото с занятий&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;aside&gt;
+  &lt;h2&gt;Şulary hem okaň&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="olympiad.html"&gt;Olimpiada nähili geçdi&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="photos.html"&gt;Sapaklardan suratlar&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;aside&gt;
+  &lt;h2&gt;Bunları da okuyun&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="olympiad.html"&gt;Olimpiyat nasıl geçti&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="photos.html"&gt;Derslerden fotoğraflar&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;aside&gt;
+  &lt;h2&gt;Read also&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="olympiad.html"&gt;How the olympiad went&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="photos.html"&gt;Photos from our classes&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/aside&gt;</pre>
+                <p class="small muted"><span data-l="ru">Ещё примеры: «Блюдо дня», «Об авторе», реклама. Может стоять внутри <code>article</code> (дополнение к статье) или рядом с <code>main</code> (для всей страницы).</span><span data-l="tm">Ýene mysallar: «Günüň nahary», «Awtor barada», mahabat. <code>article</code>-iň içinde (makala goşmaça) ýa-da <code>main</code>-iň ýanynda (tutuş sahypa üçin) durup biler.</span><span data-l="tr">Başka örnekler: «Günün yemeği», «Yazar hakkında», reklam. <code>article</code>'ın içinde (makaleye ek) ya da <code>main</code>'in yanında (tüm sayfa için) durabilir.</span><span data-l="en">More examples: «Dish of the day», «About the author», ads. It can sit inside an <code>article</code> (extra for that article) or next to <code>main</code> (for the whole page).</span></p>
+            </div>
+            <div class="stack">
+                <div class="box important"><span data-l="ru">«Боковой» — по смыслу, а не по месту. Без CSS <code>aside</code> стоит там, где написан в коде: после <code>main</code> — значит, под ним, а не сбоку.</span><span data-l="tm">«Gapdal» — ýeri boýunça däl-de, manysy boýunça. CSS-siz <code>aside</code> kodda ýazylan ýerinde durýar: <code>main</code>-den soň bolsa — onuň aşagynda, gapdalynda däl.</span><span data-l="tr">«Yan» kelimesi yeri değil anlamı anlatır. CSS olmadan <code>aside</code> kodda yazıldığı yerde durur: <code>main</code>'den sonraysa onun altında, yanında değil.</span><span data-l="en">«Side» is about meaning, not position. Without CSS an <code>aside</code> sits where it's written in the code: after <code>main</code> means under it, not beside it.</span></div>
+                <div class="box tip"><span data-l="ru">Проверка: уберите <code>aside</code> мысленно. Главное на странице осталось понятным? Значит, это действительно дополнение.</span><span data-l="tm">Barlag: <code>aside</code>-i pikiriňizde aýyryň. Sahypadaky esasy zat düşnükli galdymy? Diýmek, bu hakykatdan hem goşmaça.</span><span data-l="tr">Kontrol: <code>aside</code>'ı aklınızda kaldırın. Sayfanın ana içeriği hâlâ anlaşılır mı? Öyleyse gerçekten ek içeriktir.</span><span data-l="en">A check: remove the <code>aside</code> in your head. Is the main content still clear? Then it really is an extra.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Важно</span><span data-l="tm">Möhüm</span><span data-l="tr">Önemli</span><span data-l="en">Important</span></div>
+        <h2><span data-l="ru">На экране ничего не меняется</span><span data-l="tm">Ekranda hiç zat üýtgemeýär</span><span data-l="tr">Ekranda hiçbir şey değişmez</span><span data-l="en">Nothing changes on screen</span></h2>
+        <div class="cols">
+            <div class="stack">
+                <div class="browser"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/index.html</span></div>
+                    <div class="page raw lists">
+                        <h1><span data-l="ru">Клуб программистов</span><span data-l="tm">Programmistler kluby</span><span data-l="tr">Programcılar Kulübü</span><span data-l="en">Coding Club</span></h1>
+                        <ul><li><a><span data-l="ru">Главная</span><span data-l="tm">Baş sahypa</span><span data-l="tr">Ana sayfa</span><span data-l="en">Home</span></a></li><li><a><span data-l="ru">Новости</span><span data-l="tm">Täzelikler</span><span data-l="tr">Haberler</span><span data-l="en">News</span></a></li></ul>
+                        <h2><span data-l="ru">Новости клуба</span><span data-l="tm">Klubyň täzelikleri</span><span data-l="tr">Kulüp haberleri</span><span data-l="en">Club news</span></h2>
+                        <p><span data-l="ru">В субботу — занятие по HTML.</span><span data-l="tm">Şenbe güni — HTML sapagy.</span><span data-l="tr">Cumartesi HTML dersi var.</span><span data-l="en">An HTML class on Saturday.</span></p>
+                        <p>© 2026 <span data-l="ru">Клуб программистов</span><span data-l="tm">Programmistler kluby</span><span data-l="tr">Programcılar Kulübü</span><span data-l="en">Coding Club</span></p>
+                    </div></div>
+                <p class="small"><span data-l="ru">Страница из <code>div</code> и страница из семантических тегов выглядят <b>одинаково</b>: у этих тегов нет своих отступов и шрифта (проверено в Chrome).</span><span data-l="tm"><code>div</code>-lerden we semantik teglerden ýasalan sahypalar <b>birmeňzeş</b> görünýär: bu tegleriň öz aralyklary we şrifti ýok (Chrome-da barlandy).</span><span data-l="tr"><code>div</code>'lerden ve anlamsal etiketlerden yapılan sayfalar <b>aynı</b> görünür: bu etiketlerin kendi boşlukları ve yazı tipi yoktur (Chrome'da denendi).</span><span data-l="en">A page of <code>div</code>s and a page of semantic tags look <b>the same</b>: these tags have no spacing or font of their own (checked in Chrome).</span></p>
+            </div>
+            <div class="stack">
+                <div class="devtools">
+                    <div class="tabs"><span class="on">Elements</span><span>Console</span><span>Sources</span></div>
+                    <div class="src">
+                        <div>&lt;<span class="dt-t">body</span>&gt;</div>
+                        <div class="in">▸ &lt;<span class="dt-t">header</span>&gt;…&lt;/<span class="dt-t">header</span>&gt;</div>
+                        <div class="in sel">▸ &lt;<span class="dt-t">main</span>&gt;…&lt;/<span class="dt-t">main</span>&gt;</div>
+                        <div class="in">▸ &lt;<span class="dt-t">footer</span>&gt;…&lt;/<span class="dt-t">footer</span>&gt;</div>
+                        <div>&lt;/<span class="dt-t">body</span>&gt;</div>
+                    </div>
+                </div>
+                <div class="box important"><span data-l="ru">Семантика — для смысла, а не для вида. Смысл видно в Elements, а вид даст CSS — с занятия 6.</span><span data-l="tm">Semantika — görnüş üçin däl-de, many üçin. Manysy Elements-de görünýär, görnüşini bolsa CSS berer — 6-njy sapakdan başlap.</span><span data-l="tr">Anlamsal etiketler görünüş için değil, anlam içindir. Anlam Elements'te görünür, görünüşü ise CSS verecek — Ders 6'dan itibaren.</span><span data-l="en">Semantics is for meaning, not looks. You see the meaning in Elements; the looks come from CSS — starting in lesson 6.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Выбираем тег</span><span data-l="tm">Tegi saýlaýarys</span><span data-l="tr">Etiketi seçiyoruz</span><span data-l="en">Choosing a tag</span></div>
+        <h2><span data-l="ru">Когда всё-таки <code>div</code></span><span data-l="tm"><code>div</code> haçan gerek</span><span data-l="tr"><code>div</code> ne zaman gerekir</span><span data-l="en">When to use a <code>div</code> after all</span></h2>
+        <div class="cols">
+            <ul class="taglist">
+                <li><span data-l="ru">Шапка страницы?</span><span data-l="tm">Sahypanyň ýokarky bölegimi?</span><span data-l="tr">Sayfanın üst kısmı mı?</span><span data-l="en">The page header?</span> → <code>header</code></li>
+                <li><span data-l="ru">Главное меню?</span><span data-l="tm">Esasy menýumy?</span><span data-l="tr">Ana menü mü?</span><span data-l="en">The main menu?</span> → <code>nav</code></li>
+                <li><span data-l="ru">Главное на этой странице?</span><span data-l="tm">Şu sahypadaky esasy zatmy?</span><span data-l="tr">Bu sayfanın ana içeriği mi?</span><span data-l="en">The main content of this page?</span> → <code>main</code></li>
+                <li><span data-l="ru">Можно унести на другую страницу?</span><span data-l="tm">Başga sahypa geçirip bolarmy?</span><span data-l="tr">Başka bir sayfaya taşınabilir mi?</span><span data-l="en">Could it move to another page?</span> → <code>article</code></li>
+                <li><span data-l="ru">Раздел со своим заголовком?</span><span data-l="tm">Öz sözbaşysy bolan bölümmi?</span><span data-l="tr">Kendi başlığı olan bir bölüm mü?</span><span data-l="en">A section with its own heading?</span> → <code>section</code></li>
+                <li><span data-l="ru">Дополнение?</span><span data-l="tm">Goşmaçamy?</span><span data-l="tr">Ek içerik mi?</span><span data-l="en">An extra?</span> → <code>aside</code></li>
+                <li><span data-l="ru">Подвал?</span><span data-l="tm">Aşaky bölekmi?</span><span data-l="tr">Alt kısım mı?</span><span data-l="en">The footer?</span> → <code>footer</code></li>
+            </ul>
+            <div class="stack">
+                <div class="box tip"><span data-l="ru">Ни один не подошёл → <code>div</code>. Например, рамка для оформления: как карточки фильмов <code>&lt;div class="movie"&gt;</code> в занятии 2.</span><span data-l="tm">Hiç biri laýyk gelmedi → <code>div</code>. Meselem, bezeg üçin çarçuwa: 2-nji sapakdaky <code>&lt;div class="movie"&gt;</code> film kartoçkalary ýaly.</span><span data-l="tr">Hiçbiri uymadı → <code>div</code>. Örneğin biçimlendirme için bir çerçeve: Ders 2'deki <code>&lt;div class="movie"&gt;</code> film kartları gibi.</span><span data-l="en">None fits → <code>div</code>. For example, a frame for styling: like the <code>&lt;div class="movie"&gt;</code> film cards in lesson 2.</span></div>
+                <div class="box mistake"><span data-l="ru">Не надо делать всё <code>section</code>-ами «на всякий случай». Раздел без темы и заголовка — это <code>div</code>.</span><span data-l="tm">Hemme zady «her ehtimala garşy» <code>section</code> etmek gerek däl. Temasyz we sözbaşysyz bölüm — bu <code>div</code>.</span><span data-l="tr">Her şeyi «ne olur ne olmaz» diye <code>section</code> yapmayın. Konusu ve başlığı olmayan bir bölüm <code>div</code>'dir.</span><span data-l="en">Don't make everything a <code>section</code> «just in case». A part with no topic and no heading is a <code>div</code>.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Бонус-тег</span><span data-l="tm">Bonus teg</span><span data-l="tr">Bonus etiket</span><span data-l="en">Bonus tag</span></div>
+        <h2><span data-l="ru">Раскрывающийся блок: <code>&lt;details&gt;</code></span><span data-l="tm">Açylýan blok: <code>&lt;details&gt;</code></span><span data-l="tr">Açılır blok: <code>&lt;details&gt;</code></span><span data-l="en">A collapsible block: <code>&lt;details&gt;</code></span></h2>
+        <div class="cols">
+            <div class="stack">
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;details&gt;
+  &lt;summary&gt;Сколько стоит занятие?&lt;/summary&gt;
+  &lt;p&gt;Первое занятие — бесплатно.&lt;/p&gt;
+&lt;/details&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;details&gt;
+  &lt;summary&gt;Sapak näçe durýar?&lt;/summary&gt;
+  &lt;p&gt;Ilkinji sapak — mugt.&lt;/p&gt;
+&lt;/details&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;details&gt;
+  &lt;summary&gt;Ders ücreti ne kadar?&lt;/summary&gt;
+  &lt;p&gt;İlk ders ücretsiz.&lt;/p&gt;
+&lt;/details&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;details&gt;
+  &lt;summary&gt;How much is a class?&lt;/summary&gt;
+  &lt;p&gt;The first class is free.&lt;/p&gt;
+&lt;/details&gt;</pre>
+                <ul class="rule-legend">
+                    <li><span class="mono r-sel">summary</span> — <span data-l="ru">то, на что нажимают</span><span data-l="tm">basylýan zat</span><span data-l="tr">tıklanan kısım</span><span data-l="en">what people click</span></li>
+                    <li><span class="mono r-sel">…</span> — <span data-l="ru">остальное скрыто, пока не нажмут</span><span data-l="tm">basylýança galany gizlenen</span><span data-l="tr">tıklanana kadar geri kalanı gizli</span><span data-l="en">the rest stays hidden until clicked</span></li>
+                </ul>
+            </div>
+            <div class="stack">
+                <div class="browser"><div class="page raw lists">
+                    <details><summary><span data-l="ru">Сколько стоит занятие?</span><span data-l="tm">Sapak näçe durýar?</span><span data-l="tr">Ders ücreti ne kadar?</span><span data-l="en">How much is a class?</span></summary><p><span data-l="ru">Первое занятие — бесплатно.</span><span data-l="tm">Ilkinji sapak — mugt.</span><span data-l="tr">İlk ders ücretsiz.</span><span data-l="en">The first class is free.</span></p></details>
+                    <details open><summary><span data-l="ru">Сколько стоит занятие?</span><span data-l="tm">Sapak näçe durýar?</span><span data-l="tr">Ders ücreti ne kadar?</span><span data-l="en">How much is a class?</span></summary><p><span data-l="ru">Первое занятие — бесплатно.</span><span data-l="tm">Ilkinji sapak — mugt.</span><span data-l="tr">İlk ders ücretsiz.</span><span data-l="en">The first class is free.</span></p></details>
+                </div></div>
+                <p class="small"><span data-l="ru">Сверху — закрытый (▶), снизу — после клика (▼). Работает без JavaScript. Атрибут <code>open</code> — открыт сразу.</span><span data-l="tm">Ýokarda — ýapyk (▶), aşakda — basylandan soň (▼). JavaScript-siz işleýär. <code>open</code> atributy — derrew açyk.</span><span data-l="tr">Üstte kapalı (▶), altta tıklandıktan sonra (▼). JavaScript olmadan çalışır. <code>open</code> özniteliği — baştan açık.</span><span data-l="en">Top — closed (▶); bottom — after a click (▼). It works without JavaScript. The <code>open</code> attribute makes it open from the start.</span></p>
+                <div class="box real"><span data-l="ru">Удобно для вопросов и ответов: видно все вопросы, а ответ открывают только нужный.</span><span data-l="tm">Soraglar we jogaplar üçin amatly: ähli soraglar görünýär, jogaby bolsa diňe gerekli soragda açýarlar.</span><span data-l="tr">Sorular ve cevaplar için kullanışlı: tüm sorular görünür, cevabı sadece gerekenin açılır.</span><span data-l="en">Handy for questions and answers: all questions are visible, and you open only the answer you need.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Выбираем тег</span><span data-l="tm">Tegi saýlaýarys</span><span data-l="tr">Etiketi seçiyoruz</span><span data-l="en">Choosing a tag</span></div>
+        <h2><span data-l="ru">🤔 Какой тег?</span><span data-l="tm">🤔 Haýsy teg?</span><span data-l="tr">🤔 Hangi etiket?</span><span data-l="en">🤔 Which tag?</span></h2>
+        <ol class="quiz two">
+            <li><div class="q"><span data-l="ru">Логотип и название сайта</span><span data-l="tm">Logotip we saýtyň ady</span><span data-l="tr">Logo ve site adı</span><span data-l="en">The logo and site name</span></div><div class="ans step"><code>header</code></div></li>
+            <li><div class="q"><span data-l="ru">Главное меню</span><span data-l="tm">Esasy menýu</span><span data-l="tr">Ana menü</span><span data-l="en">The main menu</span></div><div class="ans step"><code>nav</code> + <code>ul</code></div></li>
+            <li><div class="q"><span data-l="ru">Одна новость в ленте новостей</span><span data-l="tm">Täzelikler lentasyndaky bir täzelik</span><span data-l="tr">Haber akışındaki tek bir haber</span><span data-l="en">One item in a news feed</span></div><div class="ans step"><code>article</code></div></li>
+            <li><div class="q"><span data-l="ru">Раздел «О нас» на главной</span><span data-l="tm">Baş sahypadaky «Biz barada» bölümi</span><span data-l="tr">Ana sayfadaki «Hakkımızda» bölümü</span><span data-l="en">The «About us» section on the home page</span></div><div class="ans step"><code>section</code></div></li>
+            <li><div class="q"><span data-l="ru">Блок «Читайте также»</span><span data-l="tm">«Şulary hem okaň» bloky</span><span data-l="tr">«Bunları da okuyun» bloğu</span><span data-l="en">A «Read also» block</span></div><div class="ans step"><code>aside</code></div></li>
+            <li><div class="q"><span data-l="ru">Телефон, адрес и ©</span><span data-l="tm">Telefon, salgy we ©</span><span data-l="tr">Telefon, adres ve ©</span><span data-l="en">Phone, address and ©</span></div><div class="ans step"><code>footer</code></div></li>
+        </ol>
+    </section>
+
+    <!-- 16 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Попробуйте</span><span data-l="tm">Synap görüň</span><span data-l="tr">Deneyin</span><span data-l="en">Try it</span></div>
+        <h2><span data-l="ru">Галерея из занятия 4 — с семантикой</span><span data-l="tm">4-nji sapakdaky galereýa — semantika bilen</span><span data-l="tr">Ders 4'teki galeri — anlamsal etiketlerle</span><span data-l="en">The lesson 4 gallery — with semantics</span></h2>
+        <ol class="chain">
+            <li><span><span data-l="ru">Откройте папку галереи из занятия 4 и файл <code>index.html</code>.</span><span data-l="tm">4-nji sapakdaky galereýanyň bukjasyny we <code>index.html</code> faýlyny açyň.</span><span data-l="tr">Ders 4'teki galeri klasörünü ve <code>index.html</code> dosyasını açın.</span><span data-l="en">Open the gallery folder from lesson 4 and its <code>index.html</code>.</span></span></li>
+            <li><span><span data-l="ru">Логотип, заголовок и меню оберните в <code>&lt;header&gt;</code>. Меню из <code>&lt;p&gt;</code> переделайте в <code>&lt;nav&gt;</code> со списком <code>&lt;ul&gt;</code>.</span><span data-l="tm">Logotipi, sözbaşyny we menýuny <code>&lt;header&gt;</code>-e salyň. <code>&lt;p&gt;</code>-däki menýuny <code>&lt;ul&gt;</code> sanawly <code>&lt;nav&gt;</code>-a öwrüň.</span><span data-l="tr">Logoyu, başlığı ve menüyü <code>&lt;header&gt;</code> içine alın. <code>&lt;p&gt;</code>'deki menüyü <code>&lt;ul&gt;</code> listeli bir <code>&lt;nav&gt;</code>'a dönüştürün.</span><span data-l="en">Wrap the logo, heading and menu in <code>&lt;header&gt;</code>. Turn the <code>&lt;p&gt;</code> menu into a <code>&lt;nav&gt;</code> with a <code>&lt;ul&gt;</code> list.</span></span></li>
+            <li><span><span data-l="ru">Картинки и текст страницы — в <code>&lt;main&gt;</code>.</span><span data-l="tm">Sahypanyň suratlary we teksti — <code>&lt;main&gt;</code>-e.</span><span data-l="tr">Sayfanın resimleri ve metni <code>&lt;main&gt;</code> içine.</span><span data-l="en">Put the page's images and text in <code>&lt;main&gt;</code>.</span></span></li>
+            <li><span><span data-l="ru">Внизу — <code>&lt;footer&gt;</code> с <code>&amp;copy;</code>, годом и вашим именем.</span><span data-l="tm">Aşakda — <code>&amp;copy;</code>, ýyl we adyňyz bilen <code>&lt;footer&gt;</code>.</span><span data-l="tr">En altta <code>&amp;copy;</code>, yıl ve adınızla bir <code>&lt;footer&gt;</code>.</span><span data-l="en">At the bottom, a <code>&lt;footer&gt;</code> with <code>&amp;copy;</code>, the year and your name.</span></span></li>
+            <li><span><span data-l="ru">То же в <code>gallery.html</code>. Проверьте в Elements. Меню стало столбиком с точками — так и должно быть.</span><span data-l="tm"><code>gallery.html</code>-de hem şeýle ediň. Elements-de barlaň. Menýu nokatly sütüne öwrüldi — şeýle bolmaly.</span><span data-l="tr">Aynısını <code>gallery.html</code>'de yapın. Elements'te kontrol edin. Menü noktalı bir sütun oldu — böyle olmalı.</span><span data-l="en">Do the same in <code>gallery.html</code>. Check in Elements. The menu became a column with bullets — that's expected.</span></span></li>
+        </ol>
+    </section>
+
+    <!-- 17 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Проверь себя</span><span data-l="tm">Özüňi barla</span><span data-l="tr">Kendini test et</span><span data-l="en">Check yourself</span></div>
+        <h2><span data-l="ru">✅ Ответьте устно</span><span data-l="tm">✅ Dilden jogap beriň</span><span data-l="tr">✅ Sözlü cevaplayın</span><span data-l="en">✅ Answer out loud</span></h2>
+        <ol class="quiz">
+            <li><div class="q"><span data-l="ru">Что значит «семантика»?</span><span data-l="tm">«Semantika» näme aňladýar?</span><span data-l="tr">«Semantik» ne demek?</span><span data-l="en">What does «semantics» mean?</span></div><div class="ans step"><span data-l="ru">Смысл: тег говорит, что у него внутри.</span><span data-l="tm">Many: teg içinde näme bardygyny aýdýar.</span><span data-l="tr">Anlam: etiket içinde ne olduğunu söyler.</span><span data-l="en">Meaning: the tag tells you what's inside it.</span></div></li>
+            <li><div class="q"><span data-l="ru">Сколько <code>main</code> на странице?</span><span data-l="tm">Sahypada näçe <code>main</code> bolýar?</span><span data-l="tr">Sayfada kaç <code>main</code> olur?</span><span data-l="en">How many <code>main</code>s on a page?</span></div><div class="ans step"><span data-l="ru">Один.</span><span data-l="tm">Bir sany.</span><span data-l="tr">Bir tane.</span><span data-l="en">One.</span></div></li>
+            <li><div class="q"><span data-l="ru">Чем <code>article</code> отличается от <code>section</code>?</span><span data-l="tm"><code>article</code> <code>section</code>-dan nämesi bilen tapawutlanýar?</span><span data-l="tr"><code>article</code>'ın <code>section</code>'dan farkı ne?</span><span data-l="en">How is <code>article</code> different from <code>section</code>?</span></div><div class="ans step"><span data-l="ru"><code>article</code> понятен и на другой странице; <code>section</code> — раздел этой страницы.</span><span data-l="tm"><code>article</code> başga sahypada hem düşnükli; <code>section</code> — şu sahypanyň bölümi.</span><span data-l="tr"><code>article</code> başka sayfada da anlaşılır; <code>section</code> bu sayfanın bir bölümüdür.</span><span data-l="en"><code>article</code> makes sense on another page too; <code>section</code> is part of this page.</span></div></li>
+            <li><div class="q"><span data-l="ru">Меняет ли <code>header</code> вид страницы?</span><span data-l="tm"><code>header</code> sahypanyň görnüşini üýtgedýärmi?</span><span data-l="tr"><code>header</code> sayfanın görünüşünü değiştirir mi?</span><span data-l="en">Does <code>header</code> change how the page looks?</span></div><div class="ans step"><span data-l="ru">Нет. Вид даёт CSS.</span><span data-l="tm">Ýok. Görnüşi CSS berýär.</span><span data-l="tr">Hayır. Görünüşü CSS verir.</span><span data-l="en">No. CSS gives the looks.</span></div></li>
+            <li><div class="q"><span data-l="ru">Как написать знак ©?</span><span data-l="tm">© belgisini nädip ýazmaly?</span><span data-l="tr">© işareti nasıl yazılır?</span><span data-l="en">How do you write the © sign?</span></div><div class="ans step"><code>&amp;copy;</code></div></li>
+        </ol>
+    </section>
+
+    <!-- 18 -->
+    <section class="slide">
+        <div class="kicker"><span data-l="ru">Итоги урока 5.2</span><span data-l="tm">5.2-nji bölümiň jemi</span><span data-l="tr">Bölüm 5.2 özeti</span><span data-l="en">Summary of part 5.2</span></div>
+        <h2><span data-l="ru">📋 Что мы узнали</span><span data-l="tm">📋 Nämeleri öwrendik</span><span data-l="tr">📋 Neler öğrendik</span><span data-l="en">📋 What we learned</span></h2>
+        <div class="cols">
+            <ul class="sum">
+                <li><span data-l="ru">Семантика — смысл: тег говорит, что внутри.</span><span data-l="tm">Semantika — many: teg içinde näme bardygyny aýdýar.</span><span data-l="tr">Semantik — anlam: etiket içinde ne olduğunu söyler.</span><span data-l="en">Semantics is meaning: the tag says what's inside.</span></li>
+                <li><span data-l="ru"><code>header</code> — шапка, <code>nav</code> — главное меню, <code>footer</code> — подвал.</span><span data-l="tm"><code>header</code> — ýokarky bölek, <code>nav</code> — esasy menýu, <code>footer</code> — aşaky bölek.</span><span data-l="tr"><code>header</code> üst kısım, <code>nav</code> ana menü, <code>footer</code> alt kısım.</span><span data-l="en"><code>header</code> — the top, <code>nav</code> — the main menu, <code>footer</code> — the bottom.</span></li>
+                <li><span data-l="ru"><code>main</code> — главное, один на странице.</span><span data-l="tm"><code>main</code> — esasy bölek, sahypada bir sany.</span><span data-l="tr"><code>main</code> — ana içerik, sayfada bir tane.</span><span data-l="en"><code>main</code> — the main content, one per page.</span></li>
+                <li><span data-l="ru"><code>article</code> — самостоятельный, <code>section</code> — раздел, <code>aside</code> — дополнение.</span><span data-l="tm"><code>article</code> — özbaşdak, <code>section</code> — bölüm, <code>aside</code> — goşmaça.</span><span data-l="tr"><code>article</code> bağımsız, <code>section</code> bölüm, <code>aside</code> ek içerik.</span><span data-l="en"><code>article</code> — self-contained, <code>section</code> — a section, <code>aside</code> — an extra.</span></li>
+            </ul>
+            <ul class="sum">
+                <li><span data-l="ru">На экране ничего не меняется — видно в Elements.</span><span data-l="tm">Ekranda hiç zat üýtgemeýär — Elements-de görünýär.</span><span data-l="tr">Ekranda hiçbir şey değişmez — Elements'te görünür.</span><span data-l="en">Nothing changes on screen — you see it in Elements.</span></li>
+                <li><span data-l="ru"><code>div</code> — когда ни один тег не подходит.</span><span data-l="tm"><code>div</code> — hiç bir teg laýyk gelmese.</span><span data-l="tr"><code>div</code> — hiçbir etiket uymadığında.</span><span data-l="en"><code>div</code> — when no tag fits.</span></li>
+                <li><span data-l="ru"><code>&amp;copy;</code> → ©; <code>details</code> + <code>summary</code> — раскрывающийся блок.</span><span data-l="tm"><code>&amp;copy;</code> → ©; <code>details</code> + <code>summary</code> — açylýan blok.</span><span data-l="tr"><code>&amp;copy;</code> → ©; <code>details</code> + <code>summary</code> — açılır blok.</span><span data-l="en"><code>&amp;copy;</code> → ©; <code>details</code> + <code>summary</code> — a collapsible block.</span></li>
+            </ul>
+        </div>
+        <div class="next-up"><span data-l="ru">Дальше, урок 5.3 → <b>практика: меню кафе</b></span><span data-l="tm">Indiki, 5.3-nji bölüm → <b>amaly iş: kafeniň menýusy</b></span><span data-l="tr">Sırada Bölüm 5.3 → <b>uygulama: kafe menüsü</b></span><span data-l="en">Next, part 5.3 → <b>practice: a café menu</b></span></div>
+    </section>
+
+</div>
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>
