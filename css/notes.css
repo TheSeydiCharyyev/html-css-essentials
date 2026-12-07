@@ -449,3 +449,24 @@ ol.inl li::before { counter-increment: s; content: counter(s) ") "; font-weight:
     .dtm .lb { color: #92400e; }
     pre .ln.mk-a { background: #fef3c7; } pre .ln.mk-b { background: #dbeafe; }
 }
+
+/* ==========================================================
+   С занятия 4: карточки «картинка + alt», дерево папок
+   ========================================================== */
+.alts { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem .7rem; margin: .5rem 0 .3rem; }
+.alts .q { border: 1.5px solid var(--line); border-radius: 10px; padding: .3rem .55rem .45rem; font-size: .84rem; line-height: 1.3; }
+.alts .qn { font-weight: 800; color: var(--accent-dark); font-size: .8rem; }
+.alts .pic { height: 5rem; display: flex; align-items: center; justify-content: center; background: #f8fafc; border-radius: 6px; margin: .15rem 0 .3rem; overflow: hidden; }
+.alts .pic img, .alts .pic svg { max-width: 100%; max-height: 100%; display: block; }
+.alts .where { color: var(--muted); }
+.alts code { white-space: normal; }
+pre.tree { display: inline-block; font-size: .78rem; line-height: 1.45; padding: .45rem .9rem; margin: .3rem 0; }
+/* схема папок и код: на экране друг под другом, при печати рядом */
+.tree-code { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 .9rem; align-items: start; }
+.tree-code pre.tree { justify-self: start; }
+
+@media print {
+    .tree-code { grid-template-columns: max-content minmax(0, 1fr); break-inside: avoid; }
+    .alts .q { break-inside: avoid; }
+    .alts .pic { background: #fff; border: 1px solid #e5e7eb; }
+}

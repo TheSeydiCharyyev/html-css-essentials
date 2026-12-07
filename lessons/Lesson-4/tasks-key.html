@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ключ к заданиям — Занятие 4 (для учителя)</title>
+    <link rel="stylesheet" href="../../css/notes.css">
+</head>
+<body class="l-ru" data-lang-fixed="ru">
+
+<header class="topbar">
+    <a href="../../index.html">← Курс</a>
+    <span class="tb-title">Занятие 4 · Ключ к заданиям</span>
+    <span class="tb-label">Лекция:</span>
+    <nav class="tb-lessons">
+        <a href="lecture-4.1.html">4.1</a>
+        <a href="lecture-4.2.html">4.2</a>
+        <a href="lecture-4.3.html">4.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <a href="student.html">📓 Конспект</a>
+    <a href="tasks.html">📋 Задания</a>
+    <button type="button" onclick="window.print()">🖨 Печать</button>
+</header>
+
+<main class="sheet">
+
+    <div class="doc-head">
+        <div class="kicker">🔑 Ключ к заданиям · Занятие 4</div>
+        <h1>Ссылки, изображения, пути</h1>
+        <div class="key-warn">Только для учителя. Ученикам не раздаётся; со страниц учеников ссылки сюда нет.</div>
+    </div>
+
+    <!-- 1 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">1</div><div><h2>Почини ссылки</h2><div class="sub">Урок 4.1 · лёгкое · 7 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Ошибка</th><th>Что видно в браузере</th><th>Правильно</th></tr>
+            <tr><td>1</td><td>Нет <code>href</code></td><td>Чёрный текст, не подчёркнут, не нажимается</td><td><code>&lt;a href="https://wikipedia.org"&gt;</code></td></tr>
+            <tr><td>2</td><td>Опечатка <code>hrf</code>: такого атрибута нет</td><td>То же, что в строке 1</td><td><code>href</code></td></tr>
+            <tr><td>3</td><td>Нет <code>https://</code>: браузер ищет файл <code>wikipedia.org</code> рядом со страницей</td><td>Синяя ссылка; после клика — «Cannot GET /wikipedia.org»</td><td><code>href="https://wikipedia.org"</code></td></tr>
+            <tr><td>4</td><td><code>#Contacts</code> с большой буквы, а <code>id="contacts"</code> — с маленькой</td><td>Синяя ссылка; после клика в адресе <code>#Contacts</code>, страница не прокручивается</td><td><code>href="#contacts"</code></td></tr>
+            <tr><td>5</td><td>Нет <code>mailto:</code>: браузер считает адрес почты именем файла</td><td>Синяя ссылка; после клика — «Cannot GET /info@example.com»</td><td><code>href="mailto:info@example.com"</code></td></tr>
+        </table>
+        <p><b>Принимать:</b> 4 из 5, своими словами. В строке 1 — любой настоящий адрес с <code>https://</code>. В строке 4 засчитать и <code>id="Contacts"</code> в строке 6: главное, чтобы имена совпадали буква в букву. На TM/TR/EN тексты свои, ошибки те же и в тех же строках.</p>
+        <div class="box mistake">«Якорь не работает» на короткой странице: прокручивать некуда, и правильная ссылка тоже ничего не делает. Нужны абзацы <code>p&gt;lorem</code> перед строкой 6 — тогда разница между строками 4 и 6 видна. В строке 3 дописывают <code>www.</code>, а не <code>https://</code> — ошибка остаётся: «Cannot GET /www.wikipedia.org».</div>
+    </section>
+
+    <!-- 2 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">2</div><div><h2>Пути: заполни пропуски</h2><div class="sub">Урок 4.1 · среднее · 7 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Мы в</th><th>Куда</th><th>Путь</th></tr>
+            <tr><td>1</td><td rowspan="4"><code>index.html</code></td><td>about.html</td><td><code>pages/about.html</code></td></tr>
+            <tr><td>2</td><td>logo.svg</td><td><code>images/logo.svg</code></td></tr>
+            <tr><td>3</td><td>cat.jpg</td><td><code>images/photos/cat.jpg</code></td></tr>
+            <tr><td>4</td><td>google.com</td><td><code>https://google.com</code></td></tr>
+            <tr><td>5</td><td rowspan="4"><code>pages/about.html</code></td><td>blog.html</td><td><code>blog.html</code></td></tr>
+            <tr><td>6</td><td>index.html</td><td><code>../index.html</code></td></tr>
+            <tr><td>7</td><td>logo.svg</td><td><code>../images/logo.svg</code></td></tr>
+            <tr><td>8</td><td>dog.jpg</td><td><code>../images/photos/dog.jpg</code></td></tr>
+        </table>
+        <p><b>Принимать:</b> 7 из 8. В строке 4 подходит и <code>https://www.google.com</code>; <code>google.com</code> без <code>https://</code> — ошибка (как строка 3 задания 1).</p>
+        <div class="box mistake">В строке 5 пишут <code>pages/blog.html</code> — из папки <code>pages</code> это <code>pages/pages/blog.html</code>. В строках 6–8 забывают <code>../</code>. В строке 3 пропускают папку <code>photos</code>.</div>
+    </section>
+
+    <!-- 3 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">3</div><div><h2>Все виды ссылок</h2><div class="sub">Урок 4.1 · среднее · 10 мин</div></div></div>
+        <p><b>Образец</b> (русская версия; абзацев-заглушек у учеников больше):</p>
+        <pre data-lang="html" class="sm" id="model3">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Клуб путешественников&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Клуб путешественников&lt;/h1&gt;
+  &lt;p&gt;Мы ходим в походы по Каракумам.
+    &lt;a href="https://en.wikipedia.org/wiki/Karakum_Desert" target="_blank"
+       title="Статья о пустыне Каракум"&gt;Каракумы в Википедии&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="#contacts"&gt;К контактам&lt;/a&gt;&lt;/p&gt;
+
+  &lt;!-- абзацы-заглушки: p&gt;lorem + Tab --&gt;
+  &lt;p&gt;Lorem ipsum dolor sit amet consectetur adipisicing elit.&lt;/p&gt;
+  &lt;p&gt;Lorem ipsum dolor sit amet consectetur adipisicing elit.&lt;/p&gt;
+
+  &lt;h2 id="contacts"&gt;Контакты&lt;/h2&gt;
+  &lt;p&gt;&lt;a href="mailto:info@example.com"&gt;Написать нам&lt;/a&gt; |
+    &lt;a href="tel:+99312000000"&gt;Позвонить&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="#top"&gt;Наверх&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p><b>Принимать</b> по списку «Проверьте себя»: у Википедии <code>target="_blank"</code> и <code>title</code>; <code>mailto:</code> и <code>tel:</code>; якорь работает; «Наверх» — <code>href="#top"</code> или <code>href="#"</code>, без <code>id="top"</code>. Текст подсказки <code>title</code> — любой.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>Википедия открылась в той же вкладке</td><td>Нет <code>target="_blank"</code> или опечатка в нём</td></tr>
+            <tr><td>Подсказки при наведении нет</td><td>Нет <code>title</code> или он стоит не у <code>&lt;a&gt;</code>, а у <code>&lt;p&gt;</code> (тогда подсказка появляется над всем абзацем)</td></tr>
+            <tr><td>«К контактам» не прокручивает</td><td>Имена не совпадают (регистр, опечатка), в <code>id</code> лишняя решётка <code>id="#contacts"</code> — или страница короче окна</td></tr>
+            <tr><td>«Наверх» → «Cannot GET /top»</td><td>Нет решётки: <code>href="top"</code></td></tr>
+            <tr><td>«Написать нам» → «Cannot GET /info@example.com»</td><td>Нет <code>mailto:</code></td></tr>
+        </table>
+    </section>
+
+    <!-- 4 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">4</div><div><h2>Хороший alt?</h2><div class="sub">Урок 4.2 · лёгкое · 5 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th></th><th>Где стоит · alt</th><th>Почему</th><th>Ответ</th></tr>
+            <tr><td>A</td><td>статья о пустыне · <code>desert.jpg</code></td><td>Имя файла ничего не говорит</td><td>❌ «Рисунок: песчаные барханы под солнцем»</td></tr>
+            <tr><td>B</td><td>галерея · «картинка»</td><td>Что на картинке — неизвестно</td><td>❌ «Рисунок: горы со снежными вершинами»</td></tr>
+            <tr><td>C</td><td>галерея · «Рисунок: закат над морем»</td><td>Коротко о главном</td><td>✅</td></tr>
+            <tr><td>D</td><td>узор между разделами · <code>""</code></td><td>Украшение: программа чтения правильно его пропустит</td><td>✅</td></tr>
+            <tr><td>E</td><td>логотип-ссылка на главную · «Логотип»</td><td>У картинки-ссылки <code>alt</code> говорит, куда ведёт ссылка</td><td>❌ «На главную»</td></tr>
+            <tr><td>F</td><td>статья о Дарвазе · <code>""</code></td><td>Картинка со смыслом: программа чтения её пропустит, и человек не узнает, что на ней</td><td>❌ «Рисунок: горящий кратер ночью»</td></tr>
+        </table>
+        <p><b>Принимать:</b> 5 из 6; свои <code>alt</code> — если коротко и по делу. Слово «Рисунок:» не обязательно, но на курсе так пишем: наши картинки нарисованы.</p>
+        <div class="box mistake">D отмечают ❌ («alt пустой — значит, плохо»), а F — ✅ («так же, как D»). Решает не сам <code>alt</code>, а зачем картинка на странице. В A пишут «Пустыня, картинка, фото» — слова «картинка» и «фото» лишние: программа чтения и так скажет, что это рисунок.</div>
+    </section>
+
+    <!-- 5 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">5</div><div><h2>Посчитай размеры</h2><div class="sub">Урок 4.2 · лёгкое · 5 мин</div></div></div>
+        <div class="cols">
+            <table class="ans-table">
+                <tr><th></th><th><code>width</code></th><th><code>height</code></th></tr>
+                <tr><td>А</td><td>400</td><td>250</td></tr>
+                <tr><td>А</td><td>240</td><td>150</td></tr>
+                <tr><td>А</td><td>160</td><td>100</td></tr>
+                <tr><td>В</td><td>100</td><td><b>160</b> (ширину браузер считает сам)</td></tr>
+            </table>
+            <table class="ans-table">
+                <tr><th></th><th><code>width</code> × <code>height</code></th><th>Ответ</th></tr>
+                <tr><td>Б</td><td>400 × 250</td><td>✅</td></tr>
+                <tr><td>Б</td><td>400 × 400</td><td>❌</td></tr>
+                <tr><td>Б</td><td>320 × 200</td><td>✅</td></tr>
+                <tr><td>Б</td><td>200 × 100</td><td>❌</td></tr>
+                <tr><td>Б</td><td>640 × 400</td><td>✅</td></tr>
+                <tr><td>Б</td><td>300 × 200</td><td>❌</td></tr>
+            </table>
+        </div>
+        <p>В таблице В ответ — в колонке <code>width</code>: 160. Правило: у картинки 800 × 500 ширина в 1,6 раза больше высоты; у ✅ пар так же. <b>Принимать:</b> А и В — все верно; Б — 5 из 6. В части В на TM-листке буква Ç, на TR/EN — C.</p>
+        <div class="box mistake">200 × 100 считают верным («оба числа уменьшили») — уменьшили не в одно и то же число раз: 4 и 5. Проверено в Chrome: только <code>width</code> или только <code>height</code> — второй размер браузер ставит по пропорции; оба не в пропорции — картинка растянута.</div>
+    </section>
+
+    <!-- 6 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">6</div><div><h2>Какой формат?</h2><div class="sub">Урок 4.2 · лёгкое · 5 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Случай</th><th>Почему</th><th>Формат</th></tr>
+            <tr><td>1</td><td>Фото класса для школьного сайта</td><td>Фото</td><td>JPEG (или WebP)</td></tr>
+            <tr><td>2</td><td>Логотип на тёмном и светлом фоне</td><td>Нужна прозрачность</td><td>PNG (или SVG)</td></tr>
+            <tr><td>3</td><td>Иконка, чёткая при любом размере</td><td>Вектор не теряет чёткость</td><td>SVG</td></tr>
+            <tr><td>4</td><td>Человечек машет рукой</td><td>Простая анимация</td><td>GIF</td></tr>
+            <tr><td>5</td><td>Скриншот с мелким текстом</td><td>В конспекте: PNG — для скриншотов; JPEG размывает края мелкого текста</td><td>PNG</td></tr>
+            <tr><td>6</td><td>Фото, файл как можно легче</td><td>По данным Google, на 25–34 % легче JPEG</td><td>WebP</td></tr>
+        </table>
+        <p><b>Принимать:</b> 5 из 6; в 1 и 2 — любой из двух форматов, если объяснение подходит.</p>
+    </section>
+
+    <!-- 7 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">7</div><div><h2>Своя галерея</h2><div class="sub">Урок 4.3 · среднее · 25 мин</div></div></div>
+        <p><b>Образец</b> на картинках комплекта (тема у учеников своя). <code>gallery.html</code>:</p>
+        <pre data-lang="html" class="sm" id="model7">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Галерея — Природа Туркменистана&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="На главную" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;Галерея&lt;/h1&gt;
+  &lt;p&gt;&lt;a href="index.html"&gt;Главная&lt;/a&gt; | &lt;a href="gallery.html"&gt;Галерея&lt;/a&gt;&lt;/p&gt;
+
+  &lt;figure&gt;
+    &lt;img src="images/mountains.jpg" alt="Рисунок: горы со снежными вершинами"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;Горы Копетдаг&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;figure&gt;
+    &lt;img src="images/sea.jpg" alt="Рисунок: закат над морем"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;Каспийское море&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;figure&gt;
+    &lt;img src="images/crater.jpg" alt="Рисунок: горящий кратер ночью"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;Газовый кратер Дарваза&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  &lt;figure&gt;
+    &lt;img src="images/desert.jpg" alt="Рисунок: песчаные барханы под солнцем"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;Пустыня Каракум&lt;/figcaption&gt;
+  &lt;/figure&gt;
+
+  &lt;p&gt;&lt;a href="#top"&gt;Наверх&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p><code>index.html</code>:</p>
+        <pre data-lang="html" class="sm" id="model7home">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Природа Туркменистана&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="На главную" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;Природа Туркменистана&lt;/h1&gt;
+  &lt;p&gt;&lt;a href="index.html"&gt;Главная&lt;/a&gt; | &lt;a href="gallery.html"&gt;Галерея&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Пустыня, горы, море — всё это есть в Туркменистане.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;img src="images/desert.jpg" alt="Рисунок: песчаные барханы под солнцем"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;Пустыня Каракум&lt;/figcaption&gt;
+  &lt;/figure&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p><b>Принимать</b> по списку «Проверьте себя» из листка. Образец проверен в папке с картинками комплекта через Live Server: все пять картинок загружаются, 404 — только <code>favicon.ico</code>.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>Вместо картинки значок и текст <code>alt</code> в одну строку; в Console красная 404</td><td>Неверный путь: <code>image/</code> вместо <code>images/</code>, <code>.jpeg</code> вместо <code>.jpg</code>, опечатка в имени. Размеры <code>width</code>/<code>height</code> битая картинка с <code>alt</code> не держит — поэтому строка, а не рамка</td></tr>
+            <tr><td>Вместо картинки только значок</td><td>Неверный путь и нет <code>alt</code></td></tr>
+            <tr><td>Картинка вытянута или сплющена</td><td>Оба размера не в пропорции файла (свои фото — не 800 × 500: размеры смотреть в Свойствах)</td></tr>
+            <tr><td>Своё фото на весь экран</td><td>Нет <code>width</code>, фото не уменьшено</td></tr>
+            <tr><td>«Cannot GET /gallery.htm» и т. п.</td><td>Опечатка в имени файла в ссылке меню</td></tr>
+            <tr><td>Файлы видно в VS Code, но картинки не грузятся ни на одной странице</td><td>Папка <code>images</code> лежит не рядом со страницами, а глубже или выше</td></tr>
+        </table>
+    </section>
+
+    <!-- 8 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">8</div><div><h2>★ Три ошибки в путях</h2><div class="sub">Урок 4.3 · бонус · 10 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Строка</th><th>Ошибка и что видно</th><th>Исправление</th></tr>
+            <tr><td>1</td><td>10</td><td>Нет <code>../</code>: браузер ищет <code>pages/images/logo.png</code>. Вместо логотипа значок и синяя подчёркнутая надпись «На главную»</td><td><code>src="../images/logo.png"</code></td></tr>
+            <tr><td>2</td><td>12</td><td>Нет <code>../</code> у ссылки «Главная»: после клика — «Cannot GET /pages/index.html»</td><td><code>href="../index.html"</code></td></tr>
+            <tr><td>3</td><td>16</td><td>Опечатка в папке <code>imgaes</code>: вместо пустыни значок и текст <code>alt</code></td><td><code>src="../images/desert.jpg"</code></td></tr>
+        </table>
+        <p>Номера строк одинаковые во всех четырёх языковых версиях. Ссылка <code>about.html</code> в строке 12 верная — обе страницы в папке <code>pages</code>; ссылка логотипа <code>../index.html</code> в строке 9 тоже верная. <b>Принимать:</b> найдены и исправлены все три; номер строки ±1.</p>
+        <p><b>Проверено</b> (Chrome 158, Live Server 5.7.10): в Console при открытии три красные 404 — <code>pages/images/logo.png</code>, <code>imgaes/desert.jpg</code> и <code>favicon.ico</code>. Логотип с <code>width="80" height="80"</code> без картинки занимает 96 × 18 px — это строка текста, а не квадрат. Сам адрес в Console и в браузере после <code>Cannot GET /</code> — подсказка, что искал браузер.</p>
+        <table>
+            <tr><th>Что видно у ученика</th><th>Какие ошибки ещё остались</th></tr>
+            <tr><td>Два значка вместо картинок, «Главная» → «Cannot GET /pages/index.html»</td><td>Все три (так выглядит исходный код)</td></tr>
+            <tr><td>Логотип есть, пустыни нет</td><td>3; и 2, если на «Главная» ещё не нажимали</td></tr>
+            <tr><td>Обе картинки на месте</td><td>Нажать «Главная»: если «Cannot GET /pages/index.html» — осталась 2</td></tr>
+        </table>
+        <div class="box mistake">«Чинят» верную ссылку <code>about.html</code> на <code>pages/about.html</code> — получается «Cannot GET /pages/pages/about.html». Ошибку 3 исправляют на <code>images/desert.jpg</code> (без <code>../</code>) — значок остаётся.</div>
+        <p><b>Исправленный код</b> (русская версия):</p>
+        <pre data-lang="html" class="sm" id="model8">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;О нас&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="../index.html"&gt;
+    &lt;img src="../images/logo.png" alt="На главную" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;p&gt;&lt;a href="../index.html"&gt;Главная&lt;/a&gt; | &lt;a href="about.html"&gt;О нас&lt;/a&gt;&lt;/p&gt;
+  &lt;h1&gt;О нас&lt;/h1&gt;
+  &lt;p&gt;Мы любим путешествовать по Туркменистану.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;img src="../images/desert.jpg"
+         alt="Рисунок: песчаные барханы под солнцем"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;Пустыня Каракум&lt;/figcaption&gt;
+  &lt;/figure&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    </section>
+
+    <!-- ДЗ -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">🏠</div><div><h2>Домашнее задание</h2><div class="sub">Две части · около 35 минут</div></div></div>
+        <p><b>Часть 1.</b> Пути, которые нужно проверить:</p>
+        <table>
+            <tr><th>Где</th><th>Ссылка или картинка</th><th>Путь</th></tr>
+            <tr><td><code>index.html</code>, <code>gallery.html</code></td><td>«Контакты» в меню</td><td><code>pages/contacts.html</code></td></tr>
+            <tr><td rowspan="3"><code>pages/contacts.html</code></td><td>логотип, «Главная» / «Галерея»</td><td><code>../index.html</code>, <code>../gallery.html</code></td></tr>
+            <tr><td>«Контакты» (сама страница)</td><td><code>contacts.html</code></td></tr>
+            <tr><td>логотип, картинка</td><td><code>../images/…</code></td></tr>
+        </table>
+        <ul>
+            <li>Почта — <code>mailto:</code> с адресом на <code>example.com</code>, телефон — <code>tel:+993…</code>. «Контакты» есть в меню всех трёх страниц.</li>
+            <li>Симптомы: «Cannot GET /pages/gallery.html» — на странице контактов нет <code>../</code>; «Cannot GET /contacts.html» — в меню главной нет <code>pages/</code>; значок вместо логотипа только на контактах — у картинки нет <code>../</code>.</li>
+            <li><b>Часть 2.</b> Ответы у всех разные. <code>img:not([alt])</code> считает только картинки совсем без атрибута <code>alt</code>; картинки с <code>alt=""</code> в этот счёт не попадают (проверено в Chrome). Если число больше 0 — у сайта есть картинки без <code>alt</code>, это его недоработка. 0 — нормальный ответ.</li>
+            <li>Красная ошибка в Console вместо числа — опечатка в команде: чаще всего перепутаны кавычки в <code>'a[target="_blank"]'</code> или пропущена скобка.</li>
+        </ul>
+    </section>
+
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>

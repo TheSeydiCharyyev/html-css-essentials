@@ -3,349 +3,547 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Занятие 4 — Практические задания</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; color: #1e293b; background: #fff; padding: 40px 20px; }
-        .container { max-width: 800px; margin: 0 auto; }
-        h1 { font-size: 1.8rem; color: #0f172a; border-bottom: 3px solid #a855f7; padding-bottom: 10px; margin-bottom: 6px; }
-        h2 { font-size: 1.4rem; color: #7e22ce; margin: 36px 0 14px; padding: 8px 14px; background: #faf5ff; border-left: 4px solid #a855f7; border-radius: 0 6px 6px 0; }
-        h3 { font-size: 1.15rem; color: #1e3a5f; margin: 20px 0 10px; }
-        .subtitle { color: #64748b; margin-bottom: 24px; }
-        .task { background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 12px; padding: 24px; margin: 20px 0; }
-        .task-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-        .task-title { font-size: 1.15rem; font-weight: 700; color: #0f172a; }
-        .task-meta { display: flex; gap: 10px; flex-wrap: wrap; }
-        .badge { padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
-        .badge-easy { background: #dcfce7; color: #15803d; }
-        .badge-medium { background: #fef9c3; color: #a16207; }
-        .badge-hard { background: #fce7f3; color: #9d174d; }
-        .badge-time { background: #e0e7ff; color: #3730a3; }
-        .task-goal { background: #faf5ff; border-left: 3px solid #a855f7; padding: 10px 14px; margin: 10px 0; border-radius: 0 6px 6px 0; font-size: 0.95rem; }
-        .task-goal::before { content: '🎯 Цель: '; font-weight: 700; color: #7e22ce; }
-        pre { background: #1e293b; color: #e2e8f0; padding: 14px 18px; border-radius: 8px; overflow-x: auto; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6; margin: 12px 0; }
-        code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-family: 'Consolas', monospace; font-size: 0.9rem; }
-        pre code { background: none; padding: 0; }
-        table { width: 100%; border-collapse: collapse; margin: 14px 0; }
-        th, td { padding: 8px 12px; border: 1px solid #e2e8f0; text-align: left; }
-        th { background: #f1f5f9; font-weight: 600; }
-        ul, ol { margin: 8px 0 8px 24px; }
-        li { margin: 4px 0; }
-        hr { border: none; border-top: 2px solid #e2e8f0; margin: 30px 0; }
-        .criteria { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
-        .criteria::before { content: '✅ Критерии оценки:'; display: block; font-weight: 700; color: #15803d; margin-bottom: 6px; }
-        .hint { background: #fdf4ff; border: 1px solid #e9d5ff; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
-        .hint::before { content: '💡 Подсказка:'; display: block; font-weight: 700; color: #7e22ce; margin-bottom: 4px; }
-        .write-box { background: #fff; border: 2px dashed #94a3b8; border-radius: 8px; padding: 16px; margin: 14px 0; min-height: 80px; }
-        .write-box::before { content: '✏️ Запиши:'; display: block; font-weight: 700; color: #475569; margin-bottom: 8px; }
-        .example { background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
-        .example::before { content: '📋 Пример:'; display: block; font-weight: 700; color: #a16207; margin-bottom: 4px; }
-        .diagram { background: #f8fafc; border: 2px solid #cbd5e1; padding: 16px; border-radius: 8px; font-family: 'Consolas', monospace; white-space: pre; line-height: 1.4; margin: 14px 0; overflow-x: auto; font-size: 0.82rem; }
-    </style>
+    <title>Задания — Занятие 4. Ссылки, изображения, пути</title>
+    <link rel="stylesheet" href="../../css/notes.css">
 </head>
-<body>
-<div id="lesson-nav" style="position:sticky;top:0;z-index:999;background:#fff;border-bottom:1px solid #e2e8f0;padding:10px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:Inter,Segoe UI,sans-serif;font-size:0.85rem;"><a href="../../index.html" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#a855f7;font-weight:600;padding:6px 12px;border-radius:8px;background:#faf5ff;">&#8592; Главная</a><span style="color:#cbd5e1;">|</span><span style="color:#64748b;font-weight:500;">Занятие 4: Ссылки, изображения, пути</span><span style="color:#cbd5e1;">|</span><a href="lecture-4.1.html" style="padding:6px 12px;border-radius:8px;text-decoration:none;color:#475569;font-weight:500;background:#f1f5f9;">&#128104;&#8205;&#127979; Лекция</a><a href="student.html" style="padding:6px 12px;border-radius:8px;text-decoration:none;color:#475569;font-weight:500;background:#f1f5f9;">&#128104;&#8205;&#127891; Конспект</a><span style="padding:6px 12px;border-radius:8px;background:#1e293b;color:#fff;font-weight:600;">&#128203; Задания</span></div>
-<div class="container">
+<body class="l-ru"
+      data-title-ru="Задания — Занятие 4. Ссылки, изображения, пути"
+      data-title-tm="Tabşyryklar — Sapak 4. Baglanyşyklar, suratlar, ýollar"
+      data-title-tr="Görevler — Ders 4. Bağlantılar, resimler, yollar"
+      data-title-en="Tasks — Lesson 4. Links, images, paths">
 
-    <h1>📝 ПРАКТИЧЕСКИЕ ЗАДАНИЯ</h1>
-    <p class="subtitle">Занятие 4: Ссылки, изображения, пути</p>
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 4 · Ссылки, изображения, пути</span><span data-l="tm">Sapak 4 · Baglanyşyklar, suratlar, ýollar</span><span data-l="tr">Ders 4 · Bağlantılar, resimler, yollar</span><span data-l="en">Lesson 4 · Links, images, paths</span></span>
+    <span class="tb-label"><span data-l="ru">Лекция:</span><span data-l="tm">Leksiýa:</span><span data-l="tr">Anlatım:</span><span data-l="en">Lecture:</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-4.1.html">4.1</a>
+        <a href="lecture-4.2.html">4.2</a>
+        <a href="lecture-4.3.html">4.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html" class="on">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" data-action="hints" title="Показать / спрятать подсказки — и на экране, и при печати">💡 <span data-l="ru">Подсказки</span><span data-l="tm">Maslahatlar</span><span data-l="tr">İpuçları</span><span data-l="en">Hints</span></button>
+    <button type="button" onclick="window.print()">🖨 <span data-l="ru">Печать</span><span data-l="tm">Çap etmek</span><span data-l="tr">Yazdır</span><span data-l="en">Print</span></button>
+</header>
 
-    <hr>
+<main class="sheet">
 
-    <h2>🎯 УРОК 4.1: ССЫЛКИ</h2>
-
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 4.1: Все виды ссылок</span>
-            <div class="task-meta">
-                <span class="badge badge-easy">Лёгкое</span>
-                <span class="badge badge-time">10 минут</span>
-            </div>
-        </div>
-
-        <div class="task-goal">Отработать создание разных типов ссылок</div>
-
-        <h3>Условие:</h3>
-        <p>Создайте файл <code>links.html</code> со всеми видами ссылок:</p>
-
-        <ol>
-            <li>Ссылка на <strong>внешний сайт</strong> (Google, YouTube и т.д.) — в новой вкладке</li>
-            <li>Ссылка на <strong>email</strong> с адресом <code>student@example.com</code></li>
-            <li>Ссылка на <strong>телефон</strong></li>
-            <li>Ссылка с <strong>атрибутом title</strong> (подсказка при наведении)</li>
-            <li>Ссылка-<strong>якорь</strong>: наверху страницы ссылка «К контактам», внизу — раздел с <code>id="contacts"</code></li>
-            <li>Ссылка «<strong>Наверх</strong>» в конце страницы (якорь <code>#top</code>)</li>
-        </ol>
-
-        <div class="hint">
-            Для ссылки «наверх» добавьте <code>id="top"</code> к тегу <code>&lt;body&gt;</code> или первому элементу страницы.
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>Все 6 типов ссылок созданы и работают</li>
-                <li>Внешние ссылки открываются в новой вкладке</li>
-                <li>Якорные ссылки прокручивают к нужному месту</li>
-            </ul>
-        </div>
+    <div class="doc-head">
+        <div class="kicker"><span data-l="ru">📋 Задания · Занятие 4</span><span data-l="tm">📋 Tabşyryklar · Sapak 4</span><span data-l="tr">📋 Görevler · Ders 4</span><span data-l="en">📋 Tasks · Lesson 4</span></div>
+        <h1><span data-l="ru">Ссылки, изображения, пути</span><span data-l="tm">Baglanyşyklar, suratlar, ýollar</span><span data-l="tr">Bağlantılar, resimler, yollar</span><span data-l="en">Links, images, paths</span></h1>
+        <div class="fill"><span data-l="ru">Имя:</span><span data-l="tm">Ady:</span><span data-l="tr">Ad:</span><span data-l="en">Name:</span><span class="line"></span><span data-l="ru">Дата:</span><span data-l="tm">Senesi:</span><span data-l="tr">Tarih:</span><span data-l="en">Date:</span><span class="line"></span></div>
     </div>
+    <nav class="toc">
+        <span class="muted"><span data-l="ru">Перейти:</span><span data-l="tm">Geçmek:</span><span data-l="tr">Git:</span><span data-l="en">Go to:</span></span>
+        <a href="#u1">4.1 · <span data-l="ru">Ссылки и пути</span><span data-l="tm">Baglanyşyklar we ýollar</span><span data-l="tr">Bağlantılar ve yollar</span><span data-l="en">Links and paths</span></a>
+        <a href="#u2">4.2 · <span data-l="ru">Картинки</span><span data-l="tm">Suratlar</span><span data-l="tr">Resimler</span><span data-l="en">Images</span></a>
+        <a href="#u3">4.3 · <span data-l="ru">Практика</span><span data-l="tm">Amaly iş</span><span data-l="tr">Uygulama</span><span data-l="en">Practice</span></a>
+        <a href="#hw">🏠 <span data-l="ru">Домашнее задание</span><span data-l="tm">Öý işi</span><span data-l="tr">Ev ödevi</span><span data-l="en">Homework</span></a>
+    </nav>
 
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 4.2: Относительные пути — тренировка</span>
-            <div class="task-meta">
-                <span class="badge badge-medium">Среднее</span>
-                <span class="badge badge-time">5 минут</span>
-            </div>
+    <section class="lesson" id="u1">
+        <div class="lesson-head">
+            <div class="lesson-num">4.1</div>
+            <div><h2><span data-l="ru">Задания к уроку 4.1</span><span data-l="tm">4.1-nji bölümiň tabşyryklary</span><span data-l="tr">Bölüm 4.1 görevleri</span><span data-l="en">Tasks for part 4.1</span></h2><div class="sub"><span data-l="ru">Ссылки, якоря, пути к файлам</span><span data-l="tm">Baglanyşyklar, labyrlar, faýllara ýollar</span><span data-l="tr">Bağlantılar, çapalar, dosya yolları</span><span data-l="en">Links, anchors, file paths</span></div></div>
         </div>
 
-        <div class="task-goal">Научиться определять правильные пути к файлам</div>
+        <!-- 1 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 1</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 7 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Почини ссылки</span><span data-l="tm">Baglanyşyklary düzet</span><span data-l="tr">Bağlantıları onar</span><span data-l="en">Fix the links</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>В строках 1–5 по одной ошибке. Строка 6 верная — это закладка для строки 4. Запишите, что не так и как правильно. Потом перепишите строки в файл <code>links-fix.html</code>, откройте через Live Server и нажмите на каждую ссылку.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>1–5-nji setirleriň her birinde bir ýalňyşlyk bar. 6-njy setir dogry — bu 4-nji setir üçin bellik. Nämäniň nädogrudygyny we nädip dogry bolmalydygyny ýazyň. Soňra setirleri <code>links-fix.html</code> faýlyna göçürip ýazyň, Live Server arkaly açyň we her baglanyşyga basyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>1–5. satırların her birinde bir hata var. 6. satır doğru — 4. satırın yer imi. Neyin yanlış olduğunu ve doğrusunu yazın. Sonra satırları <code>links-fix.html</code> dosyasına yazın, Live Server ile açın ve her bağlantıya tıklayın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Lines 1–5 each have one mistake. Line 6 is correct — it's the bookmark for line 4. Write what's wrong and what's correct. Then copy the lines into a file <code>links-fix.html</code>, open it with Live Server and click each link.</p></div>
+            <div class="result">
+                <pre data-lang="html" class="numbered" data-l="ru">
+&lt;a&gt;Википедия&lt;/a&gt;
+&lt;a hrf="https://wikipedia.org"&gt;Википедия&lt;/a&gt;
+&lt;a href="wikipedia.org"&gt;Википедия&lt;/a&gt;
+&lt;a href="#Contacts"&gt;К контактам&lt;/a&gt;
+&lt;a href="info@example.com"&gt;Написать письмо&lt;/a&gt;
+&lt;h2 id="contacts"&gt;Контакты&lt;/h2&gt;</pre>
+                <pre data-lang="html" class="numbered" data-l="tm">
+&lt;a&gt;Wikipedia&lt;/a&gt;
+&lt;a hrf="https://wikipedia.org"&gt;Wikipedia&lt;/a&gt;
+&lt;a href="wikipedia.org"&gt;Wikipedia&lt;/a&gt;
+&lt;a href="#Contacts"&gt;Habarlaşmak üçin&lt;/a&gt;
+&lt;a href="info@example.com"&gt;Hat ýazmak&lt;/a&gt;
+&lt;h2 id="contacts"&gt;Habarlaşmak üçin&lt;/h2&gt;</pre>
+                <pre data-lang="html" class="numbered" data-l="tr">
+&lt;a&gt;Vikipedi&lt;/a&gt;
+&lt;a hrf="https://wikipedia.org"&gt;Vikipedi&lt;/a&gt;
+&lt;a href="wikipedia.org"&gt;Vikipedi&lt;/a&gt;
+&lt;a href="#Contacts"&gt;İletişime git&lt;/a&gt;
+&lt;a href="info@example.com"&gt;E-posta gönder&lt;/a&gt;
+&lt;h2 id="contacts"&gt;İletişim&lt;/h2&gt;</pre>
+                <pre data-lang="html" class="numbered" data-l="en">
+&lt;a&gt;Wikipedia&lt;/a&gt;
+&lt;a hrf="https://wikipedia.org"&gt;Wikipedia&lt;/a&gt;
+&lt;a href="wikipedia.org"&gt;Wikipedia&lt;/a&gt;
+&lt;a href="#Contacts"&gt;Go to contacts&lt;/a&gt;
+&lt;a href="info@example.com"&gt;Send an email&lt;/a&gt;
+&lt;h2 id="contacts"&gt;Contacts&lt;/h2&gt;</pre>
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th>№</th><th><span data-l="ru">Что не так</span><span data-l="tm">Näme nädogry</span><span data-l="tr">Ne yanlış</span><span data-l="en">What's wrong</span></th><th><span data-l="ru">Как правильно</span><span data-l="tm">Nädip dogry</span><span data-l="tr">Doğrusu</span><span data-l="en">What's correct</span></th></tr>
+                    <tr><td class="n">1</td><td></td><td></td></tr>
+                    <tr><td class="n">2</td><td></td><td></td></tr>
+                    <tr><td class="n">3</td><td></td><td></td></tr>
+                    <tr><td class="n">4</td><td></td><td></td></tr>
+                    <tr><td class="n">5</td><td></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Две строки дают одно и то же: чёрный текст, который не нажимается. В двух других Live Server ответит «Cannot GET …» — после косой черты видно, какой файл искал браузер. Якорь заметен только на длинной странице: перед строкой 6 вставьте несколько абзацев <code>p&gt;lorem</code> + <kbd>Tab</kbd>.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Iki setir birmeňzeş netije berýär: basylmaýan gara tekst. Beýleki ikisinde Live Server «Cannot GET …» diýer — çyzykdan soň brauzeriň haýsy faýly gözländigi görünýär. Labyr diňe uzyn sahypada bildirýär: 6-njy setirden öň birnäçe <code>p&gt;lorem</code> + <kbd>Tab</kbd> abzasyny goşuň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>İki satır aynı sonucu verir: tıklanmayan siyah metin. Diğer ikisinde Live Server «Cannot GET …» der — eğik çizgiden sonra tarayıcının hangi dosyayı aradığı görünür. Çapa sadece uzun bir sayfada fark edilir: 6. satırdan önce birkaç <code>p&gt;lorem</code> + <kbd>Tab</kbd> paragrafı ekleyin.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Two lines give the same result: black text you can't click. In two others Live Server says «Cannot GET …» — after the slash you can see which file the browser looked for. An anchor only shows on a long page: add a few <code>p&gt;lorem</code> + <kbd>Tab</kbd> paragraphs before line 6.</p></div>
+            </div>
+        </article>
 
-        <h3>Условие:</h3>
-        <p>Дана структура проекта:</p>
-
-        <div class="diagram">
-website/
+        <!-- 2 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 2</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 7 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Пути: заполни пропуски</span><span data-l="tm">Ýollar: boşluklary dolduryň</span><span data-l="tr">Yollar: boşlukları doldur</span><span data-l="en">Paths: fill in the blanks</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Вот папка сайта. Запишите путь, который нужно поставить в <code>href</code> или <code>src</code>, чтобы из файла «Мы в» попасть к файлу «Куда».</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Ine, saýtyň bukjasy. «Biz şu ýerde» faýlyndan «Nirä» faýlyna barmak üçin <code>href</code>-de ýa-da <code>src</code>-de ýazylmaly ýoly ýazyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>İşte sitenin klasörü. «Bulunduğumuz yer» dosyasından «Nereye» dosyasına gitmek için <code>href</code> ya da <code>src</code> içine yazılacak yolu yazın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Here's a website folder. Write the path to put in <code>href</code> or <code>src</code> to get from the «We're in» file to the «Target» file.</p></div>
+            <div class="result">
+                <div class="cols" style="grid-template-columns: max-content minmax(0, 1fr);">
+                    <pre class="tree">
+my-site/
 ├── index.html
 ├── pages/
 │   ├── about.html
 │   └── blog.html
-├── images/
-│   ├── logo.svg
-│   └── photos/
-│       ├── cat.jpg
-│       └── dog.jpg
-└── css/
-    └── style.css</div>
-
-        <p>Заполните пути:</p>
-
-        <div class="write-box">
-            <strong>Из index.html:</strong><br>
-            Ссылка на about.html: <code>href="_______________"</code><br>
-            Картинка logo.svg: <code>src="_______________"</code><br>
-            Картинка cat.jpg: <code>src="_______________"</code><br>
-            CSS-файл: <code>href="_______________"</code><br><br>
-
-            <strong>Из pages/about.html:</strong><br>
-            Ссылка на index.html: <code>href="_______________"</code><br>
-            Ссылка на blog.html: <code>href="_______________"</code><br>
-            Картинка logo.svg: <code>src="_______________"</code><br>
-            Картинка dog.jpg: <code>src="_______________"</code><br>
-        </div>
-
-        <div class="example">
-            <p><strong>Из index.html:</strong></p>
-            <ul>
-                <li>about.html → <code>pages/about.html</code></li>
-                <li>logo.svg → <code>images/logo.svg</code></li>
-                <li>cat.jpg → <code>images/photos/cat.jpg</code></li>
-                <li>style.css → <code>css/style.css</code></li>
-            </ul>
-            <p><strong>Из pages/about.html:</strong></p>
-            <ul>
-                <li>index.html → <code>../index.html</code></li>
-                <li>blog.html → <code>blog.html</code></li>
-                <li>logo.svg → <code>../images/logo.svg</code></li>
-                <li>dog.jpg → <code>../images/photos/dog.jpg</code></li>
-            </ul>
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>Все 8 путей определены правильно</li>
-            </ul>
-        </div>
-    </div>
-
-    <hr>
-
-    <h2>🎯 УРОК 4.2: ИЗОБРАЖЕНИЯ</h2>
-
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 4.3: Галерея изображений</span>
-            <div class="task-meta">
-                <span class="badge badge-medium">Среднее</span>
-                <span class="badge badge-time">15 минут</span>
-            </div>
-        </div>
-
-        <div class="task-goal">Научиться работать с изображениями и подписями</div>
-
-        <h3>Условие:</h3>
-        <ol>
-            <li>Создайте папку <code>my-gallery</code> с подпапкой <code>images</code></li>
-            <li>Скачайте <strong>5 бесплатных изображений</strong> с сайта <strong>unsplash.com</strong> или <strong>pexels.com</strong> и сохраните в <code>images/</code></li>
-            <li>Создайте <code>index.html</code> с галереей:</li>
-        </ol>
-
-        <h3>Требования к каждому изображению:</h3>
-        <ul>
-            <li>Тег <code>&lt;img&gt;</code> с <code>src</code>, <code>alt</code> и <code>width</code></li>
-            <li>Осмысленный <code>alt</code> (не «фото1», а описание!)</li>
-            <li>Обёрнуто в <code>&lt;figure&gt;</code> + <code>&lt;figcaption&gt;</code></li>
-            <li>Минимум 1 изображение — ссылка (клик → полная версия или внешний сайт)</li>
-        </ul>
-
-        <div class="example">
-<pre><code>&lt;h1&gt;Моя фотогалерея&lt;/h1&gt;
-
-&lt;figure&gt;
-    &lt;a href="images/mountain-full.jpg" target="_blank"&gt;
-        &lt;img src="images/mountain.jpg"
-             alt="Заснеженная горная вершина на рассвете"
-             width="400"&gt;
-    &lt;/a&gt;
-    &lt;figcaption&gt;Горы Кавказа, январь 2025&lt;/figcaption&gt;
-&lt;/figure&gt;</code></pre>
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>5 изображений в папке <code>images/</code></li>
-                <li>У каждого — осмысленный <code>alt</code></li>
-                <li>Все обёрнуты в <code>&lt;figure&gt;</code> + <code>&lt;figcaption&gt;</code></li>
-                <li>Минимум 1 изображение-ссылка</li>
-                <li>Все картинки загружаются (пути правильные)</li>
-            </ul>
-        </div>
-    </div>
-
-    <hr>
-
-    <h2>🎯 УРОК 4.3: ПРАКТИЧЕСКИЙ ПРОЕКТ</h2>
-
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">Задание 4.4: Многостраничный сайт</span>
-            <div class="task-meta">
-                <span class="badge badge-hard">Продвинутое</span>
-                <span class="badge badge-time">20 минут</span>
-            </div>
-        </div>
-
-        <div class="task-goal">Создать сайт из 3 страниц с навигацией и изображениями</div>
-
-        <h3>Условие:</h3>
-        <p>Создайте сайт на тему (выберите одну):</p>
-        <ul>
-            <li>Сайт о вашем городе / стране</li>
-            <li>Сайт о любимом виде спорта</li>
-            <li>Сайт о любимой музыкальной группе</li>
-            <li>Сайт о домашнем питомце</li>
-            <li>Своя тема</li>
-        </ul>
-
-        <h3>Структура проекта:</h3>
-        <div class="diagram">
-my-website/
-├── index.html       ← Главная
-├── about.html       ← О [теме]
-├── gallery.html     ← Галерея
 └── images/
-    ├── logo.png     ← Логотип (можно нарисовать)
-    ├── hero.jpg     ← Главное фото
-    ├── photo1.jpg
-    ├── photo2.jpg
-    └── photo3.jpg</div>
-
-        <h3>Требования:</h3>
-        <table>
-            <tr><th>Что</th><th>Описание</th></tr>
-            <tr><td><strong>3 страницы</strong></td><td>index.html, about.html, gallery.html</td></tr>
-            <tr><td><strong>Навигация</strong></td><td>Одинаковое меню на всех 3 страницах (ссылки друг на друга)</td></tr>
-            <tr><td><strong>Логотип-ссылка</strong></td><td>Клик по логотипу → на главную</td></tr>
-            <tr><td><strong>Изображения</strong></td><td>Минимум 5 с правильными <code>alt</code></td></tr>
-            <tr><td><strong>Якорная ссылка</strong></td><td>Минимум 1 (навигация к разделу)</td></tr>
-            <tr><td><strong>Внешние ссылки</strong></td><td>Минимум 2 (target="_blank")</td></tr>
-            <tr><td><strong>Email / телефон</strong></td><td>Минимум 1 ссылка на email или телефон</td></tr>
-            <tr><td><strong>figure + figcaption</strong></td><td>Минимум 2 картинки с подписями</td></tr>
-        </table>
-
-        <h3>Чек-лист для каждой страницы:</h3>
-        <ul>
-            <li>&#9744; Правильная структура (DOCTYPE, html, head, body)</li>
-            <li>&#9744; Осмысленный <code>&lt;title&gt;</code></li>
-            <li>&#9744; Навигация с рабочими ссылками</li>
-            <li>&#9744; Заголовки h1 → h2 (правильная иерархия)</li>
-            <li>&#9744; Текстовое содержимое (параграфы)</li>
-            <li>&#9744; Изображения с alt</li>
-        </ul>
-
-        <div class="hint">
-            <strong>Где взять картинки бесплатно:</strong>
-            <ul>
-                <li><strong>unsplash.com</strong> — качественные фото</li>
-                <li><strong>pexels.com</strong> — бесплатные фото и видео</li>
-                <li><strong>pixabay.com</strong> — фото, иллюстрации, вектор</li>
-            </ul>
-            Скачивайте в маленьком размере (Small или Medium — 640-1280px).
-        </div>
-
-        <div class="criteria">
-            <ul>
-                <li>3 страницы созданы с правильной HTML-структурой</li>
-                <li>Навигация работает на всех 3 страницах</li>
-                <li>Логотип ведёт на главную</li>
-                <li>5+ изображений с осмысленными alt</li>
-                <li>Есть якорная ссылка, внешние ссылки, email/телефон</li>
-                <li>Есть figure + figcaption</li>
-                <li>Все пути правильные — ничего не «сломано»</li>
-            </ul>
-        </div>
-    </div>
-
-    <hr>
-
-    <h2>📚 ДОМАШНЕЕ ЗАДАНИЕ</h2>
-
-    <div class="task">
-        <div class="task-header">
-            <span class="task-title">ДЗ 4: Расширь сайт + исследование</span>
-            <div class="task-meta">
-                <span class="badge badge-medium">Среднее</span>
-                <span class="badge badge-time">30 минут</span>
+    ├── logo.svg
+    └── photos/
+        ├── cat.jpg
+        └── dog.jpg</pre>
+                    <table class="write">
+                        <tr><th>№</th><th><span data-l="ru">Мы в</span><span data-l="tm">Biz şu ýerde</span><span data-l="tr">Bulunduğumuz yer</span><span data-l="en">We're in</span></th><th><span data-l="ru">Куда</span><span data-l="tm">Nirä</span><span data-l="tr">Nereye</span><span data-l="en">Target</span></th><th style="width:45%;"><span data-l="ru">Путь</span><span data-l="tm">Ýol</span><span data-l="tr">Yol</span><span data-l="en">Path</span></th></tr>
+                        <tr><td class="n">1</td><td rowspan="4"><code>index.html</code></td><td><code>about.html</code></td><td></td></tr>
+                        <tr><td class="n">2</td><td><code>logo.svg</code></td><td></td></tr>
+                        <tr><td class="n">3</td><td><code>cat.jpg</code></td><td></td></tr>
+                        <tr><td class="n">4</td><td><code>google.com</code></td><td></td></tr>
+                        <tr><td class="n">5</td><td rowspan="4"><code>pages/about.html</code></td><td><code>blog.html</code></td><td></td></tr>
+                        <tr><td class="n">6</td><td><code>index.html</code></td><td></td></tr>
+                        <tr><td class="n">7</td><td><code>logo.svg</code></td><td></td></tr>
+                        <tr><td class="n">8</td><td><code>dog.jpg</code></td><td></td></tr>
+                    </table>
+                </div>
             </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Путь начинается от папки, в которой лежит файл «Мы в», а не от <code>my-site</code>. Сначала найдите на схеме обе папки. Один адрес — не файл проекта.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Ýol <code>my-site</code>-dan däl-de, «Biz şu ýerde» faýlynyň ýatan bukjasyndan başlaýar. Ilki shemada iki bukjany hem tapyň. Bir salgy taslamanyň faýly däl.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Yol <code>my-site</code>'tan değil, «Bulunduğumuz yer» dosyasının bulunduğu klasörden başlar. Önce şemada iki klasörü de bulun. Adreslerden biri projenin dosyası değil.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>A path starts from the folder that holds the «We're in» file, not from <code>my-site</code>. First find both folders in the diagram. One of the addresses isn't a project file.</p></div>
+            </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 3</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 10 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Все виды ссылок</span><span data-l="tm">Baglanyşyklaryň ähli görnüşleri</span><span data-l="tr">Tüm bağlantı türleri</span><span data-l="en">Every kind of link</span></div>
+            <div class="lang"><span class="lchip">RU</span><div>Сделайте страницу <code>links.html</code> клуба путешественников. Нужны: <ol class="inl"><li>ссылка «Каракумы в Википедии» на <code>https://en.wikipedia.org/wiki/Karakum_Desert</code> — в новой вкладке и с подсказкой при наведении;</li><li>«Написать нам» — письмо на <code>info@example.com</code>;</li><li>«Позвонить» — звонок на <code>+99312000000</code>;</li><li>вверху «К контактам», внизу заголовок «Контакты», а между ними несколько абзацев <code>p&gt;lorem</code>, чтобы было куда прокручивать;</li><li>в самом низу «Наверх» — без нового <code>id</code>.</li></ol></div></div>
+            <div class="lang"><span class="lchip">TM</span><div>Syýahatçylar klubynyň <code>links.html</code> sahypasyny ýasaň. Gerek: <ol class="inl"><li><code>https://en.wikipedia.org/wiki/Karakum_Desert</code> salgysyna «Wikipedia-da Garagum barada» baglanyşygy — täze goýmada we siçany getirende kömekçi ýazgy bilen;</li><li>«Bize ýazyň» — <code>info@example.com</code>-a hat;</li><li>«Jaň ediň» — <code>+99312000000</code>-a jaň;</li><li>ýokarda «Habarlaşmak üçin», aşakda «Habarlaşmak üçin» sözbaşysy, olaryň arasynda süýşürer ýaly birnäçe <code>p&gt;lorem</code> abzasy;</li><li>iň aşakda «Ýokaryk» — täze <code>id</code>-siz.</li></ol></div></div>
+            <div class="lang"><span class="lchip">TR</span><div>Bir gezginler kulübü için <code>links.html</code> sayfası yapın. Gerekenler: <ol class="inl"><li><code>https://en.wikipedia.org/wiki/Karakum_Desert</code> adresine «Vikipedi'de Karakum» bağlantısı — yeni sekmede ve üzerine gelince ipucuyla;</li><li>«Bize yazın» — <code>info@example.com</code> adresine e-posta;</li><li>«Arayın» — <code>+99312000000</code> numarasını arama;</li><li>üstte «İletişime git», altta «İletişim» başlığı, aralarında kaydıracak yer olsun diye birkaç <code>p&gt;lorem</code> paragrafı;</li><li>en altta yeni bir <code>id</code> olmadan «Yukarı».</li></ol></div></div>
+            <div class="lang"><span class="lchip">EN</span><div>Make a page <code>links.html</code> for a travel club. It needs: <ol class="inl"><li>a link «The Karakum on Wikipedia» to <code>https://en.wikipedia.org/wiki/Karakum_Desert</code> — in a new tab and with a tooltip on hover;</li><li>«Write to us» — an email to <code>info@example.com</code>;</li><li>«Call us» — a call to <code>+99312000000</code>;</li><li>«Go to contacts» at the top, a «Contacts» heading at the bottom, and a few <code>p&gt;lorem</code> paragraphs between them so there's room to scroll;</li><li>«Back to top» at the very bottom — without a new <code>id</code>.</li></ol></div></div>
+            <div class="result">
+<div class="result-title"><span data-l="ru">Что должно получиться (начало и конец страницы)</span><span data-l="tm">Şeýle bolmaly (sahypanyň başy we soňy)</span><span data-l="tr">Sonuç böyle olmalı (sayfanın başı ve sonu)</span><span data-l="en">What you should get (top and bottom of the page)</span></div>
+                <div class="browser">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/links.html</span></div>
+                    <div class="page" data-l="ru"><h1>Клуб путешественников</h1><p>Мы ходим в походы по Каракумам. <a>Каракумы в Википедии</a></p><p><a>К контактам</a></p><p>Lorem ipsum dolor sit amet consectetur adipisicing elit…</p><p style="color:#94a3b8;">⋮</p><h2>Контакты</h2><p><a>Написать нам</a> | <a>Позвонить</a></p><p><a>Наверх</a></p></div>
+                    <div class="page" data-l="tm"><h1>Syýahatçylar kluby</h1><p>Biz Garagum boýunça syýahat edýäris. <a>Wikipedia-da Garagum barada</a></p><p><a>Habarlaşmak üçin</a></p><p>Lorem ipsum dolor sit amet consectetur adipisicing elit…</p><p style="color:#94a3b8;">⋮</p><h2>Habarlaşmak üçin</h2><p><a>Bize ýazyň</a> | <a>Jaň ediň</a></p><p><a>Ýokaryk</a></p></div>
+                    <div class="page" data-l="tr"><h1>Gezginler Kulübü</h1><p>Karakum'da yürüyüşler yapıyoruz. <a>Vikipedi'de Karakum</a></p><p><a>İletişime git</a></p><p>Lorem ipsum dolor sit amet consectetur adipisicing elit…</p><p style="color:#94a3b8;">⋮</p><h2>İletişim</h2><p><a>Bize yazın</a> | <a>Arayın</a></p><p><a>Yukarı</a></p></div>
+                    <div class="page" data-l="en"><h1>Travel Club</h1><p>We go hiking in the Karakum. <a>The Karakum on Wikipedia</a></p><p><a>Go to contacts</a></p><p>Lorem ipsum dolor sit amet consectetur adipisicing elit…</p><p style="color:#94a3b8;">⋮</p><h2>Contacts</h2><p><a>Write to us</a> | <a>Call us</a></p><p><a>Back to top</a></p></div>
+                </div>
+            </div>
+            <div class="result">
+<div class="result-title" style="margin-top:.6rem;"><span data-l="ru">Проверьте себя</span><span data-l="tm">Özüňizi barlaň</span><span data-l="tr">Kendinizi kontrol edin</span><span data-l="en">Check yourself</span></div>
+                <ul class="check">
+                    <li><span data-l="ru">Википедия открылась в новой вкладке</span><span data-l="tm">Wikipedia täze goýmada açyldy</span><span data-l="tr">Vikipedi yeni sekmede açıldı</span><span data-l="en">Wikipedia opened in a new tab</span></li>
+                    <li><span data-l="ru">при наведении на неё видна подсказка</span><span data-l="tm">siçany getireniňizde kömekçi ýazgy görünýär</span><span data-l="tr">üzerine gelince ipucu görünüyor</span><span data-l="en">hovering over it shows a tooltip</span></li>
+                    <li><span data-l="ru">«К контактам» прокручивает вниз</span><span data-l="tm">«Habarlaşmak üçin» aşak süýşürýär</span><span data-l="tr">«İletişime git» aşağı kaydırıyor</span><span data-l="en">«Go to contacts» scrolls down</span></li>
+                    <li><span data-l="ru">«Наверх» возвращает наверх</span><span data-l="tm">«Ýokaryk» ýokaryk gaýtarýar</span><span data-l="tr">«Yukarı» başa dönüyor</span><span data-l="en">«Back to top» goes back up</span></li>
+                    <li><span data-l="ru">при наведении на «Написать нам» внизу окна виден адрес <code>mailto:…</code></span><span data-l="tm">«Bize ýazyň»-a siçany getireniňizde penjiräniň aşagynda <code>mailto:…</code> salgysy görünýär</span><span data-l="tr">«Bize yazın»'ın üzerine gelince pencerenin altında <code>mailto:…</code> adresi görünüyor</span><span data-l="en">hovering over «Write to us» shows <code>mailto:…</code> at the bottom of the window</span></li>
+                    <li><span data-l="ru">в коде нет <code>id="top"</code></span><span data-l="tm">kodda <code>id="top"</code> ýok</span><span data-l="tr">kodda <code>id="top"</code> yok</span><span data-l="en">there's no <code>id="top"</code> in the code</span></li>
+                </ul>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Почте и телефону в начале <code>href</code> нужно особое слово — посмотрите таблицу «Куда ведёт» в конспекте. У подсказки при наведении свой атрибут. Если «К контактам» не прокручивает, возможно, страница короче окна.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Poçta we telefon üçin <code>href</code>-iň başynda ýörite söz gerek — konspektdäki «Nirä alyp barýar» tablisasyna serediň. Siçany getirende çykýan kömekçi ýazgynyň öz atributy bar. «Habarlaşmak üçin» süýşürmeýän bolsa, belki, sahypa penjireden gysga.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>E-posta ve telefon için <code>href</code>'in başında özel bir kelime gerekir — ders notlarındaki «Nereye gider» tablosuna bakın. Üzerine gelince çıkan ipucunun kendi özniteliği var. «İletişime git» kaydırmıyorsa sayfa pencereden kısa olabilir.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Email and phone links need a special word at the start of <code>href</code> — see the «Where it leads» table in the notes. The tooltip on hover has its own attribute. If «Go to contacts» doesn't scroll, the page may be shorter than the window.</p></div>
+            </div>
+        </article>
+    </section>
+
+    <section class="lesson" id="u2">
+        <div class="lesson-head">
+            <div class="lesson-num">4.2</div>
+            <div><h2><span data-l="ru">Задания к уроку 4.2</span><span data-l="tm">4.2-nji bölümiň tabşyryklary</span><span data-l="tr">Bölüm 4.2 görevleri</span><span data-l="en">Tasks for part 4.2</span></h2><div class="sub"><span data-l="ru">Картинки: alt, размеры, форматы</span><span data-l="tm">Suratlar: alt, ölçegler, formatlar</span><span data-l="tr">Resimler: alt, boyutlar, biçimler</span><span data-l="en">Images: alt, sizes, formats</span></div></div>
         </div>
 
-        <div class="task-goal">Закрепить ссылки, изображения и пути к файлам</div>
+        <!-- 4 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 4</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 5 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Хороший alt?</span><span data-l="tm">Gowy alt?</span><span data-l="tr">İyi bir alt mı?</span><span data-l="en">A good alt?</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Для каждой картинки решите, подходит ли её <code>alt</code>. Если нет — напишите лучше. Под картинкой сказано, где она стоит на странице.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Her surat üçin onuň <code>alt</code>-ynyň laýykdygyny ýa-da däldigini çözüň. Laýyk däl bolsa — has gowusyny ýazyň. Suratyň aşagynda onuň sahypada nirede durýandygy ýazylan.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Her resim için <code>alt</code>'ının uygun olup olmadığına karar verin. Değilse daha iyisini yazın. Resmin altında sayfada nerede durduğu yazıyor.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>For each image, decide whether its <code>alt</code> fits. If not, write a better one. Under each image it says where it sits on the page.</p></div>
+            <div class="result">
+                <div class="alts">
+                    <div class="q"><div class="qn">A</div><div class="pic"><img src="images/desert.jpg" alt="" width="128" height="80"></div><div class="where"><span data-l="ru">статья о пустыне</span><span data-l="tm">çöl baradaky makala</span><span data-l="tr">çöl hakkında makale</span><span data-l="en">an article about the desert</span></div><code>alt="desert.jpg"</code></div>
+                    <div class="q"><div class="qn">B</div><div class="pic"><img src="images/mountains.jpg" alt="" width="128" height="80"></div><div class="where"><span data-l="ru">галерея</span><span data-l="tm">galereýa</span><span data-l="tr">galeri</span><span data-l="en">a gallery</span></div><code><span data-l="ru">alt="картинка"</span><span data-l="tm">alt="surat"</span><span data-l="tr">alt="resim"</span><span data-l="en">alt="picture"</span></code></div>
+                    <div class="q"><div class="qn">C</div><div class="pic"><img src="images/sea.jpg" alt="" width="128" height="80"></div><div class="where"><span data-l="ru">галерея</span><span data-l="tm">galereýa</span><span data-l="tr">galeri</span><span data-l="en">a gallery</span></div><code><span data-l="ru">alt="Рисунок: закат над морем"</span><span data-l="tm">alt="Surat: deňziň üstünde gün ýaşmasy"</span><span data-l="tr">alt="Çizim: deniz üzerinde gün batımı"</span><span data-l="en">alt="Drawing: sunset over the sea"</span></code></div>
+                    <div class="q"><div class="qn">D</div><div class="pic"><svg viewBox="0 0 160 24" width="160" height="24" aria-hidden="true"><defs><pattern id="orn" width="20" height="24" patternUnits="userSpaceOnUse"><path d="M10 2 L19 12 L10 22 L1 12Z" fill="#9f1d2c"/><path d="M10 7 L15 12 L10 17 L5 12Z" fill="#f4d58d"/></pattern></defs><rect width="160" height="24" fill="url(#orn)"/></svg></div><div class="where"><span data-l="ru">узор между разделами</span><span data-l="tm">bölümleriň arasyndaky nagyş</span><span data-l="tr">bölümler arasında süs deseni</span><span data-l="en">a pattern between sections</span></div><code>alt=""</code></div>
+                    <div class="q"><div class="qn">E</div><div class="pic"><img src="images/logo.png" alt="" width="70" height="70"></div><div class="where"><span data-l="ru">логотип-ссылка на главную</span><span data-l="tm">baş sahypa alyp barýan logotip-baglanyşyk</span><span data-l="tr">ana sayfaya giden logo bağlantısı</span><span data-l="en">a logo link to the home page</span></div><code><span data-l="ru">alt="Логотип"</span><span data-l="tm">alt="Logotip"</span><span data-l="tr">alt="Logo"</span><span data-l="en">alt="Logo"</span></code></div>
+                    <div class="q"><div class="qn">F</div><div class="pic"><img src="images/crater.jpg" alt="" width="128" height="80"></div><div class="where"><span data-l="ru">статья о кратере Дарваза</span><span data-l="tm">Derweze krateri baradaky makala</span><span data-l="tr">Derweze krateri hakkında makale</span><span data-l="en">an article about the Darvaza crater</span></div><code>alt=""</code></div>
+                </div>
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th></th><th style="width:5.5rem;">✅ / ❌</th><th><span data-l="ru">Лучший alt (если ❌)</span><span data-l="tm">Has gowy alt (❌ bolsa)</span><span data-l="tr">Daha iyi alt (❌ ise)</span><span data-l="en">A better alt (if ❌)</span></th></tr>
+                    <tr><td class="n">A</td><td></td><td></td></tr>
+                    <tr><td class="n">B</td><td></td><td></td></tr>
+                    <tr><td class="n">C</td><td></td><td></td></tr>
+                    <tr><td class="n">D</td><td></td><td></td></tr>
+                    <tr><td class="n">E</td><td></td><td></td></tr>
+                    <tr><td class="n">F</td><td></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Представьте, что картинки не видно и вам читают только <code>alt</code>. У D и F одинаковый <code>alt=""</code>, но ответ разный — подумайте, зачем каждая стоит на странице.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Suraty görmeýän we size diňe <code>alt</code> okalýan ýaly göz öňüne getiriň. D we F-iň <code>alt=""</code>-y birmeňzeş, emma jogaby başga — her biriniň sahypada näme üçin durýandygy barada pikirleniň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Resmi göremediğinizi ve size sadece <code>alt</code>'ın okunduğunu düşünün. D ile F'nin <code>alt=""</code>'ı aynı ama cevabı farklı — her birinin sayfada neden durduğunu düşünün.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Imagine you can't see the image and only hear its <code>alt</code>. D and F have the same <code>alt=""</code> but different answers — think about why each one is on the page.</p></div>
+            </div>
+        </article>
 
-        <h3>Часть 1: Расширь свой сайт</h3>
-        <ul>
-            <li>Добавьте <strong>4-ю страницу</strong> (<code>contacts.html</code>) с формой контактов (пока просто текст и ссылки)</li>
-            <li>Обновите навигацию на <strong>всех 4 страницах</strong></li>
-            <li>Добавьте на галерею ещё <strong>3 изображения</strong> (итого 8+)</li>
-            <li>Сделайте <strong>3 картинки кликабельными</strong> (изображения-ссылки)</li>
-        </ul>
+        <!-- 5 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 5</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 5 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Посчитай размеры</span><span data-l="tm">Ölçegleri hasapla</span><span data-l="tr">Boyutları hesapla</span><span data-l="en">Work out the sizes</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Картинка <code>mountains.jpg</code> — 800 × 500 пикселей. <b>А)</b> Какую <code>height</code> написать к каждой <code>width</code>, чтобы картинка не растянулась? <b>Б)</b> Какие пары <code>width</code> × <code>height</code> её не растянут? Отметьте ✅ или ❌. <b>В)</b> Если написать только <code>height="100"</code>, какой будет ширина?</p></div>
+            <div class="lang"><span class="lchip">TM</span><p><code>mountains.jpg</code> suraty — 800 × 500 piksel. <b>A)</b> Surat uzalmaz ýaly, her <code>width</code>-e haýsy <code>height</code>-i ýazmaly? <b>B)</b> Haýsy <code>width</code> × <code>height</code> jübütleri ony uzatmaz? ✅ ýa-da ❌ belläň. <b>Ç)</b> Diňe <code>height="100"</code> ýazylsa, giňlik näçe bolar?</p></div>
+            <div class="lang"><span class="lchip">TR</span><p><code>mountains.jpg</code> resmi 800 × 500 pikseldir. <b>A)</b> Resim gerilmesin diye her <code>width</code> için hangi <code>height</code> yazılmalı? <b>B)</b> Hangi <code>width</code> × <code>height</code> çiftleri onu germez? ✅ ya da ❌ ile işaretleyin. <b>C)</b> Sadece <code>height="100"</code> yazılırsa genişlik ne olur?</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>The image <code>mountains.jpg</code> is 800 × 500 pixels. <b>A)</b> Which <code>height</code> goes with each <code>width</code> so the image doesn't stretch? <b>B)</b> Which <code>width</code> × <code>height</code> pairs won't stretch it? Mark ✅ or ❌. <b>C)</b> If you write only <code>height="100"</code>, what will the width be?</p></div>
+            <div class="result">
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <div class="cols">
+                    <table class="write">
+                        <tr><th></th><th><code>width</code></th><th><code>height</code></th></tr>
+                        <tr><td class="n"><span data-l="ru">А</span><span data-l="tm">A</span><span data-l="tr">A</span><span data-l="en">A</span></td><td><code>400</code></td><td></td></tr>
+                        <tr><td class="n"><span data-l="ru">А</span><span data-l="tm">A</span><span data-l="tr">A</span><span data-l="en">A</span></td><td><code>240</code></td><td></td></tr>
+                        <tr><td class="n"><span data-l="ru">А</span><span data-l="tm">A</span><span data-l="tr">A</span><span data-l="en">A</span></td><td><code>160</code></td><td></td></tr>
+                        <tr><td class="n"><span data-l="ru">В</span><span data-l="tm">Ç</span><span data-l="tr">C</span><span data-l="en">C</span></td><td></td><td><code>100</code></td></tr>
+                    </table>
+                    <table class="write">
+                        <tr><th></th><th><code>width</code> × <code>height</code></th><th style="width:5.5rem;">✅ / ❌</th></tr>
+                        <tr><td class="n"><span data-l="ru">Б</span><span data-l="tm">B</span><span data-l="tr">B</span><span data-l="en">B</span></td><td><code>400 × 250</code></td><td></td></tr>
+                        <tr><td class="n"><span data-l="ru">Б</span><span data-l="tm">B</span><span data-l="tr">B</span><span data-l="en">B</span></td><td><code>400 × 400</code></td><td></td></tr>
+                        <tr><td class="n"><span data-l="ru">Б</span><span data-l="tm">B</span><span data-l="tr">B</span><span data-l="en">B</span></td><td><code>320 × 200</code></td><td></td></tr>
+                        <tr><td class="n"><span data-l="ru">Б</span><span data-l="tm">B</span><span data-l="tr">B</span><span data-l="en">B</span></td><td><code>200 × 100</code></td><td></td></tr>
+                        <tr><td class="n"><span data-l="ru">Б</span><span data-l="tm">B</span><span data-l="tr">B</span><span data-l="en">B</span></td><td><code>640 × 400</code></td><td></td></tr>
+                        <tr><td class="n"><span data-l="ru">Б</span><span data-l="tm">B</span><span data-l="tr">B</span><span data-l="en">B</span></td><td><code>300 × 200</code></td><td></td></tr>
+                    </table>
+                </div>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Найдите, во сколько раз уменьшилась ширина, и уменьшите высоту во столько же раз. В части Б сравните, во сколько раз ширина больше высоты у самой картинки и у каждой пары.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Giňligiň näçe esse kiçelendigini tapyň we beýikligi hem şonça esse kiçeldiň. B bölümde deňeşdiriň: suratyň özünde we her jübütde giňlik beýiklikden näçe esse uly.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Genişliğin kaç kat küçüldüğünü bulun ve yüksekliği de o kadar küçültün. B bölümünde karşılaştırın: resmin kendisinde ve her çiftte genişlik yükseklikten kaç kat büyük.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Find how many times smaller the width got and shrink the height by the same amount. In part B, compare how many times wider than tall the image itself is, and each pair.</p></div>
+            </div>
+        </article>
 
-        <h3>Часть 2: Исследование</h3>
-        <p>Откройте любой сайт через DevTools и найдите:</p>
+        <!-- 6 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 6</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 5 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Какой формат?</span><span data-l="tm">Haýsy format?</span><span data-l="tr">Hangi biçim?</span><span data-l="en">Which format?</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Для каждого случая выберите формат — JPEG, PNG, SVG, WebP или GIF — и коротко объясните почему.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Her ýagdaý üçin format saýlaň — JPEG, PNG, SVG, WebP ýa-da GIF — we näme üçindigini gysgaça düşündiriň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Her durum için bir biçim seçin — JPEG, PNG, SVG, WebP ya da GIF — ve nedenini kısaca açıklayın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>For each case, pick a format — JPEG, PNG, SVG, WebP or GIF — and briefly explain why.</p></div>
+            <div class="result">
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th>№</th><th><span data-l="ru">Случай</span><span data-l="tm">Ýagdaý</span><span data-l="tr">Durum</span><span data-l="en">Case</span></th><th style="width:5.5rem;"><span data-l="ru">Формат</span><span data-l="tm">Format</span><span data-l="tr">Biçim</span><span data-l="en">Format</span></th><th style="width:38%;"><span data-l="ru">Почему</span><span data-l="tm">Näme üçin</span><span data-l="tr">Neden</span><span data-l="en">Why</span></th></tr>
+                    <tr><td class="n">1</td><td><span data-l="ru">Фото класса с выпускного для школьного сайта</span><span data-l="tm">Mekdep saýty üçin uçurym agşamyndan synpyň suraty</span><span data-l="tr">Okul sitesi için mezuniyetten sınıf fotoğrafı</span><span data-l="en">A class photo from graduation for the school website</span></td><td></td><td></td></tr>
+                    <tr><td class="n">2</td><td><span data-l="ru">Логотип с прозрачным фоном: его ставят и на тёмный, и на светлый фон</span><span data-l="tm">Dury fonly logotip: ony hem garaňky, hem açyk fona goýýarlar</span><span data-l="tr">Saydam arka planlı logo: hem koyu hem açık zemine konuyor</span><span data-l="en">A logo with a transparent background, used on dark and light backgrounds</span></td><td></td><td></td></tr>
+                    <tr><td class="n">3</td><td><span data-l="ru">Иконка «телефон»: должна быть чёткой и маленькой, и большой</span><span data-l="tm">«Telefon» nyşany: kiçi-de, uly-da aýdyň bolmaly</span><span data-l="tr">«Telefon» simgesi: küçükken de büyükken de net olmalı</span><span data-l="en">A «phone» icon that must be sharp both small and large</span></td><td></td><td></td></tr>
+                    <tr><td class="n">4</td><td><span data-l="ru">Маленькая анимация: человечек машет рукой</span><span data-l="tm">Kiçijik animasiýa: adamjyk elini bulaýar</span><span data-l="tr">Küçük bir animasyon: el sallayan bir adamcık</span><span data-l="en">A small animation: a little figure waving</span></td><td></td><td></td></tr>
+                    <tr><td class="n">5</td><td><span data-l="ru">Скриншот программы с мелким текстом</span><span data-l="tm">Ownuk tekstli programmanyň skrinşoty</span><span data-l="tr">Küçük yazılı bir programın ekran görüntüsü</span><span data-l="en">A screenshot of a program with small text</span></td><td></td><td></td></tr>
+                    <tr><td class="n">6</td><td><span data-l="ru">Фото для сайта — файл должен быть как можно легче</span><span data-l="tm">Saýt üçin surat — faýl mümkin boldugyça ýeňil bolmaly</span><span data-l="tr">Site için fotoğraf — dosya olabildiğince hafif olmalı</span><span data-l="en">A photo for a website — the file must be as light as possible</span></td><td></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Спрашивайте по порядку: это фото? нужен прозрачный фон? картинка должна быть чёткой при любом размере? она двигается? В двух случаях подходят два формата.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Tertip bilen soraň: bu fotosuratmy? dury fon gerekmi? surat islendik ölçegde aýdyň bolmalymy? ol hereket edýärmi? Iki ýagdaýda iki format laýyk.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Sırayla sorun: bu bir fotoğraf mı? saydam arka plan gerekli mi? resim her boyutta net olmalı mı? hareket ediyor mu? İki durumda iki biçim uygun.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Ask in order: is it a photo? does it need a transparent background? must it be sharp at any size? does it move? Two of the cases fit two formats.</p></div>
+            </div>
+        </article>
+    </section>
 
-        <div class="write-box">
-            Сайт: ________________________________<br><br>
-            1. Сколько изображений (&lt;img&gt;) на странице? ________<br>
-            2. Есть ли у всех alt? Да / Нет<br>
-            3. Какой формат используется чаще (jpg, png, svg, webp)? ________<br>
-            4. Есть ли &lt;figure&gt; + &lt;figcaption&gt;? Да / Нет<br>
-            5. Есть ли ссылки с target="_blank"? Сколько? ________<br>
-            6. Есть ли якорные ссылки (#)? Где? ________________________________<br>
-            7. Есть ли ссылки mailto: или tel:? ________________________________
+    <section class="lesson" id="u3">
+        <div class="lesson-head">
+            <div class="lesson-num">4.3</div>
+            <div><h2><span data-l="ru">Задания к уроку 4.3</span><span data-l="tm">4.3-nji bölümiň tabşyryklary</span><span data-l="tr">Bölüm 4.3 görevleri</span><span data-l="en">Tasks for part 4.3</span></h2><div class="sub"><span data-l="ru">Практика: фотогалерея</span><span data-l="tm">Amaly iş: fotogalereýa</span><span data-l="tr">Uygulama: fotoğraf galerisi</span><span data-l="en">Practice: a photo gallery</span></div></div>
         </div>
 
-        <div class="hint">
-            В DevTools нажмите <code>Ctrl + F</code> в панели Elements. Введите <code>&lt;img</code> чтобы найти все картинки, или <code>target="_blank"</code> чтобы найти все внешние ссылки.
+        <!-- 7 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 7</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 25 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Своя галерея</span><span data-l="tm">Öz galereýaňyz</span><span data-l="tr">Kendi galeriniz</span><span data-l="en">Your own gallery</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Сделайте сайт-галерею на свою тему: родной город, животные, еда, спорт… Папка проекта — латиницей, в ней <code>index.html</code>, <code>gallery.html</code> и папка <code>images</code>. На главной — пара предложений о теме и одна картинка, в галерее — четыре картинки или больше. Картинки — свои фото (уменьшите до 800–1200 px и переименуйте латиницей) или комплект от учителя. Подписи и <code>alt</code> пишите сами.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Öz temaňyzda galereýa saýtyny ýasaň: dogduk şäheriňiz, haýwanlar, iýmit, sport… Taslamanyň bukjasy — latyn harplary bilen, onuň içinde <code>index.html</code>, <code>gallery.html</code> we <code>images</code> bukjasy. Baş sahypada — tema barada iki-üç sözlem we bir surat, galereýada — dört ýa-da has köp surat. Suratlar — öz suratlaryňyz (800–1200 px-e çenli kiçeldiň we adyny latyn harplary bilen üýtgediň) ýa-da mugallymyň toplumy. Ýazgylary we <code>alt</code>-y özüňiz ýazyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Kendi konunuzda bir galeri sitesi yapın: memleketiniz, hayvanlar, yemek, spor… Proje klasörü Latin harflerle, içinde <code>index.html</code>, <code>gallery.html</code> ve <code>images</code> klasörü. Ana sayfada konu hakkında birkaç cümle ve bir resim, galeride dört ya da daha fazla resim. Resimler — kendi fotoğraflarınız (800–1200 px'e küçültün ve Latin harflerle yeniden adlandırın) ya da öğretmenin seti. Açıklamaları ve <code>alt</code>'ı kendiniz yazın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Make a gallery website on your own topic: your home town, animals, food, sport… The project folder in Latin letters, with <code>index.html</code>, <code>gallery.html</code> and an <code>images</code> folder inside. The home page has a couple of sentences about the topic and one image; the gallery has four images or more. Images — your own photos (shrink them to 800–1200 px and rename them in Latin letters) or the teacher's set. Write the captions and <code>alt</code> yourself.</p></div>
+            <div class="result">
+<div class="result-title"><span data-l="ru">Что должно получиться (пример: страница галереи)</span><span data-l="tm">Şeýle bolmaly (mysal: galereýa sahypasy)</span><span data-l="tr">Sonuç böyle olmalı (örnek: galeri sayfası)</span><span data-l="en">What you should get (example: the gallery page)</span></div>
+                <div class="browser">
+                    <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr">127.0.0.1:5500/gallery.html</span></div>
+                    <div class="page" data-l="ru"><a><img src="images/logo.png" alt="" width="48" height="48"></a><h1>Галерея</h1><p><a>Главная</a> | <a>Галерея</a></p><figure><img src="images/mountains.jpg" alt="" width="192" height="120"><figcaption>Горы Копетдаг</figcaption></figure><figure><img src="images/crater.jpg" alt="" width="192" height="120"><figcaption>Газовый кратер Дарваза</figcaption></figure><p style="color:#94a3b8;">⋮</p><p><a>Наверх</a></p></div>
+                    <div class="page" data-l="tm"><a><img src="images/logo.png" alt="" width="48" height="48"></a><h1>Galereýa</h1><p><a>Baş sahypa</a> | <a>Galereýa</a></p><figure><img src="images/mountains.jpg" alt="" width="192" height="120"><figcaption>Köpetdag daglary</figcaption></figure><figure><img src="images/crater.jpg" alt="" width="192" height="120"><figcaption>Derweze gaz krateri</figcaption></figure><p style="color:#94a3b8;">⋮</p><p><a>Ýokaryk</a></p></div>
+                    <div class="page" data-l="tr"><a><img src="images/logo.png" alt="" width="48" height="48"></a><h1>Galeri</h1><p><a>Ana sayfa</a> | <a>Galeri</a></p><figure><img src="images/mountains.jpg" alt="" width="192" height="120"><figcaption>Kopet Dağları</figcaption></figure><figure><img src="images/crater.jpg" alt="" width="192" height="120"><figcaption>Derweze gaz krateri</figcaption></figure><p style="color:#94a3b8;">⋮</p><p><a>Yukarı</a></p></div>
+                    <div class="page" data-l="en"><a><img src="images/logo.png" alt="" width="48" height="48"></a><h1>Gallery</h1><p><a>Home</a> | <a>Gallery</a></p><figure><img src="images/mountains.jpg" alt="" width="192" height="120"><figcaption>The Kopet Dag mountains</figcaption></figure><figure><img src="images/crater.jpg" alt="" width="192" height="120"><figcaption>The Darvaza gas crater</figcaption></figure><p style="color:#94a3b8;">⋮</p><p><a>Back to top</a></p></div>
+                </div>
+<div class="result-title" style="margin-top:.6rem;"><span data-l="ru">Проверьте себя</span><span data-l="tm">Özüňizi barlaň</span><span data-l="tr">Kendinizi kontrol edin</span><span data-l="en">Check yourself</span></div>
+                <ul class="check">
+                    <li><span data-l="ru">имена папок и файлов — латиница, строчные, без пробелов</span><span data-l="tm">bukjalaryň we faýllaryň atlary — latyn harplary, kiçi harplar, boşluksyz</span><span data-l="tr">klasör ve dosya adları Latin harf, küçük harf, boşluksuz</span><span data-l="en">folder and file names — Latin, lowercase, no spaces</span></li>
+                    <li><span data-l="ru">логотип-ссылка на главную — на обеих страницах</span><span data-l="tm">baş sahypa logotip-baglanyşyk — iki sahypada hem</span><span data-l="tr">ana sayfaya logo bağlantısı iki sayfada da var</span><span data-l="en">a logo link to the home page on both pages</span></li>
+                    <li><span data-l="ru">меню «Главная | Галерея» — на обеих страницах</span><span data-l="tm">«Baş sahypa | Galereýa» menýusy — iki sahypada hem</span><span data-l="tr">«Ana sayfa | Galeri» menüsü iki sayfada da var</span><span data-l="en">the «Home | Gallery» menu on both pages</span></li>
+                    <li><span data-l="ru">в галерее 4+ <code>figure</code> с <code>figcaption</code> и понятным <code>alt</code></span><span data-l="tm">galereýada <code>figcaption</code> we düşnükli <code>alt</code> bilen 4+ <code>figure</code></span><span data-l="tr">galeride <code>figcaption</code> ve anlaşılır <code>alt</code> ile 4+ <code>figure</code></span><span data-l="en">4+ <code>figure</code>s in the gallery with a <code>figcaption</code> and a clear <code>alt</code></span></li>
+                    <li><span data-l="ru">размеры в пропорции или только <code>width</code></span><span data-l="tm">ölçegler proporsiýada ýa-da diňe <code>width</code></span><span data-l="tr">boyutlar oranlı ya da sadece <code>width</code></span><span data-l="en">sizes in proportion, or only <code>width</code></span></li>
+                    <li><span data-l="ru">внизу галереи — «Наверх»</span><span data-l="tm">galereýanyň aşagynda — «Ýokaryk»</span><span data-l="tr">galerinin altında «Yukarı»</span><span data-l="en">«Back to top» at the bottom of the gallery</span></li>
+                    <li><span data-l="ru">в Console нет красных 404 (кроме <code>favicon.ico</code>)</span><span data-l="tm">Console-da gyzyl 404 ýok (<code>favicon.ico</code>-dan başga)</span><span data-l="tr">Console'da kırmızı 404 yok (<code>favicon.ico</code> hariç)</span><span data-l="en">no red 404s in the Console (except <code>favicon.ico</code>)</span></li>
+                    <li><span data-l="ru">переименовали <code>images</code> — видны тексты <code>alt</code></span><span data-l="tm"><code>images</code>-iň adyny üýtgetdiňiz — <code>alt</code> tekstleri görünýär</span><span data-l="tr"><code>images</code>'ı yeniden adlandırınca <code>alt</code> metinleri görünüyor</span><span data-l="en">with <code>images</code> renamed, the <code>alt</code> texts show</span></li>
+                </ul>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Если вместо картинки значок — сверьте путь с именем файла в VS Code буква в букву: там видно и папку, и расширение (<code>.jpg</code> или <code>.jpeg</code>). Размеры своего фото: правый клик по файлу → Свойства → Подробно.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Suratyň ýerine nyşan bolsa — ýoly VS Code-daky faýlyň ady bilen harpma-harp deňeşdiriň: ol ýerde bukja-da, faýlyň giňeltmesi-de (<code>.jpg</code> ýa-da <code>.jpeg</code>) görünýär. Öz suratyňyzyň ölçegleri: faýla sag düwme → Properties → Details.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Resim yerine simge çıkarsa yolu VS Code'daki dosya adıyla harfi harfine karşılaştırın: orada hem klasör hem uzantı (<code>.jpg</code> ya da <code>.jpeg</code>) görünür. Fotoğrafınızın boyutları: dosyaya sağ tık → Özellikler → Ayrıntılar.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>If you see an icon instead of an image, compare the path with the file name in VS Code letter by letter: it shows both the folder and the extension (<code>.jpg</code> or <code>.jpeg</code>). Your photo's size: right-click the file → Properties → Details.</p></div>
+            </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Задание</span><span data-l="tm">Tabşyryk</span><span data-l="tr">Görev</span><span data-l="en">Task</span> 8</span><span class="chip bonus">★ <span data-l="ru">бонус</span><span data-l="tm">bonus</span><span data-l="tr">bonus</span><span data-l="en">bonus</span></span><span class="chip">⏱ 10 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Три ошибки в путях</span><span data-l="tm">Ýollarda üç ýalňyşlyk</span><span data-l="tr">Yollarda üç hata</span><span data-l="en">Three path bugs</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Соберите папку <code>travel</code> как на схеме: в <code>index.html</code> — заголовок и ссылка на <code>pages/about.html</code>, картинки — из комплекта. В <code>pages/about.html</code> перепишите код ниже. Откройте <code>index.html</code> через Live Server и перейдите на «О нас». В коде три ошибки в путях: найдите их, исправьте и запишите, что было не так.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Shemadaky ýaly <code>travel</code> bukjasyny dörediň: <code>index.html</code>-de — sözbaşy we <code>pages/about.html</code>-e baglanyşyk, suratlar — toplumdan. <code>pages/about.html</code>-e aşakdaky kody göçürip ýazyň. <code>index.html</code>-i Live Server arkaly açyň we «Biz barada» sahypasyna geçiň. Kodda ýollarda üç ýalňyşlyk bar: olary tapyň, düzediň we nämäniň nädogrudygyny ýazyň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>Şemadaki gibi <code>travel</code> klasörünü oluşturun: <code>index.html</code>'de bir başlık ve <code>pages/about.html</code>'ye bağlantı olsun, resimler setten. <code>pages/about.html</code>'ye aşağıdaki kodu yazın. <code>index.html</code>'yi Live Server ile açın ve «Hakkımızda»ya geçin. Kodda yollarla ilgili üç hata var: onları bulun, düzeltin ve neyin yanlış olduğunu yazın.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Build the <code>travel</code> folder as in the diagram: <code>index.html</code> has a heading and a link to <code>pages/about.html</code>; images come from the set. Copy the code below into <code>pages/about.html</code>. Open <code>index.html</code> with Live Server and go to «About us». The code has three path bugs: find them, fix them and write down what was wrong.</p></div>
+            <div class="result">
+                <div class="tree-code">
+                <pre class="tree">
+travel/
+├── index.html
+├── pages/
+│   └── about.html
+└── images/
+    ├── logo.png
+    └── desert.jpg</pre>
+                <div>
+                <pre data-lang="html" class="sm numbered" data-l="ru">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;О нас&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="../index.html"&gt;
+    &lt;img src="images/logo.png" alt="На главную" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;p&gt;&lt;a href="index.html"&gt;Главная&lt;/a&gt; | &lt;a href="about.html"&gt;О нас&lt;/a&gt;&lt;/p&gt;
+  &lt;h1&gt;О нас&lt;/h1&gt;
+  &lt;p&gt;Мы любим путешествовать по Туркменистану.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;img src="../imgaes/desert.jpg"
+         alt="Рисунок: песчаные барханы под солнцем"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;Пустыня Каракум&lt;/figcaption&gt;
+  &lt;/figure&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                <pre data-lang="html" class="sm numbered" data-l="tm">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="tk"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Biz barada&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="../index.html"&gt;
+    &lt;img src="images/logo.png" alt="Baş sahypa" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;p&gt;&lt;a href="index.html"&gt;Baş sahypa&lt;/a&gt; | &lt;a href="about.html"&gt;Biz barada&lt;/a&gt;&lt;/p&gt;
+  &lt;h1&gt;Biz barada&lt;/h1&gt;
+  &lt;p&gt;Biz Türkmenistan boýunça syýahat etmegi halaýarys.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;img src="../imgaes/desert.jpg"
+         alt="Surat: gün astyndaky çägelikler"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;Garagum çöli&lt;/figcaption&gt;
+  &lt;/figure&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                <pre data-lang="html" class="sm numbered" data-l="tr">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="tr"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Hakkımızda&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="../index.html"&gt;
+    &lt;img src="images/logo.png" alt="Ana sayfaya" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;p&gt;&lt;a href="index.html"&gt;Ana sayfa&lt;/a&gt; | &lt;a href="about.html"&gt;Hakkımızda&lt;/a&gt;&lt;/p&gt;
+  &lt;h1&gt;Hakkımızda&lt;/h1&gt;
+  &lt;p&gt;Türkmenistan'ı gezmeyi seviyoruz.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;img src="../imgaes/desert.jpg"
+         alt="Çizim: güneş altında kum tepeleri"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;Karakum Çölü&lt;/figcaption&gt;
+  &lt;/figure&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                <pre data-lang="html" class="sm numbered" data-l="en">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;About us&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="../index.html"&gt;
+    &lt;img src="images/logo.png" alt="Home" width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;p&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt; | &lt;a href="about.html"&gt;About us&lt;/a&gt;&lt;/p&gt;
+  &lt;h1&gt;About us&lt;/h1&gt;
+  &lt;p&gt;We love travelling around Turkmenistan.&lt;/p&gt;
+  &lt;figure&gt;
+    &lt;img src="../imgaes/desert.jpg"
+         alt="Drawing: sand dunes under the sun"
+         width="400" height="250"&gt;
+    &lt;figcaption&gt;The Karakum Desert&lt;/figcaption&gt;
+  &lt;/figure&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                </div>
+                </div>
+            </div>
+            <div class="result">
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th>№</th><th style="width:6rem;"><span data-l="ru">Строка</span><span data-l="tm">Setir</span><span data-l="tr">Satır</span><span data-l="en">Line</span></th><th><span data-l="ru">Что было не так и как исправили</span><span data-l="tm">Näme nädogrydy we nädip düzedildi</span><span data-l="tr">Ne yanlıştı ve nasıl düzeltildi</span><span data-l="en">What was wrong and how you fixed it</span></th></tr>
+                    <tr><td class="n">1</td><td></td><td></td></tr>
+                    <tr><td class="n">2</td><td></td><td></td></tr>
+                    <tr><td class="n">3</td><td></td><td></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Две ошибки видно сразу — значки вместо картинок. Третью найдёте, только если нажмёте на каждую ссылку. Одна строка выглядит подозрительно, но она верная. Пути считайте от папки <code>pages</code>.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Iki ýalňyşlyk derrew görünýär — suratlaryň ýerine nyşanlar. Üçünjisini diňe her baglanyşyga basanyňyzda taparsyňyz. Bir setir şübheli görünýär, emma ol dogry. Ýollary <code>pages</code> bukjasyndan hasaplaň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>İki hata hemen görünür — resimlerin yerinde simgeler var. Üçüncüsünü sadece her bağlantıya tıklarsanız bulursunuz. Bir satır şüpheli görünür ama doğrudur. Yolları <code>pages</code> klasöründen sayın.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Two bugs show at once — icons instead of images. You'll find the third only if you click every link. One line looks suspicious but is correct. Count the paths from the <code>pages</code> folder.</p></div>
+            </div>
+        </article>
+    </section>
+
+    <section class="lesson" id="hw">
+        <div class="lesson-head">
+            <div class="lesson-num">🏠</div>
+            <div><h2><span data-l="ru">Домашнее задание</span><span data-l="tm">Öý işi</span><span data-l="tr">Ev ödevi</span><span data-l="en">Homework</span></h2><div class="sub"><span data-l="ru">Две части · около 35 минут</span><span data-l="tm">Iki bölüm · takmynan 35 minut</span><span data-l="tr">İki bölüm · yaklaşık 35 dakika</span><span data-l="en">Two parts · about 35 minutes</span></div></div>
         </div>
 
-        <div class="criteria">
-            <ul>
-                <li>Сайт расширен до 4 страниц с рабочей навигацией</li>
-                <li>8+ изображений, 3+ кликабельных</li>
-                <li>Исследование заполнено</li>
-            </ul>
-        </div>
-    </div>
+        <!-- ДЗ 1 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Часть</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 1</span><span class="chip mid"><span data-l="ru">среднее</span><span data-l="tm">orta</span><span data-l="tr">orta</span><span data-l="en">medium</span></span><span class="chip">⏱ 20 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Третья страница</span><span data-l="tm">Üçünji sahypa</span><span data-l="tr">Üçüncü sayfa</span><span data-l="en">A third page</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Добавьте в галерею из задания 7 папку <code>pages</code>, а в неё — страницу <code>contacts.html</code>. На ней: логотип-ссылка на главную, меню, одна картинка в <code>figure</code>, ссылки «Написать» (<code>mailto:</code>, адрес на <code>example.com</code>) и «Позвонить» (<code>tel:</code>). Добавьте «Контакты» в меню всех трёх страниц. Проверьте: с каждой страницы можно попасть на любую другую, все картинки видны, в Console нет красных 404.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>7-nji tabşyrykdaky galereýa <code>pages</code> bukjasyny, onuň içine bolsa <code>contacts.html</code> sahypasyny goşuň. Onda: baş sahypa logotip-baglanyşyk, menýu, <code>figure</code>-de bir surat, «Ýazmak» (<code>mailto:</code>, salgy <code>example.com</code>-da) we «Jaň etmek» (<code>tel:</code>) baglanyşyklary. Üç sahypanyň hemmesiniň menýusyna «Habarlaşmak» goşuň. Barlaň: her sahypadan beýleki islendik sahypa geçip bolýar, ähli suratlar görünýär, Console-da gyzyl 404 ýok.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>7. görevdeki galeriye bir <code>pages</code> klasörü, içine de <code>contacts.html</code> sayfası ekleyin. Sayfada: ana sayfaya logo bağlantısı, menü, <code>figure</code> içinde bir resim, «Yaz» (<code>mailto:</code>, adres <code>example.com</code>'da) ve «Ara» (<code>tel:</code>) bağlantıları. Üç sayfanın hepsinin menüsüne «İletişim» ekleyin. Kontrol edin: her sayfadan diğer her sayfaya gidilebiliyor, tüm resimler görünüyor, Console'da kırmızı 404 yok.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Add a <code>pages</code> folder to your gallery from task 7, and put a <code>contacts.html</code> page in it. The page has: a logo link to the home page, the menu, one image in a <code>figure</code>, «Write» (<code>mailto:</code>, an address at <code>example.com</code>) and «Call» (<code>tel:</code>) links. Add «Contacts» to the menu on all three pages. Check: from every page you can reach every other page, all images show, no red 404s in the Console.</p></div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Новая страница лежит на одну папку глубже остальных — пути из неё и к ней не такие, как в задании 7. Составьте таблицу «откуда → куда», как в задании 2.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Täze sahypa beýlekilerden bir bukja çuňňurda ýatyr — ondan we oňa ýollar 7-nji tabşyrykdaky ýaly däl. 2-nji tabşyrykdaky ýaly «nireden → nirä» tablisasyny düzüň.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Yeni sayfa diğerlerinden bir klasör daha derinde — ondan ve ona giden yollar 7. görevdekiler gibi değil. 2. görevdeki gibi bir «nereden → nereye» tablosu yapın.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>The new page sits one folder deeper than the others — the paths from it and to it aren't like the ones in task 7. Make a «from → to» table, as in task 2.</p></div>
+            </div>
+        </article>
 
-</div>
+        <!-- ДЗ 2 -->
+        <article class="task">
+            <div class="task-head"><span class="task-no"><span data-l="ru">Часть</span><span data-l="tm">Bölüm</span><span data-l="tr">Bölüm</span><span data-l="en">Part</span> 2</span><span class="chip easy"><span data-l="ru">лёгкое</span><span data-l="tm">ýeňil</span><span data-l="tr">kolay</span><span data-l="en">easy</span></span><span class="chip">⏱ 15 <span data-l="ru">мин</span><span data-l="tm">min</span><span data-l="tr">dk</span><span data-l="en">min</span></span></div>
+            <div class="task-title"><span data-l="ru">Картинки и ссылки на чужих сайтах</span><span data-l="tm">Başga saýtlardaky suratlar we baglanyşyklar</span><span data-l="tr">Başka sitelerdeki resimler ve bağlantılar</span><span data-l="en">Images and links on other sites</span></div>
+            <div class="lang"><span class="lchip">RU</span><p>Откройте два настоящих сайта. На каждом откройте Console (<kbd>F12</kbd>) и наберите команды по одной. Команда 2 считает картинки, у которых <b>нет атрибута</b> <code>alt</code>: <code>[alt]</code> — «с атрибутом alt», <code>:not(…)</code> — «не». Команда 4 считает ссылки, которые открываются в новой вкладке. Заполните таблицу.</p></div>
+            <div class="lang"><span class="lchip">TM</span><p>Iki hakyky saýty açyň. Her birinde Console-y açyň (<kbd>F12</kbd>) we buýruklary bir-birden ýazyň. 2-nji buýruk <code>alt</code> <b>atributy bolmadyk</b> suratlary sanaýar: <code>[alt]</code> — «alt atributly», <code>:not(…)</code> — «däl». 4-nji buýruk täze goýmada açylýan baglanyşyklary sanaýar. Tablisany dolduryň.</p></div>
+            <div class="lang"><span class="lchip">TR</span><p>İki gerçek site açın. Her birinde Console'u açın (<kbd>F12</kbd>) ve komutları tek tek yazın. 2. komut <b><code>alt</code> özniteliği olmayan</b> resimleri sayar: <code>[alt]</code> — «alt öznitelikli», <code>:not(…)</code> — «değil». 4. komut yeni sekmede açılan bağlantıları sayar. Tabloyu doldurun.</p></div>
+            <div class="lang"><span class="lchip">EN</span><p>Open two real websites. On each one, open the Console (<kbd>F12</kbd>) and type the commands one at a time. Command 2 counts images that have <b>no</b> <code>alt</code> <b>attribute</b>: <code>[alt]</code> means «with an alt attribute», <code>:not(…)</code> means «not». Command 4 counts links that open in a new tab. Fill in the table.</p></div>
+            <div class="result">
+                <pre data-lang="js" class="numbered">
+document.querySelectorAll('img').length
+document.querySelectorAll('img:not([alt])').length
+document.querySelectorAll('a').length
+document.querySelectorAll('a[target="_blank"]').length</pre>
+<div class="result-title"><span data-l="ru">Запишите</span><span data-l="tm">Ýazyň</span><span data-l="tr">Yazın</span><span data-l="en">Write here</span></div>
+                <table class="write">
+                    <tr><th style="width:15rem;"><span data-l="ru">Команда</span><span data-l="tm">Buýruk</span><span data-l="tr">Komut</span><span data-l="en">Command</span></th><th><span data-l="ru">Сайт 1:</span><span data-l="tm">Saýt 1:</span><span data-l="tr">Site 1:</span><span data-l="en">Site 1:</span></th><th><span data-l="ru">Сайт 2:</span><span data-l="tm">Saýt 2:</span><span data-l="tr">Site 2:</span><span data-l="en">Site 2:</span></th></tr>
+                    <tr><td><span data-l="ru">1 · сколько картинок</span><span data-l="tm">1 · näçe surat</span><span data-l="tr">1 · kaç resim</span><span data-l="en">1 · how many images</span></td><td></td><td></td></tr>
+                    <tr><td><span data-l="ru">2 · картинок без <code>alt</code></span><span data-l="tm">2 · <code>alt</code>-syz suratlar</span><span data-l="tr">2 · <code>alt</code>'sız resimler</span><span data-l="en">2 · images without <code>alt</code></span></td><td></td><td></td></tr>
+                    <tr><td><span data-l="ru">3 · сколько ссылок</span><span data-l="tm">3 · näçe baglanyşyk</span><span data-l="tr">3 · kaç bağlantı</span><span data-l="en">3 · how many links</span></td><td></td><td></td></tr>
+                    <tr><td><span data-l="ru">4 · ссылок в новую вкладку</span><span data-l="tm">4 · täze goýma baglanyşyklar</span><span data-l="tr">4 · yeni sekme bağlantıları</span><span data-l="en">4 · links to a new tab</span></td><td></td><td></td></tr>
+                    <tr><td><span data-l="ru">Где с <code>alt</code> лучше?</span><span data-l="tm"><code>alt</code> haýsynda gowy?</span><span data-l="tr"><code>alt</code> hangisinde daha iyi?</span><span data-l="en">Which has better <code>alt</code>?</span></td><td colspan="2"></td></tr>
+                </table>
+            </div>
+            <div class="hint">
+                <div class="hint-title"><span data-l="ru">💡 Подсказка</span><span data-l="tm">💡 Maslahat</span><span data-l="tr">💡 İpucu</span><span data-l="en">💡 Hint</span></div>
+                <div class="lang"><span class="lchip">RU</span><p>Кавычки: снаружи одинарные <code>'…'</code>, внутри двойные <code>"…"</code> — набирайте точно как в листке. Ответ <code>0</code> — тоже ответ. При первой вставке в Console Chrome просит ввести фразу — проще набирать руками.</p></div>
+                <div class="lang"><span class="lchip">TM</span><p>Dyrnaklar: daşynda ýeke <code>'…'</code>, içinde goşa <code>"…"</code> — edil listdäki ýaly ýazyň. <code>0</code> jogap hem jogap. Console-a ilkinji gezek goýanyňyzda Chrome bir söz düzümini ýazmagy soraýar — buýruklary el bilen ýazmak has aňsat.</p></div>
+                <div class="lang"><span class="lchip">TR</span><p>Tırnaklar: dışta tek <code>'…'</code>, içte çift <code>"…"</code> — kâğıttaki gibi aynen yazın. <code>0</code> cevabı da bir cevaptır. Console'a ilk yapıştırmada Chrome bir ifade yazmanızı ister — komutları elle yazmak daha kolay.</p></div>
+                <div class="lang"><span class="lchip">EN</span><p>Quotes: single <code>'…'</code> outside, double <code>"…"</code> inside — type them exactly as on the sheet. <code>0</code> is an answer too. The first time you paste into the Console, Chrome asks you to type a phrase — typing the commands by hand is easier.</p></div>
+            </div>
+        </article>
+
+    </section>
+
+</main>
+
+<script src="../../js/slides.js"></script>
+<script>
+    // 💡 Подсказки: спрятать / показать (влияет и на печать)
+    document.querySelector('[data-action="hints"]').addEventListener('click', function () {
+        var off = document.body.classList.toggle('no-hints');
+        this.classList.toggle('off', off);
+        this.blur();
+    });
+</script>
 </body>
 </html>
