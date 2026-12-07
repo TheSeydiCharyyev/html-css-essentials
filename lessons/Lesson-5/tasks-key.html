@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ключ к заданиям — Занятие 5 (для учителя)</title>
+    <link rel="stylesheet" href="../../css/notes.css">
+</head>
+<body class="l-ru" data-lang-fixed="ru">
+
+<header class="topbar">
+    <a href="../../index.html">← Курс</a>
+    <span class="tb-title">Занятие 5 · Ключ к заданиям</span>
+    <span class="tb-label">Лекция:</span>
+    <nav class="tb-lessons">
+        <a href="lecture-5.1.html">5.1</a>
+        <a href="lecture-5.2.html">5.2</a>
+        <a href="lecture-5.3.html">5.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <a href="student.html">📓 Конспект</a>
+    <a href="tasks.html">📋 Задания</a>
+    <button type="button" onclick="window.print()">🖨 Печать</button>
+</header>
+
+<main class="sheet">
+
+    <div class="doc-head">
+        <div class="kicker">🔑 Ключ к заданиям · Занятие 5</div>
+        <h1>Списки и семантика</h1>
+        <div class="key-warn">Только для учителя. Ученикам не раздаётся; со страниц учеников ссылки сюда нет.</div>
+    </div>
+
+    <!-- 1 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">1</div><div><h2>Какой список?</h2><div class="sub">Урок 5.1 · лёгкое · 5 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Случай</th><th>Почему</th><th>Список</th></tr>
+            <tr><td>1</td><td>Продукты для плова</td><td>Порядок не важен</td><td><code>ul</code></td></tr>
+            <tr><td>2</td><td>Расписание уроков</td><td>Уроки идут по порядку</td><td><code>ol</code></td></tr>
+            <tr><td>3</td><td>Туркменско-русский словарик</td><td>Слово — перевод</td><td><code>dl</code></td></tr>
+            <tr><td>4</td><td>Как установить VS Code</td><td>Шаги по порядку</td><td><code>ol</code></td></tr>
+            <tr><td>5</td><td>Характеристики ноутбука</td><td>Название — значение: «вес — 1,5 кг»</td><td><code>dl</code></td></tr>
+            <tr><td>6</td><td>Что взять на экскурсию</td><td>Порядок не важен</td><td><code>ul</code></td></tr>
+            <tr><td>7</td><td>ТОП-3 команды</td><td>Место важно (можно <code>reversed</code>)</td><td><code>ol</code></td></tr>
+            <tr><td>8</td><td>Главное меню сайта</td><td>Порядок не важен; кладут в <code>nav</code></td><td><code>ul</code></td></tr>
+        </table>
+        <p><b>Принимать:</b> 7 из 8, если объяснение подходит. В 2 засчитать и <code>dl</code> с парами «8:00 — Математика».</p>
+        <div class="box mistake">Продукты для плова записывают в <code>ol</code> («в рецепте всё по порядку»): порядок нужен шагам, а не продуктам. Меню сайта — <code>ol</code>, «потому что пункты идут слева направо»: от перестановки пунктов смысл не меняется.</div>
+    </section>
+
+    <!-- 2 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">2</div><div><h2>Почини списки</h2><div class="sub">Урок 5.1 · лёгкое · 7 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th></th><th>Ошибка</th><th>Что видно в браузере</th><th>Правильно</th></tr>
+            <tr><td>A</td><td><code>&lt;p&gt;</code> вместо <code>&lt;li&gt;</code></td><td>Точек нет, текст сдвинут вправо, между строками промежутки (отступы абзацев)</td><td><code>&lt;li&gt;Хлеб&lt;/li&gt;</code></td></tr>
+            <tr><td>B</td><td>Номера вписаны руками</td><td>Номера двойные: «1. 1. Вскипятить воду.»</td><td><code>&lt;li&gt;Вскипятить воду.&lt;/li&gt;</code></td></tr>
+            <tr><td>C</td><td><code>type="A"</code> у <code>ul</code>: буквы бывают только у <code>ol</code></td><td>Вместо букв — точки</td><td><code>&lt;ol type="A"&gt;</code></td></tr>
+            <tr><td>D</td><td>Вложенный <code>ul</code> после <code>&lt;/li&gt;</code>, прямо в <code>ul</code></td><td>Выглядит как правильный список. В Elements второй <code>ul</code> лежит рядом с <code>li</code></td><td><code>ul</code> внутрь <code>li</code>, до <code>&lt;/li&gt;</code></td></tr>
+            <tr><td>E</td><td>Описание в <code>&lt;dt&gt;</code>, а не в <code>&lt;dd&gt;</code></td><td>Обе строки у края, у описания нет отступа</td><td><code>&lt;dd&gt;Язык разметки&lt;/dd&gt;</code></td></tr>
+            <tr><td>F</td><td><code>&lt;li&gt;</code> без <code>&lt;ul&gt;</code></td><td>Точек нет, текст у левого края</td><td>Обернуть пункты в <code>&lt;ul&gt;</code></td></tr>
+        </table>
+        <p><b>Проверено в Chrome 158</b>: все симптомы в таблице. <b>Принимать:</b> 5 из 6, своими словами. В D правильный код Prettier оформит так: <code>&lt;li&gt;</code> / текст на своей строке / <code>&lt;ul&gt;</code>.</p>
+        <div class="box mistake">В D пишут «ошибки нет — всё видно правильно». Глазами её не видно, поэтому в условии сказано смотреть в Elements. В C меняют <code>"A"</code> на <code>"a"</code> — у <code>ul</code> не работают ни те, ни другие буквы.</div>
+    </section>
+
+    <!-- 3 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">3</div><div><h2>Рецепт и словарик</h2><div class="sub">Урок 5.1 · среднее · 10 мин</div></div></div>
+        <p><b>Образец</b> (рецепт с картинки, русская версия):</p>
+        <pre data-lang="html" class="sm" id="model3">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Фруктовый салат&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Фруктовый салат&lt;/h1&gt;
+  &lt;h2&gt;Продукты&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Яблоко&lt;/li&gt;
+    &lt;li&gt;Банан&lt;/li&gt;
+    &lt;li&gt;Апельсин&lt;/li&gt;
+    &lt;li&gt;Мёд&lt;/li&gt;
+    &lt;li&gt;Грецкие орехи&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;h2&gt;Как готовить&lt;/h2&gt;
+  &lt;ol&gt;
+    &lt;li&gt;Помыть фрукты.&lt;/li&gt;
+    &lt;li&gt;
+      Нарезать:
+      &lt;ul&gt;
+        &lt;li&gt;яблоко — кубиками;&lt;/li&gt;
+        &lt;li&gt;банан — кружочками.&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Сложить в миску.&lt;/li&gt;
+    &lt;li&gt;Полить мёдом.&lt;/li&gt;
+    &lt;li&gt;Посыпать орехами.&lt;/li&gt;
+  &lt;/ol&gt;
+  &lt;h2&gt;Словарик&lt;/h2&gt;
+  &lt;dl&gt;
+    &lt;dt&gt;Кубики&lt;/dt&gt;
+    &lt;dd&gt;Кусочки размером 1–2 см.&lt;/dd&gt;
+    &lt;dt&gt;Кружочки&lt;/dt&gt;
+    &lt;dd&gt;Тонкие круглые ломтики.&lt;/dd&gt;
+  &lt;/dl&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p><b>Принимать</b> по списку «Проверьте себя»: один <code>h1</code> и три <code>h2</code>; продукты — <code>ul</code> (5+), шаги — <code>ol</code> (5+); вложенный список внутри шага; <code>dl</code> с 2+ парами. Продукты в <code>ol</code> — засчитать с замечанием: порядок у продуктов не важен.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>Номера двойные: «1. 1. Помыть…»</td><td>Номера вписаны руками внутри <code>li</code></td></tr>
+            <tr><td>Подшаги выглядят нормально, но в Elements <code>ul</code> рядом с <code>li</code></td><td>Вложенный список после <code>&lt;/li&gt;</code></td></tr>
+            <tr><td>Описания в словарике у края, без отступа</td><td><code>dt</code> вместо <code>dd</code></td></tr>
+            <tr><td>Описание и слово на одной строке через тире, без отступа</td><td>Вместо <code>dl</code> — абзацы <code>p</code> или <code>ul</code></td></tr>
+        </table>
+    </section>
+
+    <!-- 4 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">4</div><div><h2>Какой тег?</h2><div class="sub">Урок 5.2 · лёгкое · 5 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th></th><th>Что на схеме</th><th>Тег</th></tr>
+            <tr><td>A</td><td>Логотип и название сайта</td><td><code>header</code></td></tr>
+            <tr><td>B</td><td>Главная · Новости · Контакты</td><td><code>nav</code></td></tr>
+            <tr><td>C</td><td>Главное на странице</td><td><code>main</code></td></tr>
+            <tr><td>D</td><td>Раздел с заголовком «Новости»</td><td><code>section</code></td></tr>
+            <tr><td>E</td><td>Одна новость</td><td><code>article</code></td></tr>
+            <tr><td>F</td><td>«Читайте также»</td><td><code>aside</code></td></tr>
+            <tr><td>G</td><td>Телефон, почта, ©</td><td><code>footer</code></td></tr>
+        </table>
+        <p><b>Принимать:</b> 6 из 7.</p>
+        <div class="box mistake">Путают D и E. Новость можно унести на другую страницу — она <code>article</code>; раздел «Новости» — часть этой страницы, <code>section</code>. Для B пишут <code>ul</code> — список будет внутри, но сама часть страницы — <code>nav</code>.</div>
+    </section>
+
+    <!-- 5 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">5</div><div><h2><code>div</code> → семантика</h2><div class="sub">Урок 5.2 · среднее · 7 мин</div></div></div>
+        <div class="cols">
+            <table class="ans-table">
+                <tr><th><code>class</code></th><th>Тег</th></tr>
+                <tr><td><code>top</code></td><td><code>header</code></td></tr>
+                <tr><td><code>menu</code></td><td><code>nav</code> + <code>ul</code></td></tr>
+                <tr><td><code>content</code></td><td><code>main</code></td></tr>
+                <tr><td><code>news</code></td><td><code>section</code></td></tr>
+                <tr><td><code>item</code></td><td><code>article</code></td></tr>
+                <tr><td><code>side</code></td><td><code>aside</code></td></tr>
+                <tr><td><code>bottom</code></td><td><code>footer</code></td></tr>
+            </table>
+            <div>
+                <p><b>Образец</b> <code>blog.html</code> (внутри <code>body</code>, русская версия):</p>
+                <pre data-lang="html" class="sm" id="model5">
+&lt;header&gt;
+  &lt;h1&gt;Школьный блог&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Главная&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="news.html"&gt;Новости&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Новости&lt;/h2&gt;
+    &lt;article&gt;
+      &lt;h3&gt;Мы победили в олимпиаде&lt;/h3&gt;
+      &lt;p&gt;Команда школы заняла первое место.&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;aside&gt;
+  &lt;h2&gt;Читайте также&lt;/h2&gt;
+  &lt;p&gt;&lt;a href="photos.html"&gt;Фото с праздника&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;
+&lt;footer&gt;
+  &lt;p&gt;&amp;copy; 2026 Школьный блог&lt;/p&gt;
+&lt;/footer&gt;</pre>
+            </div>
+        </div>
+        <p><b>Принимать:</b> 6 из 7 в таблице; в файле — меню переделано в <code>nav</code> → <code>ul</code> → <code>li</code> → <code>a</code> без <code>|</code>. Атрибуты <code>class</code> можно оставить или убрать — оба варианта верны.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>Ссылки меню в строку через <code>|</code></td><td>Меню не переделано в список</td></tr>
+            <tr><td>Меню столбиком с точками</td><td>Так и должно быть без CSS</td></tr>
+            <tr><td>В пунктах меню остались <code>|</code></td><td>Знак перенесли внутрь <code>li</code> — его нужно убрать</td></tr>
+            <tr><td>Страница выглядит так же, как до замены</td><td>Это нормально: семантические теги не меняют вид</td></tr>
+        </table>
+    </section>
+
+    <!-- 6 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">6</div><div><h2>Что увидим на экране?</h2><div class="sub">Урок 5.2 · лёгкое · 5 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th></th><th>Вопрос</th><th>В браузере</th></tr>
+            <tr><td>A</td><td><code>div</code> и <code>header</code></td><td>Ничем: у <code>header</code> нет своих отступов и шрифта</td></tr>
+            <tr><td>B</td><td>Где <code>aside</code></td><td>Под меню, а не сбоку: без CSS — в порядке кода</td></tr>
+            <tr><td>C</td><td>Что видно до клика</td><td>Только треугольник ▶ и вопрос</td></tr>
+            <tr><td>D</td><td>Какой текст</td><td>«© 2026 &lt;b&gt;»</td></tr>
+        </table>
+        <p><b>Проверено в Chrome 158.</b> <b>Принимать:</b> колонку «В браузере» — все четыре; «Угадал(а)» не оценивать.</p>
+        <div class="box mistake">В D ждут жирный текст — но <code>&amp;lt;b&amp;gt;</code> показывает сам тег как текст, а не делает его жирным. В B ставят <code>aside</code> «справа, как на схеме» — сбоку его поставит только CSS.</div>
+    </section>
+
+    <!-- 7 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">7</div><div><h2>Своё меню</h2><div class="sub">Урок 5.3 · среднее · 25 мин</div></div></div>
+        <p><b>Образец</b> — страница из практики 5.3 (русская версия; проверена в Live Server: 1 <code>main</code>, 3 <code>section</code>, якоря работают, 404 нет):</p>
+        <pre data-lang="html" class="sm" id="model7">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Кафе «Гарагум» — меню&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;a href="index.html"&gt;
+      &lt;img src="images/logo.png" alt="На главную" width="80" height="80"&gt;
+    &lt;/a&gt;
+    &lt;h1&gt;Кафе «Гарагум»&lt;/h1&gt;
+    &lt;p&gt;Туркменская кухня в Мары&lt;/p&gt;
+    &lt;nav&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href="#menu"&gt;Меню&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#order"&gt;Как заказать&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#faq"&gt;Вопросы&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#contacts"&gt;Контакты&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main&gt;
+    &lt;section id="menu"&gt;
+      &lt;h2&gt;Меню&lt;/h2&gt;
+      &lt;h3&gt;Первые блюда&lt;/h3&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Чорба — 25 манат&lt;/dt&gt;
+        &lt;dd&gt;Суп с бараниной и овощами&lt;/dd&gt;
+        &lt;dt&gt;Унаш — 20 манат&lt;/dt&gt;
+        &lt;dd&gt;Суп с домашней лапшой&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;h3&gt;Вторые блюда&lt;/h3&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Плов — 40 манат&lt;/dt&gt;
+        &lt;dd&gt;Рис, морковь и баранина&lt;/dd&gt;
+        &lt;dt&gt;Дограма — 35 манат&lt;/dt&gt;
+        &lt;dd&gt;Хлеб, мясо, лук и бульон&lt;/dd&gt;
+        &lt;dt&gt;Гутап — 10 манат&lt;/dt&gt;
+        &lt;dd&gt;Тонкий пирожок с тыквой или зеленью&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;h3&gt;Напитки&lt;/h3&gt;
+      &lt;ul&gt;
+        &lt;li&gt;Зелёный чай — 5 манат&lt;/li&gt;
+        &lt;li&gt;Чал — 10 манат&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/section&gt;
+
+    &lt;section id="order"&gt;
+      &lt;h2&gt;Как заказать&lt;/h2&gt;
+      &lt;ol&gt;
+        &lt;li&gt;Выберите блюда в меню.&lt;/li&gt;
+        &lt;li&gt;Позвоните или напишите нам.&lt;/li&gt;
+        &lt;li&gt;Назовите адрес и время.&lt;/li&gt;
+        &lt;li&gt;Оплатите при получении.&lt;/li&gt;
+      &lt;/ol&gt;
+    &lt;/section&gt;
+
+    &lt;section id="faq"&gt;
+      &lt;h2&gt;Вопросы&lt;/h2&gt;
+      &lt;details&gt;
+        &lt;summary&gt;Есть ли доставка?&lt;/summary&gt;
+        &lt;p&gt;Да, по Мары — бесплатно от 100 манат.&lt;/p&gt;
+      &lt;/details&gt;
+      &lt;details&gt;
+        &lt;summary&gt;Можно заказать к празднику?&lt;/summary&gt;
+        &lt;p&gt;Да, за день до него.&lt;/p&gt;
+      &lt;/details&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;aside&gt;
+    &lt;h2&gt;Блюдо дня&lt;/h2&gt;
+    &lt;p&gt;Гутап с тыквой — &lt;s&gt;10&lt;/s&gt; 8 манат.&lt;/p&gt;
+  &lt;/aside&gt;
+
+  &lt;footer id="contacts"&gt;
+    &lt;p&gt;Мары · &lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a href="mailto:cafe@example.com"&gt;cafe@example.com&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&amp;copy; 2026 Кафе «Гарагум»&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p><b>Принимать</b> по списку «Проверьте себя». Названия, блюда и цены — свои; логотип не обязателен.</p>
+        <table>
+            <tr><th>Что видно на экране ученика</th><th>В чём ошибка</th></tr>
+            <tr><td>Пункт меню не прокручивает</td><td><code>href</code> и <code>id</code> не совпадают (регистр, опечатка, <code>#</code> в <code>id</code>) — или страница короче окна</td></tr>
+            <tr><td>Ответы на вопросы видны сразу</td><td>Нет <code>details</code>/<code>summary</code> — просто абзацы; или стоит <code>open</code></td></tr>
+            <tr><td>Описания блюд у края, без отступа</td><td><code>dt</code> вместо <code>dd</code></td></tr>
+            <tr><td>Номера двойные в «Как заказать»</td><td>Номера вписаны руками</td></tr>
+            <tr><td>На экране всё верно, Console: <code>main</code> → <code>2</code></td><td>Второй <code>main</code> (часто вокруг <code>aside</code> или <code>footer</code>)</td></tr>
+        </table>
+    </section>
+
+    <!-- 8 -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">8</div><div><h2>★ Три ошибки в меню</h2><div class="sub">Урок 5.3 · бонус · 10 мин</div></div></div>
+        <table class="ans-table">
+            <tr><th>№</th><th>Строка</th><th>Ошибка и что видно</th><th>Исправление</th></tr>
+            <tr><td>1</td><td>6 и 29</td><td><code>href="#faq"</code>, а <code>id="FAQ"</code>: клик по «Вопросам» ничего не делает</td><td><code>id="faq"</code> (или <code>href="#FAQ"</code>)</td></tr>
+            <tr><td>2</td><td>15</td><td>Описание плова в <code>dt</code>: у края, без отступа</td><td><code>&lt;dd&gt;Рис, морковь и баранина&lt;/dd&gt;</code></td></tr>
+            <tr><td>3</td><td>21–25</td><td>Вложенный список после <code>&lt;/li&gt;</code>: на экране не видно, в Elements <code>ul</code> рядом с <code>li</code></td><td>Перенести <code>ul</code> внутрь <code>li</code> «Чай»</td></tr>
+        </table>
+        <p><b>Проверено в Chrome 158</b>: с ошибкой 1 страница не прокручивается, с исправленной — прокручивается к «Вопросам». Без абзацев <code>p&gt;lorem</code> страница короче окна, и прокрутку не видно даже у правильной ссылки — поэтому они в условии. Номера строк одинаковые во всех четырёх языковых версиях. <b>Принимать:</b> найдены и исправлены все три; номер строки ±1.</p>
+        <table>
+            <tr><th>Что видно у ученика</th><th>Какие ошибки ещё остались</th></tr>
+            <tr><td>«Вопросы» не прокручивают, описание плова у края</td><td>Все три (так выглядит исходный код)</td></tr>
+            <tr><td>Всё прокручивается, отступы на месте</td><td>Проверить напитки в Elements: если <code>ul</code> рядом с <code>li</code> — осталась 3</td></tr>
+        </table>
+        <div class="box mistake">«Исправляют» правильное: переписывают <code>id="menu"</code> или меняют местами <code>dt</code> и <code>dd</code> у дограмы. В ошибке 3 ставят вложенный список перед <code>&lt;li&gt;Чай&lt;/li&gt;</code> — снова прямо в <code>ul</code>.</div>
+        <p><b>Исправленный код</b> (русская версия):</p>
+        <pre data-lang="html" class="sm" id="model8">
+&lt;header&gt;
+  &lt;h1&gt;Кафе «Гарагум»&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#menu"&gt;Меню&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#faq"&gt;Вопросы&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;section id="menu"&gt;
+    &lt;h2&gt;Меню&lt;/h2&gt;
+    &lt;dl&gt;
+      &lt;dt&gt;Плов — 40 манат&lt;/dt&gt;
+      &lt;dd&gt;Рис, морковь и баранина&lt;/dd&gt;
+      &lt;dt&gt;Дограма — 35 манат&lt;/dt&gt;
+      &lt;dd&gt;Хлеб, мясо, лук и бульон&lt;/dd&gt;
+    &lt;/dl&gt;
+    &lt;h3&gt;Напитки&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;
+        Чай
+        &lt;ul&gt;
+          &lt;li&gt;Зелёный&lt;/li&gt;
+          &lt;li&gt;Чёрный&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;Чал&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;
+  &lt;section id="faq"&gt;
+    &lt;h2&gt;Вопросы&lt;/h2&gt;
+    &lt;details&gt;
+      &lt;summary&gt;Есть ли доставка?&lt;/summary&gt;
+      &lt;p&gt;Да, по Мары — бесплатно.&lt;/p&gt;
+    &lt;/details&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+    </section>
+
+    <!-- ДЗ -->
+    <section class="lesson">
+        <div class="lesson-head"><div class="lesson-num">🏠</div><div><h2>Домашнее задание</h2><div class="sub">Две части · около 35 минут</div></div></div>
+        <ul>
+            <li><b>Часть 1.</b> <code>header</code> с <code>h1</code> и <code>nav</code>: пять ссылок <code>#…</code>, у каждой своя цель. В <code>main</code> пять <code>section</code> с <code>id</code>, <code>h2</code> и <code>dl</code> (2+ пары). <code>footer</code> с <code>&amp;copy;</code>. Console: <code>section</code> — 5, <code>dt</code> — 10+. Описания своими словами; списанные дословно из конспекта — с замечанием.</li>
+            <li>Частые ошибки части 1: ссылки меню не прокручивают (<code>href</code> ≠ <code>id</code>); описания без отступа (<code>dt</code> вместо <code>dd</code>); все <code>dl</code> в одном разделе вместо пяти.</li>
+            <li><b>Часть 2.</b> Ответы у всех разные. <code>'nav ul'</code> считает только списки внутри <code>nav</code> (проверено в Chrome). 0 — нормальный ответ: бывает, что меню сделано без <code>ul</code> или без <code>nav</code>. <code>main</code> больше одного — это недоработка сайта.</li>
+            <li>Красная ошибка в Console вместо числа — опечатка в команде: кавычки, скобки, <code>querySelectorAll</code>.</li>
+        </ul>
+    </section>
+
+</main>
+
+<script src="../../js/slides.js"></script>
+</body>
+</html>
