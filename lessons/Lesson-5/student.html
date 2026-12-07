@@ -3,213 +3,820 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Занятие 5 — Конспект ученика</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; color: #1e293b; background: #fff; padding: 40px 20px; }
-        .container { max-width: 800px; margin: 0 auto; }
-        h1 { font-size: 1.8rem; color: #0f172a; border-bottom: 3px solid #a855f7; padding-bottom: 10px; margin-bottom: 6px; }
-        h2 { font-size: 1.4rem; color: #7e22ce; margin: 36px 0 14px; padding: 8px 14px; background: #faf5ff; border-left: 4px solid #a855f7; border-radius: 0 6px 6px 0; }
-        h3 { font-size: 1.15rem; color: #1e3a5f; margin: 20px 0 10px; }
-        .subtitle { color: #64748b; margin-bottom: 6px; }
-        .date-line { color: #94a3b8; font-style: italic; margin-bottom: 24px; }
-        .key-point { background: #f0fdf4; border-left: 4px solid #22c55e; padding: 14px 18px; margin: 12px 0; border-radius: 0 6px 6px 0; }
-        .definition { background: #faf5ff; border: 1px solid #d8b4fe; padding: 14px 18px; border-radius: 8px; margin: 12px 0; }
-        .definition strong { color: #7e22ce; }
-        .diagram { background: #f8fafc; border: 2px solid #cbd5e1; padding: 16px; border-radius: 8px; font-family: 'Consolas', monospace; white-space: pre; line-height: 1.4; margin: 14px 0; overflow-x: auto; font-size: 0.82rem; }
-        pre { background: #1e293b; color: #e2e8f0; padding: 14px 18px; border-radius: 8px; overflow-x: auto; font-family: 'Consolas', monospace; font-size: 0.9rem; line-height: 1.6; margin: 12px 0; }
-        code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-family: 'Consolas', monospace; font-size: 0.9rem; }
-        pre code { background: none; padding: 0; }
-        table { width: 100%; border-collapse: collapse; margin: 14px 0; }
-        th, td { padding: 8px 12px; border: 1px solid #e2e8f0; text-align: left; }
-        th { background: #f1f5f9; font-weight: 600; }
-        ul, ol { margin: 8px 0 8px 24px; }
-        li { margin: 4px 0; }
-        hr { border: none; border-top: 2px solid #e2e8f0; margin: 30px 0; }
-        .remember { background: #fef2f2; border: 1px solid #fca5a5; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
-        .remember::before { content: '❗ Запомни:'; display: block; font-weight: 700; color: #dc2626; margin-bottom: 4px; }
-        .homework { background: #fdf4ff; border: 2px solid #d8b4fe; border-radius: 10px; padding: 18px; margin: 20px 0; }
-        .homework::before { content: '📚 ДОМАШНЕЕ ЗАДАНИЕ'; display: block; font-weight: 700; color: #7e22ce; margin-bottom: 8px; }
-    </style>
+    <title>Конспект — Занятие 5. Списки и семантика</title>
+    <link rel="stylesheet" href="../../css/notes.css">
 </head>
-<body>
-<div id="lesson-nav" style="position:sticky;top:0;z-index:999;background:#fff;border-bottom:1px solid #e2e8f0;padding:10px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:Inter,Segoe UI,sans-serif;font-size:0.85rem;"><a href="../../index.html" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#a855f7;font-weight:600;padding:6px 12px;border-radius:8px;background:#faf5ff;">&#8592; Главная</a><span style="color:#cbd5e1;">|</span><span style="color:#64748b;font-weight:500;">Занятие 5: Списки и семантика</span><span style="color:#cbd5e1;">|</span><a href="lecture-5.1.html" style="padding:6px 12px;border-radius:8px;text-decoration:none;color:#475569;font-weight:500;background:#f1f5f9;">&#128104;&#8205;&#127979; Лекция</a><span style="padding:6px 12px;border-radius:8px;background:#1e293b;color:#fff;font-weight:600;">&#128104;&#8205;&#127891; Конспект</span><a href="tasks.html" style="padding:6px 12px;border-radius:8px;text-decoration:none;color:#475569;font-weight:500;background:#f1f5f9;">&#128203; Задания</a></div>
-<div class="container">
+<body class="l-ru"
+      data-title-ru="Конспект — Занятие 5. Списки и семантика"
+      data-title-tm="Konspekt — Sapak 5. Sanawlar we semantika"
+      data-title-tr="Ders notları — Ders 5. Listeler ve anlamsal etiketler"
+      data-title-en="Notes — Lesson 5. Lists and semantics">
 
-    <h1>📓 КОНСПЕКТ УЧЕНИКА</h1>
-    <p class="subtitle">Занятие 5: Списки и семантика</p>
-    <p class="date-line">Дата: _______________</p>
+<header class="topbar">
+    <a href="../../index.html"><span data-l="ru">← Курс</span><span data-l="tm">← Kurs</span><span data-l="tr">← Kurs</span><span data-l="en">← Course</span></a>
+    <span class="tb-title"><span data-l="ru">Занятие 5 · Списки и семантика</span><span data-l="tm">Sapak 5 · Sanawlar we semantika</span><span data-l="tr">Ders 5 · Listeler ve anlamsal etiketler</span><span data-l="en">Lesson 5 · Lists and semantics</span></span>
+    <span class="tb-label"><span data-l="ru">Лекция:</span><span data-l="tm">Leksiýa:</span><span data-l="tr">Anlatım:</span><span data-l="en">Lecture:</span></span>
+    <nav class="tb-lessons">
+        <a href="lecture-5.1.html">5.1</a>
+        <a href="lecture-5.2.html">5.2</a>
+        <a href="lecture-5.3.html">5.3</a>
+    </nav>
+    <span class="tb-gap"></span>
+    <nav class="tb-langs"><button type="button" data-setlang="ru">RU</button><button type="button" data-setlang="tm">TM</button><button type="button" data-setlang="tr">TR</button><button type="button" data-setlang="en">EN</button></nav>
+    <a href="student.html" class="on">📓 <span data-l="ru">Конспект</span><span data-l="tm">Konspekt</span><span data-l="tr">Ders notları</span><span data-l="en">Notes</span></a>
+    <a href="tasks.html">📋 <span data-l="ru">Задания</span><span data-l="tm">Tabşyryklar</span><span data-l="tr">Görevler</span><span data-l="en">Tasks</span></a>
+    <button type="button" onclick="window.print()">🖨 <span data-l="ru">Печать</span><span data-l="tm">Çap etmek</span><span data-l="tr">Yazdır</span><span data-l="en">Print</span></button>
+</header>
 
-    <hr>
+<main class="sheet">
 
-    <h2>📋 СПИСКИ</h2>
+    <div class="doc-head">
+        <div class="kicker"><span data-l="ru">📓 Конспект · Занятие 5</span><span data-l="tm">📓 Konspekt · Sapak 5</span><span data-l="tr">📓 Ders notları · Ders 5</span><span data-l="en">📓 Notes · Lesson 5</span></div>
+        <h1><span data-l="ru">Списки и семантика</span><span data-l="tm">Sanawlar we semantika</span><span data-l="tr">Listeler ve anlamsal etiketler</span><span data-l="en">Lists and semantics</span></h1>
+        <div class="fill"><span data-l="ru">Имя:</span><span data-l="tm">Ady:</span><span data-l="tr">Ad:</span><span data-l="en">Name:</span><span class="line"></span><span data-l="ru">Дата:</span><span data-l="tm">Senesi:</span><span data-l="tr">Tarih:</span><span data-l="en">Date:</span><span class="line"></span></div>
+    </div>
+    <nav class="toc">
+        <span class="muted"><span data-l="ru">Перейти:</span><span data-l="tm">Geçmek:</span><span data-l="tr">Git:</span><span data-l="en">Go to:</span></span>
+        <a href="#u1">5.1 · <span data-l="ru">Списки</span><span data-l="tm">Sanawlar</span><span data-l="tr">Listeler</span><span data-l="en">Lists</span></a>
+        <a href="#u2">5.2 · <span data-l="ru">Семантика</span><span data-l="tm">Semantika</span><span data-l="tr">Anlamsal etiketler</span><span data-l="en">Semantics</span></a>
+        <a href="#u3">5.3 · <span data-l="ru">Практика</span><span data-l="tm">Amaly iş</span><span data-l="tr">Uygulama</span><span data-l="en">Practice</span></a>
+        <a href="#end"><span data-l="ru">Словарик</span><span data-l="tm">Sözlük</span><span data-l="tr">Sözlük</span><span data-l="en">Glossary</span></a>
+    </nav>
 
-    <h3>Маркированный список &lt;ul&gt; (порядок не важен)</h3>
+    <!-- ============ УРОК 5.1 ============ -->
+    <section class="lesson" id="u1">
+        <div class="lesson-head">
+            <div class="lesson-num">5.1</div>
+            <div><h2><span data-l="ru">Списки</span><span data-l="tm">Sanawlar</span><span data-l="tr">Listeler</span><span data-l="en">Lists</span></h2><div class="sub"><span data-l="ru">ul · ol · type, start, reversed · вложенные списки · dl</span><span data-l="tm">ul · ol · type, start, reversed · içine salnan sanawlar · dl</span><span data-l="tr">ul · ol · type, start, reversed · iç içe listeler · dl</span><span data-l="en">ul · ol · type, start, reversed · nested lists · dl</span></div></div>
+        </div>
 
-<pre><code>&lt;ul&gt;
-    &lt;li&gt;Молоко&lt;/li&gt;
-    &lt;li&gt;Хлеб&lt;/li&gt;
-    &lt;li&gt;Сыр&lt;/li&gt;
-&lt;/ul&gt;</code></pre>
+        <h3><span data-l="ru">Маркированный <code>ul</code> и нумерованный <code>ol</code></span><span data-l="tm">Nokatly <code>ul</code> we sanly <code>ol</code></span><span data-l="tr">Madde işaretli <code>ul</code> ve numaralı <code>ol</code></span><span data-l="en">Bulleted <code>ul</code> and numbered <code>ol</code></span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;ul&gt;
+  &lt;li&gt;Хлеб&lt;/li&gt;
+  &lt;li&gt;Молоко&lt;/li&gt;
+  &lt;li&gt;Яблоки&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;ul&gt;
+  &lt;li&gt;Çörek&lt;/li&gt;
+  &lt;li&gt;Süýt&lt;/li&gt;
+  &lt;li&gt;Alma&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;ul&gt;
+  &lt;li&gt;Ekmek&lt;/li&gt;
+  &lt;li&gt;Süt&lt;/li&gt;
+  &lt;li&gt;Elma&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;ul&gt;
+  &lt;li&gt;Bread&lt;/li&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+  &lt;li&gt;Apples&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                <p class="small"><span data-l="ru"><code>ul</code> — <i>unordered list</i>: порядок не важен (покупки).</span><span data-l="tm"><code>ul</code> — <i>unordered list</i>: tertip möhüm däl (bazarlyk).</span><span data-l="tr"><code>ul</code> — <i>unordered list</i>: sıra önemli değil (alışveriş).</span><span data-l="en"><code>ul</code> — <i>unordered list</i>: order doesn't matter (shopping).</span></p>
+            </div>
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;ol&gt;
+  &lt;li&gt;Вскипятить воду.&lt;/li&gt;
+  &lt;li&gt;Заварить чай.&lt;/li&gt;
+  &lt;li&gt;Разлить по пиалам.&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;ol&gt;
+  &lt;li&gt;Suwy gaýnatmaly.&lt;/li&gt;
+  &lt;li&gt;Çaý demlemeli.&lt;/li&gt;
+  &lt;li&gt;Käselere guýmaly.&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;ol&gt;
+  &lt;li&gt;Suyu kaynatın.&lt;/li&gt;
+  &lt;li&gt;Çayı demleyin.&lt;/li&gt;
+  &lt;li&gt;Kâselere dökün.&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;ol&gt;
+  &lt;li&gt;Boil the water.&lt;/li&gt;
+  &lt;li&gt;Brew the tea.&lt;/li&gt;
+  &lt;li&gt;Pour into tea bowls.&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                <p class="small"><span data-l="ru"><code>ol</code> — <i>ordered list</i>: порядок важен (рецепт). Номера ставит браузер.</span><span data-l="tm"><code>ol</code> — <i>ordered list</i>: tertip möhüm (resept). Sanlary brauzer goýýar.</span><span data-l="tr"><code>ol</code> — <i>ordered list</i>: sıra önemli (tarif). Numaraları tarayıcı koyar.</span><span data-l="en"><code>ol</code> — <i>ordered list</i>: order matters (a recipe). The browser adds the numbers.</span></p>
+            </div>
+        </div>
+        <div class="box important"><span data-l="ru"><code>li</code> — <i>list item</i>, пункт списка. Прямо внутри <code>ul</code> и <code>ol</code> — только <code>li</code>; внутри <code>li</code> — что угодно: текст, ссылка, картинка, другой список. Emmet: <code>ul&gt;li*3</code> + <kbd>Tab</kbd>.</span><span data-l="tm"><code>li</code> — <i>list item</i>, sanawyň bendi. <code>ul</code> we <code>ol</code>-yň göni içinde — diňe <code>li</code>; <code>li</code>-iň içinde — islendik zat: tekst, baglanyşyk, surat, başga sanaw. Emmet: <code>ul&gt;li*3</code> + <kbd>Tab</kbd>.</span><span data-l="tr"><code>li</code> — <i>list item</i>, liste maddesi. <code>ul</code> ve <code>ol</code>'un doğrudan içinde sadece <code>li</code> olur; <code>li</code>'nin içinde her şey olabilir: metin, bağlantı, resim, başka bir liste. Emmet: <code>ul&gt;li*3</code> + <kbd>Tab</kbd>.</span><span data-l="en"><code>li</code> — <i>list item</i>. Directly inside <code>ul</code> and <code>ol</code> — only <code>li</code>; inside <code>li</code> — anything: text, a link, an image, another list. Emmet: <code>ul&gt;li*3</code> + <kbd>Tab</kbd>.</span></div>
 
-    <h3>Нумерованный список &lt;ol&gt; (порядок важен)</h3>
+        <h3><span data-l="ru">Нумерацию можно менять</span><span data-l="tm">Sanlary üýtgedip bolýar</span><span data-l="tr">Numaralandırma değiştirilebilir</span><span data-l="en">You can change the numbering</span></h3>
+        <div class="cols">
+            <table class="keys">
+                <tr><th><span data-l="ru">Код</span><span data-l="tm">Kod</span><span data-l="tr">Kod</span><span data-l="en">Code</span></th><th><span data-l="ru">Номера</span><span data-l="tm">Sanlar</span><span data-l="tr">Numaralar</span><span data-l="en">Numbers</span></th></tr>
+                <tr><td><code>type="A"</code> / <code>"a"</code></td><td>A. B. C. / a. b. c.</td></tr>
+                <tr><td><code>type="I"</code> / <code>"i"</code></td><td>I. II. III. / i. ii. iii.</td></tr>
+                <tr><td><code>start="5"</code></td><td>5. 6. 7.</td></tr>
+                <tr><td><code>reversed</code></td><td><span data-l="ru">3. 2. 1. — обратный отсчёт</span><span data-l="tm">3. 2. 1. — tersine sanamak</span><span data-l="tr">3. 2. 1. — geri sayım</span><span data-l="en">3. 2. 1. — counting down</span></td></tr>
+            </table>
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;ol start="5"&gt;
+  &lt;li&gt;Разлить по пиалам.&lt;/li&gt;
+  &lt;li&gt;Подать гостям.&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;ol start="5"&gt;
+  &lt;li&gt;Käselere guýmaly.&lt;/li&gt;
+  &lt;li&gt;Myhmanlara hödürlemeli.&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;ol start="5"&gt;
+  &lt;li&gt;Kâselere dökün.&lt;/li&gt;
+  &lt;li&gt;Misafirlere ikram edin.&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;ol start="5"&gt;
+  &lt;li&gt;Pour into tea bowls.&lt;/li&gt;
+  &lt;li&gt;Serve to the guests.&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                <p class="small muted"><span data-l="ru"><code>reversed</code> пишут без значения, одним словом; у <code>type</code> и <code>start</code> значение — в кавычках.</span><span data-l="tm"><code>reversed</code> bahasyz, bir söz bilen ýazylýar; <code>type</code> we <code>start</code>-yň bahasy — dyrnakda.</span><span data-l="tr"><code>reversed</code> değersiz, tek kelime yazılır; <code>type</code> ve <code>start</code>'ın değeri tırnak içindedir.</span><span data-l="en"><code>reversed</code> is written without a value, as one word; <code>type</code> and <code>start</code> take a value in quotes.</span></p>
+            </div>
+        </div>
 
-<pre><code>&lt;ol&gt;
-    &lt;li&gt;Шаг первый&lt;/li&gt;
-    &lt;li&gt;Шаг второй&lt;/li&gt;
-    &lt;li&gt;Шаг третий&lt;/li&gt;
-&lt;/ol&gt;</code></pre>
-
-    <p>Атрибуты <code>&lt;ol&gt;</code>: <code>type="A"</code> (буквы), <code>start="5"</code> (начать с 5), <code>reversed</code> (обратный)</p>
-
-    <h3>Вложенные списки</h3>
-
-<pre><code>&lt;ul&gt;
-    &lt;li&gt;Фрукты
-        &lt;ul&gt;
-            &lt;li&gt;Яблоки&lt;/li&gt;
-            &lt;li&gt;Бананы&lt;/li&gt;
-        &lt;/ul&gt;
-    &lt;/li&gt;
-    &lt;li&gt;Овощи&lt;/li&gt;
-&lt;/ul&gt;</code></pre>
-
-    <h3>Описательный список &lt;dl&gt; (термин — определение)</h3>
-
-<pre><code>&lt;dl&gt;
-    &lt;dt&gt;HTML&lt;/dt&gt;
-    &lt;dd&gt;Язык разметки для веб-страниц&lt;/dd&gt;
-
-    &lt;dt&gt;CSS&lt;/dt&gt;
-    &lt;dd&gt;Таблицы стилей для оформления&lt;/dd&gt;
-&lt;/dl&gt;</code></pre>
-
-    <p>Используется для: словарь, FAQ, характеристики товара</p>
-
-    <h3>Навигация (реальный пример)</h3>
-
-<pre><code>&lt;nav&gt;
+        <h3><span data-l="ru">Список в списке</span><span data-l="tm">Sanawyň içinde sanaw</span><span data-l="tr">Liste içinde liste</span><span data-l="en">A list inside a list</span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-marks="4-7:a" data-l="ru">
+&lt;ul&gt;
+  &lt;li&gt;
+    Марыйский велаят
     &lt;ul&gt;
-        &lt;li&gt;&lt;a href="index.html"&gt;Главная&lt;/a&gt;&lt;/li&gt;
-        &lt;li&gt;&lt;a href="about.html"&gt;О нас&lt;/a&gt;&lt;/li&gt;
-        &lt;li&gt;&lt;a href="contacts.html"&gt;Контакты&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;Мары&lt;/li&gt;
+      &lt;li&gt;Байрамали&lt;/li&gt;
     &lt;/ul&gt;
-&lt;/nav&gt;</code></pre>
+  &lt;/li&gt;
+  &lt;li&gt;Лебапский велаят&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                <pre data-lang="html" class="sm" data-marks="4-7:a" data-l="tm">
+&lt;ul&gt;
+  &lt;li&gt;
+    Mary welaýaty
+    &lt;ul&gt;
+      &lt;li&gt;Mary&lt;/li&gt;
+      &lt;li&gt;Baýramaly&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Lebap welaýaty&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                <pre data-lang="html" class="sm" data-marks="4-7:a" data-l="tr">
+&lt;ul&gt;
+  &lt;li&gt;
+    Mary vilayeti
+    &lt;ul&gt;
+      &lt;li&gt;Mary&lt;/li&gt;
+      &lt;li&gt;Bayramali&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Lebap vilayeti&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                <pre data-lang="html" class="sm" data-marks="4-7:a" data-l="en">
+&lt;ul&gt;
+  &lt;li&gt;
+    Mary Region
+    &lt;ul&gt;
+      &lt;li&gt;Mary&lt;/li&gt;
+      &lt;li&gt;Bayramaly&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Lebap Region&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                <p class="small muted"><span data-l="ru">Вложенный список — <b>внутри</b> <code>li</code>, до его <code>&lt;/li&gt;</code>. Prettier ставит текст пункта на отдельную строку.</span><span data-l="tm">Içine salnan sanaw — <code>li</code>-iň <b>içinde</b>, onuň <code>&lt;/li&gt;</code>-inden öň. Prettier bendiň tekstini aýry setire geçirýär.</span><span data-l="tr">İç liste <code>li</code>'nin <b>içinde</b>, <code>&lt;/li&gt;</code>'sinden önce. Prettier maddenin metnini ayrı bir satıra koyar.</span><span data-l="en">A nested list goes <b>inside</b> the <code>li</code>, before its <code>&lt;/li&gt;</code>. Prettier puts the item's text on its own line.</span></p>
+            </div>
+            <div>
+                <table class="keys">
+                    <tr><th><span data-l="ru">Где список</span><span data-l="tm">Sanaw nirede</span><span data-l="tr">Liste nerede</span><span data-l="en">Where the list is</span></th><th><span data-l="ru">Маркер</span><span data-l="tm">Belgi</span><span data-l="tr">İşaret</span><span data-l="en">Marker</span></th></tr>
+                    <tr><td><code>ul</code> → <code>ul</code> → <code>ul</code></td><td>● → ○ → ■</td></tr>
+                    <tr><td><span data-l="ru"><code>ul</code> в <code>ol</code></span><span data-l="tm"><code>ol</code>-da <code>ul</code></span><span data-l="tr"><code>ol</code> içinde <code>ul</code></span><span data-l="en"><code>ul</code> in <code>ol</code></span></td><td>○</td></tr>
+                    <tr><td><span data-l="ru"><code>ol</code> в <code>ol</code></span><span data-l="tm"><code>ol</code>-da <code>ol</code></span><span data-l="tr"><code>ol</code> içinde <code>ol</code></span><span data-l="en"><code>ol</code> in <code>ol</code></span></td><td><span data-l="ru">снова 1. 2. 3.</span><span data-l="tm">ýene 1. 2. 3.</span><span data-l="tr">yine 1. 2. 3.</span><span data-l="en">1. 2. 3. again</span></td></tr>
+                </table>
+                <div class="box mistake"><span data-l="ru"><code>&lt;ul&gt;</code> после <code>&lt;/li&gt;</code>, прямо в <code>&lt;ul&gt;</code>, на экране выглядит <b>точно так же</b>, и Prettier его не исправит. Но код неверный: в Elements второй <code>ul</code> лежит рядом с <code>li</code>, а не внутри.</span><span data-l="tm"><code>&lt;/li&gt;</code>-den soň, göni <code>&lt;ul&gt;</code>-iň içindäki <code>&lt;ul&gt;</code> ekranda <b>edil şeýle</b> görünýär, Prettier hem ony düzetmez. Ýöne kod nädogry: Elements-de ikinji <code>ul</code> <code>li</code>-iň içinde däl-de, ýanynda ýatyr.</span><span data-l="tr"><code>&lt;/li&gt;</code>'den sonra doğrudan <code>&lt;ul&gt;</code> içine konan <code>&lt;ul&gt;</code> ekranda <b>tamamen aynı</b> görünür, Prettier de düzeltmez. Ama kod yanlıştır: Elements'te ikinci <code>ul</code>, <code>li</code>'nin içinde değil yanında durur.</span><span data-l="en">A <code>&lt;ul&gt;</code> after <code>&lt;/li&gt;</code>, directly inside <code>&lt;ul&gt;</code>, looks <b>exactly the same</b> on screen, and Prettier won't fix it. But the code is wrong: in Elements the second <code>ul</code> sits next to the <code>li</code>, not inside it.</span></div>
+            </div>
+        </div>
 
-    <div class="remember">
-        <ul>
-            <li>Внутри <code>&lt;ul&gt;</code> и <code>&lt;ol&gt;</code> — <strong>только <code>&lt;li&gt;</code></strong>!</li>
-            <li>Внутри <code>&lt;li&gt;</code> — что угодно (текст, ссылки, картинки, другие списки)</li>
-            <li>Вложенный список размещается <strong>внутри <code>&lt;li&gt;</code></strong>, не после него!</li>
-        </ul>
-    </div>
+        <h3><span data-l="ru">Описательный список <code>dl</code></span><span data-l="tm">Düşündirişli sanaw <code>dl</code></span><span data-l="tr">Açıklama listesi <code>dl</code></span><span data-l="en">The description list <code>dl</code></span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;Язык разметки: из чего состоит страница.&lt;/dd&gt;
+  &lt;dt&gt;CSS&lt;/dt&gt;
+  &lt;dd&gt;Оформление: цвета, шрифты, отступы.&lt;/dd&gt;
+&lt;/dl&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;Belgileme dili: sahypa nämeden ybarat.&lt;/dd&gt;
+  &lt;dt&gt;CSS&lt;/dt&gt;
+  &lt;dd&gt;Bezeg: reňkler, şriftler, aralyklar.&lt;/dd&gt;
+&lt;/dl&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;İşaretleme dili: sayfanın neyden oluştuğu.&lt;/dd&gt;
+  &lt;dt&gt;CSS&lt;/dt&gt;
+  &lt;dd&gt;Biçimlendirme: renkler, yazı tipleri, boşluklar.&lt;/dd&gt;
+&lt;/dl&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;A markup language: what a page is made of.&lt;/dd&gt;
+  &lt;dt&gt;CSS&lt;/dt&gt;
+  &lt;dd&gt;Styling: colours, fonts, spacing.&lt;/dd&gt;
+&lt;/dl&gt;</pre>
+            </div>
+            <div>
+                <div class="browser"><div class="page lists">
+                    <dl data-l="ru"><dt>HTML</dt><dd>Язык разметки: из чего состоит страница.</dd><dt>CSS</dt><dd>Оформление: цвета, шрифты, отступы.</dd></dl>
+                    <dl data-l="tm"><dt>HTML</dt><dd>Belgileme dili: sahypa nämeden ybarat.</dd><dt>CSS</dt><dd>Bezeg: reňkler, şriftler, aralyklar.</dd></dl>
+                    <dl data-l="tr"><dt>HTML</dt><dd>İşaretleme dili: sayfanın neyden oluştuğu.</dd><dt>CSS</dt><dd>Biçimlendirme: renkler, yazı tipleri, boşluklar.</dd></dl>
+                    <dl data-l="en"><dt>HTML</dt><dd>A markup language: what a page is made of.</dd><dt>CSS</dt><dd>Styling: colours, fonts, spacing.</dd></dl>
+                </div></div>
+                <p class="small"><span data-l="ru"><code>dl</code> — <i>description list</i>, <code>dt</code> — название, <code>dd</code> — описание. В Chrome <code>dt</code> не жирный, <code>dd</code> сдвинут на 40 px. Для словарика, «вопрос — ответ», «вес — 187 г».</span><span data-l="tm"><code>dl</code> — <i>description list</i>, <code>dt</code> — at, <code>dd</code> — düşündiriş. Chrome-da <code>dt</code> galyň däl, <code>dd</code> 40 px süýşürilen. Sözlük, «sorag — jogap», «agramy — 187 g» üçin.</span><span data-l="tr"><code>dl</code> — <i>description list</i>, <code>dt</code> — ad, <code>dd</code> — açıklama. Chrome'da <code>dt</code> kalın değildir, <code>dd</code> 40 px kaydırılmıştır. Sözlük, «soru — cevap», «ağırlık — 187 g» için.</span><span data-l="en"><code>dl</code> — <i>description list</i>, <code>dt</code> — the name, <code>dd</code> — the description. In Chrome <code>dt</code> isn't bold and <code>dd</code> is shifted 40 px. For a glossary, «question — answer», «weight — 187 g».</span></p>
+            </div>
+        </div>
 
-    <div class="key-point">
-        <strong>Запоминалка — какой список выбрать:</strong><br>
-        Порядок не важен? → <code>&lt;ul&gt;</code> (список покупок)<br>
-        Порядок важен? → <code>&lt;ol&gt;</code> (рецепт, рейтинг)<br>
-        Термин + определение? → <code>&lt;dl&gt;</code> (словарь, FAQ, характеристики)
-    </div>
+        <div class="notebook">
+            <ol>
+                <li><span data-l="ru"><code>&lt;ul&gt;</code> — порядок не важен, <code>&lt;ol&gt;</code> — важен; пункт — <code>&lt;li&gt;</code>.</span><span data-l="tm"><code>&lt;ul&gt;</code> — tertip möhüm däl, <code>&lt;ol&gt;</code> — möhüm; bent — <code>&lt;li&gt;</code>.</span><span data-l="tr"><code>&lt;ul&gt;</code> — sıra önemli değil, <code>&lt;ol&gt;</code> — önemli; madde — <code>&lt;li&gt;</code>.</span><span data-l="en"><code>&lt;ul&gt;</code> — order doesn't matter, <code>&lt;ol&gt;</code> — it does; an item is <code>&lt;li&gt;</code>.</span></li>
+                <li><span data-l="ru">Прямо внутри <code>ul</code> и <code>ol</code> — только <code>li</code>.</span><span data-l="tm"><code>ul</code> we <code>ol</code>-yň göni içinde — diňe <code>li</code>.</span><span data-l="tr"><code>ul</code> ve <code>ol</code>'un doğrudan içinde sadece <code>li</code>.</span><span data-l="en">Directly inside <code>ul</code> and <code>ol</code> — only <code>li</code>.</span></li>
+                <li><span data-l="ru"><code>type</code>, <code>start</code>, <code>reversed</code> — нумерация; номера ставит браузер.</span><span data-l="tm"><code>type</code>, <code>start</code>, <code>reversed</code> — sanamak; sanlary brauzer goýýar.</span><span data-l="tr"><code>type</code>, <code>start</code>, <code>reversed</code> — numaralandırma; numaraları tarayıcı koyar.</span><span data-l="en"><code>type</code>, <code>start</code>, <code>reversed</code> — numbering; the browser adds the numbers.</span></li>
+                <li><span data-l="ru">Вложенный список — внутри <code>li</code>, до <code>&lt;/li&gt;</code>.</span><span data-l="tm">Içine salnan sanaw — <code>li</code>-iň içinde, <code>&lt;/li&gt;</code>-den öň.</span><span data-l="tr">İç liste <code>li</code>'nin içinde, <code>&lt;/li&gt;</code>'den önce.</span><span data-l="en">A nested list goes inside <code>li</code>, before <code>&lt;/li&gt;</code>.</span></li>
+                <li><span data-l="ru">Ошибку вложенности на экране не видно — смотри Elements.</span><span data-l="tm">Içine salmak ýalňyşlygy ekranda görünmeýär — Elements-e seret.</span><span data-l="tr">Yerleştirme hatası ekranda görünmez — Elements'e bak.</span><span data-l="en">A nesting mistake doesn't show on screen — look in Elements.</span></li>
+                <li><span data-l="ru"><code>&lt;dl&gt;</code>: <code>&lt;dt&gt;</code> — название, <code>&lt;dd&gt;</code> — описание.</span><span data-l="tm"><code>&lt;dl&gt;</code>: <code>&lt;dt&gt;</code> — at, <code>&lt;dd&gt;</code> — düşündiriş.</span><span data-l="tr"><code>&lt;dl&gt;</code>: <code>&lt;dt&gt;</code> — ad, <code>&lt;dd&gt;</code> — açıklama.</span><span data-l="en"><code>&lt;dl&gt;</code>: <code>&lt;dt&gt;</code> — the name, <code>&lt;dd&gt;</code> — the description.</span></li>
+            </ol>
+        </div>
+    </section>
 
-    <hr>
+    <!-- ============ УРОК 5.2 ============ -->
+    <section class="lesson new-page" id="u2">
+        <div class="lesson-head">
+            <div class="lesson-num">5.2</div>
+            <div><h2><span data-l="ru">Семантические теги</span><span data-l="tm">Semantik tegler</span><span data-l="tr">Anlamsal etiketler</span><span data-l="en">Semantic tags</span></h2><div class="sub"><span data-l="ru">header · nav · main · section · article · aside · footer · details · &amp;copy;</span><span data-l="tm">header · nav · main · section · article · aside · footer · details · &amp;copy;</span><span data-l="tr">header · nav · main · section · article · aside · footer · details · &amp;copy;</span><span data-l="en">header · nav · main · section · article · aside · footer · details · &amp;copy;</span></div></div>
+        </div>
 
-    <h2>🏗️ СЕМАНТИЧЕСКИЕ ТЕГИ HTML5</h2>
+        <div class="def">
+            <div><span data-l="ru"><b>Семантика</b> — смысл: сам тег говорит, что у него внутри. <code>div</code> — коробка без подписи, <code>header</code> — коробка с подписью.</span><span data-l="tm"><b>Semantika</b> — many: tegiň özi içinde näme bardygyny aýdýar. <code>div</code> — ýazgysyz guty, <code>header</code> — ýazgyly guty.</span><span data-l="tr"><b>Semantik</b> — anlam: etiketin kendisi içinde ne olduğunu söyler. <code>div</code> etiketsiz bir kutu, <code>header</code> etiketli bir kutudur.</span><span data-l="en"><b>Semantics</b> means meaning: the tag itself says what's inside. A <code>div</code> is an unlabelled box; a <code>header</code> is a labelled one.</span></div>
+            <div><span data-l="ru"><b>Кому помогает:</b> программа чтения с экрана сразу переходит к меню (<code>nav</code>) или к главному (<code>main</code>); вам — код читается сам. Эти теги появились в HTML5 (стандарт 2014 года).</span><span data-l="tm"><b>Kime kömek edýär:</b> ekrandan okaýan programma derrew menýa (<code>nav</code>) ýa-da esasy bölege (<code>main</code>) geçýär; size — kod özi okalýar. Bu tegler HTML5-de (2014-nji ýylyň standarty) peýda boldy.</span><span data-l="tr"><b>Kime yardım eder:</b> ekran okuyucu doğrudan menüye (<code>nav</code>) ya da ana içeriğe (<code>main</code>) atlar; size — kod kendini anlatır. Bu etiketler HTML5 ile (2014 standardı) geldi.</span><span data-l="en"><b>Who it helps:</b> a screen reader jumps straight to the menu (<code>nav</code>) or the main content (<code>main</code>); you — the code explains itself. These tags came with HTML5 (the 2014 standard).</span></div>
+        </div>
 
-    <div class="definition">
-        <strong>Семантика</strong> = теги со смыслом. Вместо безликих <code>&lt;div&gt;</code> используем теги, которые описывают роль содержимого.
-    </div>
+        <h3><span data-l="ru">Семь тегов и схема страницы</span><span data-l="tm">Ýedi teg we sahypanyň shemasy</span><span data-l="tr">Yedi etiket ve sayfa şeması</span><span data-l="en">Seven tags and the page diagram</span></h3>
+        <div class="cols">
+            <div>
+                <div class="sem">
+                    <div class="b hd full"><span class="tg">&lt;header&gt;</span> <span class="d"><span data-l="ru">логотип, название</span><span data-l="tm">logotip, at</span><span data-l="tr">logo, ad</span><span data-l="en">logo, name</span></span>
+                        <div class="b nv"><span class="tg">&lt;nav&gt;</span> <span class="d"><span data-l="ru">главное меню</span><span data-l="tm">esasy menýu</span><span data-l="tr">ana menü</span><span data-l="en">main menu</span></span></div>
+                    </div>
+                    <div class="b mn"><span class="tg">&lt;main&gt;</span>
+                        <div class="b sc"><span class="tg">&lt;section&gt;</span> <span class="d"><span data-l="ru">раздел</span><span data-l="tm">bölüm</span><span data-l="tr">bölüm</span><span data-l="en">section</span></span>
+                            <div class="b ar"><span class="tg">&lt;article&gt;</span></div>
+                            <div class="b ar"><span class="tg">&lt;article&gt;</span></div>
+                        </div>
+                    </div>
+                    <div class="b as"><span class="tg">&lt;aside&gt;</span><br><span class="d"><span data-l="ru">дополнение</span><span data-l="tm">goşmaça</span><span data-l="tr">ek içerik</span><span data-l="en">extras</span></span></div>
+                    <div class="b ft full"><span class="tg">&lt;footer&gt;</span> <span class="d"><span data-l="ru">контакты, ©</span><span data-l="tm">habarlaşmak üçin, ©</span><span data-l="tr">iletişim, ©</span><span data-l="en">contacts, ©</span></span></div>
+                </div>
+                <p class="small muted"><span data-l="ru">Так части стоят с CSS. Без CSS — друг под другом, в порядке кода.</span><span data-l="tm">Bölekler CSS bilen şeýle durýar. CSS-siz — biri-biriniň aşagynda, kodyň tertibinde.</span><span data-l="tr">Parçalar CSS ile böyle durur. CSS olmadan kod sırasıyla alt alta dizilir.</span><span data-l="en">This is how the parts sit with CSS. Without CSS they stack in code order.</span></p>
+            </div>
+            <table class="keys">
+                <tr><th><span data-l="ru">Тег</span><span data-l="tm">Teg</span><span data-l="tr">Etiket</span><span data-l="en">Tag</span></th><th><span data-l="ru">Что внутри</span><span data-l="tm">Içinde näme bar</span><span data-l="tr">İçinde ne var</span><span data-l="en">What's inside</span></th></tr>
+                <tr><td><code>header</code></td><td><span data-l="ru">шапка: логотип, название, меню</span><span data-l="tm">ýokarky bölek: logotip, at, menýu</span><span data-l="tr">üst kısım: logo, ad, menü</span><span data-l="en">the top: logo, name, menu</span></td></tr>
+                <tr><td><code>nav</code></td><td><span data-l="ru">главное меню</span><span data-l="tm">esasy menýu</span><span data-l="tr">ana menü</span><span data-l="en">the main menu</span></td></tr>
+                <tr><td><code>main</code></td><td><span data-l="ru">главное на странице — одно</span><span data-l="tm">sahypadaky esasy zat — bir sany</span><span data-l="tr">sayfanın ana içeriği — bir tane</span><span data-l="en">the main content — only one</span></td></tr>
+                <tr><td><code>section</code></td><td><span data-l="ru">раздел с темой и заголовком</span><span data-l="tm">temaly we sözbaşyly bölüm</span><span data-l="tr">konusu ve başlığı olan bölüm</span><span data-l="en">a section with a topic and heading</span></td></tr>
+                <tr><td><code>article</code></td><td><span data-l="ru">самостоятельный материал: новость, пост</span><span data-l="tm">özbaşdak material: täzelik, ýazgy</span><span data-l="tr">bağımsız içerik: haber, yazı</span><span data-l="en">a self-contained piece: news, a post</span></td></tr>
+                <tr><td><code>aside</code></td><td><span data-l="ru">дополнение: «Читайте также»</span><span data-l="tm">goşmaça: «Şulary hem okaň»</span><span data-l="tr">ek: «Bunları da okuyun»</span><span data-l="en">extras: «Read also»</span></td></tr>
+                <tr><td><code>footer</code></td><td><span data-l="ru">подвал: контакты, ©</span><span data-l="tm">aşaky bölek: habarlaşmak üçin, ©</span><span data-l="tr">alt kısım: iletişim, ©</span><span data-l="en">the bottom: contacts, ©</span></td></tr>
+            </table>
+        </div>
 
-    <div class="diagram">
-┌──────────────────────────────────────┐
-│            &lt;header&gt;                  │
-├──────────────────────────────────────┤
-│             &lt;nav&gt;                    │
-├─────────────────────┬────────────────┤
-│                     │                │
-│     &lt;main&gt;         │   &lt;aside&gt;      │
-│  ┌──────────────┐   │   Боковое      │
-│  │  &lt;article&gt;   │   │                │
-│  │  ┌────────┐  │   │                │
-│  │  │&lt;section│  │   │                │
-│  │  └────────┘  │   │                │
-│  └──────────────┘   │                │
-├─────────────────────┴────────────────┤
-│            &lt;footer&gt;                  │
-└──────────────────────────────────────┘</div>
+        <h3><span data-l="ru">Шапка с меню и подвал</span><span data-l="tm">Menýuly ýokarky bölek we aşaky bölek</span><span data-l="tr">Menülü üst kısım ve alt kısım</span><span data-l="en">A header with a menu, and a footer</span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;header&gt;
+  &lt;h1&gt;Клуб программистов&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Главная&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="news.html"&gt;Новости&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;header&gt;
+  &lt;h1&gt;Programmistler kluby&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Baş sahypa&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="news.html"&gt;Täzelikler&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;header&gt;
+  &lt;h1&gt;Programcılar Kulübü&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Ana sayfa&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="news.html"&gt;Haberler&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;header&gt;
+  &lt;h1&gt;Coding Club&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="news.html"&gt;News&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <p class="small muted"><span data-l="ru">В занятии 4 меню было абзацем со ссылками через <code>|</code>. Обычно его делают так: <code>nav</code> → <code>ul</code> → <code>li</code> → <code>a</code>. Без CSS меню — столбик с точками.</span><span data-l="tm">4-nji sapakda menýu <code>|</code> bilen aýrylan baglanyşykly abzasdy. Ony adatça şeýle ýasaýarlar: <code>nav</code> → <code>ul</code> → <code>li</code> → <code>a</code>. CSS-siz menýu — nokatly sütün.</span><span data-l="tr">Ders 4'te menü, <code>|</code> ile ayrılmış bağlantılardan oluşan bir paragraftı. Genelde şöyle yapılır: <code>nav</code> → <code>ul</code> → <code>li</code> → <code>a</code>. CSS olmadan menü noktalı bir sütundur.</span><span data-l="en">In lesson 4 the menu was a paragraph of links separated by <code>|</code>. It's usually made like this: <code>nav</code> → <code>ul</code> → <code>li</code> → <code>a</code>. Without CSS the menu is a column with bullets.</span></p>
+            </div>
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;footer&gt;
+  &lt;p&gt;&lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Клуб программистов&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;footer&gt;
+  &lt;p&gt;&lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Programmistler kluby&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;footer&gt;
+  &lt;p&gt;&lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Programcılar Kulübü&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;footer&gt;
+  &lt;p&gt;&lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Coding Club&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <table class="keys">
+                    <tr><th><span data-l="ru">Пишем</span><span data-l="tm">Ýazýarys</span><span data-l="tr">Yazarız</span><span data-l="en">We write</span></th><th><span data-l="ru">Видим</span><span data-l="tm">Görýäris</span><span data-l="tr">Görürüz</span><span data-l="en">We see</span></th></tr>
+                    <tr><td><code>&amp;copy;</code></td><td>©</td></tr>
+                    <tr><td><code>&amp;lt;</code> <code>&amp;gt;</code></td><td>&lt; &gt;</td></tr>
+                    <tr><td><code>&amp;amp;</code></td><td>&amp;</td></tr>
+                </table>
+                <p class="small muted"><span data-l="ru">Это HTML-сущности: код вместо знака. Мелкие ссылки внизу — просто в <code>footer</code>; <code>nav</code> — для главного меню.</span><span data-l="tm">Bular HTML-belgiler: belginiň ýerine kod. Aşakdaky ownuk baglanyşyklar — ýönekeý <code>footer</code>-de; <code>nav</code> — esasy menýu üçin.</span><span data-l="tr">Bunlar HTML varlıklarıdır: işaret yerine bir kod. Alttaki küçük bağlantılar doğrudan <code>footer</code>'da; <code>nav</code> ana menü içindir.</span><span data-l="en">These are HTML entities: a code instead of a sign. Small links at the bottom just go in <code>footer</code>; <code>nav</code> is for the main menu.</span></p>
+            </div>
+        </div>
 
-    <table>
-        <tr><th>Тег</th><th>Роль</th></tr>
-        <tr><td><code>&lt;header&gt;</code></td><td>Шапка (логотип, название)</td></tr>
-        <tr><td><code>&lt;nav&gt;</code></td><td>Навигация</td></tr>
-        <tr><td><code>&lt;main&gt;</code></td><td>Основной контент (один на странице!)</td></tr>
-        <tr><td><code>&lt;article&gt;</code></td><td>Самостоятельный контент (статья, пост)</td></tr>
-        <tr><td><code>&lt;section&gt;</code></td><td>Тематический раздел</td></tr>
-        <tr><td><code>&lt;aside&gt;</code></td><td>Боковой контент (sidebar)</td></tr>
-        <tr><td><code>&lt;footer&gt;</code></td><td>Подвал (копирайт, контакты)</td></tr>
-    </table>
+        <h3><span data-l="ru"><code>main</code>, <code>section</code>, <code>article</code>, <code>aside</code></span><span data-l="tm"><code>main</code>, <code>section</code>, <code>article</code>, <code>aside</code></span><span data-l="tr"><code>main</code>, <code>section</code>, <code>article</code>, <code>aside</code></span><span data-l="en"><code>main</code>, <code>section</code>, <code>article</code>, <code>aside</code></span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Новости&lt;/h2&gt;
+    &lt;article&gt;
+      &lt;h3&gt;Мы победили в олимпиаде&lt;/h3&gt;
+      &lt;p&gt;Команда заняла первое место.&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;aside&gt;…&lt;/aside&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Täzelikler&lt;/h2&gt;
+    &lt;article&gt;
+      &lt;h3&gt;Biz olimpiadada ýeňdik&lt;/h3&gt;
+      &lt;p&gt;Topar birinji orny eýeledi.&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;aside&gt;…&lt;/aside&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Haberler&lt;/h2&gt;
+    &lt;article&gt;
+      &lt;h3&gt;Olimpiyatta kazandık&lt;/h3&gt;
+      &lt;p&gt;Takım birinci oldu.&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;aside&gt;…&lt;/aside&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;News&lt;/h2&gt;
+    &lt;article&gt;
+      &lt;h3&gt;We won the olympiad&lt;/h3&gt;
+      &lt;p&gt;The team took first place.&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;aside&gt;…&lt;/aside&gt;</pre>
+            </div>
+            <ul>
+                <li><span data-l="ru"><b><code>main</code></b> — то, чем эта страница отличается от других. Один на странице; шапку, меню и подвал в него не кладут.</span><span data-l="tm"><b><code>main</code></b> — şu sahypany beýlekilerden tapawutlandyrýan zat. Sahypada bir sany; ýokarky bölegi, menýuny we aşaky bölegi oňa salmaýarlar.</span><span data-l="tr"><b><code>main</code></b>, bu sayfayı diğerlerinden ayıran kısımdır. Sayfada bir tane; üst kısım, menü ve alt kısım içine konmaz.</span><span data-l="en"><b><code>main</code></b> is what makes this page different from the others. One per page; the header, menu and footer don't go in it.</span></li>
+                <li><span data-l="ru"><b><code>article</code></b> — тест: вырезать и вставить на другую страницу — понятно? Новость, пост, карточка, комментарий.</span><span data-l="tm"><b><code>article</code></b> — synag: kesip, başga sahypa goýsaň — düşnüklimi? Täzelik, ýazgy, kartoçka, teswir.</span><span data-l="tr"><b><code>article</code></b> — test: kesip başka bir sayfaya yapıştırınca anlaşılır mı? Haber, yazı, kart, yorum.</span><span data-l="en"><b><code>article</code></b> — the test: cut it out and paste it on another page — does it make sense? News, a post, a card, a comment.</span></li>
+                <li><span data-l="ru"><b><code>section</code></b> — раздел этой страницы со своей темой и заголовком. Нет темы — это <code>div</code>.</span><span data-l="tm"><b><code>section</code></b> — şu sahypanyň öz temasy we sözbaşysy bolan bölümi. Temasy ýok bolsa — bu <code>div</code>.</span><span data-l="tr"><b><code>section</code></b>, bu sayfanın kendi konusu ve başlığı olan bölümüdür. Konusu yoksa <code>div</code>'dir.</span><span data-l="en"><b><code>section</code></b> — a part of this page with its own topic and heading. No topic — it's a <code>div</code>.</span></li>
+                <li><span data-l="ru"><b><code>aside</code></b> — дополнение. «Боковой» по смыслу: без CSS стоит там, где написан.</span><span data-l="tm"><b><code>aside</code></b> — goşmaça. «Gapdal» manysy boýunça: CSS-siz ýazylan ýerinde durýar.</span><span data-l="tr"><b><code>aside</code></b> — ek içerik. «Yan» anlam olarak: CSS olmadan yazıldığı yerde durur.</span><span data-l="en"><b><code>aside</code></b> — an extra. «Side» by meaning: without CSS it stays where it's written.</span></li>
+            </ul>
+        </div>
+        <div class="box important"><span data-l="ru">На экране ничего не меняется: у этих тегов нет своих отступов и шрифта. Смысл видно в Elements, вид даст CSS. Ни один тег не подошёл — тогда <code>div</code> (например, рамка для оформления).</span><span data-l="tm">Ekranda hiç zat üýtgemeýär: bu tegleriň öz aralyklary we şrifti ýok. Manysy Elements-de görünýär, görnüşini CSS berer. Hiç bir teg laýyk gelmese — onda <code>div</code> (meselem, bezeg üçin çarçuwa).</span><span data-l="tr">Ekranda hiçbir şey değişmez: bu etiketlerin kendi boşlukları ve yazı tipi yoktur. Anlam Elements'te görünür, görünüşü CSS verir. Hiçbir etiket uymazsa <code>div</code> kullanılır (örneğin biçimlendirme için bir çerçeve).</span><span data-l="en">Nothing changes on screen: these tags have no spacing or font of their own. You see the meaning in Elements; CSS gives the looks. If no tag fits, use a <code>div</code> (for example, a frame for styling).</span></div>
 
-    <h3>Дополнительные теги</h3>
+        <h3><span data-l="ru">Раскрывающийся блок <code>details</code></span><span data-l="tm">Açylýan blok <code>details</code></span><span data-l="tr">Açılır blok <code>details</code></span><span data-l="en">The collapsible block <code>details</code></span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;details&gt;
+  &lt;summary&gt;Сколько стоит занятие?&lt;/summary&gt;
+  &lt;p&gt;Первое занятие — бесплатно.&lt;/p&gt;
+&lt;/details&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;details&gt;
+  &lt;summary&gt;Sapak näçe durýar?&lt;/summary&gt;
+  &lt;p&gt;Ilkinji sapak — mugt.&lt;/p&gt;
+&lt;/details&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;details&gt;
+  &lt;summary&gt;Ders ücreti ne kadar?&lt;/summary&gt;
+  &lt;p&gt;İlk ders ücretsiz.&lt;/p&gt;
+&lt;/details&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;details&gt;
+  &lt;summary&gt;How much is a class?&lt;/summary&gt;
+  &lt;p&gt;The first class is free.&lt;/p&gt;
+&lt;/details&gt;</pre>
+            </div>
+            <p class="small"><span data-l="ru"><code>summary</code> — то, на что нажимают (▶); остальное скрыто до клика (▼). Работает без JavaScript. <code>&lt;details open&gt;</code> — открыт сразу. Удобно для вопросов и ответов.</span><span data-l="tm"><code>summary</code> — basylýan zat (▶); galany basylýança gizlenen (▼). JavaScript-siz işleýär. <code>&lt;details open&gt;</code> — derrew açyk. Soraglar we jogaplar üçin amatly.</span><span data-l="tr"><code>summary</code> tıklanan kısımdır (▶); geri kalanı tıklanana kadar gizlidir (▼). JavaScript olmadan çalışır. <code>&lt;details open&gt;</code> — baştan açık. Sorular ve cevaplar için kullanışlı.</span><span data-l="en"><code>summary</code> is what people click (▶); the rest stays hidden until then (▼). It works without JavaScript. <code>&lt;details open&gt;</code> — open from the start. Handy for questions and answers.</span></p>
+        </div>
 
-    <table>
-        <tr><th>Тег</th><th>Что делает</th></tr>
-        <tr><td><code>&lt;details&gt; + &lt;summary&gt;</code></td><td>Раскрывающийся блок (без JS!)</td></tr>
-        <tr><td><code>&lt;time datetime="..."&gt;</code></td><td>Дата/время (для поисковиков)</td></tr>
-        <tr><td><code>&lt;figure&gt; + &lt;figcaption&gt;</code></td><td>Картинка с подписью</td></tr>
-    </table>
+        <div class="notebook">
+            <ol>
+                <li><span data-l="ru">Семантика — смысл: тег говорит, что внутри; вид не меняется.</span><span data-l="tm">Semantika — many: teg içinde näme bardygyny aýdýar; görnüş üýtgemeýär.</span><span data-l="tr">Semantik — anlam: etiket içinde ne olduğunu söyler; görünüş değişmez.</span><span data-l="en">Semantics is meaning: the tag says what's inside; the looks don't change.</span></li>
+                <li><span data-l="ru"><code>header</code> — шапка, <code>nav</code> — главное меню, <code>footer</code> — подвал.</span><span data-l="tm"><code>header</code> — ýokarky bölek, <code>nav</code> — esasy menýu, <code>footer</code> — aşaky bölek.</span><span data-l="tr"><code>header</code> üst kısım, <code>nav</code> ana menü, <code>footer</code> alt kısım.</span><span data-l="en"><code>header</code> — the top, <code>nav</code> — the main menu, <code>footer</code> — the bottom.</span></li>
+                <li><span data-l="ru"><code>main</code> — главное, один на странице.</span><span data-l="tm"><code>main</code> — esasy bölek, sahypada bir sany.</span><span data-l="tr"><code>main</code> — ana içerik, sayfada bir tane.</span><span data-l="en"><code>main</code> — the main content, one per page.</span></li>
+                <li><span data-l="ru"><code>article</code> — понятен и на другой странице; <code>section</code> — раздел с заголовком.</span><span data-l="tm"><code>article</code> — başga sahypada hem düşnükli; <code>section</code> — sözbaşyly bölüm.</span><span data-l="tr"><code>article</code> başka sayfada da anlaşılır; <code>section</code> başlıklı bir bölümdür.</span><span data-l="en"><code>article</code> makes sense on another page too; <code>section</code> is a part with a heading.</span></li>
+                <li><span data-l="ru"><code>aside</code> — дополнение; <code>div</code> — когда ничего не подошло.</span><span data-l="tm"><code>aside</code> — goşmaça; <code>div</code> — hiç zat laýyk gelmese.</span><span data-l="tr"><code>aside</code> ek içerik; <code>div</code> — hiçbiri uymadığında.</span><span data-l="en"><code>aside</code> — an extra; <code>div</code> — when nothing fits.</span></li>
+                <li><span data-l="ru"><code>details</code> + <code>summary</code> — раскрывающийся блок; <code>&amp;copy;</code> → ©.</span><span data-l="tm"><code>details</code> + <code>summary</code> — açylýan blok; <code>&amp;copy;</code> → ©.</span><span data-l="tr"><code>details</code> + <code>summary</code> — açılır blok; <code>&amp;copy;</code> → ©.</span><span data-l="en"><code>details</code> + <code>summary</code> — a collapsible block; <code>&amp;copy;</code> → ©.</span></li>
+            </ol>
+        </div>
+    </section>
 
-    <h3>HTML-сущности</h3>
+    <!-- ============ УРОК 5.3 ============ -->
+    <section class="lesson new-page" id="u3">
+        <div class="lesson-head">
+            <div class="lesson-num">5.3</div>
+            <div><h2><span data-l="ru">Практика: меню кафе</span><span data-l="tm">Amaly iş: kafeniň menýusy</span><span data-l="tr">Uygulama: kafe menüsü</span><span data-l="en">Practice: a café menu</span></h2><div class="sub"><span data-l="ru">План · шапка и меню · блюда · заказ и вопросы · подвал · проверка</span><span data-l="tm">Meýilnama · ýokarky bölek we menýu · naharlar · sargyt we soraglar · aşaky bölek · barlag</span><span data-l="tr">Plan · üst kısım ve menü · yemekler · sipariş ve sorular · alt kısım · kontrol</span><span data-l="en">Plan · header and menu · dishes · ordering and questions · footer · check</span></div></div>
+        </div>
 
-    <table>
-        <tr><th>Код</th><th>Символ</th></tr>
-        <tr><td><code>&amp;copy;</code></td><td>&copy;</td></tr>
-        <tr><td><code>&amp;amp;</code></td><td>&amp;</td></tr>
-        <tr><td><code>&amp;lt;</code> / <code>&amp;gt;</code></td><td>&lt; / &gt;</td></tr>
-        <tr><td><code>&amp;nbsp;</code></td><td>Неразрывный пробел</td></tr>
-    </table>
+        <h3><span data-l="ru">Шаг 1 · Папка и план страницы</span><span data-l="tm">1-nji ädim · Bukja we sahypanyň meýilnamasy</span><span data-l="tr">Adım 1 · Klasör ve sayfa planı</span><span data-l="en">Step 1 · The folder and the page plan</span></h3>
+        <div class="cols" style="grid-template-columns: max-content minmax(0, 1fr);">
+            <pre class="tree">
+cafe/
+├── index.html
+└── images/
+    └── logo.png</pre>
+            <table class="keys">
+                <tr><th><span data-l="ru">Часть страницы</span><span data-l="tm">Sahypanyň bölegi</span><span data-l="tr">Sayfa parçası</span><span data-l="en">Page part</span></th><th><span data-l="ru">Тег · список</span><span data-l="tm">Teg · sanaw</span><span data-l="tr">Etiket · liste</span><span data-l="en">Tag · list</span></th></tr>
+                <tr><td><span data-l="ru">Название и меню-оглавление</span><span data-l="tm">At we mazmun-menýu</span><span data-l="tr">Ad ve içindekiler menüsü</span><span data-l="en">Name and contents menu</span></td><td><code>header</code>, <code>nav</code> · <code>ul</code></td></tr>
+                <tr><td><span data-l="ru">Блюда с описанием, напитки</span><span data-l="tm">Düşündirişli naharlar, içgiler</span><span data-l="tr">Açıklamalı yemekler, içecekler</span><span data-l="en">Dishes with descriptions, drinks</span></td><td><code>section id="menu"</code> · <code>dl</code>, <code>ul</code></td></tr>
+                <tr><td><span data-l="ru">Как заказать</span><span data-l="tm">Nädip sargyt etmeli</span><span data-l="tr">Nasıl sipariş verilir</span><span data-l="en">How to order</span></td><td><code>section id="order"</code> · <code>ol</code></td></tr>
+                <tr><td><span data-l="ru">Вопросы</span><span data-l="tm">Soraglar</span><span data-l="tr">Sorular</span><span data-l="en">Questions</span></td><td><code>section id="faq"</code> · <code>details</code></td></tr>
+                <tr><td><span data-l="ru">Блюдо дня</span><span data-l="tm">Günüň nahary</span><span data-l="tr">Günün yemeği</span><span data-l="en">Dish of the day</span></td><td><code>aside</code></td></tr>
+                <tr><td><span data-l="ru">Телефон, почта, ©</span><span data-l="tm">Telefon, poçta, ©</span><span data-l="tr">Telefon, e-posta, ©</span><span data-l="en">Phone, email, ©</span></td><td><code>footer id="contacts"</code></td></tr>
+            </table>
+        </div>
+        <p class="small muted"><span data-l="ru"><code>index.html</code>: <code>!</code> + <kbd>Tab</kbd>, свой <code>lang</code> и <code>&lt;title&gt;</code>. <code>logo.png</code> — из занятия 4. Три <code>section</code> — внутри <code>main</code>; <code>aside</code> и <code>footer</code> — после <code>&lt;/main&gt;</code>.</span><span data-l="tm"><code>index.html</code>: <code>!</code> + <kbd>Tab</kbd>, öz <code>lang</code>-yňyz we <code>&lt;title&gt;</code>. <code>logo.png</code> — 4-nji sapakdan. Üç <code>section</code> — <code>main</code>-iň içinde; <code>aside</code> we <code>footer</code> — <code>&lt;/main&gt;</code>-den soň.</span><span data-l="tr"><code>index.html</code>: <code>!</code> + <kbd>Tab</kbd>, kendi <code>lang</code> ve <code>&lt;title&gt;</code> değeriniz. <code>logo.png</code> Ders 4'ten. Üç <code>section</code> <code>main</code>'in içinde; <code>aside</code> ve <code>footer</code> <code>&lt;/main&gt;</code>'den sonra.</span><span data-l="en"><code>index.html</code>: <code>!</code> + <kbd>Tab</kbd>, your own <code>lang</code> and <code>&lt;title&gt;</code>. <code>logo.png</code> is from lesson 4. The three <code>section</code>s go inside <code>main</code>; <code>aside</code> and <code>footer</code> come after <code>&lt;/main&gt;</code>.</span></p>
 
-    <div class="remember">
-        <ul>
-            <li><code>&lt;div&gt;</code> используй только когда <strong>ни один семантический тег не подходит</strong></li>
-            <li><code>&lt;main&gt;</code> — только <strong>один</strong> на странице!</li>
-            <li><code>&lt;article&gt;</code> = самостоятелен (можно вырезать → понятен отдельно)</li>
-            <li><code>&lt;section&gt;</code> = часть чего-то большего</li>
-        </ul>
-    </div>
+        <h3><span data-l="ru">Шаги 2–3 · Шапка и раздел «Меню»</span><span data-l="tm">2–3-nji ädimler · Ýokarky bölek we «Menýu» bölümi</span><span data-l="tr">Adım 2–3 · Üst kısım ve «Menü» bölümü</span><span data-l="en">Steps 2–3 · The header and the «Menu» section</span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;header&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="На главную"
+         width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;Кафе «Гарагум»&lt;/h1&gt;
+  &lt;p&gt;Туркменская кухня в Мары&lt;/p&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#menu"&gt;Меню&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#order"&gt;Как заказать&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#faq"&gt;Вопросы&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#contacts"&gt;Контакты&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;header&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="Baş sahypa"
+         width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;«Garagum» kafesi&lt;/h1&gt;
+  &lt;p&gt;Marydaky türkmen aşhanasy&lt;/p&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#menu"&gt;Menýu&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#order"&gt;Nädip sargyt etmeli&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#faq"&gt;Soraglar&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#contacts"&gt;Habarlaşmak üçin&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;header&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="Ana sayfaya"
+         width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;Karakum Kafe&lt;/h1&gt;
+  &lt;p&gt;Mary'de Türkmen mutfağı&lt;/p&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#menu"&gt;Menü&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#order"&gt;Nasıl sipariş verilir&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#faq"&gt;Sorular&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#contacts"&gt;İletişim&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;header&gt;
+  &lt;a href="index.html"&gt;
+    &lt;img src="images/logo.png" alt="Home"
+         width="80" height="80"&gt;
+  &lt;/a&gt;
+  &lt;h1&gt;Karakum Café&lt;/h1&gt;
+  &lt;p&gt;Turkmen food in Mary&lt;/p&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#menu"&gt;Menu&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#order"&gt;How to order&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#faq"&gt;Questions&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#contacts"&gt;Contacts&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+            </div>
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;main&gt;
+  &lt;section id="menu"&gt;
+    &lt;h2&gt;Меню&lt;/h2&gt;
+    &lt;h3&gt;Первые блюда&lt;/h3&gt;
+    &lt;dl&gt;
+      &lt;dt&gt;Чорба — 25 манат&lt;/dt&gt;
+      &lt;dd&gt;Суп с бараниной и овощами&lt;/dd&gt;
+      &lt;dt&gt;Унаш — 20 манат&lt;/dt&gt;
+      &lt;dd&gt;Суп с домашней лапшой&lt;/dd&gt;
+    &lt;/dl&gt;
+    &lt;h3&gt;Напитки&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Зелёный чай — 5 манат&lt;/li&gt;
+      &lt;li&gt;Чал — 10 манат&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;main&gt;
+  &lt;section id="menu"&gt;
+    &lt;h2&gt;Menýu&lt;/h2&gt;
+    &lt;h3&gt;Birinji naharlar&lt;/h3&gt;
+    &lt;dl&gt;
+      &lt;dt&gt;Çorba — 25 manat&lt;/dt&gt;
+      &lt;dd&gt;Goýun etli we gök önümli çorba&lt;/dd&gt;
+      &lt;dt&gt;Unaş — 20 manat&lt;/dt&gt;
+      &lt;dd&gt;Öý unaşly çorba&lt;/dd&gt;
+    &lt;/dl&gt;
+    &lt;h3&gt;Içgiler&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Gök çaý — 5 manat&lt;/li&gt;
+      &lt;li&gt;Çal — 10 manat&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;main&gt;
+  &lt;section id="menu"&gt;
+    &lt;h2&gt;Menü&lt;/h2&gt;
+    &lt;h3&gt;Çorbalar&lt;/h3&gt;
+    &lt;dl&gt;
+      &lt;dt&gt;Çorba — 25 manat&lt;/dt&gt;
+      &lt;dd&gt;Kuzu etli ve sebzeli çorba&lt;/dd&gt;
+      &lt;dt&gt;Unaş — 20 manat&lt;/dt&gt;
+      &lt;dd&gt;Ev yapımı erişteli çorba&lt;/dd&gt;
+    &lt;/dl&gt;
+    &lt;h3&gt;İçecekler&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Yeşil çay — 5 manat&lt;/li&gt;
+      &lt;li&gt;Çal — 10 manat&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;main&gt;
+  &lt;section id="menu"&gt;
+    &lt;h2&gt;Menu&lt;/h2&gt;
+    &lt;h3&gt;Soups&lt;/h3&gt;
+    &lt;dl&gt;
+      &lt;dt&gt;Chorba — 25 manat&lt;/dt&gt;
+      &lt;dd&gt;Lamb and vegetable soup&lt;/dd&gt;
+      &lt;dt&gt;Unash — 20 manat&lt;/dt&gt;
+      &lt;dd&gt;Soup with homemade noodles&lt;/dd&gt;
+    &lt;/dl&gt;
+    &lt;h3&gt;Drinks&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Green tea — 5 manat&lt;/li&gt;
+      &lt;li&gt;Chal — 10 manat&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;</pre>
+                <p class="small muted"><span data-l="ru">У блюда есть описание — <code>dl</code>; у напитков нет — <code>ul</code>. Цены придуманные.</span><span data-l="tm">Naharyň düşündirişi bar — <code>dl</code>; içgileriňki ýok — <code>ul</code>. Bahalar oýlanyp tapylan.</span><span data-l="tr">Yemeğin açıklaması var — <code>dl</code>; içeceklerin yok — <code>ul</code>. Fiyatlar uydurmadır.</span><span data-l="en">Dishes have descriptions — <code>dl</code>; drinks don't — <code>ul</code>. The prices are made up.</span></p>
+            </div>
+        </div>
 
-    <div class="key-point">
-        <strong>Запоминалка:</strong> Семантические теги = подписанные коробки при переезде.<br>
-        <code>&lt;div&gt;</code> = неподписанная коробка (что внутри — неизвестно).<br>
-        <code>&lt;header&gt;</code> = коробка с надписью «Кухня» (сразу понятно).
-    </div>
+        <h3><span data-l="ru">Шаги 4–5 · Заказ, вопросы, блюдо дня, подвал</span><span data-l="tm">4–5-nji ädimler · Sargyt, soraglar, günüň nahary, aşaky bölek</span><span data-l="tr">Adım 4–5 · Sipariş, sorular, günün yemeği, alt kısım</span><span data-l="en">Steps 4–5 · Ordering, questions, dish of the day, footer</span></h3>
+        <div class="cols">
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+  &lt;section id="order"&gt;
+    &lt;h2&gt;Как заказать&lt;/h2&gt;
+    &lt;ol&gt;
+      &lt;li&gt;Выберите блюда в меню.&lt;/li&gt;
+      &lt;li&gt;Позвоните или напишите нам.&lt;/li&gt;
+      &lt;li&gt;Назовите адрес и время.&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/section&gt;
+  &lt;section id="faq"&gt;
+    &lt;h2&gt;Вопросы&lt;/h2&gt;
+    &lt;details&gt;
+      &lt;summary&gt;Есть ли доставка?&lt;/summary&gt;
+      &lt;p&gt;Да, по Мары — от 100 манат.&lt;/p&gt;
+    &lt;/details&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+  &lt;section id="order"&gt;
+    &lt;h2&gt;Nädip sargyt etmeli&lt;/h2&gt;
+    &lt;ol&gt;
+      &lt;li&gt;Menýudan nahar saýlaň.&lt;/li&gt;
+      &lt;li&gt;Bize jaň ediň ýa-da ýazyň.&lt;/li&gt;
+      &lt;li&gt;Salgyny we wagty aýdyň.&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/section&gt;
+  &lt;section id="faq"&gt;
+    &lt;h2&gt;Soraglar&lt;/h2&gt;
+    &lt;details&gt;
+      &lt;summary&gt;Eltip bermek barmy?&lt;/summary&gt;
+      &lt;p&gt;Hawa, Marynyň içinde — 100 manatdan.&lt;/p&gt;
+    &lt;/details&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+  &lt;section id="order"&gt;
+    &lt;h2&gt;Nasıl sipariş verilir&lt;/h2&gt;
+    &lt;ol&gt;
+      &lt;li&gt;Menüden yemekleri seçin.&lt;/li&gt;
+      &lt;li&gt;Bizi arayın ya da yazın.&lt;/li&gt;
+      &lt;li&gt;Adresi ve saati söyleyin.&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/section&gt;
+  &lt;section id="faq"&gt;
+    &lt;h2&gt;Sorular&lt;/h2&gt;
+    &lt;details&gt;
+      &lt;summary&gt;Paket servis var mı?&lt;/summary&gt;
+      &lt;p&gt;Evet, Mary içinde — 100 manattan.&lt;/p&gt;
+    &lt;/details&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+  &lt;section id="order"&gt;
+    &lt;h2&gt;How to order&lt;/h2&gt;
+    &lt;ol&gt;
+      &lt;li&gt;Choose dishes from the menu.&lt;/li&gt;
+      &lt;li&gt;Call or write to us.&lt;/li&gt;
+      &lt;li&gt;Tell us the address and time.&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/section&gt;
+  &lt;section id="faq"&gt;
+    &lt;h2&gt;Questions&lt;/h2&gt;
+    &lt;details&gt;
+      &lt;summary&gt;Do you deliver?&lt;/summary&gt;
+      &lt;p&gt;Yes, in Mary — from 100 manat.&lt;/p&gt;
+    &lt;/details&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+            </div>
+            <div>
+                <pre data-lang="html" class="sm" data-l="ru">
+&lt;aside&gt;
+  &lt;h2&gt;Блюдо дня&lt;/h2&gt;
+  &lt;p&gt;Гутап с тыквой — &lt;s&gt;10&lt;/s&gt; 8 манат.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;footer id="contacts"&gt;
+  &lt;p&gt;&lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="mailto:cafe@example.com"&gt;cafe@example.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Кафе «Гарагум»&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tm">
+&lt;aside&gt;
+  &lt;h2&gt;Günüň nahary&lt;/h2&gt;
+  &lt;p&gt;Kädili gutap — &lt;s&gt;10&lt;/s&gt; 8 manat.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;footer id="contacts"&gt;
+  &lt;p&gt;&lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="mailto:cafe@example.com"&gt;cafe@example.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 «Garagum» kafesi&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="tr">
+&lt;aside&gt;
+  &lt;h2&gt;Günün yemeği&lt;/h2&gt;
+  &lt;p&gt;Balkabaklı gutap — &lt;s&gt;10&lt;/s&gt; 8 manat.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;footer id="contacts"&gt;
+  &lt;p&gt;&lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="mailto:cafe@example.com"&gt;cafe@example.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Karakum Kafe&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <pre data-lang="html" class="sm" data-l="en">
+&lt;aside&gt;
+  &lt;h2&gt;Dish of the day&lt;/h2&gt;
+  &lt;p&gt;Pumpkin gutap — &lt;s&gt;10&lt;/s&gt; 8 manat.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;footer id="contacts"&gt;
+  &lt;p&gt;&lt;a href="tel:+99352200000"&gt;+993 522 00000&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;a href="mailto:cafe@example.com"&gt;cafe@example.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;&amp;copy; 2026 Karakum Café&lt;/p&gt;
+&lt;/footer&gt;</pre>
+                <p class="small muted"><span data-l="ru"><code>id</code> у разделов и подвала — цели ссылок меню из шапки. <code>&lt;s&gt;</code> — старая цена (занятие 3).</span><span data-l="tm">Bölümleriň we aşaky bölegiň <code>id</code>-si — ýokarky bölekdäki menýu baglanyşyklarynyň maksady. <code>&lt;s&gt;</code> — köne baha (3-nji sapak).</span><span data-l="tr">Bölümlerin ve alt kısmın <code>id</code>'si, üst kısımdaki menü bağlantılarının hedefidir. <code>&lt;s&gt;</code> — eski fiyat (Ders 3).</span><span data-l="en">The <code>id</code>s on the sections and footer are the targets of the header menu links. <code>&lt;s&gt;</code> — the old price (lesson 3).</span></p>
+            </div>
+        </div>
 
-    <hr>
+        <h3><span data-l="ru">Проверка</span><span data-l="tm">Barlag</span><span data-l="tr">Kontrol</span><span data-l="en">The check</span></h3>
+        <div class="cols">
+            <ol class="steps">
+                <li><span data-l="ru">Пункты меню прокручивают к разделам (у конца короткой страницы — до самого низа).</span><span data-l="tm">Menýunyň bentleri bölümlere süýşürýär (gysga sahypanyň ahyrynda — iň aşagyna çenli).</span><span data-l="tr">Menü maddeleri bölümlere kaydırır (kısa sayfanın sonunda en alta kadar).</span><span data-l="en">The menu items scroll to the sections (near the end of a short page — to the very bottom).</span></li>
+                <li><span data-l="ru">Вопросы раскрываются по клику.</span><span data-l="tm">Soraglar basanyňyzda açylýar.</span><span data-l="tr">Sorular tıklayınca açılıyor.</span><span data-l="en">The questions open on click.</span></li>
+                <li><span data-l="ru">Elements: в <code>body</code> — <code>header</code>, <code>main</code>, <code>aside</code>, <code>footer</code>.</span><span data-l="tm">Elements: <code>body</code>-de — <code>header</code>, <code>main</code>, <code>aside</code>, <code>footer</code>.</span><span data-l="tr">Elements: <code>body</code>'de <code>header</code>, <code>main</code>, <code>aside</code>, <code>footer</code>.</span><span data-l="en">Elements: <code>body</code> holds <code>header</code>, <code>main</code>, <code>aside</code>, <code>footer</code>.</span></li>
+                <li><span>Console: <code>document.querySelectorAll('main').length</code> → <code>1</code>; <span data-l="ru">для <code>'section'</code></span><span data-l="tm"><code>'section'</code> üçin</span><span data-l="tr"><code>'section'</code> için</span><span data-l="en">for <code>'section'</code></span> → <code>3</code>.</span></li>
+                <li><span data-l="ru"><kbd>Ctrl</kbd>+<kbd>S</kbd> выровнял код; в Console нет 404 (кроме <code>favicon.ico</code>).</span><span data-l="tm"><kbd>Ctrl</kbd>+<kbd>S</kbd> kody tertipledi; Console-da 404 ýok (<code>favicon.ico</code>-dan başga).</span><span data-l="tr"><kbd>Ctrl</kbd>+<kbd>S</kbd> kodu düzenledi; Console'da 404 yok (<code>favicon.ico</code> hariç).</span><span data-l="en"><kbd>Ctrl</kbd>+<kbd>S</kbd> tidied the code; no 404s in the Console (except <code>favicon.ico</code>).</span></li>
+            </ol>
+            <div class="box mistake"><span data-l="ru"><code>href="#Menu"</code> при <code>id="menu"</code> — клик ничего не делает. <code>li</code> без <code>ul</code> — точек нет, текст у края. Второй <code>main</code> на экране не видно — Console ответит <code>2</code>.</span><span data-l="tm"><code>id="menu"</code> bolanda <code>href="#Menu"</code> — basmak hiç zat etmeýär. <code>ul</code>-syz <code>li</code> — nokatlar ýok, tekst gyrada. Ikinji <code>main</code> ekranda görünmeýär — Console <code>2</code> diýer.</span><span data-l="tr"><code>id="menu"</code> varken <code>href="#Menu"</code> — tıklamak bir şey yapmaz. <code>ul</code>'siz <code>li</code> — nokta yok, metin kenarda. İkinci <code>main</code> ekranda görünmez — Console <code>2</code> der.</span><span data-l="en"><code>href="#Menu"</code> with <code>id="menu"</code> — the click does nothing. <code>li</code> without <code>ul</code> — no bullets, text at the edge. A second <code>main</code> doesn't show on screen — the Console answers <code>2</code>.</span></div>
+        </div>
 
-    <h2>📝 ИТОГИ ЗАНЯТИЯ 5</h2>
+        <div class="notebook">
+            <ol>
+                <li><span data-l="ru">Сначала — теги-коробки (<code>header</code>, <code>main</code> с <code>section</code>, <code>aside</code>, <code>footer</code>), потом содержимое.</span><span data-l="tm">Ilki — guty-tegler (<code>header</code>, <code>section</code>-ly <code>main</code>, <code>aside</code>, <code>footer</code>), soň mazmuny.</span><span data-l="tr">Önce kutu etiketleri (<code>header</code>, <code>section</code>'lı <code>main</code>, <code>aside</code>, <code>footer</code>), sonra içerik.</span><span data-l="en">First the box tags (<code>header</code>, <code>main</code> with <code>section</code>s, <code>aside</code>, <code>footer</code>), then the content.</span></li>
+                <li><span data-l="ru">Меню-оглавление: <code>nav</code> → <code>ul</code> → <code>li</code> → <code>a href="#id"</code>.</span><span data-l="tm">Mazmun-menýu: <code>nav</code> → <code>ul</code> → <code>li</code> → <code>a href="#id"</code>.</span><span data-l="tr">İçindekiler menüsü: <code>nav</code> → <code>ul</code> → <code>li</code> → <code>a href="#id"</code>.</span><span data-l="en">A contents menu: <code>nav</code> → <code>ul</code> → <code>li</code> → <code>a href="#id"</code>.</span></li>
+                <li><span data-l="ru">С описанием — <code>dl</code>, без описания — <code>ul</code>, шаги — <code>ol</code>.</span><span data-l="tm">Düşündirişli — <code>dl</code>, düşündirişsiz — <code>ul</code>, ädimler — <code>ol</code>.</span><span data-l="tr">Açıklamalı — <code>dl</code>, açıklamasız — <code>ul</code>, adımlar — <code>ol</code>.</span><span data-l="en">With descriptions — <code>dl</code>, without — <code>ul</code>, steps — <code>ol</code>.</span></li>
+                <li><span data-l="ru">Вопросы и ответы — <code>details</code> + <code>summary</code>.</span><span data-l="tm">Soraglar we jogaplar — <code>details</code> + <code>summary</code>.</span><span data-l="tr">Sorular ve cevaplar — <code>details</code> + <code>summary</code>.</span><span data-l="en">Questions and answers — <code>details</code> + <code>summary</code>.</span></li>
+                <li><span data-l="ru">Ошибки семантики не видно — проверяй Elements и Console.</span><span data-l="tm">Semantika ýalňyşlyklary görünmeýär — Elements-i we Console-y barla.</span><span data-l="tr">Anlamsal hatalar görünmez — Elements ve Console'u kontrol et.</span><span data-l="en">Semantic mistakes don't show — check Elements and the Console.</span></li>
+                <li><code>document.querySelectorAll('main').length</code> → <code>1</code></li>
+            </ol>
+        </div>
+    </section>
 
-    <div class="key-point">
-        <ul>
-            <li><code>&lt;ul&gt;</code> — маркированный (порядок не важен)</li>
-            <li><code>&lt;ol&gt;</code> — нумерованный (порядок важен)</li>
-            <li><code>&lt;dl&gt;&lt;dt&gt;&lt;dd&gt;</code> — описательный (термин — определение)</li>
-            <li>Списки можно вкладывать друг в друга</li>
-            <li>Навигация = <code>nav &gt; ul &gt; li &gt; a</code></li>
-            <li>Семантика: header, nav, main, article, section, aside, footer</li>
-            <li><code>&lt;main&gt;</code> — один на странице</li>
-            <li><code>&lt;details&gt;</code> — раскрывающийся блок без JS</li>
-            <li><code>&amp;copy;</code> — символ &copy;</li>
-        </ul>
-    </div>
+    <!-- ============ СЛОВАРИК ============ -->
+    <section class="lesson after" id="end">
+        <div class="lesson-head">
+            <div class="lesson-num">✓</div>
+            <div><h2><span data-l="ru">Словарик занятия 5</span><span data-l="tm">5-nji sapagyň sözlügi</span><span data-l="tr">Ders 5 sözlüğü</span><span data-l="en">Lesson 5 glossary</span></h2></div>
+        </div>
+        <div class="glossary">
+            <table class="keys">
+                <tr><th><span data-l="ru">Слово</span><span data-l="tm">Söz</span><span data-l="tr">Kelime</span><span data-l="en">Word</span></th><th><span data-l="ru">Что значит</span><span data-l="tm">Manysy</span><span data-l="tr">Anlamı</span><span data-l="en">Meaning</span></th></tr>
+                <tr><td><b><code>ul</code></b></td><td><span data-l="ru">Маркированный список</span><span data-l="tm">Nokatly sanaw</span><span data-l="tr">Madde işaretli liste</span><span data-l="en">A bulleted list</span></td></tr>
+                <tr><td><b><code>ol</code></b></td><td><span data-l="ru">Нумерованный список</span><span data-l="tm">Sanly sanaw</span><span data-l="tr">Numaralı liste</span><span data-l="en">A numbered list</span></td></tr>
+                <tr><td><b><code>li</code></b></td><td><span data-l="ru">Пункт списка</span><span data-l="tm">Sanawyň bendi</span><span data-l="tr">Liste maddesi</span><span data-l="en">A list item</span></td></tr>
+                <tr><td><b><code>dl</code> · <code>dt</code> · <code>dd</code></b></td><td><span data-l="ru">Описательный список · название · описание</span><span data-l="tm">Düşündirişli sanaw · at · düşündiriş</span><span data-l="tr">Açıklama listesi · ad · açıklama</span><span data-l="en">Description list · name · description</span></td></tr>
+                <tr><td><b><span data-l="ru">Вложенный список</span><span data-l="tm">Içine salnan sanaw</span><span data-l="tr">İç içe liste</span><span data-l="en">Nested list</span></b></td><td><span data-l="ru">Список внутри <code>li</code></span><span data-l="tm"><code>li</code>-iň içindäki sanaw</span><span data-l="tr"><code>li</code> içindeki liste</span><span data-l="en">A list inside an <code>li</code></span></td></tr>
+                <tr><td><b><code>type</code> · <code>start</code> · <code>reversed</code></b></td><td><span data-l="ru">Вид, начало, обратный отсчёт нумерации</span><span data-l="tm">Sanamagyň görnüşi, başlangyjy, tersine sanamak</span><span data-l="tr">Numaralandırmanın türü, başlangıcı, geri sayım</span><span data-l="en">Numbering style, start, counting down</span></td></tr>
+                <tr><td><b><code>details</code> · <code>summary</code></b></td><td><span data-l="ru">Раскрывающийся блок · его заголовок</span><span data-l="tm">Açylýan blok · onuň sözbaşysy</span><span data-l="tr">Açılır blok · başlığı</span><span data-l="en">Collapsible block · its heading</span></td></tr>
+            </table>
+            <table class="keys">
+                <tr><th><span data-l="ru">Слово</span><span data-l="tm">Söz</span><span data-l="tr">Kelime</span><span data-l="en">Word</span></th><th><span data-l="ru">Что значит</span><span data-l="tm">Manysy</span><span data-l="tr">Anlamı</span><span data-l="en">Meaning</span></th></tr>
+                <tr><td><b><span data-l="ru">Семантика</span><span data-l="tm">Semantika</span><span data-l="tr">Semantik</span><span data-l="en">Semantics</span></b></td><td><span data-l="ru">Смысл: тег говорит, что внутри</span><span data-l="tm">Many: teg içinde näme bardygyny aýdýar</span><span data-l="tr">Anlam: etiket içinde ne olduğunu söyler</span><span data-l="en">Meaning: the tag says what's inside</span></td></tr>
+                <tr><td><b><code>header</code> · <code>footer</code></b></td><td><span data-l="ru">Шапка · подвал</span><span data-l="tm">Ýokarky bölek · aşaky bölek</span><span data-l="tr">Üst kısım · alt kısım</span><span data-l="en">Header · footer</span></td></tr>
+                <tr><td><b><code>nav</code></b></td><td><span data-l="ru">Главное меню</span><span data-l="tm">Esasy menýu</span><span data-l="tr">Ana menü</span><span data-l="en">The main menu</span></td></tr>
+                <tr><td><b><code>main</code></b></td><td><span data-l="ru">Главное на странице, одно</span><span data-l="tm">Sahypadaky esasy zat, bir sany</span><span data-l="tr">Sayfanın ana içeriği, bir tane</span><span data-l="en">The page's main content, only one</span></td></tr>
+                <tr><td><b><code>section</code> · <code>article</code></b></td><td><span data-l="ru">Раздел · самостоятельный материал</span><span data-l="tm">Bölüm · özbaşdak material</span><span data-l="tr">Bölüm · bağımsız içerik</span><span data-l="en">Section · self-contained piece</span></td></tr>
+                <tr><td><b><code>aside</code></b></td><td><span data-l="ru">Дополнение</span><span data-l="tm">Goşmaça</span><span data-l="tr">Ek içerik</span><span data-l="en">An extra</span></td></tr>
+                <tr><td><b><span data-l="ru">HTML-сущность</span><span data-l="tm">HTML-belgi</span><span data-l="tr">HTML varlığı</span><span data-l="en">HTML entity</span></b></td><td><span data-l="ru">Код вместо знака: <code>&amp;copy;</code> → ©</span><span data-l="tm">Belginiň ýerine kod: <code>&amp;copy;</code> → ©</span><span data-l="tr">İşaret yerine kod: <code>&amp;copy;</code> → ©</span><span data-l="en">A code instead of a sign: <code>&amp;copy;</code> → ©</span></td></tr>
+            </table>
+        </div>
+        <div class="box home no-print"><span data-l="ru">Домашнее задание — во вкладке <b>«Задания»</b>.</span><span data-l="tm">Öý işi — <b>«Tabşyryklar»</b> goýmasynda.</span><span data-l="tr">Ev ödevi — <b>«Görevler»</b> sekmesinde.</span><span data-l="en">Homework is in the <b>«Tasks»</b> tab.</span></div>
+    </section>
 
-    <div class="homework">
-        <ol>
-            <li>Создайте семантическую страницу блога (header, nav, main, article, aside, footer)</li>
-            <li>Добавьте 2 статьи (<code>&lt;article&gt;</code>) с разделами (<code>&lt;section&gt;</code>)</li>
-            <li>Используйте все 3 типа списков (ul, ol, dl)</li>
-            <li>Добавьте <code>&lt;details&gt;</code> с FAQ (3+ вопроса)</li>
-            <li>Навигация через <code>&lt;nav&gt; &gt; &lt;ul&gt; &gt; &lt;li&gt; &gt; &lt;a&gt;</code></li>
-        </ol>
-    </div>
+</main>
 
-</div>
+<script src="../../js/slides.js"></script>
 </body>
 </html>
